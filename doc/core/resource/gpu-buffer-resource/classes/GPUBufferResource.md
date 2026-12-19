@@ -6,7 +6,7 @@
 
 # Class: GPUBufferResource
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L10)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L10)
 
 `GPUBuffer` 资源封装（含尺寸与写入辅助）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:10](https://github.com/mrj
 
 > **new GPUBufferResource**(`desc`, `data?`): `GPUBufferResource`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L18)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L18)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:18](https://github.com/mrj
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L12)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L12)
 
 #### Overrides
 
@@ -58,7 +58,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:12](https://github.com/mrj
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -85,7 +85,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`BUFFER`](../../../../constant/enumerations/RESOURCE_TYPE.md#buffer) = `RESOURCE_TYPE.BUFFER`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L11)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L11)
 
 #### Overrides
 
@@ -99,7 +99,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:11](https://github.com/mrj
 
 > **get** **buffer**(): `GPUBuffer`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L27)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L27)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:27](https://github.com/mrj
 
 > **get** **size**(): `number`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L33)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L33)
 
 底层缓冲字节大小
 
@@ -129,7 +129,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:33](https://github.com/mrj
 
 > **get** **sourceData**(): `ArrayBufferView`\<`ArrayBufferLike`\> \| `undefined`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L38)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L38)
 
 设备丢失恢复时用于重建的数据源
 
@@ -143,7 +143,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:38](https://github.com/mrj
 
 > **destroy**(): `void`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L87)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L87)
 
 #### Returns
 
@@ -159,7 +159,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:87](https://github.com/mrj
 
 > **recreate**(): `void`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:94](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L94)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L94)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；
@@ -179,7 +179,7 @@ CPU 资源（骨架、动画剪辑等）可实现为空操作；
 
 > **setSourceData**(`data`): `void`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L47)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L47)
 
 显式指定重建数据源。
 适用于"缓冲由外部按区间更新"的场景（如实例矩阵）：重建时必须回放完整数据，
@@ -201,7 +201,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:47](https://github.com/mrj
 
 > **write**(`data`, `offset`): `void`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L59)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L59)
 
 #### Parameters
 
@@ -223,7 +223,7 @@ Defined in: [src/core/resource/gpu-buffer-resource.ts:59](https://github.com/mrj
 
 > **writeRange**(`data`, `bufferByteOffset`, `dataElementOffset`, `elementCount`): `void`
 
-Defined in: [src/core/resource/gpu-buffer-resource.ts:76](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-buffer-resource.ts#L76)
+Defined in: [src/core/resource/gpu-buffer-resource.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-buffer-resource.ts#L76)
 
 写入缓冲的一段区间（实例矩阵等增量更新使用）。
 

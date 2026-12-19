@@ -8,6 +8,6 @@
 
 > `const` **CLIP\_PLANE\_UBO\_FLOATS**: `number`
 
-Defined in: [src/material/clip-plane.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L32)
+Defined in: [src/material/clip-plane.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L32)
 
 clip 数据块 float 数量：clipParams(4) + 世界(8×4) + 本地(8×4)

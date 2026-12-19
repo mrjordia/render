@@ -8,7 +8,7 @@
 
 > `const` **ENVIRONMENT\_UNIFORM\_BYTES**: `160` = `160`
 
-Defined in: [src/constant.ts:489](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L489)
+Defined in: [src/constant.ts:489](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L489)
 
 `EnvironmentUniform` 字节数：`sh: array<vec4f, 9>`（144B）+ `params: vec4f`（16B）。
 

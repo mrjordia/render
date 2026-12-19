@@ -8,7 +8,7 @@
 
 > `const` **PARTICLE\_SHADER\_KEYS**: `object`
 
-Defined in: [src/particle/particle-buffer.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L44)
+Defined in: [src/particle/particle-buffer.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L44)
 
 着色器占位符键（必须与 particle/vertex.wgsl 中的 `#{...}` 完全一致）
 

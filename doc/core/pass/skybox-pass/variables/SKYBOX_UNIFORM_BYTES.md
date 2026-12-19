@@ -8,6 +8,6 @@
 
 > `const` **SKYBOX\_UNIFORM\_BYTES**: `96` = `96`
 
-Defined in: [src/core/pass/skybox-pass.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L32)
+Defined in: [src/core/pass/skybox-pass.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/skybox-pass.ts#L32)
 
 `SkyboxUniform` 字节数：mat4（64B）+ output（16B）+ extra（16B）。

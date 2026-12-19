@@ -8,7 +8,7 @@
 
 > **shBasis9**(`x`, `y`, `z`, `out`): `void`
 
-Defined in: [src/environment/sh9.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L33)
+Defined in: [src/environment/sh9.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/sh9.ts#L33)
 
 写入 9 个基函数值（`out` 长度至少 9）。
 

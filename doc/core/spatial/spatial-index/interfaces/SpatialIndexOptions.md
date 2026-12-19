@@ -6,7 +6,7 @@
 
 # Interface: SpatialIndexOptions
 
-Defined in: [src/core/spatial/spatial-index.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L17)
+Defined in: [src/core/spatial/spatial-index.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L17)
 
 空间索引创建选项（单元格尺寸、最大深度等）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/spatial/spatial-index.ts:17](https://github.com/mrjordia/l
 
 > `optional` **componentTypes?**: [`COMPONENT_TYPE`](../../../../constant/enumerations/COMPONENT_TYPE.md)[]
 
-Defined in: [src/core/spatial/spatial-index.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L30)
+Defined in: [src/core/spatial/spatial-index.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L30)
 
 参与索引的组件类型（默认 MESH / INSTANCED_MESH / LOD_MESH）
 
@@ -26,7 +26,7 @@ Defined in: [src/core/spatial/spatial-index.ts:30](https://github.com/mrjordia/l
 
 > `optional` **maxDepth?**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L19)
+Defined in: [src/core/spatial/spatial-index.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L19)
 
 最大深度（默认 6）
 
@@ -36,7 +36,7 @@ Defined in: [src/core/spatial/spatial-index.ts:19](https://github.com/mrjordia/l
 
 > `optional` **maxItemsPerNode?**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L21)
+Defined in: [src/core/spatial/spatial-index.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L21)
 
 叶子节点容量（默认 8）
 
@@ -46,7 +46,7 @@ Defined in: [src/core/spatial/spatial-index.ts:21](https://github.com/mrjordia/l
 
 > `optional` **minNodeSize?**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L23)
+Defined in: [src/core/spatial/spatial-index.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L23)
 
 最小节点尺寸（默认 0.01，世界单位）
 
@@ -56,7 +56,7 @@ Defined in: [src/core/spatial/spatial-index.ts:23](https://github.com/mrjordia/l
 
 > `optional` **trackMoving?**: `boolean`
 
-Defined in: [src/core/spatial/spatial-index.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L28)
+Defined in: [src/core/spatial/spatial-index.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L28)
 
 是否每帧按 `transform.worldVersion` 增量重挂移动物体（默认 `true`）。
 关闭后索引只保证**静态集合**正确，移动物体请自行 `rebuild()`。

@@ -8,7 +8,7 @@
 
 > `const` **UNIFORM\_BUFFER\_SIZE**: `512` = `512`
 
-Defined in: [src/constant.ts:505](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L505)
+Defined in: [src/constant.ts:505](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L505)
 
 材质 UBO 分配字节数。
 

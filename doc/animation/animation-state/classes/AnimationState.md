@@ -6,7 +6,7 @@
 
 # Class: AnimationState
 
-Defined in: [src/animation/animation-state.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L27)
+Defined in: [src/animation/animation-state.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L27)
 
 AnimationState：单个动画的运行时播放状态
 管理播放时间、速度、方向、权重、循环模式与事件，对应一个AnimationClip实例
@@ -21,7 +21,7 @@ AnimationState：单个动画的运行时播放状态
 
 > **new AnimationState**(`clip`, `layer?`): `AnimationState`
 
-Defined in: [src/animation/animation-state.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L65)
+Defined in: [src/animation/animation-state.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L65)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/animation/animation-state.ts:65](https://github.com/mrjordia/lu
 
 > **additive**: `boolean`
 
-Defined in: [src/animation/animation-state.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L43)
+Defined in: [src/animation/animation-state.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L43)
 
 是否以加法方式叠加（用于表情、微动作等）
 
@@ -53,7 +53,7 @@ Defined in: [src/animation/animation-state.ts:43](https://github.com/mrjordia/lu
 
 > **clip**: [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/animation/animation-state.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L28)
+Defined in: [src/animation/animation-state.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L28)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/animation/animation-state.ts:28](https://github.com/mrjordia/lu
 
 > **holdLastFrame**: `boolean` = `true`
 
-Defined in: [src/animation/animation-state.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L51)
+Defined in: [src/animation/animation-state.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L51)
 
 ONCE 播放完成后是否保留最后一帧姿态。
 true：停留末帧并继续参与混合（默认，兼容旧行为）；
@@ -73,7 +73,7 @@ false：由 AnimationComponent 在完成后移出活跃列表，姿态回落到�
 
 > **isActive**: `boolean`
 
-Defined in: [src/animation/animation-state.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L41)
+Defined in: [src/animation/animation-state.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L41)
 
 是否处于播放状态
 
@@ -83,7 +83,7 @@ Defined in: [src/animation/animation-state.ts:41](https://github.com/mrjordia/lu
 
 > **layer**: [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md)
 
-Defined in: [src/animation/animation-state.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L30)
+Defined in: [src/animation/animation-state.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L30)
 
 所属动画层
 
@@ -93,7 +93,7 @@ Defined in: [src/animation/animation-state.ts:30](https://github.com/mrjordia/lu
 
 > **loopCount**: `number`
 
-Defined in: [src/animation/animation-state.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L45)
+Defined in: [src/animation/animation-state.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L45)
 
 已完成循环次数
 
@@ -103,7 +103,7 @@ Defined in: [src/animation/animation-state.ts:45](https://github.com/mrjordia/lu
 
 > **onComplete**: [`AnimationStateCallback`](../../animation-event/type-aliases/AnimationStateCallback.md) \| `null` = `null`
 
-Defined in: [src/animation/animation-state.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L54)
+Defined in: [src/animation/animation-state.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L54)
 
 完成回调（ONCE 模式播放到端点时触发）
 
@@ -113,7 +113,7 @@ Defined in: [src/animation/animation-state.ts:54](https://github.com/mrjordia/lu
 
 > **onKeyframeEvent**: [`AnimationKeyframeListener`](../../animation-event/type-aliases/AnimationKeyframeListener.md) \| `null` = `null`
 
-Defined in: [src/animation/animation-state.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L58)
+Defined in: [src/animation/animation-state.ts:58](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L58)
 
 关键帧事件回调
 
@@ -123,7 +123,7 @@ Defined in: [src/animation/animation-state.ts:58](https://github.com/mrjordia/lu
 
 > **onLoop**: [`AnimationStateCallback`](../../animation-event/type-aliases/AnimationStateCallback.md) \| `null` = `null`
 
-Defined in: [src/animation/animation-state.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L56)
+Defined in: [src/animation/animation-state.ts:56](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L56)
 
 循环回调（LOOP 每循环一次 / PINGPONG 每完成一趟时触发）
 
@@ -133,7 +133,7 @@ Defined in: [src/animation/animation-state.ts:56](https://github.com/mrjordia/lu
 
 > **reverse**: `boolean`
 
-Defined in: [src/animation/animation-state.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L36)
+Defined in: [src/animation/animation-state.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L36)
 
 是否倒放
 
@@ -143,7 +143,7 @@ Defined in: [src/animation/animation-state.ts:36](https://github.com/mrjordia/lu
 
 > **speed**: `number`
 
-Defined in: [src/animation/animation-state.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L34)
+Defined in: [src/animation/animation-state.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L34)
 
 播放速度倍率，可配合 reverse 使用
 
@@ -153,7 +153,7 @@ Defined in: [src/animation/animation-state.ts:34](https://github.com/mrjordia/lu
 
 > **time**: `number`
 
-Defined in: [src/animation/animation-state.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L32)
+Defined in: [src/animation/animation-state.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L32)
 
 当前播放时间（折叠到 [0, duration]）
 
@@ -163,7 +163,7 @@ Defined in: [src/animation/animation-state.ts:32](https://github.com/mrjordia/lu
 
 > **weight**: `number`
 
-Defined in: [src/animation/animation-state.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L38)
+Defined in: [src/animation/animation-state.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L38)
 
 混合权重
 
@@ -173,7 +173,7 @@ Defined in: [src/animation/animation-state.ts:38](https://github.com/mrjordia/lu
 
 > **wrapMode**: [`ANIMATION_WRAP`](../../../constant/enumerations/ANIMATION_WRAP.md)
 
-Defined in: [src/animation/animation-state.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L39)
+Defined in: [src/animation/animation-state.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L39)
 
 ## Accessors
 
@@ -183,7 +183,7 @@ Defined in: [src/animation/animation-state.ts:39](https://github.com/mrjordia/lu
 
 > **get** **completed**(): `boolean`
 
-Defined in: [src/animation/animation-state.ts:82](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L82)
+Defined in: [src/animation/animation-state.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L82)
 
 是否已完成（仅 ONCE 模式会完成）
 
@@ -199,7 +199,7 @@ Defined in: [src/animation/animation-state.ts:82](https://github.com/mrjordia/lu
 
 > **get** **effectiveSpeed**(): `number`
 
-Defined in: [src/animation/animation-state.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L87)
+Defined in: [src/animation/animation-state.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L87)
 
 带方向的实际播放速度
 
@@ -213,7 +213,7 @@ Defined in: [src/animation/animation-state.ts:87](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/animation/animation-state.ts:407](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L407)
+Defined in: [src/animation/animation-state.ts:407](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L407)
 
 释放回调与派发器
 
@@ -227,7 +227,7 @@ Defined in: [src/animation/animation-state.ts:407](https://github.com/mrjordia/l
 
 > **pause**(): `void`
 
-Defined in: [src/animation/animation-state.ts:134](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L134)
+Defined in: [src/animation/animation-state.ts:134](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L134)
 
 暂停，保留当前时间与姿态
 
@@ -241,7 +241,7 @@ Defined in: [src/animation/animation-state.ts:134](https://github.com/mrjordia/l
 
 > **play**(`reverse?`): `void`
 
-Defined in: [src/animation/animation-state.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L100)
+Defined in: [src/animation/animation-state.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L100)
 
 开始/恢复播放
 
@@ -263,7 +263,7 @@ Defined in: [src/animation/animation-state.ts:100](https://github.com/mrjordia/l
 
 > **playForward**(): `void`
 
-Defined in: [src/animation/animation-state.ts:129](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L129)
+Defined in: [src/animation/animation-state.ts:129](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L129)
 
 正向播放
 
@@ -277,7 +277,7 @@ Defined in: [src/animation/animation-state.ts:129](https://github.com/mrjordia/l
 
 > **playReverse**(): `void`
 
-Defined in: [src/animation/animation-state.ts:124](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L124)
+Defined in: [src/animation/animation-state.ts:124](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L124)
 
 倒放
 
@@ -291,7 +291,7 @@ Defined in: [src/animation/animation-state.ts:124](https://github.com/mrjordia/l
 
 > **setAdditive**(`additive`): `void`
 
-Defined in: [src/animation/animation-state.ts:175](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L175)
+Defined in: [src/animation/animation-state.ts:175](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L175)
 
 设置是否加法叠加
 
@@ -311,7 +311,7 @@ Defined in: [src/animation/animation-state.ts:175](https://github.com/mrjordia/l
 
 > **setEventDispatcher**(`dispatcher`): `void`
 
-Defined in: [src/animation/animation-state.ts:92](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L92)
+Defined in: [src/animation/animation-state.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L92)
 
 由 AnimationComponent 注入统一事件派发器
 
@@ -331,7 +331,7 @@ Defined in: [src/animation/animation-state.ts:92](https://github.com/mrjordia/lu
 
 > **setHoldLastFrame**(`hold`): `void`
 
-Defined in: [src/animation/animation-state.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L170)
+Defined in: [src/animation/animation-state.ts:170](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L170)
 
 设置 ONCE 完成后是否保留最后一帧
 
@@ -351,7 +351,7 @@ Defined in: [src/animation/animation-state.ts:170](https://github.com/mrjordia/l
 
 > **setReverse**(`reverse`): `void`
 
-Defined in: [src/animation/animation-state.ts:147](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L147)
+Defined in: [src/animation/animation-state.ts:147](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L147)
 
 设置是否倒放
 
@@ -371,7 +371,7 @@ Defined in: [src/animation/animation-state.ts:147](https://github.com/mrjordia/l
 
 > **setSpeed**(`speed`): `void`
 
-Defined in: [src/animation/animation-state.ts:152](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L152)
+Defined in: [src/animation/animation-state.ts:152](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L152)
 
 设置播放速度倍率
 
@@ -391,7 +391,7 @@ Defined in: [src/animation/animation-state.ts:152](https://github.com/mrjordia/l
 
 > **setTime**(`time`): `void`
 
-Defined in: [src/animation/animation-state.ts:188](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L188)
+Defined in: [src/animation/animation-state.ts:188](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L188)
 
 跳转到指定时间（秒），会重置完成标记
 
@@ -411,7 +411,7 @@ Defined in: [src/animation/animation-state.ts:188](https://github.com/mrjordia/l
 
 > **setWeight**(`weight`): `void`
 
-Defined in: [src/animation/animation-state.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L161)
+Defined in: [src/animation/animation-state.ts:161](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L161)
 
 设置混合权重
 
@@ -431,7 +431,7 @@ Defined in: [src/animation/animation-state.ts:161](https://github.com/mrjordia/l
 
 > **setWrapMode**(`mode`): `void`
 
-Defined in: [src/animation/animation-state.ts:180](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L180)
+Defined in: [src/animation/animation-state.ts:180](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L180)
 
 设置循环模式
 
@@ -451,7 +451,7 @@ Defined in: [src/animation/animation-state.ts:180](https://github.com/mrjordia/l
 
 > **stop**(): `void`
 
-Defined in: [src/animation/animation-state.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L139)
+Defined in: [src/animation/animation-state.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L139)
 
 停止并重置到起点
 
@@ -465,7 +465,7 @@ Defined in: [src/animation/animation-state.ts:139](https://github.com/mrjordia/l
 
 > **updateTime**(`deltaTime`): `void`
 
-Defined in: [src/animation/animation-state.ts:215](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state.ts#L215)
+Defined in: [src/animation/animation-state.ts:215](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state.ts#L215)
 
 更新播放时间
 

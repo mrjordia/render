@@ -6,7 +6,7 @@
 
 # Enumeration: COLOR\_SPACE
 
-Defined in: [src/color/color-space.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-space.ts#L11)
+Defined in: [src/color/color-space.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-space.ts#L11)
 
 颜色空间定义（配合 sRGB ↔ 线性转换工具）。
 
@@ -23,7 +23,7 @@ Defined in: [src/color/color-space.ts:11](https://github.com/mrjordia/luli.js/bl
 
 > **LINEAR\_SRGB**: `"linear-srgb"`
 
-Defined in: [src/color/color-space.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-space.ts#L15)
+Defined in: [src/color/color-space.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-space.ts#L15)
 
 线性 sRGB（scene-referred，光照计算使用）。
 
@@ -33,6 +33,6 @@ Defined in: [src/color/color-space.ts:15](https://github.com/mrjordia/luli.js/bl
 
 > **SRGB**: `"srgb"`
 
-Defined in: [src/color/color-space.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-space.ts#L13)
+Defined in: [src/color/color-space.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-space.ts#L13)
 
 标准 sRGB（display-referred，带伽马）。

@@ -6,7 +6,7 @@
 
 # Interface: InstancePointSource
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L97)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:97](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L97)
 
 结构性读取点的实例数据（`PointsGeometry` 提供）。
 
@@ -21,7 +21,7 @@ Defined in: [src/core/raycast/intersectors/intersect-utils.ts:97](https://github
 
 > `readonly` **instanceCount**: `number`
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L98)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L98)
 
 ## Methods
 
@@ -29,7 +29,7 @@ Defined in: [src/core/raycast/intersectors/intersect-utils.ts:98](https://github
 
 > **getInstancePositionAt**(`index`, `out`): `boolean`
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L99)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L99)
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Defined in: [src/core/raycast/intersectors/intersect-utils.ts:99](https://github
 
 > **getInstanceSizeAt**(`index`): `number`
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L100)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L100)
 
 #### Parameters
 

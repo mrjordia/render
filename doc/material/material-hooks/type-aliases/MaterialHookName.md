@@ -8,6 +8,6 @@
 
 > **MaterialHookName** = [`MaterialVertexHookName`](MaterialVertexHookName.md) \| [`MaterialFragmentHookName`](MaterialFragmentHookName.md)
 
-Defined in: src/material/material-hooks.ts:25
+Defined in: [src/material/material-hooks.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-hooks.ts#L25)
 
 全部材质扩展钩子名称。

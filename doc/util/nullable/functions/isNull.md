@@ -8,7 +8,7 @@
 
 > **isNull**\<`T`\>(`value`): `boolean`
 
-Defined in: [src/util/nullable.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/nullable.ts#L17)
+Defined in: [src/util/nullable.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/util/nullable.ts#L17)
 
 判断值是否为 `null` 或 `undefined`。
 

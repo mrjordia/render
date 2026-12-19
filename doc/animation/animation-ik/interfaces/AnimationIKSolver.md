@@ -6,7 +6,7 @@
 
 # Interface: AnimationIKSolver
 
-Defined in: [src/animation/animation-ik.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L26)
+Defined in: [src/animation/animation-ik.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L26)
 
 IK 解算器接口。
 
@@ -16,7 +16,7 @@ IK 解算器接口。
 
 > **enabled**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L27)
+Defined in: [src/animation/animation-ik.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L27)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-ik.ts:27](https://github.com/mrjordia/luli.
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-ik.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L28)
+Defined in: [src/animation/animation-ik.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L28)
 
 ## Methods
 
@@ -32,7 +32,7 @@ Defined in: [src/animation/animation-ik.ts:28](https://github.com/mrjordia/luli.
 
 > **solve**(`context`): `void`
 
-Defined in: [src/animation/animation-ik.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L29)
+Defined in: [src/animation/animation-ik.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L29)
 
 #### Parameters
 

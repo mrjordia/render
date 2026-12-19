@@ -6,7 +6,7 @@
 
 # Class: Aabb
 
-Defined in: [src/math/aabb.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L16)
+Defined in: [src/math/aabb.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L16)
 
 轴对齐包围盒（AABB）：min(x, y, z) 与 max(x, y, z)。
 
@@ -26,7 +26,7 @@ Defined in: [src/math/aabb.ts:16](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **new Aabb**(`minX?`, `minY?`, `minZ?`, `maxX?`, `maxY?`, `maxZ?`): `Aabb`
 
-Defined in: [src/math/aabb.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L26)
+Defined in: [src/math/aabb.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L26)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [src/math/aabb.ts:26](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -96,7 +96,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **maxX**(): `number`
 
-Defined in: [src/math/aabb.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L60)
+Defined in: [src/math/aabb.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L60)
 
 最大 X
 
@@ -108,7 +108,7 @@ Defined in: [src/math/aabb.ts:60](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **maxX**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L62)
+Defined in: [src/math/aabb.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L62)
 
 ##### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [src/math/aabb.ts:62](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **maxY**(): `number`
 
-Defined in: [src/math/aabb.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L65)
+Defined in: [src/math/aabb.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L65)
 
 最大 Y
 
@@ -140,7 +140,7 @@ Defined in: [src/math/aabb.ts:65](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **maxY**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L67)
+Defined in: [src/math/aabb.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L67)
 
 ##### Parameters
 
@@ -160,7 +160,7 @@ Defined in: [src/math/aabb.ts:67](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **maxZ**(): `number`
 
-Defined in: [src/math/aabb.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L70)
+Defined in: [src/math/aabb.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L70)
 
 最大 Z
 
@@ -172,7 +172,7 @@ Defined in: [src/math/aabb.ts:70](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **maxZ**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L72)
+Defined in: [src/math/aabb.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L72)
 
 ##### Parameters
 
@@ -192,7 +192,7 @@ Defined in: [src/math/aabb.ts:72](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **minX**(): `number`
 
-Defined in: [src/math/aabb.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L45)
+Defined in: [src/math/aabb.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L45)
 
 最小 X
 
@@ -204,7 +204,7 @@ Defined in: [src/math/aabb.ts:45](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **minX**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L47)
+Defined in: [src/math/aabb.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L47)
 
 ##### Parameters
 
@@ -224,7 +224,7 @@ Defined in: [src/math/aabb.ts:47](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **minY**(): `number`
 
-Defined in: [src/math/aabb.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L50)
+Defined in: [src/math/aabb.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L50)
 
 最小 Y
 
@@ -236,7 +236,7 @@ Defined in: [src/math/aabb.ts:50](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **minY**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L52)
+Defined in: [src/math/aabb.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L52)
 
 ##### Parameters
 
@@ -256,7 +256,7 @@ Defined in: [src/math/aabb.ts:52](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **minZ**(): `number`
 
-Defined in: [src/math/aabb.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L55)
+Defined in: [src/math/aabb.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L55)
 
 最小 Z
 
@@ -268,7 +268,7 @@ Defined in: [src/math/aabb.ts:55](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set** **minZ**(`val`): `void`
 
-Defined in: [src/math/aabb.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L57)
+Defined in: [src/math/aabb.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L57)
 
 ##### Parameters
 
@@ -288,7 +288,7 @@ Defined in: [src/math/aabb.ts:57](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/aabb.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L36)
+Defined in: [src/math/aabb.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L36)
 
 图元类型标识。
 
@@ -306,7 +306,7 @@ Defined in: [src/math/aabb.ts:36](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **getMax**(`out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/aabb.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L103)
+Defined in: [src/math/aabb.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L103)
 
 读取最大角点（max.x, max.y, max.z）。
 
@@ -330,7 +330,7 @@ Defined in: [src/math/aabb.ts:103](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **getMin**(`out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/aabb.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L79)
+Defined in: [src/math/aabb.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L79)
 
 读取最小角点（min.x, min.y, min.z）。
 
@@ -354,7 +354,7 @@ Defined in: [src/math/aabb.ts:79](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 
@@ -382,7 +382,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjor
 
 > **setMax**(`x`, `y`, `z`): `Aabb`
 
-Defined in: [src/math/aabb.ts:115](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L115)
+Defined in: [src/math/aabb.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L115)
 
 设置最大角点。
 
@@ -418,7 +418,7 @@ Defined in: [src/math/aabb.ts:115](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **setMin**(`x`, `y`, `z`): `Aabb`
 
-Defined in: [src/math/aabb.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/aabb.ts#L91)
+Defined in: [src/math/aabb.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/aabb.ts#L91)
 
 设置最小角点。
 

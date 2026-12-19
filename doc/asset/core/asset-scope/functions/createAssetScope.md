@@ -8,7 +8,7 @@
 
 > **createAssetScope**(`name`): [`AssetScope`](../../../asset-scope/interfaces/AssetScope.md)
 
-Defined in: [src/asset/core/asset-scope.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-scope.ts#L57)
+Defined in: [src/asset/core/asset-scope.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-scope.ts#L57)
 
 创建资产作用域（用于批量持有 / 释放与隔离）。
 

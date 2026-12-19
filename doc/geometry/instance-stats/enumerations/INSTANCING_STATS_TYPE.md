@@ -6,7 +6,7 @@
 
 # Enumeration: INSTANCING\_STATS\_TYPE
 
-Defined in: [src/geometry/instance-stats.ts:6](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-stats.ts#L6)
+Defined in: [src/geometry/instance-stats.ts:6](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-stats.ts#L6)
 
 实例化渲染统计键。
 
@@ -18,7 +18,7 @@ Defined in: [src/geometry/instance-stats.ts:6](https://github.com/mrjordia/luli.
 
 > **INSTANCE\_COUNT**: `"instance_count"`
 
-Defined in: [src/geometry/instance-stats.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-stats.ts#L10)
+Defined in: [src/geometry/instance-stats.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-stats.ts#L10)
 
 每帧实例总数（各批实例数累加）
 
@@ -28,7 +28,7 @@ Defined in: [src/geometry/instance-stats.ts:10](https://github.com/mrjordia/luli
 
 > **INSTANCE\_UPLOAD\_BYTES**: `"instance_upload_bytes"`
 
-Defined in: [src/geometry/instance-stats.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-stats.ts#L12)
+Defined in: [src/geometry/instance-stats.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-stats.ts#L12)
 
 每帧实例缓冲上传字节数（用于定位逐帧全量上传的成本）
 
@@ -38,6 +38,6 @@ Defined in: [src/geometry/instance-stats.ts:12](https://github.com/mrjordia/luli
 
 > **INSTANCED\_DRAW\_CALLS**: `"instanced_draw_calls"`
 
-Defined in: [src/geometry/instance-stats.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-stats.ts#L8)
+Defined in: [src/geometry/instance-stats.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-stats.ts#L8)
 
 每帧实例化绘制的批次数（每个批只产生一次 draw）

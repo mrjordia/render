@@ -8,6 +8,6 @@
 
 > `const` **MAX\_BONES**: `128` = `128`
 
-Defined in: [src/constant.ts:824](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L824)
+Defined in: [src/constant.ts:824](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L824)
 
 单实例最大骨骼数（编入蒙皮调色板与着色器上限）。

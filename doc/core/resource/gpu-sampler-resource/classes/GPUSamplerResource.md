@@ -6,7 +6,7 @@
 
 # Class: GPUSamplerResource
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L10)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L10)
 
 `GPUSampler` 资源封装。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:10](https://github.com/mr
 
 > **new GPUSamplerResource**(`desc`): `GPUSamplerResource`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L17)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L17)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:17](https://github.com/mr
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L12)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L12)
 
 #### Overrides
 
@@ -54,7 +54,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:12](https://github.com/mr
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -81,7 +81,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`SAMPLER`](../../../../constant/enumerations/RESOURCE_TYPE.md#sampler) = `RESOURCE_TYPE.SAMPLER`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L11)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L11)
 
 #### Overrides
 
@@ -95,7 +95,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:11](https://github.com/mr
 
 > **get** **sampler**(): `GPUSampler`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L24)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L24)
 
 ##### Returns
 
@@ -107,7 +107,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:24](https://github.com/mr
 
 > **destroy**(): `void`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L34)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L34)
 
 #### Returns
 
@@ -123,7 +123,7 @@ Defined in: [src/core/resource/gpu-sampler-resource.ts:34](https://github.com/mr
 
 > **recreate**(): `void`
 
-Defined in: [src/core/resource/gpu-sampler-resource.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-sampler-resource.ts#L40)
+Defined in: [src/core/resource/gpu-sampler-resource.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-sampler-resource.ts#L40)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；

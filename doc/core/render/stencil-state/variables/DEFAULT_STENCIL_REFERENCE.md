@@ -8,7 +8,7 @@
 
 > `const` **DEFAULT\_STENCIL\_REFERENCE**: `1` = `1`
 
-Defined in: [src/core/render/stencil-state.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L13)
+Defined in: [src/core/render/stencil-state.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L13)
 
 模板状态解析（S0 基础设施）。
 

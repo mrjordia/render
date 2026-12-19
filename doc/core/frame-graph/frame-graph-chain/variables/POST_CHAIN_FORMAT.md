@@ -8,6 +8,6 @@
 
 > `const` **POST\_CHAIN\_FORMAT**: `"rgba16float"` = `'rgba16float'`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-chain.ts#L20)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L20)
 
 链内中间资源的默认格式。

@@ -8,7 +8,7 @@
 
 > **resolveMaterialTextureView**(`decl`): `GPUTextureView`
 
-Defined in: src/material/material-layout.ts:454
+Defined in: [src/material/material-layout.ts:454](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L454)
 
 解析贴图槽位对应的 GPU 纹理视图；贴图缺失时回退默认空纹理。
 

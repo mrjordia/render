@@ -8,7 +8,7 @@
 
 > **raySegmentAt**(`ray`, `ax`, `ay`, `az`, `bx`, `by`, `bz`, `radius`): `number`
 
-Defined in: [src/math/ray-intersect.ts:255](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray-intersect.ts#L255)
+Defined in: [src/math/ray-intersect.ts:255](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray-intersect.ts#L255)
 
 射线 × 线段（带半径的"最近距离"判据，用于线框 / 细管的拾取）。
 

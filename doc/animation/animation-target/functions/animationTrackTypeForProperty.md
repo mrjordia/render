@@ -8,7 +8,7 @@
 
 > **animationTrackTypeForProperty**(`property`): [`ANIMATION_TRACK_TYPE`](../../../constant/enumerations/ANIMATION_TRACK_TYPE.md) \| `null`
 
-Defined in: [src/animation/animation-target.ts:90](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L90)
+Defined in: [src/animation/animation-target.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L90)
 
 骨骼属性名转旧的 TRS 枚举（用于 O(1) 骨骼通道索引）。
 

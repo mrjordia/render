@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_STATS\_TYPE
 
-Defined in: [src/animation/animation-stats.ts:6](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L6)
+Defined in: [src/animation/animation-stats.ts:6](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L6)
 
 动画子系统统计键。
 
@@ -18,7 +18,7 @@ Defined in: [src/animation/animation-stats.ts:6](https://github.com/mrjordia/lul
 
 > **ANIMATION\_ACTIVE\_STATES**: `"animation_active_states"`
 
-Defined in: [src/animation/animation-stats.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L16)
+Defined in: [src/animation/animation-stats.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L16)
 
 每帧活跃播放状态总数（含跨 Viewport 重复计数）
 
@@ -28,7 +28,7 @@ Defined in: [src/animation/animation-stats.ts:16](https://github.com/mrjordia/lu
 
 > **ANIMATION\_ENTITIES**: `"animation_entities"`
 
-Defined in: [src/animation/animation-stats.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L14)
+Defined in: [src/animation/animation-stats.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L14)
 
 每帧参与动画更新的实体数（Skeleton + Animation 同时启用）
 
@@ -38,7 +38,7 @@ Defined in: [src/animation/animation-stats.ts:14](https://github.com/mrjordia/lu
 
 > **ANIMATION\_LAYER\_BLENDS**: `"animation_layer_blends"`
 
-Defined in: [src/animation/animation-stats.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L22)
+Defined in: [src/animation/animation-stats.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L22)
 
 每帧骨骼混合次数（普通层写入 + 加法层叠加）
 
@@ -48,7 +48,7 @@ Defined in: [src/animation/animation-stats.ts:22](https://github.com/mrjordia/lu
 
 > **ANIMATION\_PALETTE\_UPLOAD\_BYTES**: `"animation_palette_upload_bytes"`
 
-Defined in: [src/animation/animation-stats.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L26)
+Defined in: [src/animation/animation-stats.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L26)
 
 每帧蒙皮调色板上传字节数
 
@@ -58,7 +58,7 @@ Defined in: [src/animation/animation-stats.ts:26](https://github.com/mrjordia/lu
 
 > **ANIMATION\_PALETTE\_UPLOADS**: `"animation_palette_uploads"`
 
-Defined in: [src/animation/animation-stats.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L24)
+Defined in: [src/animation/animation-stats.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L24)
 
 每帧蒙皮调色板上传次数；无活跃状态仍上传时会计入
 
@@ -68,7 +68,7 @@ Defined in: [src/animation/animation-stats.ts:24](https://github.com/mrjordia/lu
 
 > **ANIMATION\_TRACK\_LOOKUPS**: `"animation_track_lookups"`
 
-Defined in: [src/animation/animation-stats.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L18)
+Defined in: [src/animation/animation-stats.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L18)
 
 每帧轨道查找次数；用于暴露 O(骨骼 × 状态 × 轨道) 的线性查找成本
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/animation-stats.ts:18](https://github.com/mrjordia/lu
 
 > **ANIMATION\_TRACK\_SAMPLES**: `"animation_track_samples"`
 
-Defined in: [src/animation/animation-stats.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L20)
+Defined in: [src/animation/animation-stats.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L20)
 
 每帧真正执行的关键帧采样次数
 
@@ -88,7 +88,7 @@ Defined in: [src/animation/animation-stats.ts:20](https://github.com/mrjordia/lu
 
 > **ANIMATION\_UPDATE\_MS**: `"animation_update_ms"`
 
-Defined in: [src/animation/animation-stats.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L12)
+Defined in: [src/animation/animation-stats.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L12)
 
 动画系统每帧总耗时（毫秒）。
 所有 Viewport 的 AnimationSystem.update 会累加到同一帧；
@@ -100,6 +100,6 @@ Defined in: [src/animation/animation-stats.ts:12](https://github.com/mrjordia/lu
 
 > **ANIMATION\_UPLOADS\_WITHOUT\_STATE**: `"animation_uploads_without_state"`
 
-Defined in: [src/animation/animation-stats.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-stats.ts#L28)
+Defined in: [src/animation/animation-stats.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-stats.ts#L28)
 
 每帧“没有任何活跃播放状态却仍上传调色板”的次数

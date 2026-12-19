@@ -6,7 +6,7 @@
 
 # Class: AssetFetcher
 
-Defined in: [src/asset/core/asset-fetch.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L151)
+Defined in: [src/asset/core/asset-fetch.ts:151](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L151)
 
 AssetFetch 默认实现。
 
@@ -19,7 +19,7 @@ AssetFetch 默认实现。
 
 > **new AssetFetcher**(`config?`): `AssetFetcher`
 
-Defined in: [src/asset/core/asset-fetch.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L159)
+Defined in: [src/asset/core/asset-fetch.ts:159](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L159)
 
 #### Parameters
 
@@ -37,7 +37,7 @@ Defined in: [src/asset/core/asset-fetch.ts:159](https://github.com/mrjordia/luli
 
 > `readonly` **fetch**: [`AssetFetch`](../../../asset-types/type-aliases/AssetFetch.md)
 
-Defined in: [src/asset/core/asset-fetch.ts:152](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L152)
+Defined in: [src/asset/core/asset-fetch.ts:152](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L152)
 
 ## Methods
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/core/asset-fetch.ts:152](https://github.com/mrjordia/luli
 
 > **arrayBuffer**(`url`, `init?`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [src/asset/core/asset-fetch.ts:223](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L223)
+Defined in: [src/asset/core/asset-fetch.ts:223](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L223)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/asset/core/asset-fetch.ts:223](https://github.com/mrjordia/luli
 
 > **json**\<`T`\>(`url`, `init?`): `Promise`\<`T`\>
 
-Defined in: [src/asset/core/asset-fetch.ts:233](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L233)
+Defined in: [src/asset/core/asset-fetch.ts:233](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L233)
 
 #### Type Parameters
 
@@ -95,7 +95,7 @@ Defined in: [src/asset/core/asset-fetch.ts:233](https://github.com/mrjordia/luli
 
 > **readArrayBuffer**(`response`, `onProgress?`, `url?`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [src/asset/core/asset-fetch.ts:242](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L242)
+Defined in: [src/asset/core/asset-fetch.ts:242](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L242)
 
 流式读取响应并上报字节进度。
 body 不可用时退回 response.arrayBuffer()。
@@ -124,7 +124,7 @@ body 不可用时退回 response.arrayBuffer()。
 
 > **request**(`url`, `init?`): `Promise`\<`Response`\>
 
-Defined in: [src/asset/core/asset-fetch.ts:168](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L168)
+Defined in: [src/asset/core/asset-fetch.ts:168](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L168)
 
 #### Parameters
 
@@ -146,7 +146,7 @@ Defined in: [src/asset/core/asset-fetch.ts:168](https://github.com/mrjordia/luli
 
 > **text**(`url`, `init?`): `Promise`\<`string`\>
 
-Defined in: [src/asset/core/asset-fetch.ts:228](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L228)
+Defined in: [src/asset/core/asset-fetch.ts:228](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-fetch.ts#L228)
 
 #### Parameters
 

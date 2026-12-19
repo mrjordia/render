@@ -6,7 +6,7 @@
 
 # Class: GpgpuTexture
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L39)
+Defined in: [src/gpgpu/gpgpu-texture.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L39)
 
 计算纹理（storage texture）。
 
@@ -27,7 +27,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:39](https://github.com/mrjordia/luli.js/
 
 > **new GpgpuTexture**(`config`, `limits?`): `GpgpuTexture`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L57)
+Defined in: [src/gpgpu/gpgpu-texture.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L57)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:57](https://github.com/mrjordia/luli.js/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L40)
+Defined in: [src/gpgpu/gpgpu-texture.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L40)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:40](https://github.com/mrjordia/luli.js/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L41)
+Defined in: [src/gpgpu/gpgpu-texture.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L41)
 
 ## Accessors
 
@@ -67,7 +67,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:41](https://github.com/mrjordia/luli.js/
 
 > **get** **depthOrArrayLayers**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:76](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L76)
+Defined in: [src/gpgpu/gpgpu-texture.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L76)
 
 ##### Returns
 
@@ -81,7 +81,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:76](https://github.com/mrjordia/luli.js/
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:88](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L88)
+Defined in: [src/gpgpu/gpgpu-texture.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L88)
 
 ##### Returns
 
@@ -95,7 +95,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:88](https://github.com/mrjordia/luli.js/
 
 > **get** **format**(): `GPUTextureFormat`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L80)
+Defined in: [src/gpgpu/gpgpu-texture.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L80)
 
 ##### Returns
 
@@ -109,7 +109,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:80](https://github.com/mrjordia/luli.js/
 
 > **get** **height**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L72)
+Defined in: [src/gpgpu/gpgpu-texture.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L72)
 
 ##### Returns
 
@@ -123,7 +123,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:72](https://github.com/mrjordia/luli.js/
 
 > **get** **mipLevelCount**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L84)
+Defined in: [src/gpgpu/gpgpu-texture.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L84)
 
 ##### Returns
 
@@ -137,7 +137,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:84](https://github.com/mrjordia/luli.js/
 
 > **get** **revision**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L100)
+Defined in: [src/gpgpu/gpgpu-texture.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L100)
 
 资源版本号：底层纹理对象变化即自增（设备恢复 / recreate）
 
@@ -153,7 +153,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:100](https://github.com/mrjordia/luli.js
 
 > **get** **texture**(): `GPUTexture`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:93](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L93)
+Defined in: [src/gpgpu/gpgpu-texture.ts:93](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L93)
 
 底层纹理（惰性创建）
 
@@ -169,7 +169,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:93](https://github.com/mrjordia/luli.js/
 
 > **get** **width**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L68)
+Defined in: [src/gpgpu/gpgpu-texture.ts:68](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L68)
 
 ##### Returns
 
@@ -181,7 +181,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:68](https://github.com/mrjordia/luli.js/
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:131](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L131)
+Defined in: [src/gpgpu/gpgpu-texture.ts:131](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L131)
 
 #### Returns
 
@@ -193,7 +193,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:131](https://github.com/mrjordia/luli.js
 
 > **getView**(`descriptor?`): `GPUTextureView`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:113](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L113)
+Defined in: [src/gpgpu/gpgpu-texture.ts:113](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L113)
 
 获取纹理视图。
 
@@ -215,7 +215,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:113](https://github.com/mrjordia/luli.js
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:125](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L125)
+Defined in: [src/gpgpu/gpgpu-texture.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-texture.ts#L125)
 
 手动重建（设备丢失恢复由 ResourceManager 统一驱动）
 

@@ -6,7 +6,7 @@
 
 # Enumeration: SSAO\_DEBUG\_VIEW
 
-Defined in: [src/effect/ssao-effect.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L95)
+Defined in: [src/effect/ssao-effect.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L95)
 
 调试视图（S0 / S1）。
 
@@ -16,7 +16,7 @@ Defined in: [src/effect/ssao-effect.ts:95](https://github.com/mrjordia/luli.js/b
 
 > **AO**: `"ao"`
 
-Defined in: [src/effect/ssao-effect.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L98)
+Defined in: [src/effect/ssao-effect.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L98)
 
 只显示 AO 灰度。
 
@@ -26,7 +26,7 @@ Defined in: [src/effect/ssao-effect.ts:98](https://github.com/mrjordia/luli.js/b
 
 > **NORMAL**: `"normal"`
 
-Defined in: [src/effect/ssao-effect.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L100)
+Defined in: [src/effect/ssao-effect.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L100)
 
 只显示重建的视空间法线（*0.5+0.5）。
 
@@ -36,4 +36,4 @@ Defined in: [src/effect/ssao-effect.ts:100](https://github.com/mrjordia/luli.js/
 
 > **OFF**: `"off"`
 
-Defined in: [src/effect/ssao-effect.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L96)
+Defined in: [src/effect/ssao-effect.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L96)

@@ -6,7 +6,7 @@
 
 # Class: ParticleBuffer
 
-Defined in: [src/particle/particle-buffer.ts:116](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L116)
+Defined in: [src/particle/particle-buffer.ts:116](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L116)
 
 粒子实例缓冲：持有交错后备数组及其 GPU 缓冲。
 
@@ -26,7 +26,7 @@ Defined in: [src/particle/particle-buffer.ts:116](https://github.com/mrjordia/lu
 
 > **new ParticleBuffer**(`config?`): `ParticleBuffer`
 
-Defined in: [src/particle/particle-buffer.ts:128](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L128)
+Defined in: [src/particle/particle-buffer.ts:128](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L128)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/particle/particle-buffer.ts:128](https://github.com/mrjordia/lu
 
 > `readonly` **name**: `string`
 
-Defined in: [src/particle/particle-buffer.ts:117](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L117)
+Defined in: [src/particle/particle-buffer.ts:117](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L117)
 
 ## Accessors
 
@@ -54,7 +54,7 @@ Defined in: [src/particle/particle-buffer.ts:117](https://github.com/mrjordia/lu
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/particle/particle-buffer.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L135)
+Defined in: [src/particle/particle-buffer.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L135)
 
 容量（最大粒子数）
 
@@ -70,7 +70,7 @@ Defined in: [src/particle/particle-buffer.ts:135](https://github.com/mrjordia/lu
 
 > **get** **contentRevision**(): `number`
 
-Defined in: [src/particle/particle-buffer.ts:145](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L145)
+Defined in: [src/particle/particle-buffer.ts:145](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L145)
 
 数据变更版本号（供组件/调试侧判断是否需要重算）
 
@@ -86,7 +86,7 @@ Defined in: [src/particle/particle-buffer.ts:145](https://github.com/mrjordia/lu
 
 > **get** **count**(): `number`
 
-Defined in: [src/particle/particle-buffer.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L140)
+Defined in: [src/particle/particle-buffer.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L140)
 
 存活粒子数（参与绘制的数量）
 
@@ -108,7 +108,7 @@ Defined in: [src/particle/particle-buffer.ts:140](https://github.com/mrjordia/lu
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/particle/particle-buffer.ts:155](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L155)
+Defined in: [src/particle/particle-buffer.ts:155](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L155)
 
 是否已销毁
 
@@ -124,7 +124,7 @@ Defined in: [src/particle/particle-buffer.ts:155](https://github.com/mrjordia/lu
 
 > **get** **floats**(): `Float32Array`
 
-Defined in: [src/particle/particle-buffer.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L160)
+Defined in: [src/particle/particle-buffer.ts:160](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L160)
 
 交错后备数组（发射器在模块内直接写入）
 
@@ -140,7 +140,7 @@ Defined in: [src/particle/particle-buffer.ts:160](https://github.com/mrjordia/lu
 
 > **get** **gpuBuffer**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUBuffer`\>
 
-Defined in: [src/particle/particle-buffer.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L165)
+Defined in: [src/particle/particle-buffer.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L165)
 
 当前 GPU 缓冲（惰性创建；未创建或已销毁时为 null）
 
@@ -156,7 +156,7 @@ Defined in: [src/particle/particle-buffer.ts:165](https://github.com/mrjordia/lu
 
 > **get** **hasPendingUpload**(): `boolean`
 
-Defined in: [src/particle/particle-buffer.ts:150](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L150)
+Defined in: [src/particle/particle-buffer.ts:150](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L150)
 
 是否有脏数据待提交
 
@@ -170,7 +170,7 @@ Defined in: [src/particle/particle-buffer.ts:150](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/particle/particle-buffer.ts:286](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L286)
+Defined in: [src/particle/particle-buffer.ts:286](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L286)
 
 #### Returns
 
@@ -182,7 +182,7 @@ Defined in: [src/particle/particle-buffer.ts:286](https://github.com/mrjordia/lu
 
 > **flush**(): `number`
 
-Defined in: [src/particle/particle-buffer.ts:258](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L258)
+Defined in: [src/particle/particle-buffer.ts:258](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L258)
 
 提交累积的脏区。
 
@@ -198,7 +198,7 @@ Defined in: [src/particle/particle-buffer.ts:258](https://github.com/mrjordia/lu
 
 > **getSource**(): [`DynamicVertexInputSource`](../../../geometry/vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/particle/particle-buffer.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L170)
+Defined in: [src/particle/particle-buffer.ts:170](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L170)
 
 顶点输入源（容量增长后始终返回最新缓冲）
 
@@ -216,7 +216,7 @@ Defined in: [src/particle/particle-buffer.ts:170](https://github.com/mrjordia/lu
 
 > **recreate**(): `void`
 
-Defined in: [src/particle/particle-buffer.ts:279](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L279)
+Defined in: [src/particle/particle-buffer.ts:279](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L279)
 
 手动重建 GPU 缓冲并整缓冲回放当前后备数据。
 设备丢失恢复由 `ResourceManager.recreateAll()` 走同一条路径。
@@ -231,7 +231,7 @@ Defined in: [src/particle/particle-buffer.ts:279](https://github.com/mrjordia/lu
 
 > **reserve**(`minCapacity`): `void`
 
-Defined in: [src/particle/particle-buffer.ts:201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L201)
+Defined in: [src/particle/particle-buffer.ts:201](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L201)
 
 确保容量不小于 minCapacity；不足时按 2 倍增长并重建 GPU 缓冲（保留已有数据）。
 布局（stride/attributes）不变，因此不会导致渲染管线重建。
@@ -252,7 +252,7 @@ Defined in: [src/particle/particle-buffer.ts:201](https://github.com/mrjordia/lu
 
 > **setCount**(`count`): `void`
 
-Defined in: [src/particle/particle-buffer.ts:185](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-buffer.ts#L185)
+Defined in: [src/particle/particle-buffer.ts:185](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L185)
 
 设置存活粒子数，并把 `[0, count)` 标记为脏区。
 超过容量时自动扩容（新纳入区域内容未定义，需调用方自行写入）。

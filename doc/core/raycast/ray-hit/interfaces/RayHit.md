@@ -6,7 +6,7 @@
 
 # Interface: RayHit
 
-Defined in: [src/core/raycast/ray-hit.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L21)
+Defined in: [src/core/raycast/ray-hit.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L21)
 
 一次射线命中的完整描述。
 
@@ -29,7 +29,7 @@ Defined in: [src/core/raycast/ray-hit.ts:21](https://github.com/mrjordia/luli.js
 
 > `optional` **approximate?**: `boolean`
 
-Defined in: [src/core/raycast/ray-hit.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L46)
+Defined in: [src/core/raycast/ray-hit.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L46)
 
 近似命中（包围体兜底 / 蒙皮 bind-pose / morph / GPU 粒子聚合）
 
@@ -39,7 +39,7 @@ Defined in: [src/core/raycast/ray-hit.ts:46](https://github.com/mrjordia/luli.js
 
 > **component**: [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)
 
-Defined in: [src/core/raycast/ray-hit.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L25)
+Defined in: [src/core/raycast/ray-hit.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L25)
 
 命中的图形组件
 
@@ -49,7 +49,7 @@ Defined in: [src/core/raycast/ray-hit.ts:25](https://github.com/mrjordia/luli.js
 
 > `optional` **data?**: `unknown`
 
-Defined in: [src/core/raycast/ray-hit.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L48)
+Defined in: [src/core/raycast/ray-hit.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L48)
 
 相交器自定义负载（重心坐标、UV 等），生命周期同 `point`
 
@@ -59,7 +59,7 @@ Defined in: [src/core/raycast/ray-hit.ts:48](https://github.com/mrjordia/luli.js
 
 > **distance**: `number`
 
-Defined in: [src/core/raycast/ray-hit.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L27)
+Defined in: [src/core/raycast/ray-hit.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L27)
 
 世界空间沿射线距离（同时是射线参数 `t`）
 
@@ -69,7 +69,7 @@ Defined in: [src/core/raycast/ray-hit.ts:27](https://github.com/mrjordia/luli.js
 
 > **entity**: [`Entity`](../../../entity/classes/Entity.md)
 
-Defined in: [src/core/raycast/ray-hit.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L23)
+Defined in: [src/core/raycast/ray-hit.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L23)
 
 命中的实体
 
@@ -79,7 +79,7 @@ Defined in: [src/core/raycast/ray-hit.ts:23](https://github.com/mrjordia/luli.js
 
 > `optional` **instanceIndex?**: `number`
 
-Defined in: [src/core/raycast/ray-hit.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L38)
+Defined in: [src/core/raycast/ray-hit.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L38)
 
 实例下标。
 
@@ -92,7 +92,7 @@ Defined in: [src/core/raycast/ray-hit.ts:38](https://github.com/mrjordia/luli.js
 
 > `optional` **materialIndex?**: `number`
 
-Defined in: [src/core/raycast/ray-hit.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L44)
+Defined in: [src/core/raycast/ray-hit.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L44)
 
 解析后的组件材质槽位（`materials` 下标；越界回退主材质时为 `0`）
 
@@ -102,7 +102,7 @@ Defined in: [src/core/raycast/ray-hit.ts:44](https://github.com/mrjordia/luli.js
 
 > `optional` **normal?**: [`Vector3`](../../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/raycast/ray-hit.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L31)
+Defined in: [src/core/raycast/ray-hit.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L31)
 
 世界空间命中法线（朝向射线起点；仅几何级命中提供）
 
@@ -112,7 +112,7 @@ Defined in: [src/core/raycast/ray-hit.ts:31](https://github.com/mrjordia/luli.js
 
 > **point**: [`Vector3`](../../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/raycast/ray-hit.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L29)
+Defined in: [src/core/raycast/ray-hit.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L29)
 
 世界空间命中点
 
@@ -122,7 +122,7 @@ Defined in: [src/core/raycast/ray-hit.ts:29](https://github.com/mrjordia/luli.js
 
 > `optional` **primitiveIndex?**: `number`
 
-Defined in: [src/core/raycast/ray-hit.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L40)
+Defined in: [src/core/raycast/ray-hit.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L40)
 
 图元下标：三角序号 / 线段序号 / 顶点序号，含义由相交器定义
 
@@ -132,6 +132,6 @@ Defined in: [src/core/raycast/ray-hit.ts:40](https://github.com/mrjordia/luli.js
 
 > `optional` **subMeshIndex?**: `number`
 
-Defined in: [src/core/raycast/ray-hit.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-hit.ts#L42)
+Defined in: [src/core/raycast/ray-hit.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L42)
 
 命中的子网格下标（`geometry.subMeshes` 下标）；整几何体 / 近似 / 自定义未提供时为 `undefined`

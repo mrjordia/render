@@ -6,7 +6,7 @@
 
 # Enumeration: COLOR\_PIPELINE\_MODE
 
-Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-management.ts#L13)
+Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L13)
 
 渲染颜色管线模式。
 
@@ -20,7 +20,7 @@ Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/luli.
 
 > **AUTO**: `"auto"`
 
-Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-management.ts#L19)
+Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L19)
 
 自动：支持 HDR 时用 HDR，否则 LDR_SRGB。
 
@@ -30,7 +30,7 @@ Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/luli.
 
 > **HDR**: `"hdr"`
 
-Defined in: [src/color/color-management.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-management.ts#L17)
+Defined in: [src/color/color-management.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L17)
 
 HDR：内部 rgba16float RT + Present/OutputPass。
 
@@ -40,6 +40,6 @@ HDR：内部 rgba16float RT + Present/OutputPass。
 
 > **LDR\_SRGB**: `"ldr-srgb"`
 
-Defined in: [src/color/color-management.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-management.ts#L15)
+Defined in: [src/color/color-management.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L15)
 
 LDR：输入解码 + tonemap + sRGB 编码（直接写 Canvas）。

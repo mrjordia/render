@@ -8,7 +8,7 @@
 
 > **toGPUStencilFace**(`state`): `GPUStencilFaceState`
 
-Defined in: [src/core/render/stencil-state.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L98)
+Defined in: [src/core/render/stencil-state.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L98)
 
 转到 WebGPU face 状态。
 本库枚举值刻意与 `GPUCompareFunction` / `GPUStencilOperation` 的字符串一致，

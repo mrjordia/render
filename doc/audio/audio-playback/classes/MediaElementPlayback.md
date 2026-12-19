@@ -6,7 +6,7 @@
 
 # Class: MediaElementPlayback
 
-Defined in: [src/audio/audio-playback.ts:144](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L144)
+Defined in: [src/audio/audio-playback.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L144)
 
 基于 `HTMLAudioElement` 的流式播放句柄。
 
@@ -24,7 +24,7 @@ Defined in: [src/audio/audio-playback.ts:144](https://github.com/mrjordia/luli.j
 
 > **new MediaElementPlayback**(`element`, `options`, `onEnded?`): `MediaElementPlayback`
 
-Defined in: [src/audio/audio-playback.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L160)
+Defined in: [src/audio/audio-playback.ts:160](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L160)
 
 应用选项并开始播放。
 
@@ -58,7 +58,7 @@ Defined in: [src/audio/audio-playback.ts:160](https://github.com/mrjordia/luli.j
 
 > `readonly` **ended**: `Promise`\<`void`\>
 
-Defined in: [src/audio/audio-playback.ts:146](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L146)
+Defined in: [src/audio/audio-playback.ts:146](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L146)
 
 播放结束（自然结束或被停止）时 resolve 的 Promise。
 
@@ -72,7 +72,7 @@ Defined in: [src/audio/audio-playback.ts:146](https://github.com/mrjordia/luli.j
 
 > **pause**(): `void`
 
-Defined in: [src/audio/audio-playback.ts:214](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L214)
+Defined in: [src/audio/audio-playback.ts:214](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L214)
 
 暂停播放（可再次播放）。
 
@@ -90,7 +90,7 @@ Defined in: [src/audio/audio-playback.ts:214](https://github.com/mrjordia/luli.j
 
 > **seek**(`time`): `void`
 
-Defined in: [src/audio/audio-playback.ts:222](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L222)
+Defined in: [src/audio/audio-playback.ts:222](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L222)
 
 跳转到指定时间。
 
@@ -116,7 +116,7 @@ Defined in: [src/audio/audio-playback.ts:222](https://github.com/mrjordia/luli.j
 
 > **setVolume**(`volume`, `_fade?`): `void`
 
-Defined in: [src/audio/audio-playback.ts:194](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L194)
+Defined in: [src/audio/audio-playback.ts:194](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L194)
 
 设置音量（立即生效）。
 
@@ -148,7 +148,7 @@ Defined in: [src/audio/audio-playback.ts:194](https://github.com/mrjordia/luli.j
 
 > **stop**(`_fadeOut?`): `void`
 
-Defined in: [src/audio/audio-playback.ts:202](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L202)
+Defined in: [src/audio/audio-playback.ts:202](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/audio/audio-playback.ts#L202)
 
 停止播放并复位到开头。
 

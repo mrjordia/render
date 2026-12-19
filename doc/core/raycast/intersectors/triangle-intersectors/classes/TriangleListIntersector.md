@@ -6,7 +6,7 @@
 
 # Class: TriangleListIntersector
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L171)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/triangle-intersectors.ts#L171)
 
 `TRIANGLE_LIST` 相交器：每 3 个索引（或顶点）构成一个三角形。
 
@@ -34,7 +34,7 @@ Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https:/
 
 > `readonly` **name**: `"triangle-list"` = `'triangle-list'`
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L172)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/triangle-intersectors.ts#L172)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https:/
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L39)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/triangle-intersectors.ts#L39)
 
 执行窄相位判定。
 

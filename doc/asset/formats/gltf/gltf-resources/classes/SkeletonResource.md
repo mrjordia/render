@@ -6,7 +6,7 @@
 
 # Class: SkeletonResource
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L17)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L17)
 
 可复用的骨架资源包装。
 
@@ -25,7 +25,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:17](https://github.com/mrj
 
 > **new SkeletonResource**(`name`, `result`): `SkeletonResource`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L25)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L25)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:25](https://github.com/mrj
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L16)
+Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L16)
 
 #### Inherited from
 
@@ -67,7 +67,7 @@ Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjor
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -79,7 +79,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > `readonly` **name**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L26)
 
 资源名称（用于调试 / 缓存键）
 
@@ -89,7 +89,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:26](https://github.com/mrj
 
 > `readonly` **result**: [`GltfSkeletonBuildResult`](../../gltf-skeleton-builder/interfaces/GltfSkeletonBuildResult.md)
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L27)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L27)
 
 骨架构建结果
 
@@ -99,7 +99,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:27](https://github.com/mrj
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -114,7 +114,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`SKELETON`](../../../../../constant/enumerations/RESOURCE_TYPE.md#skeleton) = `RESOURCE_TYPE.SKELETON`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L19)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L19)
 
 资源类型（`SKELETON`）。
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:19](https://github.com/mrj
 
 > **get** **skeleton**(): [`Skeleton`](../../../../../animation/skeleton/classes/Skeleton.md)
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L37)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L37)
 
 底层骨架对象。
 
@@ -146,7 +146,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:37](https://github.com/mrj
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L42)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L42)
 
 标记为已销毁（纯 CPU 数据，无 GPU 资源需要释放）。
 
@@ -164,7 +164,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:42](https://github.com/mrj
 
 > **recreate**(): `void`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-resources.ts#L47)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-resources.ts#L47)
 
 设备恢复时调用：纯 CPU 数据无需重建，仅递增 revision 通知依赖方。
 

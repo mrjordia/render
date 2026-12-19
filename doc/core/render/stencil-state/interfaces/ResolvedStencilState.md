@@ -6,7 +6,7 @@
 
 # Interface: ResolvedStencilState
 
-Defined in: [src/core/render/stencil-state.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L30)
+Defined in: [src/core/render/stencil-state.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L30)
 
 已解析的完整模板状态（用于管线特征与编码阶段）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/stencil-state.ts:30](https://github.com/mrjordia/lu
 
 > **back**: [`StencilFaceState`](StencilFaceState.md)
 
-Defined in: [src/core/render/stencil-state.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L32)
+Defined in: [src/core/render/stencil-state.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L32)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/stencil-state.ts:32](https://github.com/mrjordia/lu
 
 > **front**: [`StencilFaceState`](StencilFaceState.md)
 
-Defined in: [src/core/render/stencil-state.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L31)
+Defined in: [src/core/render/stencil-state.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L31)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/stencil-state.ts:31](https://github.com/mrjordia/lu
 
 > **readMask**: `number`
 
-Defined in: [src/core/render/stencil-state.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L33)
+Defined in: [src/core/render/stencil-state.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L33)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/stencil-state.ts:33](https://github.com/mrjordia/lu
 
 > **reference**: `number`
 
-Defined in: [src/core/render/stencil-state.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L36)
+Defined in: [src/core/render/stencil-state.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L36)
 
 动态参考值（写入 RenderPass，而不是管线）
 
@@ -50,4 +50,4 @@ Defined in: [src/core/render/stencil-state.ts:36](https://github.com/mrjordia/lu
 
 > **writeMask**: `number`
 
-Defined in: [src/core/render/stencil-state.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L34)
+Defined in: [src/core/render/stencil-state.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L34)

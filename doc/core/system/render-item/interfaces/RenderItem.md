@@ -6,7 +6,7 @@
 
 # Interface: RenderItem
 
-Defined in: [src/core/system/render-item.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L25)
+Defined in: [src/core/system/render-item.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L25)
 
 一次绘制的描述（`RenderSystem` 产出 → `RenderCommandQueue` 消费）。
 
@@ -31,7 +31,7 @@ Defined in: [src/core/system/render-item.ts:25](https://github.com/mrjordia/luli
 
 > `optional` **drawRange?**: `object`
 
-Defined in: [src/core/system/render-item.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L43)
+Defined in: [src/core/system/render-item.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L43)
 
 子网格索引绘制范围；省略时绘制整几何体。
 
@@ -53,7 +53,7 @@ Defined in: [src/core/system/render-item.ts:43](https://github.com/mrjordia/luli
 
 > **geometry**: [`RenderableGeometry`](../../../../geometry/renderable-geometry/interfaces/RenderableGeometry.md)
 
-Defined in: [src/core/system/render-item.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L27)
+Defined in: [src/core/system/render-item.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L27)
 
 可渲染几何体。
 
@@ -63,7 +63,7 @@ Defined in: [src/core/system/render-item.ts:27](https://github.com/mrjordia/luli
 
 > **material**: [`AbstractMaterial`](../../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/core/system/render-item.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L29)
+Defined in: [src/core/system/render-item.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L29)
 
 材质（子网格绘制项为解析后的对应材质）。
 
@@ -73,7 +73,7 @@ Defined in: [src/core/system/render-item.ts:29](https://github.com/mrjordia/luli
 
 > **objectData**: [`ObjectData`](../../object-data/classes/ObjectData.md)
 
-Defined in: [src/core/system/render-item.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L39)
+Defined in: [src/core/system/render-item.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L39)
 
 对象的绑定数据（变换 UBO / BindGroup 等）。
 
@@ -83,7 +83,7 @@ Defined in: [src/core/system/render-item.ts:39](https://github.com/mrjordia/luli
 
 > `optional` **renderingGroupId?**: `number`
 
-Defined in: [src/core/system/render-item.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L37)
+Defined in: [src/core/system/render-item.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L37)
 
 渲染组 id（用于分组渲染）。
 
@@ -93,7 +93,7 @@ Defined in: [src/core/system/render-item.ts:37](https://github.com/mrjordia/luli
 
 > **sortOrder**: `number`
 
-Defined in: [src/core/system/render-item.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L35)
+Defined in: [src/core/system/render-item.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L35)
 
 绘制顺序 = 组件 renderOrder + 材质 renderOrder（排序首关键字）。
 
@@ -103,7 +103,7 @@ Defined in: [src/core/system/render-item.ts:35](https://github.com/mrjordia/luli
 
 > `optional` **subMeshIndex?**: `number`
 
-Defined in: [src/core/system/render-item.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L41)
+Defined in: [src/core/system/render-item.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L41)
 
 命中的子网格下标（`geometry.subMeshes` 下标；整几何体绘制时省略）。
 
@@ -113,7 +113,7 @@ Defined in: [src/core/system/render-item.ts:41](https://github.com/mrjordia/luli
 
 > **viewZ**: `number`
 
-Defined in: [src/core/system/render-item.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L33)
+Defined in: [src/core/system/render-item.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L33)
 
 视图空间 Z（用于透明排序）。
 
@@ -123,6 +123,6 @@ Defined in: [src/core/system/render-item.ts:33](https://github.com/mrjordia/luli
 
 > **worldMatrix**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/system/render-item.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/render-item.ts#L31)
+Defined in: [src/core/system/render-item.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/render-item.ts#L31)
 
 世界矩阵。

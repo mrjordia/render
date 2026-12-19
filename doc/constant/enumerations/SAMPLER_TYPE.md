@@ -6,7 +6,7 @@
 
 # Enumeration: SAMPLER\_TYPE
 
-Defined in: [src/constant.ts:675](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L675)
+Defined in: [src/constant.ts:675](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L675)
 
 采样器类型（当前仅比较采样器）。
 
@@ -16,4 +16,4 @@ Defined in: [src/constant.ts:675](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **COMPARISON**: `"comparison"`
 
-Defined in: [src/constant.ts:676](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L676)
+Defined in: [src/constant.ts:676](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L676)

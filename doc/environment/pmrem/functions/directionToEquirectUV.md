@@ -8,7 +8,7 @@
 
 > **directionToEquirectUV**(`x`, `y`, `z`): \[`number`, `number`\]
 
-Defined in: [src/environment/pmrem.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/pmrem.ts#L54)
+Defined in: [src/environment/pmrem.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/pmrem.ts#L54)
 
 方向转 equirect uv（`u` 环绕 `0..1`，`v` 0 = 天顶）。
 

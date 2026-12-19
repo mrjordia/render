@@ -111,8 +111,7 @@ engine.start();
   射线拾取（门面转发到 `scene.raycaster`），并支持多视口共享 HDR 场景目标。
 - **相机层**：`GraphicComponent.layerMask` / `Entity.layerMask` 描述对象层，
   `AbstractCameraComponent.layerMask` 描述相机可见层；主几何、阴影与拾取共用同一套位掩码语义。
-- **生命周期钩子**：`Viewport.addHook` / `Engine.addHook` 在帧首、更新、渲染前后等相位插入逻辑；
-  详见 [生命周期钩子指南](./guides/hooks.md)。
+- **生命周期钩子**：`Viewport.addHook` / `Engine.addHook` 在帧首、更新、渲染前后等相位插入逻辑。
 - **材质 / 几何**：材质声明管线状态与贴图；几何提供顶点/索引与包围体，并可通过 `subMeshes` 划分材质区间；
   `MeshComponent` 组合两者，第二参数支持单材质或材质数组。
 - **资产**：通过 `AssetStore` 加载与缓存（引用计数 / 空闲回收 / 重试 / 取消），glTF/HDR/图片/视频/
@@ -126,7 +125,7 @@ engine.start();
 
 | 文档 | 内容 |
 |---|---|
-| [API 文档](doc/_media/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
+| [API 文档](https://github.com/mrjordia/luli.js/blob/main/doc/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
 
 
 ## 说明

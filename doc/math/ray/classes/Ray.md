@@ -6,7 +6,7 @@
 
 # Class: Ray
 
-Defined in: [src/math/ray.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L17)
+Defined in: [src/math/ray.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L17)
 
 射线（世界空间或模型空间；`t` 是沿 `direction` 的参数距离）。
 
@@ -37,7 +37,7 @@ Defined in: [src/math/ray.ts:17](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > `readonly` **direction**: [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/ray.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L21)
+Defined in: [src/math/ray.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L21)
 
 射线方向（默认指向 `-Z`；不要求归一化，见类说明）。
 
@@ -47,7 +47,7 @@ Defined in: [src/math/ray.ts:21](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > `readonly` **origin**: [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/ray.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L19)
+Defined in: [src/math/ray.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L19)
 
 射线起点。
 
@@ -57,7 +57,7 @@ Defined in: [src/math/ray.ts:19](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **tMax**: `number` = `Infinity`
 
-Defined in: [src/math/ray.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L25)
+Defined in: [src/math/ray.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L25)
 
 最远命中距离上限（默认无穷大）。
 
@@ -67,7 +67,7 @@ Defined in: [src/math/ray.ts:25](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **tMin**: `number` = `0`
 
-Defined in: [src/math/ray.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L23)
+Defined in: [src/math/ray.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L23)
 
 最近命中距离下限（默认 0）。
 
@@ -77,7 +77,7 @@ Defined in: [src/math/ray.ts:23](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **copy**(`other`): `Ray`
 
-Defined in: [src/math/ray.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L52)
+Defined in: [src/math/ray.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L52)
 
 复制另一条射线的全部参数。
 
@@ -101,7 +101,7 @@ Defined in: [src/math/ray.ts:52](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **getPointAt**(`t`, `out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/ray.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L57)
+Defined in: [src/math/ray.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L57)
 
 取射线上一点：`origin + direction * t`
 
@@ -125,7 +125,7 @@ Defined in: [src/math/ray.ts:57](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **set**(`origin`, `direction`, `tMin?`, `tMax?`): `Ray`
 
-Defined in: [src/math/ray.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray.ts#L35)
+Defined in: [src/math/ray.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray.ts#L35)
 
 设置射线参数。
 

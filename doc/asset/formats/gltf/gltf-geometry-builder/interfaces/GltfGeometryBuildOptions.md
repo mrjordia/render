@@ -6,7 +6,7 @@
 
 # Interface: GltfGeometryBuildOptions
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-geometry-builder.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L26)
 
 glTF 几何构建选项。
 
@@ -16,7 +16,7 @@ glTF 几何构建选项。
 
 > `optional` **deferWebGPUInit?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-geometry-builder.ts#L40)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L40)
 
 为 true 时仅准备 CPU 数据，不创建 GPU Buffer
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:40](https://github.
 
 > `optional` **generateTangents?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-geometry-builder.ts#L33)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L33)
 
 无 TANGENT 属性时是否根据 UV 自动生成切线，默认 true
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:33](https://github.
 
 > `optional` **jointRemap?**: `Int32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-geometry-builder.ts#L38)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L38)
 
 骨骼索引重映射，由 Skeleton 构建阶段提供。
 oldJointIndex -> newBoneIndex，-1 表示该骨骼已被裁剪。
@@ -47,7 +47,7 @@ oldJointIndex -> newBoneIndex，-1 表示该骨骼已被裁剪。
 
 > `optional` **skinned?**: [`GltfSkinnedMode`](../type-aliases/GltfSkinnedMode.md)
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-geometry-builder.ts#L31)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L31)
 
 是否构建蒙皮几何体。
 auto：同时存在 JOINTS_0 与 WEIGHTS_0 时构建蒙皮几何体，否则静态网格。

@@ -6,7 +6,7 @@
 
 # Class: UniformArena
 
-Defined in: [src/core/render/uniform-arena.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L97)
+Defined in: [src/core/render/uniform-arena.ts:97](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L97)
 
 Uniform 参数环形 arena：按帧对齐分配并批量上传 uniform 数据（后处理 / 每 Pass 参数）。
 
@@ -16,7 +16,7 @@ Uniform 参数环形 arena：按帧对齐分配并批量上传 uniform 数据（
 
 > **new UniformArena**(`options?`): `UniformArena`
 
-Defined in: [src/core/render/uniform-arena.ts:117](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L117)
+Defined in: [src/core/render/uniform-arena.ts:117](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L117)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/uniform-arena.ts:117](https://github.com/mrjordia/l
 
 > **get** **capacityBytes**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:143](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L143)
+Defined in: [src/core/render/uniform-arena.ts:143](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L143)
 
 ##### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/core/render/uniform-arena.ts:143](https://github.com/mrjordia/l
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/core/render/uniform-arena.ts:144](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L144)
+Defined in: [src/core/render/uniform-arena.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L144)
 
 ##### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/uniform-arena.ts:144](https://github.com/mrjordia/l
 
 > **get** **frames**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:142](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L142)
+Defined in: [src/core/render/uniform-arena.ts:142](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L142)
 
 ##### Returns
 
@@ -78,7 +78,7 @@ Defined in: [src/core/render/uniform-arena.ts:142](https://github.com/mrjordia/l
 
 > **get** **ringIndex**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:146](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L146)
+Defined in: [src/core/render/uniform-arena.ts:146](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L146)
 
 当前环形索引（诊断用）。
 
@@ -94,7 +94,7 @@ Defined in: [src/core/render/uniform-arena.ts:146](https://github.com/mrjordia/l
 
 > **get** **slotsPerFrame**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:141](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L141)
+Defined in: [src/core/render/uniform-arena.ts:141](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L141)
 
 ##### Returns
 
@@ -108,7 +108,7 @@ Defined in: [src/core/render/uniform-arena.ts:141](https://github.com/mrjordia/l
 
 > **get** **slotsUsed**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:148](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L148)
+Defined in: [src/core/render/uniform-arena.ts:148](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L148)
 
 本帧已分配槽位数。
 
@@ -124,7 +124,7 @@ Defined in: [src/core/render/uniform-arena.ts:148](https://github.com/mrjordia/l
 
 > **get** **stats**(): [`UniformArenaStats`](../interfaces/UniformArenaStats.md)
 
-Defined in: [src/core/render/uniform-arena.ts:217](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L217)
+Defined in: [src/core/render/uniform-arena.ts:217](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L217)
 
 统计快照。
 
@@ -140,7 +140,7 @@ Defined in: [src/core/render/uniform-arena.ts:217](https://github.com/mrjordia/l
 
 > **get** **strideBytes**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L139)
+Defined in: [src/core/render/uniform-arena.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L139)
 
 ##### Returns
 
@@ -154,7 +154,7 @@ Defined in: [src/core/render/uniform-arena.ts:139](https://github.com/mrjordia/l
 
 > **get** **structFloats**(): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L140)
+Defined in: [src/core/render/uniform-arena.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L140)
 
 ##### Returns
 
@@ -166,7 +166,7 @@ Defined in: [src/core/render/uniform-arena.ts:140](https://github.com/mrjordia/l
 
 > **alloc**(`floatCount?`): [`UniformSlot`](../interfaces/UniformSlot.md)
 
-Defined in: [src/core/render/uniform-arena.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L165)
+Defined in: [src/core/render/uniform-arena.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L165)
 
 申请一个槽位。
 
@@ -192,7 +192,7 @@ Defined in: [src/core/render/uniform-arena.ts:165](https://github.com/mrjordia/l
 
 > **beginFrame**(): `void`
 
-Defined in: [src/core/render/uniform-arena.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L151)
+Defined in: [src/core/render/uniform-arena.ts:151](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L151)
 
 开始新的一帧：推进环形索引并清空本帧分配计数。
 
@@ -206,7 +206,7 @@ Defined in: [src/core/render/uniform-arena.ts:151](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/uniform-arena.ts:235](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L235)
+Defined in: [src/core/render/uniform-arena.ts:235](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L235)
 
 释放 CPU 镜像（GPU buffer 由 `write` 回调的所有者负责）。
 
@@ -220,7 +220,7 @@ Defined in: [src/core/render/uniform-arena.ts:235](https://github.com/mrjordia/l
 
 > **flush**(): `void`
 
-Defined in: [src/core/render/uniform-arena.ts:203](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L203)
+Defined in: [src/core/render/uniform-arena.ts:203](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L203)
 
 上传本帧使用的连续区间（一次 `write`）。
 

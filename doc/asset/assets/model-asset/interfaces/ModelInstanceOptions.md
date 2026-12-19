@@ -6,7 +6,7 @@
 
 # Interface: ModelInstanceOptions
 
-Defined in: [src/asset/assets/model-asset.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L13)
+Defined in: [src/asset/assets/model-asset.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L13)
 
 模型实例化选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/assets/model-asset.ts:13](https://github.com/mrjordia/lul
 
 > `optional` **castShadow?**: `boolean`
 
-Defined in: [src/asset/assets/model-asset.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L17)
+Defined in: [src/asset/assets/model-asset.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L17)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/assets/model-asset.ts:17](https://github.com/mrjordia/lul
 
 > `optional` **receiveShadow?**: `boolean`
 
-Defined in: [src/asset/assets/model-asset.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L18)
+Defined in: [src/asset/assets/model-asset.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L18)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/assets/model-asset.ts:18](https://github.com/mrjordia/lul
 
 > `optional` **rootName?**: `string`
 
-Defined in: [src/asset/assets/model-asset.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L19)
+Defined in: [src/asset/assets/model-asset.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L19)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/assets/model-asset.ts:19](https://github.com/mrjordia/lul
 
 > `optional` **scene?**: [`Scene`](../../../../core/scene/classes/Scene.md)
 
-Defined in: [src/asset/assets/model-asset.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L15)
+Defined in: [src/asset/assets/model-asset.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L15)
 
 传入后 instantiate 自动把根实体加入场景
 
@@ -50,4 +50,4 @@ Defined in: [src/asset/assets/model-asset.ts:15](https://github.com/mrjordia/lul
 
 > `optional` **sceneIndex?**: `number`
 
-Defined in: [src/asset/assets/model-asset.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/model-asset.ts#L16)
+Defined in: [src/asset/assets/model-asset.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L16)

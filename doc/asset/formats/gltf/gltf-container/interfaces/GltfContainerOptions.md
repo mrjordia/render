@@ -6,7 +6,7 @@
 
 # Interface: GltfContainerOptions
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L24)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L24)
 
 glTF 容器选项。
 
@@ -20,7 +20,7 @@ glTF 容器选项。
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L26)
 
 相对资源（.bin / 图片）的基准目录，默认从 glTF 文件 URL 推导
 
@@ -30,7 +30,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:26](https://github.com/mrj
 
 > `optional` **extractImages?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L30)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L30)
 
 是否提取图片源，默认 true
 
@@ -40,6 +40,6 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:30](https://github.com/mrj
 
 > `optional` **fetch?**: [`GltfFetch`](../type-aliases/GltfFetch.md)
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L28)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L28)
 
 自定义 fetch，便于测试或接入资源系统

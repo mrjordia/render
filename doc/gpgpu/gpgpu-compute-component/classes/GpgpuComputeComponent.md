@@ -6,7 +6,7 @@
 
 # Class: GpgpuComputeComponent
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L26)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L26)
 
 GPGPU 计算组件。
 
@@ -26,7 +26,7 @@ GPGPU 计算组件。
 
 > **new GpgpuComputeComponent**(`config`): `GpgpuComputeComponent`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L32)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L32)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:32](https://github.com/mrjordi
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -72,7 +72,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -84,7 +84,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **runner**: [`GpgpuRunner`](../../gpgpu-runner/classes/GpgpuRunner.md)
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L27)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L27)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:27](https://github.com/mrjordi
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -118,7 +118,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **isPaused**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L42)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L42)
 
 ##### Returns
 
@@ -132,7 +132,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:42](https://github.com/mrjordi
 
 > **get** **ownsRunner**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L46)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L46)
 
 ##### Returns
 
@@ -144,7 +144,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:46](https://github.com/mrjordi
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L72)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L72)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -163,7 +163,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:72](https://github.com/mrjordi
 
 > **enqueue**(`queue`): `number`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L57)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L57)
 
 由 GpgpuPass 每帧调用；返回本次入队的作业数
 
@@ -183,7 +183,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:57](https://github.com/mrjordi
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -205,7 +205,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L38)
 
 #### Returns
 
@@ -221,7 +221,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **pause**(): `this`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L62)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L62)
 
 #### Returns
 
@@ -233,7 +233,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:62](https://github.com/mrjordi
 
 > **play**(): `this`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L67)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L67)
 
 #### Returns
 
@@ -245,7 +245,7 @@ Defined in: [src/gpgpu/gpgpu-compute-component.ts:67](https://github.com/mrjordi
 
 > **update**(`delta`, `frameId?`): `void`
 
-Defined in: [src/gpgpu/gpgpu-compute-component.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-compute-component.ts#L51)
+Defined in: [src/gpgpu/gpgpu-compute-component.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-compute-component.ts#L51)
 
 由 GpgpuSystem 每帧调用
 

@@ -8,7 +8,7 @@
 
 > **isSrgbOutputEnabled**(`context?`): `boolean`
 
-Defined in: [src/material/material-shader-context.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/material-shader-context.ts#L55)
+Defined in: [src/material/material-shader-context.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shader-context.ts#L55)
 
 判断当前上下文是否需要由材质做最终 sRGB 编码（LDR 且直接输出到 Canvas）。
 

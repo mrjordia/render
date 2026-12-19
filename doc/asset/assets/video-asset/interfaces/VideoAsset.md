@@ -6,7 +6,7 @@
 
 # Interface: VideoAsset
 
-Defined in: [src/asset/assets/video-asset.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L10)
+Defined in: [src/asset/assets/video-asset.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L10)
 
 视频资产。
 使用薄包装拥有 HTMLVideoElement、帧回调与播放状态的生命周期。
@@ -21,7 +21,7 @@ Defined in: [src/asset/assets/video-asset.ts:10](https://github.com/mrjordia/lul
 
 > `readonly` **assetKey**: `string`
 
-Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L79)
+Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L79)
 
 #### Inherited from
 
@@ -33,7 +33,7 @@ Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **assetType**: [`ASSET_TYPE`](../../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L80)
+Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L80)
 
 #### Inherited from
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **autoUpdate**: `boolean`
 
-Defined in: [src/asset/assets/video-asset.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L14)
+Defined in: [src/asset/assets/video-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L14)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [src/asset/assets/video-asset.ts:14](https://github.com/mrjordia/lul
 
 > `readonly` **element**: `HTMLVideoElement`
 
-Defined in: [src/asset/assets/video-asset.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L11)
+Defined in: [src/asset/assets/video-asset.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L11)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/asset/assets/video-asset.ts:11](https://github.com/mrjordia/lul
 
 > `readonly` **playing**: `boolean`
 
-Defined in: [src/asset/assets/video-asset.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L13)
+Defined in: [src/asset/assets/video-asset.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L13)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/asset/assets/video-asset.ts:13](https://github.com/mrjordia/lul
 
 > `readonly` **texture**: [`VideoTexture`](../../../../texture/video-texture/classes/VideoTexture.md)
 
-Defined in: [src/asset/assets/video-asset.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L12)
+Defined in: [src/asset/assets/video-asset.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L12)
 
 ## Methods
 
@@ -77,7 +77,7 @@ Defined in: [src/asset/assets/video-asset.ts:12](https://github.com/mrjordia/lul
 
 > **pause**(): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L16)
+Defined in: [src/asset/assets/video-asset.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L16)
 
 #### Returns
 
@@ -89,7 +89,7 @@ Defined in: [src/asset/assets/video-asset.ts:16](https://github.com/mrjordia/lul
 
 > **play**(): `Promise`\<`void`\>
 
-Defined in: [src/asset/assets/video-asset.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L15)
+Defined in: [src/asset/assets/video-asset.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L15)
 
 #### Returns
 
@@ -101,7 +101,7 @@ Defined in: [src/asset/assets/video-asset.ts:15](https://github.com/mrjordia/lul
 
 > **release**(): `void`
 
-Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L82)
+Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L82)
 
 #### Returns
 
@@ -117,7 +117,7 @@ Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/bl
 
 > **retain**(): `this`
 
-Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L81)
+Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L81)
 
 #### Returns
 
@@ -133,7 +133,7 @@ Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/bl
 
 > **seek**(`time`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L17)
+Defined in: [src/asset/assets/video-asset.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L17)
 
 #### Parameters
 
@@ -151,7 +151,7 @@ Defined in: [src/asset/assets/video-asset.ts:17](https://github.com/mrjordia/lul
 
 > **setLoop**(`loop`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L18)
+Defined in: [src/asset/assets/video-asset.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L18)
 
 #### Parameters
 
@@ -169,7 +169,7 @@ Defined in: [src/asset/assets/video-asset.ts:18](https://github.com/mrjordia/lul
 
 > **setMuted**(`muted`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/video-asset.ts#L19)
+Defined in: [src/asset/assets/video-asset.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L19)
 
 #### Parameters
 

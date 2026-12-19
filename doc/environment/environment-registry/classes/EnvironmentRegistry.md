@@ -6,7 +6,7 @@
 
 # Class: EnvironmentRegistry
 
-Defined in: [src/environment/environment-registry.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L34)
+Defined in: [src/environment/environment-registry.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L34)
 
 职责：
 - 按 `key` 缓存 `Environment`（多个材质/场景共享同一份预过滤结果）；
@@ -33,7 +33,7 @@ Defined in: [src/environment/environment-registry.ts:34](https://github.com/mrjo
 
 > **get** `static` **instance**(): `EnvironmentRegistry`
 
-Defined in: [src/environment/environment-registry.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L37)
+Defined in: [src/environment/environment-registry.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L37)
 
 ##### Returns
 
@@ -45,7 +45,7 @@ Defined in: [src/environment/environment-registry.ts:37](https://github.com/mrjo
 
 > **buildFromEquirect**(`source`, `options?`, `key?`): [`Environment`](../../environment/classes/Environment.md)
 
-Defined in: [src/environment/environment-registry.ts:89](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L89)
+Defined in: [src/environment/environment-registry.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L89)
 
 直接由 equirect 数据构建（程序化环境 / 已解码数据）。
 
@@ -73,7 +73,7 @@ Defined in: [src/environment/environment-registry.ts:89](https://github.com/mrjo
 
 > **buildFromHdr**(`hdr`, `options?`, `key?`): [`Environment`](../../environment/classes/Environment.md)
 
-Defined in: [src/environment/environment-registry.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L65)
+Defined in: [src/environment/environment-registry.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L65)
 
 由已加载的 `HdrTexture`（`.hdr`）构建环境。
 
@@ -103,7 +103,7 @@ Defined in: [src/environment/environment-registry.ts:65](https://github.com/mrjo
 
 > **destroy**(): `void`
 
-Defined in: [src/environment/environment-registry.ts:138](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L138)
+Defined in: [src/environment/environment-registry.ts:138](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L138)
 
 销毁全部（含缓存与 LUT）。
 
@@ -117,7 +117,7 @@ Defined in: [src/environment/environment-registry.ts:138](https://github.com/mrj
 
 > **get**(`key`): [`Environment`](../../environment/classes/Environment.md) \| `null`
 
-Defined in: [src/environment/environment-registry.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L103)
+Defined in: [src/environment/environment-registry.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L103)
 
 #### Parameters
 
@@ -135,7 +135,7 @@ Defined in: [src/environment/environment-registry.ts:103](https://github.com/mrj
 
 > **getBrdfLut**(`size?`, `samples?`): [`HdrTexture`](../../../texture/hdr-texture/classes/HdrTexture.md)
 
-Defined in: [src/environment/environment-registry.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L49)
+Defined in: [src/environment/environment-registry.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L49)
 
 全局 BRDF LUT（首次调用时生成）。
 
@@ -159,7 +159,7 @@ Defined in: [src/environment/environment-registry.ts:49](https://github.com/mrjo
 
 > **release**(`key`): `void`
 
-Defined in: [src/environment/environment-registry.ts:108](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L108)
+Defined in: [src/environment/environment-registry.ts:108](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L108)
 
 释放某个环境的 GPU 资源并移出缓存。
 
@@ -179,7 +179,7 @@ Defined in: [src/environment/environment-registry.ts:108](https://github.com/mrj
 
 > **releaseGpuResources**(): `void`
 
-Defined in: [src/environment/environment-registry.ts:120](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L120)
+Defined in: [src/environment/environment-registry.ts:120](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L120)
 
 设备丢失后调用：销毁 LUT 与所有环境的 GPU 资源，并用保留的源数据重建。
 
@@ -195,7 +195,7 @@ Defined in: [src/environment/environment-registry.ts:120](https://github.com/mrj
 
 > **stats**(): [`EnvironmentRegistryStats`](../interfaces/EnvironmentRegistryStats.md)
 
-Defined in: [src/environment/environment-registry.ts:148](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment-registry.ts#L148)
+Defined in: [src/environment/environment-registry.ts:148](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment-registry.ts#L148)
 
 #### Returns
 

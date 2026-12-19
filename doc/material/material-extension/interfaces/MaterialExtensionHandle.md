@@ -6,7 +6,7 @@
 
 # Interface: MaterialExtensionHandle\<TState\>
 
-Defined in: src/material/material-extension.ts:105
+Defined in: [src/material/material-extension.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L105)
 
 已挂载扩展的操作句柄（用于更新扩展 uniform / 贴图与移除扩展）。
 
@@ -30,7 +30,7 @@ Defined in: src/material/material-extension.ts:105
 
 > `readonly` **name**: `string`
 
-Defined in: src/material/material-extension.ts:107
+Defined in: [src/material/material-extension.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L107)
 
 扩展名称
 
@@ -40,7 +40,7 @@ Defined in: src/material/material-extension.ts:107
 
 > `readonly` **priority**: `number`
 
-Defined in: src/material/material-extension.ts:109
+Defined in: [src/material/material-extension.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L109)
 
 实际生效的优先级（未指定时为 0）
 
@@ -50,7 +50,7 @@ Defined in: src/material/material-extension.ts:109
 
 > `readonly` **state**: `TState` \| `undefined`
 
-Defined in: src/material/material-extension.ts:111
+Defined in: [src/material/material-extension.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L111)
 
 每材质扩展状态（未提供 `createState` 时为 undefined）
 
@@ -60,7 +60,7 @@ Defined in: src/material/material-extension.ts:111
 
 > **getTexture**(`name`): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractTexture`](../../../texture/abstract-texture/classes/AbstractTexture.md)\<[`TextureCreateOptions`](../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>\>
 
-Defined in: src/material/material-extension.ts:119
+Defined in: [src/material/material-extension.ts:119](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L119)
 
 读取扩展贴图当前引用（未设置时为 null）
 
@@ -80,7 +80,7 @@ Defined in: src/material/material-extension.ts:119
 
 > **getUniform**(`name`): `number` \| `number`[]
 
-Defined in: src/material/material-extension.ts:115
+Defined in: [src/material/material-extension.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L115)
 
 读取扩展 uniform 字段当前值（按 [MaterialUniformInput](../../material-schema/type-aliases/MaterialUniformInput.md) 布局读取）
 
@@ -100,7 +100,7 @@ Defined in: src/material/material-extension.ts:115
 
 > **remove**(): `boolean`
 
-Defined in: src/material/material-extension.ts:121
+Defined in: [src/material/material-extension.ts:121](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L121)
 
 从材质移除该扩展（等价于 `material.removeExtension(name)`）
 
@@ -114,7 +114,7 @@ Defined in: src/material/material-extension.ts:121
 
 > **setTexture**(`name`, `texture`): `this`
 
-Defined in: src/material/material-extension.ts:117
+Defined in: [src/material/material-extension.ts:117](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L117)
 
 替换扩展贴图（仅失效 BindGroup；贴图归调用方所有，不由材质销毁）
 
@@ -138,7 +138,7 @@ Defined in: src/material/material-extension.ts:117
 
 > **setUniform**(`name`, `value`): `this`
 
-Defined in: src/material/material-extension.ts:113
+Defined in: [src/material/material-extension.ts:113](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L113)
 
 更新扩展 uniform 字段（写入 CPU 缓冲并在已创建 GPU 缓冲时立即上传）
 

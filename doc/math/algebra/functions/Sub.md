@@ -8,7 +8,7 @@
 
 > **Sub**\<`T`\>(`a`, `b`, `out`): `T`
 
-Defined in: [src/math/algebra.ts:1027](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L1027)
+Defined in: [src/math/algebra.ts:1027](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L1027)
 
 逐分量相减：`out = a - b`。
 

@@ -6,7 +6,7 @@
 
 # Interface: ShadowCasterItem
 
-Defined in: [src/core/render/shadow-task-collector.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L18)
+Defined in: [src/core/render/shadow-task-collector.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L18)
 
 阴影投射项（一个投射体及其几何 / 变换）。
 
@@ -22,7 +22,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:18](https://github.com/mrj
 
 > `optional` **baseVertex?**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L27)
+Defined in: [src/core/render/shadow-task-collector.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L27)
 
 子网格 `drawIndexed` 的 `baseVertex`（缺省 0）
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:27](https://github.com/mrj
 
 > **dynamicOffset**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L23)
+Defined in: [src/core/render/shadow-task-collector.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L23)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:23](https://github.com/mrj
 
 > `optional` **firstIndex?**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L25)
+Defined in: [src/core/render/shadow-task-collector.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L25)
 
 子网格索引起始下标（元素下标，缺省 0）
 
@@ -50,7 +50,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:25](https://github.com/mrj
 
 > **indexBuffer**: `GPUBuffer`
 
-Defined in: [src/core/render/shadow-task-collector.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L20)
+Defined in: [src/core/render/shadow-task-collector.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L20)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:20](https://github.com/mrj
 
 > **indexCount**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L22)
+Defined in: [src/core/render/shadow-task-collector.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L22)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:22](https://github.com/mrj
 
 > **indexFormat**: `GPUIndexFormat`
 
-Defined in: [src/core/render/shadow-task-collector.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L21)
+Defined in: [src/core/render/shadow-task-collector.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L21)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:21](https://github.com/mrj
 
 > `optional` **instanceCount?**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L35)
+Defined in: [src/core/render/shadow-task-collector.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L35)
 
 实例数量；普通网格与蒙皮网格为 1
 
@@ -84,7 +84,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:35](https://github.com/mrj
 
 > `optional` **pipeline?**: `GPURenderPipeline`
 
-Defined in: [src/core/render/shadow-task-collector.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L29)
+Defined in: [src/core/render/shadow-task-collector.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L29)
 
 蒙皮网格专用管线；为空时使用 ShadowTask.pipeline
 
@@ -94,7 +94,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:29](https://github.com/mrj
 
 > `optional` **skeletonBindGroup?**: `GPUBindGroup`
 
-Defined in: [src/core/render/shadow-task-collector.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L31)
+Defined in: [src/core/render/shadow-task-collector.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L31)
 
 蒙皮网格骨骼 BindGroup（group 1）
 
@@ -104,7 +104,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:31](https://github.com/mrj
 
 > **vertexBuffer**: `GPUBuffer`
 
-Defined in: [src/core/render/shadow-task-collector.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L19)
+Defined in: [src/core/render/shadow-task-collector.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L19)
 
 ***
 
@@ -112,6 +112,6 @@ Defined in: [src/core/render/shadow-task-collector.ts:19](https://github.com/mrj
 
 > `optional` **vertexBuffers?**: `GPUBuffer`[]
 
-Defined in: [src/core/render/shadow-task-collector.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L33)
+Defined in: [src/core/render/shadow-task-collector.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/shadow-task-collector.ts#L33)
 
 蒙皮网格完整顶点缓冲（position/uv/normal/tangent/joints/weights）

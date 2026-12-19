@@ -6,7 +6,7 @@
 
 # Class: Engine
 
-Defined in: [src/core/engine.ts:225](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L225)
+Defined in: [src/core/engine.ts:225](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L225)
 
 WebGPU 渲染引擎入口（单例）。
 
@@ -34,7 +34,7 @@ engine.start();
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/engine.ts:284](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L284)
+Defined in: [src/core/engine.ts:284](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L284)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/core/engine.ts:284](https://github.com/mrjordia/luli.js/blob/be
 
 > `readonly` **renderer**: [`Renderer`](../../renderer/classes/Renderer.md)
 
-Defined in: [src/core/engine.ts:230](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L230)
+Defined in: [src/core/engine.ts:230](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L230)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/core/engine.ts:230](https://github.com/mrjordia/luli.js/blob/be
 
 > `static` **onDeviceLost**: (() => `void`) \| `null` = `null`
 
-Defined in: [src/core/engine.ts:282](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L282)
+Defined in: [src/core/engine.ts:282](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L282)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/engine.ts:282](https://github.com/mrjordia/luli.js/blob/be
 
 > `static` **onDeviceRestored**: (() => `void`) \| `null` = `null`
 
-Defined in: [src/core/engine.ts:283](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L283)
+Defined in: [src/core/engine.ts:283](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L283)
 
 ## Accessors
 
@@ -68,7 +68,7 @@ Defined in: [src/core/engine.ts:283](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **canvasGroup**(): [`CanvasGroupStatus`](../../render/canvas-group/interfaces/CanvasGroupStatus.md)
 
-Defined in: [src/core/engine.ts:1024](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1024)
+Defined in: [src/core/engine.ts:1024](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1024)
 
 Canvas 组状态快照（只读诊断）。
 
@@ -86,7 +86,7 @@ Canvas 组状态快照（只读诊断）。
 
 > **get** **clock**(): `Readonly`\<*typeof* `this._clock`\>
 
-Defined in: [src/core/engine.ts:986](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L986)
+Defined in: [src/core/engine.ts:986](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L986)
 
 ##### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/core/engine.ts:986](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **colorManagement**(): [`ResolvedColorManagementConfig`](../../../color/color-management/type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/core/engine.ts:992](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L992)
+Defined in: [src/core/engine.ts:992](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L992)
 
 已解析的颜色管理配置（实际生效模式）
 
@@ -116,7 +116,7 @@ Defined in: [src/core/engine.ts:992](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **frameGraphStats**(): [`FrameGraphStatsSnapshot`](../../frame-graph/frame-graph-stats/interfaces/FrameGraphStatsSnapshot.md)
 
-Defined in: [src/core/engine.ts:1067](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1067)
+Defined in: [src/core/engine.ts:1067](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1067)
 
 Frame Graph 统计快照（只读，多视口合并）。
 
@@ -137,7 +137,7 @@ Frame Graph 统计快照（只读，多视口合并）。
 
 > **get** **frameHookStats**(): [`HookStatsSnapshot`](../../hook/hook-stats/interfaces/HookStatsSnapshot.md)
 
-Defined in: [src/core/engine.ts:722](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L722)
+Defined in: [src/core/engine.ts:722](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L722)
 
 引擎级钩子运行统计快照。
 
@@ -159,7 +159,7 @@ Defined in: [src/core/engine.ts:722](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **frameId**(): `number`
 
-Defined in: [src/core/engine.ts:996](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L996)
+Defined in: [src/core/engine.ts:996](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L996)
 
 当前渲染帧号，用于跨 Viewport 去重
 
@@ -175,7 +175,7 @@ Defined in: [src/core/engine.ts:996](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **isRunning**(): `boolean`
 
-Defined in: [src/core/engine.ts:985](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L985)
+Defined in: [src/core/engine.ts:985](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L985)
 
 ##### Returns
 
@@ -189,7 +189,7 @@ Defined in: [src/core/engine.ts:985](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **limits**(): `Readonly`\<[`EngineLimits`](../interfaces/EngineLimits.md)\>
 
-Defined in: [src/core/engine.ts:988](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L988)
+Defined in: [src/core/engine.ts:988](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L988)
 
 当前生效的运行时限额（只读快照）
 
@@ -205,7 +205,7 @@ Defined in: [src/core/engine.ts:988](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** **multiviewConfig**(): [`ResolvedMultiviewConfig`](../../render/multiview-config/type-aliases/ResolvedMultiviewConfig.md)
 
-Defined in: [src/core/engine.ts:1017](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1017)
+Defined in: [src/core/engine.ts:1017](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1017)
 
 多视口资源策略（组级，已解析/只读）。
 
@@ -223,7 +223,7 @@ Defined in: [src/core/engine.ts:1017](https://github.com/mrjordia/luli.js/blob/b
 
 > **get** **multiviewPlan**(): [`MultiviewPlan`](../../render/multiview-plan/interfaces/MultiviewPlan.md) \| `null`
 
-Defined in: [src/core/engine.ts:1005](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1005)
+Defined in: [src/core/engine.ts:1005](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1005)
 
 最近一次多视口计划（只读诊断）。
 
@@ -243,7 +243,7 @@ Defined in: [src/core/engine.ts:1005](https://github.com/mrjordia/luli.js/blob/b
 
 > **get** **multiviewStats**(): [`MultiviewStats`](../interfaces/MultiviewStats.md)
 
-Defined in: [src/core/engine.ts:1032](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1032)
+Defined in: [src/core/engine.ts:1032](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1032)
 
 多视口诊断统计（只读快照）。
 
@@ -262,7 +262,7 @@ Defined in: [src/core/engine.ts:1032](https://github.com/mrjordia/luli.js/blob/b
 
 > **get** **requestedColorManagement**(): [`ResolvedColorManagementConfig`](../../../color/color-management/type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/core/engine.ts:994](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L994)
+Defined in: [src/core/engine.ts:994](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L994)
 
 调用方请求的颜色管理配置（可能为 AUTO/HDR）
 
@@ -278,7 +278,7 @@ Defined in: [src/core/engine.ts:994](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** `static` **adapter**(): `GPUAdapter`
 
-Defined in: [src/core/engine.ts:496](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L496)
+Defined in: [src/core/engine.ts:496](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L496)
 
 ##### Returns
 
@@ -292,7 +292,7 @@ Defined in: [src/core/engine.ts:496](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** `static` **device**(): `GPUDevice`
 
-Defined in: [src/core/engine.ts:501](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L501)
+Defined in: [src/core/engine.ts:501](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L501)
 
 ##### Returns
 
@@ -306,7 +306,7 @@ Defined in: [src/core/engine.ts:501](https://github.com/mrjordia/luli.js/blob/be
 
 > **get** `static` **instance**(): `Engine`
 
-Defined in: [src/core/engine.ts:491](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L491)
+Defined in: [src/core/engine.ts:491](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L491)
 
 ##### Returns
 
@@ -318,7 +318,7 @@ Defined in: [src/core/engine.ts:491](https://github.com/mrjordia/luli.js/blob/be
 
 > **addHook**(`options`): [`HookHandle`](../../hook/hook-registry/interfaces/HookHandle.md)
 
-Defined in: [src/core/engine.ts:692](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L692)
+Defined in: [src/core/engine.ts:692](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L692)
 
 注册引擎级生命周期钩子。
 
@@ -354,7 +354,7 @@ Defined in: [src/core/engine.ts:692](https://github.com/mrjordia/luli.js/blob/be
 
 > **addViewport**(`viewportConfig`): [`Viewport`](../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/engine.ts:649](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L649)
+Defined in: [src/core/engine.ts:649](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L649)
 
 #### Parameters
 
@@ -372,7 +372,7 @@ Defined in: [src/core/engine.ts:649](https://github.com/mrjordia/luli.js/blob/be
 
 > **destroy**(): `void`
 
-Defined in: [src/core/engine.ts:944](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L944)
+Defined in: [src/core/engine.ts:944](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L944)
 
 #### Returns
 
@@ -384,7 +384,7 @@ Defined in: [src/core/engine.ts:944](https://github.com/mrjordia/luli.js/blob/be
 
 > **getViewportPlan**(`viewportId`): [`RenderViewPlan`](../../render/multiview-plan/interfaces/RenderViewPlan.md) \| `null`
 
-Defined in: [src/core/engine.ts:1008](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L1008)
+Defined in: [src/core/engine.ts:1008](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L1008)
 
 某个视口在当前计划中的条目（不存在时返回 null）。
 
@@ -404,7 +404,7 @@ Defined in: [src/core/engine.ts:1008](https://github.com/mrjordia/luli.js/blob/b
 
 > **getViewports**(`out`): readonly [`Viewport`](../../viewport/classes/Viewport.md)[]
 
-Defined in: [src/core/engine.ts:526](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L526)
+Defined in: [src/core/engine.ts:526](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L526)
 
 #### Parameters
 
@@ -422,7 +422,7 @@ readonly [`Viewport`](../../viewport/classes/Viewport.md)[]
 
 > **releaseGPUResources**(): `void`
 
-Defined in: [src/core/engine.ts:970](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L970)
+Defined in: [src/core/engine.ts:970](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L970)
 
 #### Returns
 
@@ -434,7 +434,7 @@ Defined in: [src/core/engine.ts:970](https://github.com/mrjordia/luli.js/blob/be
 
 > **removeViewport**(`viewport`): `void`
 
-Defined in: [src/core/engine.ts:669](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L669)
+Defined in: [src/core/engine.ts:669](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L669)
 
 #### Parameters
 
@@ -452,7 +452,7 @@ Defined in: [src/core/engine.ts:669](https://github.com/mrjordia/luli.js/blob/be
 
 > **setPixelRatio**(`ratio`): `void`
 
-Defined in: [src/core/engine.ts:537](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L537)
+Defined in: [src/core/engine.ts:537](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L537)
 
 #### Parameters
 
@@ -470,7 +470,7 @@ Defined in: [src/core/engine.ts:537](https://github.com/mrjordia/luli.js/blob/be
 
 > **setSize**(`width`, `height`): `void`
 
-Defined in: [src/core/engine.ts:532](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L532)
+Defined in: [src/core/engine.ts:532](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L532)
 
 #### Parameters
 
@@ -492,7 +492,7 @@ Defined in: [src/core/engine.ts:532](https://github.com/mrjordia/luli.js/blob/be
 
 > **start**(`driver?`): `void`
 
-Defined in: [src/core/engine.ts:906](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L906)
+Defined in: [src/core/engine.ts:906](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L906)
 
 启动自动渲染循环。
 
@@ -527,7 +527,7 @@ Defined in: [src/core/engine.ts:906](https://github.com/mrjordia/luli.js/blob/be
 
 > **stop**(): `void`
 
-Defined in: [src/core/engine.ts:931](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L931)
+Defined in: [src/core/engine.ts:931](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L931)
 
 #### Returns
 
@@ -539,7 +539,7 @@ Defined in: [src/core/engine.ts:931](https://github.com/mrjordia/luli.js/blob/be
 
 > `static` **addLifecycleListener**(`listener`): () => `void`
 
-Defined in: [src/core/engine.ts:287](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L287)
+Defined in: [src/core/engine.ts:287](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L287)
 
 注册生命周期监听；返回注销函数。
 
@@ -559,7 +559,7 @@ Defined in: [src/core/engine.ts:287](https://github.com/mrjordia/luli.js/blob/be
 
 > `static` **Create**(`config`): `Promise`\<`Engine`\>
 
-Defined in: [src/core/engine.ts:379](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L379)
+Defined in: [src/core/engine.ts:379](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L379)
 
 #### Parameters
 
@@ -577,7 +577,7 @@ Defined in: [src/core/engine.ts:379](https://github.com/mrjordia/luli.js/blob/be
 
 > `static` **forceDeviceLost**(): `void`
 
-Defined in: [src/core/engine.ts:304](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L304)
+Defined in: [src/core/engine.ts:304](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L304)
 
 #### Returns
 
@@ -589,7 +589,7 @@ Defined in: [src/core/engine.ts:304](https://github.com/mrjordia/luli.js/blob/be
 
 > **tick**(`deltaSeconds`, `timeMs?`): `void`
 
-Defined in: [src/core/engine.ts:767](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L767)
+Defined in: [src/core/engine.ts:767](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L767)
 
 手动推进一帧。
 

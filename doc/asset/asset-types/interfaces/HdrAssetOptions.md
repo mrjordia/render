@@ -6,7 +6,7 @@
 
 # Interface: HdrAssetOptions
 
-Defined in: [src/asset/asset-types.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L99)
+Defined in: [src/asset/asset-types.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L99)
 
 HDR 环境贴图资产选项。
 
@@ -23,7 +23,7 @@ HDR 环境贴图资产选项。
 
 > `optional` **anisotropy?**: `number`
 
-Defined in: [src/texture/texture-options.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L20)
+Defined in: [src/texture/texture-options.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L20)
 
 #### Inherited from
 
@@ -35,7 +35,7 @@ Defined in: [src/texture/texture-options.ts:20](https://github.com/mrjordia/luli
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/texture/texture-options.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L13)
+Defined in: [src/texture/texture-options.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L13)
 
 颜色空间；颜色贴图 sRGB，数据贴图 linear；省略按 linear 处理。
 
@@ -49,7 +49,7 @@ Defined in: [src/texture/texture-options.ts:13](https://github.com/mrjordia/luli
 
 > `optional` **flipY?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L101)
+Defined in: [src/asset/asset-types.ts:101](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L101)
 
 解码后是否上下翻转；默认 false（与 ImageTexture 的行序一致）
 
@@ -59,7 +59,7 @@ Defined in: [src/asset/asset-types.ts:101](https://github.com/mrjordia/luli.js/b
 
 > `optional` **format?**: `GPUTextureFormat`
 
-Defined in: [src/texture/texture-options.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L11)
+Defined in: [src/texture/texture-options.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L11)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [src/texture/texture-options.ts:11](https://github.com/mrjordia/luli
 
 > `optional` **generateMipmap?**: `boolean`
 
-Defined in: [src/texture/texture-options.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L19)
+Defined in: [src/texture/texture-options.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L19)
 
 #### Inherited from
 
@@ -83,7 +83,7 @@ Defined in: [src/texture/texture-options.ts:19](https://github.com/mrjordia/luli
 
 > `optional` **height?**: `number`
 
-Defined in: [src/texture/texture-options.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L10)
+Defined in: [src/texture/texture-options.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L10)
 
 #### Inherited from
 
@@ -95,7 +95,7 @@ Defined in: [src/texture/texture-options.ts:10](https://github.com/mrjordia/luli
 
 > `optional` **keepSource?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L103)
+Defined in: [src/asset/asset-types.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L103)
 
 是否保留 CPU 侧 float 数据（设备恢复免下载）；默认 true
 
@@ -105,7 +105,7 @@ Defined in: [src/asset/asset-types.ts:103](https://github.com/mrjordia/luli.js/b
 
 > `optional` **magFilter?**: [`TEXTURE_FILTER_MODE`](../../../constant/enumerations/TEXTURE_FILTER_MODE.md)
 
-Defined in: [src/texture/texture-options.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L15)
+Defined in: [src/texture/texture-options.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L15)
 
 #### Inherited from
 
@@ -117,7 +117,7 @@ Defined in: [src/texture/texture-options.ts:15](https://github.com/mrjordia/luli
 
 > `optional` **minFilter?**: [`TEXTURE_FILTER_MODE`](../../../constant/enumerations/TEXTURE_FILTER_MODE.md)
 
-Defined in: [src/texture/texture-options.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L14)
+Defined in: [src/texture/texture-options.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L14)
 
 #### Inherited from
 
@@ -129,7 +129,7 @@ Defined in: [src/texture/texture-options.ts:14](https://github.com/mrjordia/luli
 
 > `optional` **mipFilter?**: [`TEXTURE_FILTER_MODE`](../../../constant/enumerations/TEXTURE_FILTER_MODE.md)
 
-Defined in: [src/texture/texture-options.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L16)
+Defined in: [src/texture/texture-options.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L16)
 
 #### Inherited from
 
@@ -141,7 +141,7 @@ Defined in: [src/texture/texture-options.ts:16](https://github.com/mrjordia/luli
 
 > `optional` **sampleCount?**: `number`
 
-Defined in: [src/texture/texture-options.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L21)
+Defined in: [src/texture/texture-options.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L21)
 
 #### Inherited from
 
@@ -153,7 +153,7 @@ Defined in: [src/texture/texture-options.ts:21](https://github.com/mrjordia/luli
 
 > `optional` **uvOffset?**: \[`number`, `number`\]
 
-Defined in: [src/texture/texture-options.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L22)
+Defined in: [src/texture/texture-options.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L22)
 
 #### Inherited from
 
@@ -165,7 +165,7 @@ Defined in: [src/texture/texture-options.ts:22](https://github.com/mrjordia/luli
 
 > `optional` **uvRotation?**: `number`
 
-Defined in: [src/texture/texture-options.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L24)
+Defined in: [src/texture/texture-options.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L24)
 
 #### Inherited from
 
@@ -177,7 +177,7 @@ Defined in: [src/texture/texture-options.ts:24](https://github.com/mrjordia/luli
 
 > `optional` **uvScale?**: \[`number`, `number`\]
 
-Defined in: [src/texture/texture-options.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L23)
+Defined in: [src/texture/texture-options.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L23)
 
 #### Inherited from
 
@@ -189,7 +189,7 @@ Defined in: [src/texture/texture-options.ts:23](https://github.com/mrjordia/luli
 
 > `optional` **width?**: `number`
 
-Defined in: [src/texture/texture-options.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L9)
+Defined in: [src/texture/texture-options.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L9)
 
 #### Inherited from
 
@@ -201,7 +201,7 @@ Defined in: [src/texture/texture-options.ts:9](https://github.com/mrjordia/luli.
 
 > `optional` **wrapU?**: [`TEXTURE_WRAP_MODE`](../../../constant/enumerations/TEXTURE_WRAP_MODE.md)
 
-Defined in: [src/texture/texture-options.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L17)
+Defined in: [src/texture/texture-options.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L17)
 
 #### Inherited from
 
@@ -213,7 +213,7 @@ Defined in: [src/texture/texture-options.ts:17](https://github.com/mrjordia/luli
 
 > `optional` **wrapV?**: [`TEXTURE_WRAP_MODE`](../../../constant/enumerations/TEXTURE_WRAP_MODE.md)
 
-Defined in: [src/texture/texture-options.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/texture-options.ts#L18)
+Defined in: [src/texture/texture-options.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/texture-options.ts#L18)
 
 #### Inherited from
 

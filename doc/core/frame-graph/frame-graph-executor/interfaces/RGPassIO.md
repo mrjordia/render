@@ -6,7 +6,7 @@
 
 # Interface: RGPassIO
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L32)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L32)
 
 单个 Pass 的执行上下文（由执行器在录制时提供）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:32](https://github.com
 
 > `readonly` `optional` **camera?**: [`RGPostCamera`](../../frame-graph-types/interfaces/RGPostCamera.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L54)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L54)
 
 本帧相机参数（S0）。
 
@@ -29,7 +29,7 @@ effect 应保留自己的 override 或降级（不要直接拿默认值硬算）
 
 > `readonly` **passName**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L33)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L33)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:33](https://github.com
 
 > `readonly` **uniformBuffer**: `GPUBuffer`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L39)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L39)
 
 本帧的 uniform 底层 buffer（`UniformArena` 提供）。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:39](https://github.com
 
 > **draw**(`target`, `pipeline`, `bindGroup`, `options?`): `void`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L67)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L67)
 
 全屏绘制到 `target`。
 
@@ -94,7 +94,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:67](https://github.com
 
 > **format**(`name`): `GPUTextureFormat`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L45)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L45)
 
 取资源格式（用于 pipeline 缓存）。
 
@@ -114,7 +114,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:45](https://github.com
 
 > **ops**(`name`): [`RGAttachmentOps`](../../frame-graph-types/interfaces/RGAttachmentOps.md) \| `undefined`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L47)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L47)
 
 编译期推导的附件 ops（external 时为 `derived:false`）。
 
@@ -134,7 +134,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:47](https://github.com
 
 > **size**(`name`): `object`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L43)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L43)
 
 取资源尺寸（做半分辨率等推导用）。
 
@@ -162,7 +162,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:43](https://github.com
 
 > **uniforms**(`floatCount?`): [`UniformSlot`](../../../render/uniform-arena/interfaces/UniformSlot.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L60)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L60)
 
 申请一个专属 uniform 槽位（契约 C-U1：一 Pass 一槽位）。
 
@@ -184,7 +184,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:60](https://github.com
 
 > **view**(`name`): `GPUTextureView`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L41)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L41)
 
 取资源视图（external 或 transient）。
 

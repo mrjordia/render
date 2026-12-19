@@ -8,7 +8,7 @@
 
 > **buildEnvironmentFromEquirect**(`source`, `options?`, `key?`): [`Environment`](../classes/Environment.md)
 
-Defined in: [src/environment/environment.ts:143](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L143)
+Defined in: [src/environment/environment.ts:143](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/environment.ts#L143)
 
 由 equirect 线性数据构建环境（CPU 预过滤 + 上传）。
 

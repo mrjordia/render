@@ -8,7 +8,7 @@
 
 > **emptyFrameGraphStats**(`frameId?`): [`FrameGraphStatsSnapshot`](../interfaces/FrameGraphStatsSnapshot.md)
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L65)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-stats.ts#L65)
 
 构建空快照（所有计数为 0）。
 

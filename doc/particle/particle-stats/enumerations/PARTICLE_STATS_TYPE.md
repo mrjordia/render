@@ -6,7 +6,7 @@
 
 # Enumeration: PARTICLE\_STATS\_TYPE
 
-Defined in: [src/particle/particle-stats.ts:6](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L6)
+Defined in: [src/particle/particle-stats.ts:6](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L6)
 
 粒子系统统计键。
 
@@ -18,7 +18,7 @@ Defined in: [src/particle/particle-stats.ts:6](https://github.com/mrjordia/luli.
 
 > **PARTICLE\_ALIVE**: `"particle_alive"`
 
-Defined in: [src/particle/particle-stats.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L10)
+Defined in: [src/particle/particle-stats.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L10)
 
 每帧存活粒子总数
 
@@ -28,7 +28,7 @@ Defined in: [src/particle/particle-stats.ts:10](https://github.com/mrjordia/luli
 
 > **PARTICLE\_EMITTERS**: `"particle_emitters"`
 
-Defined in: [src/particle/particle-stats.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L8)
+Defined in: [src/particle/particle-stats.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L8)
 
 每帧参与更新的发射器数量
 
@@ -38,7 +38,7 @@ Defined in: [src/particle/particle-stats.ts:8](https://github.com/mrjordia/luli.
 
 > **PARTICLE\_GPU\_ACTIVE**: `"particle_gpu_active"`
 
-Defined in: [src/particle/particle-stats.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L22)
+Defined in: [src/particle/particle-stats.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L22)
 
 每帧 GPU 粒子活跃实例数（固定池）
 
@@ -48,7 +48,7 @@ Defined in: [src/particle/particle-stats.ts:22](https://github.com/mrjordia/luli
 
 > **PARTICLE\_GPU\_EMITTERS**: `"particle_gpu_emitters"`
 
-Defined in: [src/particle/particle-stats.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L20)
+Defined in: [src/particle/particle-stats.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L20)
 
 每帧 GPU 粒子发射器数量
 
@@ -58,7 +58,7 @@ Defined in: [src/particle/particle-stats.ts:20](https://github.com/mrjordia/luli
 
 > **PARTICLE\_MESH\_ACTIVE**: `"particle_mesh_active"`
 
-Defined in: [src/particle/particle-stats.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L26)
+Defined in: [src/particle/particle-stats.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L26)
 
 每帧 CPU 网格粒子活跃实例数
 
@@ -68,7 +68,7 @@ Defined in: [src/particle/particle-stats.ts:26](https://github.com/mrjordia/luli
 
 > **PARTICLE\_MESH\_EMITTERS**: `"particle_mesh_emitters"`
 
-Defined in: [src/particle/particle-stats.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L24)
+Defined in: [src/particle/particle-stats.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L24)
 
 每帧 CPU 网格粒子发射器数量
 
@@ -78,7 +78,7 @@ Defined in: [src/particle/particle-stats.ts:24](https://github.com/mrjordia/luli
 
 > **PARTICLE\_OVERFLOW**: `"particle_overflow"`
 
-Defined in: [src/particle/particle-stats.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L14)
+Defined in: [src/particle/particle-stats.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L14)
 
 每帧因容量/上限被拒绝的粒子数
 
@@ -88,7 +88,7 @@ Defined in: [src/particle/particle-stats.ts:14](https://github.com/mrjordia/luli
 
 > **PARTICLE\_SPAWNED**: `"particle_spawned"`
 
-Defined in: [src/particle/particle-stats.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L12)
+Defined in: [src/particle/particle-stats.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L12)
 
 每帧新生成粒子数
 
@@ -98,7 +98,7 @@ Defined in: [src/particle/particle-stats.ts:12](https://github.com/mrjordia/luli
 
 > **PARTICLE\_UPDATE\_MS**: `"particle_update_ms"`
 
-Defined in: [src/particle/particle-stats.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L18)
+Defined in: [src/particle/particle-stats.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L18)
 
 每帧模拟耗时（毫秒）
 
@@ -108,6 +108,6 @@ Defined in: [src/particle/particle-stats.ts:18](https://github.com/mrjordia/luli
 
 > **PARTICLE\_UPLOAD\_BYTES**: `"particle_upload_bytes"`
 
-Defined in: [src/particle/particle-stats.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-stats.ts#L16)
+Defined in: [src/particle/particle-stats.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-stats.ts#L16)
 
 每帧实例缓冲上传字节数

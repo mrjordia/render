@@ -8,7 +8,7 @@
 
 > **resolveResourceSize**(`desc`, `viewWidth`, `viewHeight`): `object`
 
-Defined in: [src/core/frame-graph/frame-graph-compiler.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-compiler.ts#L32)
+Defined in: [src/core/frame-graph/frame-graph-compiler.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-compiler.ts#L32)
 
 计算资源尺寸（`fixedSize` 优先，其次按 `scale` 缩放视口）。
 

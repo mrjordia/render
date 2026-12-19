@@ -8,7 +8,7 @@
 
 > **resolvePostCamera**(`viewport`): \{ `aspect`: `number`; `far`: `number`; `near`: `number`; `tanHalfFov`: `number`; \} \| `undefined`
 
-Defined in: [src/core/pass/post-chain-pass.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/post-chain-pass.ts#L57)
+Defined in: [src/core/pass/post-chain-pass.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/post-chain-pass.ts#L57)
 
 从视口解析后处理所需的相机参数。
 

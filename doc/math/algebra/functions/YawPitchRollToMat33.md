@@ -8,7 +8,7 @@
 
 > **YawPitchRollToMat33**(`yaw`, `pitch`, `roll`, `out`): [`Matrix33`](../../matrix33/classes/Matrix33.md)
 
-Defined in: [src/math/algebra.ts:1435](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L1435)
+Defined in: [src/math/algebra.ts:1435](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L1435)
 
 由偏航/俯仰/横滚（欧拉角，弧度）构造 3×3 旋转矩阵。
 

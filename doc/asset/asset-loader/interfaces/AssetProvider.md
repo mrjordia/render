@@ -6,7 +6,7 @@
 
 # Interface: AssetProvider\<K, V\>
 
-Defined in: [src/asset/asset-loader.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L52)
+Defined in: [src/asset/asset-loader.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L52)
 
 每个类型 Loader 需要实现的纯创建逻辑，不包含缓存语义。
 
@@ -30,7 +30,7 @@ Defined in: [src/asset/asset-loader.ts:52](https://github.com/mrjordia/luli.js/b
 
 > `readonly` `optional` **extensions?**: readonly `string`[]
 
-Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L55)
+Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L55)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/luli.js/b
 
 > `readonly` `optional` **mimeTypes?**: readonly `string`[]
 
-Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L57)
+Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L57)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -50,7 +50,7 @@ Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **type**: `K`
 
-Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L53)
+Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L53)
 
 ## Methods
 
@@ -58,7 +58,7 @@ Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/luli.js/b
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L58)
+Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L58)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/luli.js/b
 
 > **create**(`descriptor`, `ctx`): `Promise`\<`V`\>
 
-Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L59)
+Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L59)
 
 #### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/luli.js/b
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L60)
+Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L60)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/luli.js/b
 
 > `optional` **recreate**(`asset`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/asset/asset-loader.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L61)
+Defined in: [src/asset/asset-loader.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L61)
 
 #### Parameters
 

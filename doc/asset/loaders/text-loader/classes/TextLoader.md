@@ -6,7 +6,7 @@
 
 # Class: TextLoader
 
-Defined in: [src/asset/loaders/text-loader.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L15)
+Defined in: [src/asset/loaders/text-loader.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L15)
 
 纯文本 Loader。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/loaders/text-loader.ts:15](https://github.com/mrjordia/lu
 
 > **new TextLoader**(`config?`): `TextLoader`
 
-Defined in: [src/asset/loaders/text-loader.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L23)
+Defined in: [src/asset/loaders/text-loader.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L23)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/loaders/text-loader.ts:23](https://github.com/mrjordia/lu
 
 > `readonly` **extensions**: readonly \[`".txt"`, `".text"`\]
 
-Defined in: [src/asset/loaders/text-loader.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L17)
+Defined in: [src/asset/loaders/text-loader.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L17)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/loaders/text-loader.ts:17](https://github.com/mrjordia/lu
 
 > `readonly` **mimeTypes**: readonly \[`"text/plain"`\]
 
-Defined in: [src/asset/loaders/text-loader.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L18)
+Defined in: [src/asset/loaders/text-loader.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L18)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/loaders/text-loader.ts:18](https://github.com/mrjordia/lu
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`TEXT`](../../../asset-types/enumerations/ASSET_TYPE.md#text) = `ASSET_TYPE.TEXT`
 
-Defined in: [src/asset/loaders/text-loader.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L16)
+Defined in: [src/asset/loaders/text-loader.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L16)
 
 #### Overrides
 
@@ -96,7 +96,7 @@ Defined in: [src/asset/loaders/text-loader.ts:16](https://github.com/mrjordia/lu
 
 > **get** `static` **instance**(): `TextLoader`
 
-Defined in: [src/asset/loaders/text-loader.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L28)
+Defined in: [src/asset/loaders/text-loader.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L28)
 
 ##### Returns
 
@@ -108,7 +108,7 @@ Defined in: [src/asset/loaders/text-loader.ts:28](https://github.com/mrjordia/lu
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`TextAsset`](../../../assets/text-asset/classes/TextAsset.md)\>
 
-Defined in: [src/asset/loaders/text-loader.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/text-loader.ts#L35)
+Defined in: [src/asset/loaders/text-loader.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/text-loader.ts#L35)
 
 #### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/asset/loaders/text-loader.ts:35](https://github.com/mrjordia/lu
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L125)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L125)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -180,7 +180,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`TextAsset`](../../../assets/text-asset/classes/TextAsset.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -206,7 +206,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`TextAsset`](../../../assets/text-asset/classes/TextAsset.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -230,7 +230,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`_asset`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L132)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:132](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L132)
 
 #### Parameters
 

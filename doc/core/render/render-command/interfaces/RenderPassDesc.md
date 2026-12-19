@@ -6,7 +6,7 @@
 
 # Interface: RenderPassDesc
 
-Defined in: [src/core/render/render-command.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L16)
+Defined in: [src/core/render/render-command.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L16)
 
 RenderPass 描述：颜色 / 深度模板附件、加载存储操作、视口矩形与深度状态。
 
@@ -16,7 +16,7 @@ RenderPass 描述：颜色 / 深度模板附件、加载存储操作、视口矩
 
 > `optional` **attachmentHeight?**: `number`
 
-Defined in: [src/core/render/render-command.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L34)
+Defined in: [src/core/render/render-command.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L34)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command.ts:34](https://github.com/mrjordia/l
 
 > `optional` **attachmentWidth?**: `number`
 
-Defined in: [src/core/render/render-command.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L33)
+Defined in: [src/core/render/render-command.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L33)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/render-command.ts:33](https://github.com/mrjordia/l
 
 > **clearColor**: `GPUColor`
 
-Defined in: [src/core/render/render-command.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L24)
+Defined in: [src/core/render/render-command.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L24)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/render-command.ts:24](https://github.com/mrjordia/l
 
 > **colorLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/render/render-command.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L18)
+Defined in: [src/core/render/render-command.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L18)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/core/render/render-command.ts:18](https://github.com/mrjordia/l
 
 > **colorStoreOp**: [`ATTACHMENT_STORE_OP`](../../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/render/render-command.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L19)
+Defined in: [src/core/render/render-command.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L19)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/render-command.ts:19](https://github.com/mrjordia/l
 
 > **depthClearValue**: `number`
 
-Defined in: [src/core/render/render-command.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L25)
+Defined in: [src/core/render/render-command.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L25)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/render-command.ts:25](https://github.com/mrjordia/l
 
 > **depthCompare**: [`DEPTH_COMPARE_MODE`](../../../../constant/enumerations/DEPTH_COMPARE_MODE.md)
 
-Defined in: [src/core/render/render-command.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L28)
+Defined in: [src/core/render/render-command.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L28)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/core/render/render-command.ts:28](https://github.com/mrjordia/l
 
 > **depthLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/render/render-command.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L20)
+Defined in: [src/core/render/render-command.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L20)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/core/render/render-command.ts:20](https://github.com/mrjordia/l
 
 > **depthOnly**: `boolean`
 
-Defined in: [src/core/render/render-command.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L35)
+Defined in: [src/core/render/render-command.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L35)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [src/core/render/render-command.ts:35](https://github.com/mrjordia/l
 
 > **depthStencilView**: [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<`GPUTextureView`\>
 
-Defined in: [src/core/render/render-command.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L36)
+Defined in: [src/core/render/render-command.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L36)
 
 ***
 
@@ -96,7 +96,7 @@ Defined in: [src/core/render/render-command.ts:36](https://github.com/mrjordia/l
 
 > **depthStoreOp**: [`ATTACHMENT_STORE_OP`](../../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/render/render-command.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L21)
+Defined in: [src/core/render/render-command.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L21)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/core/render/render-command.ts:21](https://github.com/mrjordia/l
 
 > **depthWrite**: `boolean`
 
-Defined in: [src/core/render/render-command.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L27)
+Defined in: [src/core/render/render-command.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L27)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [src/core/render/render-command.ts:27](https://github.com/mrjordia/l
 
 > **renderTarget**: [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/render/render-command.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L17)
+Defined in: [src/core/render/render-command.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L17)
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [src/core/render/render-command.ts:17](https://github.com/mrjordia/l
 
 > **stencilClearValue**: `number`
 
-Defined in: [src/core/render/render-command.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L26)
+Defined in: [src/core/render/render-command.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L26)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [src/core/render/render-command.ts:26](https://github.com/mrjordia/l
 
 > **stencilLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/render/render-command.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L22)
+Defined in: [src/core/render/render-command.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L22)
 
 ***
 
@@ -136,7 +136,7 @@ Defined in: [src/core/render/render-command.ts:22](https://github.com/mrjordia/l
 
 > **stencilStoreOp**: [`ATTACHMENT_STORE_OP`](../../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/render/render-command.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L23)
+Defined in: [src/core/render/render-command.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L23)
 
 ***
 
@@ -144,7 +144,7 @@ Defined in: [src/core/render/render-command.ts:23](https://github.com/mrjordia/l
 
 > **viewportH**: `number`
 
-Defined in: [src/core/render/render-command.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L32)
+Defined in: [src/core/render/render-command.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L32)
 
 ***
 
@@ -152,7 +152,7 @@ Defined in: [src/core/render/render-command.ts:32](https://github.com/mrjordia/l
 
 > **viewportW**: `number`
 
-Defined in: [src/core/render/render-command.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L31)
+Defined in: [src/core/render/render-command.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L31)
 
 ***
 
@@ -160,7 +160,7 @@ Defined in: [src/core/render/render-command.ts:31](https://github.com/mrjordia/l
 
 > **viewportX**: `number`
 
-Defined in: [src/core/render/render-command.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L29)
+Defined in: [src/core/render/render-command.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L29)
 
 ***
 
@@ -168,4 +168,4 @@ Defined in: [src/core/render/render-command.ts:29](https://github.com/mrjordia/l
 
 > **viewportY**: `number`
 
-Defined in: [src/core/render/render-command.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L30)
+Defined in: [src/core/render/render-command.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L30)

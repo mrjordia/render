@@ -8,7 +8,7 @@
 
 > **hasLayer**(`mask`, `index`): `boolean`
 
-Defined in: src/layer.ts:83
+Defined in: [src/layer.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/layer.ts#L83)
 
 判断掩码是否包含指定层。
 

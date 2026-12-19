@@ -6,7 +6,7 @@
 
 # Interface: RGExecuteOptions
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L87)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L87)
 
 帧图执行选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:87](https://github.com
 
 > `optional` **camera?**: [`RGPostCamera`](../../frame-graph-types/interfaces/RGPostCamera.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:120](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L120)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:120](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L120)
 
 本帧相机参数（S0），经 `RGPassIO.camera` 下发。
 
@@ -28,7 +28,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:120](https://github.co
 
 > **externalViews**: `Record`\<`string`, `GPUTextureView`\>
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L95)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L95)
 
 external 资源视图（`scene.color` / `backbuffer` / 用户 RT 等）。
 
@@ -38,7 +38,7 @@ external 资源视图（`scene.color` / `backbuffer` / 用户 RT 等）。
 
 > `optional` **onPassRecorded?**: (`name`, `cpuMs`) => `void`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L101)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:101](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L101)
 
 每个 Pass 录制完成回调（CPU 侧计时）。
 
@@ -62,7 +62,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:101](https://github.co
 
 > **passes**: `Record`\<`string`, [`RGPassExecutor`](RGPassExecutor.md)\>
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L99)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L99)
 
 Pass 实现表；缺失的 Pass 会被跳过并记录。
 
@@ -72,7 +72,7 @@ Pass 实现表；缺失的 Pass 会被跳过并记录。
 
 > **queue**: [`RenderCommandQueue`](../../../render/render-command-queue/classes/RenderCommandQueue.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:89](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L89)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L89)
 
 目标命令队列（必须是当前视口的队列）。
 
@@ -82,7 +82,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:89](https://github.com
 
 > **result**: [`RGCompileResult`](../../frame-graph-types/interfaces/RGCompileResult.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:93](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L93)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:93](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L93)
 
 编译结果。
 
@@ -92,7 +92,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:93](https://github.com
 
 > `optional` **timer?**: `object`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L109)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L109)
 
 可选的 GPU 计时器（`timestamp-query`）；不可用时自动忽略。
 
@@ -126,7 +126,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:109](https://github.co
 
 > **transients**: [`RGTransientResources`](../classes/RGTransientResources.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L97)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:97](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L97)
 
 瞬态资源（由 `RGTransientResources` 提供）。
 
@@ -136,7 +136,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:97](https://github.com
 
 > `optional` **uniformArena?**: `object`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L103)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L103)
 
 本帧的 uniform arena（`io.uniforms()` 从这里分配槽位）。
 
@@ -160,7 +160,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:103](https://github.co
 
 > `optional` **uniformBuffer?**: `GPUBuffer`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:107](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L107)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L107)
 
 arena 的底层 buffer（`io.uniformBuffer`）。
 
@@ -170,6 +170,6 @@ arena 的底层 buffer（`io.uniformBuffer`）。
 
 > **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-executor.ts#L91)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L91)
 
 所属视口（`POST_BLIT` 命令需要）。

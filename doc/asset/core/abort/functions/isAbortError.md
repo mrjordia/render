@@ -8,7 +8,7 @@
 
 > **isAbortError**(`error`): `boolean`
 
-Defined in: [src/asset/core/abort.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/abort.ts#L20)
+Defined in: [src/asset/core/abort.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/abort.ts#L20)
 
 判断错误是否为中止（Abort）导致的错误。
 

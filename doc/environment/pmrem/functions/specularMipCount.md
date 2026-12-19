@@ -8,7 +8,7 @@
 
 > **specularMipCount**(`faceSize`, `minSize?`): `number`
 
-Defined in: [src/environment/pmrem.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/pmrem.ts#L140)
+Defined in: [src/environment/pmrem.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/pmrem.ts#L140)
 
 面尺寸转 mip 数（最小 mip 为 `minSize`，默认 4）。
 

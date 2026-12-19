@@ -6,7 +6,7 @@
 
 # Class: AttachmentSystem
 
-Defined in: [src/core/system/attachment-system.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/attachment-system.ts#L13)
+Defined in: [src/core/system/attachment-system.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/attachment-system.ts#L13)
 
 骨骼挂点系统。
 在 TransformSystem 之后、渲染之前，把附加实体同步到骨骼世界矩阵。
@@ -35,7 +35,7 @@ Defined in: [src/core/system/attachment-system.ts:13](https://github.com/mrjordi
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -47,7 +47,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`ATTACHMENT`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#attachment) = `SYSTEM_PRIORITY.ATTACHMENT`
 
-Defined in: [src/core/system/attachment-system.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/attachment-system.ts#L15)
+Defined in: [src/core/system/attachment-system.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/attachment-system.ts#L15)
 
 #### Overrides
 
@@ -59,7 +59,7 @@ Defined in: [src/core/system/attachment-system.ts:15](https://github.com/mrjordi
 
 > `readonly` **type**: [`ATTACHMENT`](../../../../constant/enumerations/SYSTEM_TYPE.md#attachment) = `SYSTEM_TYPE.ATTACHMENT`
 
-Defined in: [src/core/system/attachment-system.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/attachment-system.ts#L14)
+Defined in: [src/core/system/attachment-system.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/attachment-system.ts#L14)
 
 #### Overrides
 
@@ -71,7 +71,7 @@ Defined in: [src/core/system/attachment-system.ts:14](https://github.com/mrjordi
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L31)
+Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L31)
 
 #### Returns
 
@@ -87,7 +87,7 @@ Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -113,7 +113,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`_delta`, `entities`): `void`
 
-Defined in: [src/core/system/attachment-system.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/attachment-system.ts#L21)
+Defined in: [src/core/system/attachment-system.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/attachment-system.ts#L21)
 
 #### Parameters
 

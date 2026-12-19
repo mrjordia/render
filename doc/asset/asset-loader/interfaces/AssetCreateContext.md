@@ -6,7 +6,7 @@
 
 # Interface: AssetCreateContext
 
-Defined in: [src/asset/asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L29)
+Defined in: [src/asset/asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L29)
 
 Loader 创建资产时拿到的上下文。
 
@@ -16,7 +16,7 @@ Loader 创建资产时拿到的上下文。
 
 > `readonly` **fetch**: [`AssetFetch`](../../asset-types/type-aliases/AssetFetch.md)
 
-Defined in: [src/asset/asset-loader.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L31)
+Defined in: [src/asset/asset-loader.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L31)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-loader.ts:31](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **resolver**: [`AssetResolver`](AssetResolver.md)
 
-Defined in: [src/asset/asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L33)
+Defined in: [src/asset/asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L33)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-loader.ts:33](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **scheduler**: [`AssetScheduler`](AssetScheduler.md)
 
-Defined in: [src/asset/asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L32)
+Defined in: [src/asset/asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L32)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/asset-loader.ts:32](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **signal**: `AbortSignal`
 
-Defined in: [src/asset/asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L30)
+Defined in: [src/asset/asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L30)
 
 ## Methods
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/asset-loader.ts:30](https://github.com/mrjordia/luli.js/b
 
 > **report**(`progress`): `void`
 
-Defined in: [src/asset/asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L35)
+Defined in: [src/asset/asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-loader.ts#L35)
 
 上报子阶段进度；key/type 由 AssetStore 补齐
 

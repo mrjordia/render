@@ -8,6 +8,6 @@
 
 > `const` **CROSS\_FADE\_LINEAR**: [`CrossFadeEasing`](../type-aliases/CrossFadeEasing.md)
 
-Defined in: [src/animation/animation-transition.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-transition.ts#L10)
+Defined in: [src/animation/animation-transition.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-transition.ts#L10)
 
 线性缓动

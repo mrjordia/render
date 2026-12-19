@@ -6,7 +6,7 @@
 
 # Class: PipelineManager
 
-Defined in: [src/core/render/pipeline-manager.ts:121](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L121)
+Defined in: [src/core/render/pipeline-manager.ts:121](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L121)
 
 管线管理器：按描述符缓存并按需创建 `GPURenderPipeline` / `GPUComputePipeline`。
 
@@ -41,7 +41,7 @@ Defined in: [src/core/render/pipeline-manager.ts:121](https://github.com/mrjordi
 
 > **lastDiagnostic**: [`PipelineCreationDiagnostic`](../interfaces/PipelineCreationDiagnostic.md) \| `null` = `null`
 
-Defined in: [src/core/render/pipeline-manager.ts:138](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L138)
+Defined in: [src/core/render/pipeline-manager.ts:138](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L138)
 
 最近一次管线创建失败诊断（成功创建不会清除；仅记录最近一次失败）。
 
@@ -51,7 +51,7 @@ Defined in: [src/core/render/pipeline-manager.ts:138](https://github.com/mrjordi
 
 > **logShaderCode**: `boolean` = `false`
 
-Defined in: [src/core/render/pipeline-manager.ts:144](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L144)
+Defined in: [src/core/render/pipeline-manager.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L144)
 
 是否在失败诊断日志中附加最终 WGSL 源码（默认 `false`）。
 也可通过 `lastDiagnostic.shaderCode` 读取最近一次失败的 WGSL。
@@ -62,7 +62,7 @@ Defined in: [src/core/render/pipeline-manager.ts:144](https://github.com/mrjordi
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/pipeline-manager.ts:439](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L439)
+Defined in: [src/core/render/pipeline-manager.ts:439](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L439)
 
 #### Returns
 
@@ -74,7 +74,7 @@ Defined in: [src/core/render/pipeline-manager.ts:439](https://github.com/mrjordi
 
 > **getOrCreate**(`geometry`, `material`, `format`, `sampleCount`, `depthOpts`, `cameraLayout`, `lightLayout`, `objectLayout`, `shaderContext?`): `GPURenderPipeline` \| `null`
 
-Defined in: [src/core/render/pipeline-manager.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L165)
+Defined in: [src/core/render/pipeline-manager.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L165)
 
 获取缓存的渲染管线，不存在时按材质 shader / 状态创建。
 
@@ -135,7 +135,7 @@ WebGPU 的 WGSL / 管线校验错误通常通过异步 error scope 上报（`cre
 
 > **invalidateMaterial**(`materialId`): `void`
 
-Defined in: [src/core/render/pipeline-manager.ts:425](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L425)
+Defined in: [src/core/render/pipeline-manager.ts:425](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L425)
 
 显式失效某个非共享材质相关的管线，释放对应管线资源并清除失败记录。
 
@@ -160,7 +160,7 @@ Defined in: [src/core/render/pipeline-manager.ts:425](https://github.com/mrjordi
 
 > **invalidateSharedPipeline**(`sharedPipelineKey`): `void`
 
-Defined in: [src/core/render/pipeline-manager.ts:434](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pipeline-manager.ts#L434)
+Defined in: [src/core/render/pipeline-manager.ts:434](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L434)
 
 显式失效某个共享程序键相关的管线（如共享 shader 源码热更新后调用）。
 会释放所有使用该共享键的管线资源并清除对应失败记录。

@@ -6,7 +6,7 @@
 
 # Enumeration: PARTICLE\_CURVE
 
-Defined in: [src/particle/particle-config.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L52)
+Defined in: [src/particle/particle-config.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L52)
 
 生命周期曲线（颜色 / 尺寸）
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-config.ts:52](https://github.com/mrjordia/lul
 
 > **EASE\_IN**: `1`
 
-Defined in: [src/particle/particle-config.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L54)
+Defined in: [src/particle/particle-config.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L54)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/particle/particle-config.ts:54](https://github.com/mrjordia/lul
 
 > **EASE\_OUT**: `2`
 
-Defined in: [src/particle/particle-config.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L55)
+Defined in: [src/particle/particle-config.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L55)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/particle/particle-config.ts:55](https://github.com/mrjordia/lul
 
 > **LINEAR**: `0`
 
-Defined in: [src/particle/particle-config.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L53)
+Defined in: [src/particle/particle-config.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L53)

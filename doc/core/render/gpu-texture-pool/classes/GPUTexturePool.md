@@ -6,7 +6,7 @@
 
 # Class: GPUTexturePool
 
-Defined in: [src/core/render/gpu-texture-pool.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L8)
+Defined in: [src/core/render/gpu-texture-pool.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L8)
 
 GPU 纹理池：按描述符（尺寸/格式/采样数/usage）复用并回收 GPUTexture，降低频繁创建 / 销毁开销。
 
@@ -28,7 +28,7 @@ GPU 纹理池：按描述符（尺寸/格式/采样数/usage）复用并回收 G
 
 > **get** `static` **instance**(): `GPUTexturePool`
 
-Defined in: [src/core/render/gpu-texture-pool.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L22)
+Defined in: [src/core/render/gpu-texture-pool.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L22)
 
 ##### Returns
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/gpu-texture-pool.ts:22](https://github.com/mrjordia
 
 > **clearAll**(): `void`
 
-Defined in: [src/core/render/gpu-texture-pool.ts:78](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L78)
+Defined in: [src/core/render/gpu-texture-pool.ts:78](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L78)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [src/core/render/gpu-texture-pool.ts:78](https://github.com/mrjordia
 
 > **flush**(): `void`
 
-Defined in: [src/core/render/gpu-texture-pool.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L69)
+Defined in: [src/core/render/gpu-texture-pool.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L69)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/gpu-texture-pool.ts:69](https://github.com/mrjordia
 
 > **get**(`desc`): [`GPUTextureResource`](../../../resource/gpu-texture-resource/classes/GPUTextureResource.md)
 
-Defined in: [src/core/render/gpu-texture-pool.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L33)
+Defined in: [src/core/render/gpu-texture-pool.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L33)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/core/render/gpu-texture-pool.ts:33](https://github.com/mrjordia
 
 > **initialize**(`sizeInMB?`): `void`
 
-Defined in: [src/core/render/gpu-texture-pool.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L27)
+Defined in: [src/core/render/gpu-texture-pool.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L27)
 
 #### Parameters
 
@@ -100,7 +100,7 @@ Defined in: [src/core/render/gpu-texture-pool.ts:27](https://github.com/mrjordia
 
 > **release**(`tex`): `void`
 
-Defined in: [src/core/render/gpu-texture-pool.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/gpu-texture-pool.ts#L48)
+Defined in: [src/core/render/gpu-texture-pool.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/gpu-texture-pool.ts#L48)
 
 #### Parameters
 

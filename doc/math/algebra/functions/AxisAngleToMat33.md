@@ -8,7 +8,7 @@
 
 > **AxisAngleToMat33**(`axis`, `angle`, `out`): [`Matrix33`](../../matrix33/classes/Matrix33.md)
 
-Defined in: [src/math/algebra.ts:122](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L122)
+Defined in: [src/math/algebra.ts:122](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L122)
 
 轴角转 3×3 旋转矩阵。
 

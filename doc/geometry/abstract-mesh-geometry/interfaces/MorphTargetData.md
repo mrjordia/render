@@ -6,7 +6,7 @@
 
 # Interface: MorphTargetData
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L23)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L23)
 
 单个 morph target 的顶点增量
 
@@ -16,7 +16,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:23](https://github.com/mrjor
 
 > `optional` **normals?**: `Float32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L27)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L27)
 
 顶点法线增量，长度 = vertexCount * 3
 
@@ -26,7 +26,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:27](https://github.com/mrjor
 
 > **positions**: `Float32Array`
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L25)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L25)
 
 顶点位置增量，长度 = vertexCount * 3
 
@@ -36,6 +36,6 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:25](https://github.com/mrjor
 
 > `optional` **tangents?**: `Float32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L29)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L29)
 
 顶点切线增量（vec3），长度 = vertexCount * 3

@@ -6,7 +6,7 @@
 
 # Interface: ComputeTimingConfig
 
-Defined in: [src/core/render/render-command-queue.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L37)
+Defined in: [src/core/render/render-command-queue.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L37)
 
 ComputePass 时间戳配置（GPU 计时）。
 由 `GpgpuTimer.attach()` 注入；`submit()` 负责写入时间戳、resolve 与拷贝到暂存。
@@ -17,7 +17,7 @@ ComputePass 时间戳配置（GPU 计时）。
 
 > `optional` **onSubmitted?**: () => `void`
 
-Defined in: [src/core/render/render-command-queue.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L46)
+Defined in: [src/core/render/render-command-queue.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L46)
 
 `queue.submit()` 完成后回调（发起映射）
 
@@ -31,7 +31,7 @@ Defined in: [src/core/render/render-command-queue.ts:46](https://github.com/mrjo
 
 > **querySet**: `GPUQuerySet`
 
-Defined in: [src/core/render/render-command-queue.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L40)
+Defined in: [src/core/render/render-command-queue.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L40)
 
 ***
 
@@ -39,7 +39,7 @@ Defined in: [src/core/render/render-command-queue.ts:40](https://github.com/mrjo
 
 > **resolveBuffer**: `GPUBuffer`
 
-Defined in: [src/core/render/render-command-queue.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L42)
+Defined in: [src/core/render/render-command-queue.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L42)
 
 QUERY_RESOLVE | COPY_SRC
 
@@ -49,7 +49,7 @@ QUERY_RESOLVE | COPY_SRC
 
 > **stagingBuffer**: `GPUBuffer`
 
-Defined in: [src/core/render/render-command-queue.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L44)
+Defined in: [src/core/render/render-command-queue.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L44)
 
 MAP_READ | COPY_DST
 
@@ -59,6 +59,6 @@ MAP_READ | COPY_DST
 
 > **timestampWrites**: `GPUComputePassTimestampWrites`
 
-Defined in: [src/core/render/render-command-queue.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L39)
+Defined in: [src/core/render/render-command-queue.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command-queue.ts#L39)
 
 `beginComputePass` 的 timestampWrites

@@ -6,7 +6,7 @@
 
 # Interface: MultiviewChecks
 
-Defined in: [src/core/render/multiview-plan.ts:253](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L253)
+Defined in: [src/core/render/multiview-plan.ts:253](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L253)
 
 共享判定的逐项结果（诊断）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:253](https://github.com/mrjordia/
 
 > **allViewsCanShare**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:258](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L258)
+Defined in: [src/core/render/multiview-plan.ts:258](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L258)
 
 所有 Canvas 输出视口都满足共享条件。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/multiview-plan.ts:258](https://github.com/mrjordia/
 
 > **blockers**: [`ShareBlocker`](ShareBlocker.md)[]
 
-Defined in: [src/core/render/multiview-plan.ts:264](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L264)
+Defined in: [src/core/render/multiview-plan.ts:264](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L264)
 
 阻塞共享的视口与原因（空数组表示无阻塞）。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/multiview-plan.ts:264](https://github.com/mrjordia/
 
 > **canvasViewCount**: `number`
 
-Defined in: [src/core/render/multiview-plan.ts:255](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L255)
+Defined in: [src/core/render/multiview-plan.ts:255](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L255)
 
 Canvas 输出视口数量。
 
@@ -46,7 +46,7 @@ Canvas 输出视口数量。
 
 > **hdrSupported**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:256](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L256)
+Defined in: [src/core/render/multiview-plan.ts:256](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L256)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/core/render/multiview-plan.ts:256](https://github.com/mrjordia/
 
 > **outputConfigConsistent**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:260](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L260)
+Defined in: [src/core/render/multiview-plan.ts:260](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L260)
 
 所有 Canvas 输出视口的输出参数一致。
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/multiview-plan.ts:260](https://github.com/mrjordia/
 
 > **outputConfigMismatches**: [`OutputConfigMismatch`](OutputConfigMismatch.md)[]
 
-Defined in: [src/core/render/multiview-plan.ts:270](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L270)
+Defined in: [src/core/render/multiview-plan.ts:270](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L270)
 
 输出参数不一致的结构化明细（空表示全部一致）。
 
@@ -74,7 +74,7 @@ Defined in: [src/core/render/multiview-plan.ts:270](https://github.com/mrjordia/
 
 > **partialShareRequested**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:268](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L268)
+Defined in: [src/core/render/multiview-plan.ts:268](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L268)
 
 是否请求了颜色/深度分离的部分共享（首期不支持）。
 
@@ -84,7 +84,7 @@ Defined in: [src/core/render/multiview-plan.ts:268](https://github.com/mrjordia/
 
 > **policyRequestedShared**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:266](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L266)
+Defined in: [src/core/render/multiview-plan.ts:266](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L266)
 
 是否显式请求了共享（`resourceMode === SHARED`）。
 
@@ -94,6 +94,6 @@ Defined in: [src/core/render/multiview-plan.ts:266](https://github.com/mrjordia/
 
 > **targetSizeValid**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:262](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L262)
+Defined in: [src/core/render/multiview-plan.ts:262](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L262)
 
 Canvas 尺寸有效。

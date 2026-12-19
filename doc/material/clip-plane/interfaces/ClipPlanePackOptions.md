@@ -6,7 +6,7 @@
 
 # Interface: ClipPlanePackOptions
 
-Defined in: [src/material/clip-plane.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L51)
+Defined in: [src/material/clip-plane.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L51)
 
 裁剪平面打包（写入材质 UBO）选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/material/clip-plane.ts:51](https://github.com/mrjordia/luli.js/
 
 > `optional` **epsilon?**: `number`
 
-Defined in: [src/material/clip-plane.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L55)
+Defined in: [src/material/clip-plane.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L55)
 
 边缘 epsilon，用于抑制共面 z-fighting
 
@@ -26,7 +26,7 @@ Defined in: [src/material/clip-plane.ts:55](https://github.com/mrjordia/luli.js/
 
 > `optional` **floatOffset?**: `number`
 
-Defined in: [src/material/clip-plane.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L57)
+Defined in: [src/material/clip-plane.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L57)
 
 写入 `out` 的起始 float 下标（默认 clip 块基址）
 
@@ -36,6 +36,6 @@ Defined in: [src/material/clip-plane.ts:57](https://github.com/mrjordia/luli.js/
 
 > `optional` **intersection?**: `boolean`
 
-Defined in: [src/material/clip-plane.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L53)
+Defined in: [src/material/clip-plane.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L53)
 
 平面组合语义：false=并集（任一平面外即丢弃），true=交集（全部平面外才丢弃）

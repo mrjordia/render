@@ -6,7 +6,7 @@
 
 # Class: BinaryLoader
 
-Defined in: [src/asset/loaders/binary-loader.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L14)
+Defined in: [src/asset/loaders/binary-loader.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L14)
 
 二进制加载器：读取原始字节并返回 [BinaryAsset](../../../assets/binary-asset/classes/BinaryAsset.md)（而非裸 `ArrayBuffer`）。
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:14](https://github.com/mrjordia/
 
 > **new BinaryLoader**(`config?`): `BinaryLoader`
 
-Defined in: [src/asset/loaders/binary-loader.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L27)
+Defined in: [src/asset/loaders/binary-loader.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L27)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:27](https://github.com/mrjordia/
 
 > `readonly` **extensions**: readonly \[`".bin"`\]
 
-Defined in: [src/asset/loaders/binary-loader.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L18)
+Defined in: [src/asset/loaders/binary-loader.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L18)
 
 支持的扩展名（`.bin`）。
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:18](https://github.com/mrjordia/
 
 > `readonly` **mimeTypes**: readonly \[`"application/octet-stream"`\]
 
-Defined in: [src/asset/loaders/binary-loader.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L20)
+Defined in: [src/asset/loaders/binary-loader.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L20)
 
 支持的 MIME 类型（`application/octet-stream`）。
 
@@ -76,7 +76,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:20](https://github.com/mrjordia/
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`BINARY`](../../../asset-types/enumerations/ASSET_TYPE.md#binary) = `ASSET_TYPE.BINARY`
 
-Defined in: [src/asset/loaders/binary-loader.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L16)
+Defined in: [src/asset/loaders/binary-loader.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L16)
 
 资产类型（`BINARY`）。
 
@@ -104,7 +104,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:16](https://github.com/mrjordia/
 
 > **get** `static` **instance**(): `BinaryLoader`
 
-Defined in: [src/asset/loaders/binary-loader.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L32)
+Defined in: [src/asset/loaders/binary-loader.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L32)
 
 单例（懒创建）。
 
@@ -118,7 +118,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:32](https://github.com/mrjordia/
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`BinaryAsset`](../../../assets/binary-asset/classes/BinaryAsset.md)\>
 
-Defined in: [src/asset/loaders/binary-loader.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/binary-loader.ts#L45)
+Defined in: [src/asset/loaders/binary-loader.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/binary-loader.ts#L45)
 
 读取二进制内容并包装为 [BinaryAsset](../../../assets/binary-asset/classes/BinaryAsset.md)。
 
@@ -174,7 +174,7 @@ Defined in: [src/asset/loaders/binary-loader.ts:45](https://github.com/mrjordia/
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L125)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L125)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -198,7 +198,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:125](https://github.com/
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`BinaryAsset`](../../../assets/binary-asset/classes/BinaryAsset.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -224,7 +224,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`BinaryAsset`](../../../assets/binary-asset/classes/BinaryAsset.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -248,7 +248,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`_asset`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L132)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:132](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L132)
 
 #### Parameters
 

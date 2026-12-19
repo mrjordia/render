@@ -6,7 +6,7 @@
 
 # Interface: MultiviewClearPolicy
 
-Defined in: [src/core/render/multiview-plan.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L135)
+Defined in: [src/core/render/multiview-plan.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L135)
 
 只描述**谁负责清**，不描述具体 `loadOp`：
 具体值仍由 `ClearPass` 结合配置与清屏令牌解析。
@@ -17,7 +17,7 @@ Defined in: [src/core/render/multiview-plan.ts:135](https://github.com/mrjordia/
 
 > **canvasColorOwnerId**: `string` \| `null`
 
-Defined in: [src/core/render/multiview-plan.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L139)
+Defined in: [src/core/render/multiview-plan.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L139)
 
 Canvas 颜色：由该视口负责清屏（直接写 Canvas 的首个视口）。
 
@@ -27,7 +27,7 @@ Canvas 颜色：由该视口负责清屏（直接写 Canvas 的首个视口）�
 
 > **sceneColorOwnerId**: `string` \| `null`
 
-Defined in: [src/core/render/multiview-plan.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L137)
+Defined in: [src/core/render/multiview-plan.ts:137](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L137)
 
 共享场景颜色目标：由该视口负责清屏；`null` 表示不共享。
 
@@ -37,6 +37,6 @@ Defined in: [src/core/render/multiview-plan.ts:137](https://github.com/mrjordia/
 
 > **sharedDepth**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:141](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L141)
+Defined in: [src/core/render/multiview-plan.ts:141](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L141)
 
 共享颜色与深度是否一起由组管理。

@@ -6,7 +6,7 @@
 
 # Interface: HdrImageData
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L15)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/hdr/rgbe-decoder.ts#L15)
 
 Radiance `.hdr`（RGBE）解码器。
 
@@ -26,7 +26,7 @@ Radiance `.hdr`（RGBE）解码器。
 
 > **data**: `Float32Array`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L24)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/hdr/rgbe-decoder.ts#L24)
 
 RGBA，线性浮点，行主序。
 
@@ -39,7 +39,7 @@ RGBA，线性浮点，行主序。
 
 > **height**: `number`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L17)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/hdr/rgbe-decoder.ts#L17)
 
 ***
 
@@ -47,4 +47,4 @@ Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjord
 
 > **width**: `number`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L16)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/hdr/rgbe-decoder.ts#L16)

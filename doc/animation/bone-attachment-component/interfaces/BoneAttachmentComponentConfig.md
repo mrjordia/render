@@ -6,7 +6,7 @@
 
 # Interface: BoneAttachmentComponentConfig
 
-Defined in: [src/animation/bone-attachment-component.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L12)
+Defined in: [src/animation/bone-attachment-component.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone-attachment-component.ts#L12)
 
 骨骼挂点组件配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/bone-attachment-component.ts:12](https://github.com/m
 
 > `optional` **bone?**: `string` \| `number`
 
-Defined in: [src/animation/bone-attachment-component.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L14)
+Defined in: [src/animation/bone-attachment-component.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone-attachment-component.ts#L14)
 
 目标骨骼名称或索引
 
@@ -30,7 +30,7 @@ Defined in: [src/animation/bone-attachment-component.ts:14](https://github.com/m
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -44,7 +44,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **offset?**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/animation/bone-attachment-component.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L18)
+Defined in: [src/animation/bone-attachment-component.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone-attachment-component.ts#L18)
 
 骨骼空间附加偏移，默认单位矩阵
 
@@ -54,6 +54,6 @@ Defined in: [src/animation/bone-attachment-component.ts:18](https://github.com/m
 
 > `optional` **skeletonEntity?**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null`
 
-Defined in: [src/animation/bone-attachment-component.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L16)
+Defined in: [src/animation/bone-attachment-component.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone-attachment-component.ts#L16)
 
 骨架所在实体；不填时沿当前实体父链查找

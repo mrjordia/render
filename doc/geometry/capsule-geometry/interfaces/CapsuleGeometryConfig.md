@@ -6,7 +6,7 @@
 
 # Interface: CapsuleGeometryConfig
 
-Defined in: [src/geometry/capsule-geometry.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L8)
+Defined in: [src/geometry/capsule-geometry.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L8)
 
 胶囊体几何体配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/geometry/capsule-geometry.ts:8](https://github.com/mrjordia/lul
 
 > **capSegments**: `number`
 
-Defined in: [src/geometry/capsule-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L13)
+Defined in: [src/geometry/capsule-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L13)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/geometry/capsule-geometry.ts:13](https://github.com/mrjordia/lu
 
 > `optional` **colors?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`Float32Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L19)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L19)
 
 每顶点颜色（可选，长度必须为 顶点数 × 4，RGBA 线性空间）。
 仅作为初始数据来源；glTF 构建器会在 `generateMeshData()` 中直接写入 `_colors`，
@@ -44,7 +44,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjor
 
 > `optional` **deferWebGPUInit?**: `boolean`
 
-Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-geometry.ts#L19)
+Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L19)
 
 是否延迟创建 GPU 顶点/索引缓冲。
 批量资源导入时可先完成全部 CPU 数据准备，再统一调用 initWebGPUBuffers()。
@@ -59,7 +59,7 @@ Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/l
 
 > **generateTangents**: `boolean`
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-mesh-geometry.ts#L13)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L13)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjor
 
 > **height**: `number`
 
-Defined in: [src/geometry/capsule-geometry.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L10)
+Defined in: [src/geometry/capsule-geometry.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L10)
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/geometry/capsule-geometry.ts:10](https://github.com/mrjordia/lu
 
 > **heightSegments**: `number`
 
-Defined in: [src/geometry/capsule-geometry.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L12)
+Defined in: [src/geometry/capsule-geometry.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L12)
 
 ***
 
@@ -87,7 +87,7 @@ Defined in: [src/geometry/capsule-geometry.ts:12](https://github.com/mrjordia/lu
 
 > **name**: `string`
 
-Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-geometry.ts#L14)
+Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L14)
 
 #### Inherited from
 
@@ -99,7 +99,7 @@ Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/l
 
 > **radialSegments**: `number`
 
-Defined in: [src/geometry/capsule-geometry.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L11)
+Defined in: [src/geometry/capsule-geometry.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L11)
 
 ***
 
@@ -107,7 +107,7 @@ Defined in: [src/geometry/capsule-geometry.ts:11](https://github.com/mrjordia/lu
 
 > **radius**: `number`
 
-Defined in: [src/geometry/capsule-geometry.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/capsule-geometry.ts#L9)
+Defined in: [src/geometry/capsule-geometry.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/capsule-geometry.ts#L9)
 
 ***
 
@@ -115,7 +115,7 @@ Defined in: [src/geometry/capsule-geometry.ts:9](https://github.com/mrjordia/lul
 
 > `optional` **subMeshes?**: readonly [`GeometrySubMesh`](../../geometry-sub-mesh/interfaces/GeometrySubMesh.md)[]
 
-Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/abstract-geometry.ts#L27)
+Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L27)
 
 可选：子网格 / 材质分段（仅索引几何体有效）。
 

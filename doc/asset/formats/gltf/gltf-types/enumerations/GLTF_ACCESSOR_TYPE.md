@@ -6,7 +6,7 @@
 
 # Enumeration: GLTF\_ACCESSOR\_TYPE
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L21)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L21)
 
 glTF accessor.type
 
@@ -16,7 +16,7 @@ glTF accessor.type
 
 > **MAT2**: `"MAT2"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L26)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:26](https://github.com/mrjordi
 
 > **MAT3**: `"MAT3"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L27)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L27)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:27](https://github.com/mrjordi
 
 > **MAT4**: `"MAT4"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L28)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L28)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:28](https://github.com/mrjordi
 
 > **SCALAR**: `"SCALAR"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L22)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L22)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:22](https://github.com/mrjordi
 
 > **VEC2**: `"VEC2"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L23)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L23)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:23](https://github.com/mrjordi
 
 > **VEC3**: `"VEC3"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L24)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L24)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:24](https://github.com/mrjordi
 
 > **VEC4**: `"VEC4"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L25)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L25)

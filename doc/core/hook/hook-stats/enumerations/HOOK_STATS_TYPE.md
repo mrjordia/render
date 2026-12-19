@@ -6,7 +6,7 @@
 
 # Enumeration: HOOK\_STATS\_TYPE
 
-Defined in: [src/core/hook/hook-stats.ts:7](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L7)
+Defined in: [src/core/hook/hook-stats.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L7)
 
 钩子统计键；写入 `Stats` 的帧计数。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/hook/hook-stats.ts:7](https://github.com/mrjordia/luli.js/
 
 > **COUNT**: `"hook.count"`
 
-Defined in: [src/core/hook/hook-stats.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L9)
+Defined in: [src/core/hook/hook-stats.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L9)
 
 每帧实际执行的钩子次数。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/hook/hook-stats.ts:9](https://github.com/mrjordia/luli.js/
 
 > **ERRORS**: `"hook.errors"`
 
-Defined in: [src/core/hook/hook-stats.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L13)
+Defined in: [src/core/hook/hook-stats.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L13)
 
 每帧钩子抛错次数。
 
@@ -36,6 +36,6 @@ Defined in: [src/core/hook/hook-stats.ts:13](https://github.com/mrjordia/luli.js
 
 > **SKIPPED**: `"hook.skipped"`
 
-Defined in: [src/core/hook/hook-stats.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L11)
+Defined in: [src/core/hook/hook-stats.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L11)
 
 每帧被跳过的钩子次数（未启用或本帧已被去重）。

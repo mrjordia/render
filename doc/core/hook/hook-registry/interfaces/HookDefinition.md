@@ -6,7 +6,7 @@
 
 # Interface: HookDefinition
 
-Defined in: [src/core/hook/hook-registry.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L65)
+Defined in: [src/core/hook/hook-registry.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L65)
 
 钩子定义：一次注册所需的完整声明，用于跨注册表重放。
 
@@ -22,7 +22,7 @@ Defined in: [src/core/hook/hook-registry.ts:65](https://github.com/mrjordia/luli
 
 > `readonly` **dedupe**: [`HookDedupeMode`](../type-aliases/HookDedupeMode.md)
 
-Defined in: [src/core/hook/hook-registry.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L75)
+Defined in: [src/core/hook/hook-registry.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L75)
 
 去重模式。
 
@@ -32,7 +32,7 @@ Defined in: [src/core/hook/hook-registry.ts:75](https://github.com/mrjordia/luli
 
 > `readonly` **enabled**: `boolean`
 
-Defined in: [src/core/hook/hook-registry.ts:73](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L73)
+Defined in: [src/core/hook/hook-registry.ts:73](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L73)
 
 启用状态。
 
@@ -42,7 +42,7 @@ Defined in: [src/core/hook/hook-registry.ts:73](https://github.com/mrjordia/luli
 
 > `readonly` **maxConsecutiveErrors**: `number`
 
-Defined in: [src/core/hook/hook-registry.ts:77](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L77)
+Defined in: [src/core/hook/hook-registry.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L77)
 
 连续失败自动禁用阈值；`<= 0` 表示不自动禁用。
 
@@ -52,7 +52,7 @@ Defined in: [src/core/hook/hook-registry.ts:77](https://github.com/mrjordia/luli
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/hook/hook-registry.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L71)
+Defined in: [src/core/hook/hook-registry.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L71)
 
 名称。
 
@@ -62,7 +62,7 @@ Defined in: [src/core/hook/hook-registry.ts:71](https://github.com/mrjordia/luli
 
 > `readonly` **order**: `number`
 
-Defined in: [src/core/hook/hook-registry.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L69)
+Defined in: [src/core/hook/hook-registry.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L69)
 
 相位内执行顺序。
 
@@ -72,7 +72,7 @@ Defined in: [src/core/hook/hook-registry.ts:69](https://github.com/mrjordia/luli
 
 > `readonly` **phase**: [`HOOK_PHASE`](../../hook-phase/enumerations/HOOK_PHASE.md)
 
-Defined in: [src/core/hook/hook-registry.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L67)
+Defined in: [src/core/hook/hook-registry.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L67)
 
 派发相位。
 
@@ -82,7 +82,7 @@ Defined in: [src/core/hook/hook-registry.ts:67](https://github.com/mrjordia/luli
 
 > `readonly` **slowThresholdMs**: `number`
 
-Defined in: [src/core/hook/hook-registry.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L79)
+Defined in: [src/core/hook/hook-registry.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L79)
 
 慢钩子告警阈值（毫秒）；`0` 表示关闭。
 
@@ -92,7 +92,7 @@ Defined in: [src/core/hook/hook-registry.ts:79](https://github.com/mrjordia/luli
 
 > `readonly` **update**: (`context`) => `void`
 
-Defined in: [src/core/hook/hook-registry.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L81)
+Defined in: [src/core/hook/hook-registry.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L81)
 
 每次派发调用的回调。
 

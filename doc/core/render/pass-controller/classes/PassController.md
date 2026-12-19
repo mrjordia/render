@@ -6,7 +6,7 @@
 
 # Class: PassController
 
-Defined in: [src/core/render/pass-controller.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L9)
+Defined in: [src/core/render/pass-controller.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L9)
 
 Pass 控制器：管理 `GPURenderPassEncoder` 的开启 / 结束与深度清屏。
 
@@ -16,7 +16,7 @@ Pass 控制器：管理 `GPURenderPassEncoder` 的开启 / 结束与深度清屏
 
 > **new PassController**(`renderer`): `PassController`
 
-Defined in: [src/core/render/pass-controller.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L16)
+Defined in: [src/core/render/pass-controller.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L16)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/core/render/pass-controller.ts:16](https://github.com/mrjordia/
 
 > **currentPass**: `GPURenderPassEncoder` \| `null` = `null`
 
-Defined in: [src/core/render/pass-controller.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L10)
+Defined in: [src/core/render/pass-controller.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L10)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/core/render/pass-controller.ts:10](https://github.com/mrjordia/
 
 > **currentViewport**: [`Viewport`](../../../viewport/classes/Viewport.md) \| `null` = `null`
 
-Defined in: [src/core/render/pass-controller.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L11)
+Defined in: [src/core/render/pass-controller.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L11)
 
 ## Accessors
 
@@ -52,7 +52,7 @@ Defined in: [src/core/render/pass-controller.ts:11](https://github.com/mrjordia/
 
 > **set** **commandEncoder**(`value`): `void`
 
-Defined in: [src/core/render/pass-controller.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L20)
+Defined in: [src/core/render/pass-controller.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L20)
 
 ##### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/core/render/pass-controller.ts:20](https://github.com/mrjordia/
 
 > **beginViewportRenderPass**(`viewport`): `void`
 
-Defined in: [src/core/render/pass-controller.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L24)
+Defined in: [src/core/render/pass-controller.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L24)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/core/render/pass-controller.ts:24](https://github.com/mrjordia/
 
 > **clearDepthAttachment**(): `void`
 
-Defined in: [src/core/render/pass-controller.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L75)
+Defined in: [src/core/render/pass-controller.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L75)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/core/render/pass-controller.ts:75](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/pass-controller.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L132)
+Defined in: [src/core/render/pass-controller.ts:132](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L132)
 
 #### Returns
 
@@ -112,7 +112,7 @@ Defined in: [src/core/render/pass-controller.ts:132](https://github.com/mrjordia
 
 > **endViewportRenderPass**(): `void`
 
-Defined in: [src/core/render/pass-controller.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/pass-controller.ts#L70)
+Defined in: [src/core/render/pass-controller.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pass-controller.ts#L70)
 
 #### Returns
 

@@ -8,7 +8,7 @@
 
 > **isRenderTarget**(`value`): `value is RenderTarget`
 
-Defined in: [src/core/render-target.ts:311](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L311)
+Defined in: [src/core/render-target.ts:311](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L311)
 
 判断值是否为 [RenderTarget](../classes/RenderTarget.md) 实例。
 

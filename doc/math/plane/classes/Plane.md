@@ -6,7 +6,7 @@
 
 # Class: Plane
 
-Defined in: [src/math/plane.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L14)
+Defined in: [src/math/plane.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L14)
 
 平面：方程为 `normal · x + d = 0`（法线 + 常数项）。
 
@@ -25,7 +25,7 @@ Defined in: [src/math/plane.ts:14](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **new Plane**(`normalX?`, `normalY?`, `normalZ?`, `d?`): `Plane`
 
-Defined in: [src/math/plane.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L22)
+Defined in: [src/math/plane.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L22)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/math/plane.ts:22](https://github.com/mrjordia/luli.js/blob/bef0
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -83,7 +83,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **d**(): `number`
 
-Defined in: [src/math/plane.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L62)
+Defined in: [src/math/plane.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L62)
 
 平面方程常数项 `d`
 
@@ -95,7 +95,7 @@ Defined in: [src/math/plane.ts:62](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **set** **d**(`v`): `void`
 
-Defined in: [src/math/plane.ts:66](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L66)
+Defined in: [src/math/plane.ts:66](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L66)
 
 ##### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [src/math/plane.ts:66](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/plane.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L30)
+Defined in: [src/math/plane.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L30)
 
 图元类型标识。
 
@@ -133,7 +133,7 @@ Defined in: [src/math/plane.ts:30](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **getNormal**(`out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/plane.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L43)
+Defined in: [src/math/plane.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L43)
 
 读取平面法线。
 
@@ -157,7 +157,7 @@ Defined in: [src/math/plane.ts:43](https://github.com/mrjordia/luli.js/blob/bef0
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 
@@ -185,7 +185,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjor
 
 > **setNormal**(`normalX`, `normalY`, `normalZ`): `Plane`
 
-Defined in: [src/math/plane.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/plane.ts#L54)
+Defined in: [src/math/plane.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/plane.ts#L54)
 
 设置平面法线（不改变常数项 `d`）。
 

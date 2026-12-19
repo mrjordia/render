@@ -6,7 +6,7 @@
 
 # Interface: MaterialResourceWgslOptions
 
-Defined in: src/material/material-schema.ts:202
+Defined in: [src/material/material-schema.ts:202](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L202)
 
 生成材质资源 WGSL 声明的选项。
 
@@ -20,7 +20,7 @@ Defined in: src/material/material-schema.ts:202
 
 > `optional` **bindGroup?**: `number`
 
-Defined in: src/material/material-schema.ts:193
+Defined in: [src/material/material-schema.ts:193](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L193)
 
 绑定组索引，默认 `MATERIAL_BIND_GROUP_INDEX.MATERIAL`（3）。
 
@@ -34,7 +34,7 @@ Defined in: src/material/material-schema.ts:193
 
 > `optional` **binding?**: `number`
 
-Defined in: src/material/material-schema.ts:195
+Defined in: [src/material/material-schema.ts:195](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L195)
 
 参数 UBO 绑定槽位，默认 `MATERIAL_BINDING_SLOT.EXTENSION_UBO`（8）。
 
@@ -48,7 +48,7 @@ Defined in: src/material/material-schema.ts:195
 
 > `optional` **defaultSamplerVariableName?**: `string`
 
-Defined in: src/material/material-schema.ts:216
+Defined in: [src/material/material-schema.ts:216](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L216)
 
 非空时在 binding 1 生成默认采样器声明（变量名为该值）。
 
@@ -63,7 +63,7 @@ Defined in: src/material/material-schema.ts:216
 
 > `optional` **includeUniforms?**: `boolean`
 
-Defined in: src/material/material-schema.ts:204
+Defined in: [src/material/material-schema.ts:204](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L204)
 
 是否生成 uniform 声明，默认 true。
 
@@ -73,7 +73,7 @@ Defined in: src/material/material-schema.ts:204
 
 > `optional` **samplerVariablePrefix?**: `string`
 
-Defined in: src/material/material-schema.ts:208
+Defined in: [src/material/material-schema.ts:208](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L208)
 
 采样器变量名前缀（默认空字符串）；生成变量名为 `前缀 + 贴图名 + Sampler`。
 
@@ -83,7 +83,7 @@ Defined in: src/material/material-schema.ts:208
 
 > `optional` **structName?**: `string`
 
-Defined in: src/material/material-schema.ts:189
+Defined in: [src/material/material-schema.ts:189](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L189)
 
 生成的 WGSL 结构体名，默认 `MaterialParams`。
 
@@ -97,7 +97,7 @@ Defined in: src/material/material-schema.ts:189
 
 > `optional` **textureVariablePrefix?**: `string`
 
-Defined in: src/material/material-schema.ts:206
+Defined in: [src/material/material-schema.ts:206](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L206)
 
 贴图变量名前缀（默认空字符串）；生成变量名为 `前缀 + 贴图名`。
 
@@ -107,7 +107,7 @@ Defined in: src/material/material-schema.ts:206
 
 > `optional` **variableName?**: `string`
 
-Defined in: src/material/material-schema.ts:191
+Defined in: [src/material/material-schema.ts:191](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L191)
 
 生成的 uniform 变量名，默认 `materialParams`。
 

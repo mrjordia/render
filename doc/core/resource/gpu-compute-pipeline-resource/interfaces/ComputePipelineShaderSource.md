@@ -6,7 +6,7 @@
 
 # Interface: ComputePipelineShaderSource
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-compute-pipeline-resource.ts#L13)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L13)
 
 计算管线的着色器来源。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:13](https://gith
 
 > **code**: `string`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-compute-pipeline-resource.ts#L15)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L15)
 
 WGSL 源码
 
@@ -30,6 +30,6 @@ WGSL 源码
 
 > `optional` **label?**: `string`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-compute-pipeline-resource.ts#L17)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L17)
 
 调试标签

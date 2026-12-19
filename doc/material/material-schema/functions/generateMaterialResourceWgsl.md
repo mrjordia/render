@@ -8,7 +8,7 @@
 
 > **generateMaterialResourceWgsl**(`compiled`, `options?`): `string`
 
-Defined in: src/material/material-schema.ts:720
+Defined in: [src/material/material-schema.ts:720](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L720)
 
 生成材质扩展 / 自定义材质资源的 WGSL 声明（uniform + 自定义贴图 / 采样器）。
 

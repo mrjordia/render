@@ -6,7 +6,7 @@
 
 # Interface: AssetSystemStats
 
-Defined in: [src/asset/asset-types.ts:235](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L235)
+Defined in: [src/asset/asset-types.ts:235](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L235)
 
 资源系统统计。
 由 AssetStore 填充，AssetSystem.stats() 聚合返回。
@@ -17,7 +17,7 @@ Defined in: [src/asset/asset-types.ts:235](https://github.com/mrjordia/luli.js/b
 
 > **failed**: `number`
 
-Defined in: [src/asset/asset-types.ts:243](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L243)
+Defined in: [src/asset/asset-types.ts:243](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L243)
 
 加载失败的条目数
 
@@ -27,7 +27,7 @@ Defined in: [src/asset/asset-types.ts:243](https://github.com/mrjordia/luli.js/b
 
 > **idle**: `number`
 
-Defined in: [src/asset/asset-types.ts:245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L245)
+Defined in: [src/asset/asset-types.ts:245](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L245)
 
 引用归零、等待空闲释放的条目数
 
@@ -37,7 +37,7 @@ Defined in: [src/asset/asset-types.ts:245](https://github.com/mrjordia/luli.js/b
 
 > **loading**: `number`
 
-Defined in: [src/asset/asset-types.ts:239](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L239)
+Defined in: [src/asset/asset-types.ts:239](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L239)
 
 正在加载的条目数
 
@@ -47,7 +47,7 @@ Defined in: [src/asset/asset-types.ts:239](https://github.com/mrjordia/luli.js/b
 
 > **ready**: `number`
 
-Defined in: [src/asset/asset-types.ts:241](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L241)
+Defined in: [src/asset/asset-types.ts:241](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L241)
 
 已就绪的条目数
 
@@ -57,7 +57,7 @@ Defined in: [src/asset/asset-types.ts:241](https://github.com/mrjordia/luli.js/b
 
 > **total**: `number`
 
-Defined in: [src/asset/asset-types.ts:237](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L237)
+Defined in: [src/asset/asset-types.ts:237](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L237)
 
 缓存中的条目总数（含 loading / ready / failed / idle）
 
@@ -67,6 +67,6 @@ Defined in: [src/asset/asset-types.ts:237](https://github.com/mrjordia/luli.js/b
 
 > **totalBytes**: `number`
 
-Defined in: [src/asset/asset-types.ts:247](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L247)
+Defined in: [src/asset/asset-types.ts:247](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L247)
 
 估算的 CPU/GPU 字节数；无法统计时为 0

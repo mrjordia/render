@@ -6,7 +6,7 @@
 
 # Interface: OrthographicCameraComponentConfig
 
-Defined in: [src/camera/orthographic-camera-component.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/orthographic-camera-component.ts#L8)
+Defined in: [src/camera/orthographic-camera-component.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/orthographic-camera-component.ts#L8)
 
 正交相机配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/camera/orthographic-camera-component.ts:8](https://github.com/m
 
 > `optional` **aspect?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L9)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L9)
 
 宽高比（宽 / 高），默认 16/9
 
@@ -34,7 +34,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.c
 
 > `optional` **bottom?**: `number`
 
-Defined in: [src/camera/orthographic-camera-component.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/orthographic-camera-component.ts#L16)
+Defined in: [src/camera/orthographic-camera-component.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/orthographic-camera-component.ts#L16)
 
 下边界，默认 -1
 
@@ -44,7 +44,7 @@ Defined in: [src/camera/orthographic-camera-component.ts:16](https://github.com/
 
 > `optional` **far?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L13)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L13)
 
 远裁剪面距离，默认 100
 
@@ -58,7 +58,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.
 
 > `optional` **layerMask?**: `number`
 
-Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L23)
+Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L23)
 
 相机可见层掩码（32 位）。
 
@@ -78,7 +78,7 @@ Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjo
 
 > `optional` **left?**: `number`
 
-Defined in: [src/camera/orthographic-camera-component.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/orthographic-camera-component.ts#L10)
+Defined in: [src/camera/orthographic-camera-component.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/orthographic-camera-component.ts#L10)
 
 左边界，默认 -1
 
@@ -88,7 +88,7 @@ Defined in: [src/camera/orthographic-camera-component.ts:10](https://github.com/
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -102,7 +102,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **near?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L11)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L11)
 
 近裁剪面距离，默认 0.1
 
@@ -116,7 +116,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:11](https://github.
 
 > `optional` **right?**: `number`
 
-Defined in: [src/camera/orthographic-camera-component.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/orthographic-camera-component.ts#L12)
+Defined in: [src/camera/orthographic-camera-component.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/orthographic-camera-component.ts#L12)
 
 右边界，默认 1
 
@@ -126,6 +126,6 @@ Defined in: [src/camera/orthographic-camera-component.ts:12](https://github.com/
 
 > `optional` **top?**: `number`
 
-Defined in: [src/camera/orthographic-camera-component.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/orthographic-camera-component.ts#L14)
+Defined in: [src/camera/orthographic-camera-component.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/orthographic-camera-component.ts#L14)
 
 上边界，默认 1

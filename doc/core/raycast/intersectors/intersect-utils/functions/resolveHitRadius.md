@@ -8,7 +8,7 @@
 
 > **resolveHitRadius**(`ctx`, `explicit`, `worldX`, `worldY`, `worldZ`, `fallback`): `number`
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L61)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L61)
 
 解析世界单位的命中半径。
 

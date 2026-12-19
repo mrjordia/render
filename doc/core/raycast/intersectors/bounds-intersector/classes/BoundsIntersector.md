@@ -6,7 +6,7 @@
 
 # Class: BoundsIntersector
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/bounds-intersector.ts#L15)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/bounds-intersector.ts#L15)
 
 包围体兜底相交器。
 
@@ -35,7 +35,7 @@ Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://git
 
 > `readonly` **name**: `"bounds"` = `'bounds'`
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/bounds-intersector.ts#L17)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/bounds-intersector.ts#L17)
 
 相交器名称（用于调试与统计）
 
@@ -49,7 +49,7 @@ Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://git
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/bounds-intersector.ts#L21)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/bounds-intersector.ts#L21)
 
 执行窄相位判定。
 

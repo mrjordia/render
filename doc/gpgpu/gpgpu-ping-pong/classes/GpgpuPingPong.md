@@ -6,7 +6,7 @@
 
 # Class: GpgpuPingPong
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L25)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L25)
 
 双缓冲（Ping-Pong）。
 
@@ -27,7 +27,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:25](https://github.com/mrjordia/luli.j
 
 > **new GpgpuPingPong**(`config`): `GpgpuPingPong`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L35)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L35)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:35](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L27)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L27)
 
 名称（用于两侧缓冲命名 `<name>-a` / `<name>-b`）。
 
@@ -59,7 +59,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:27](https://github.com/mrjordia/luli.j
 
 > **get** **buffers**(): readonly \[[`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md), [`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md)\]
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L55)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L55)
 
 缓冲区对（下标 0/1，便于按需指定 binding）
 
@@ -75,7 +75,7 @@ readonly \[[`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md), [`GpgpuBu
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L65)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L65)
 
 单侧容量（元素数）。
 
@@ -91,7 +91,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:65](https://github.com/mrjordia/luli.j
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L75)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L75)
 
 是否已销毁。
 
@@ -107,7 +107,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:75](https://github.com/mrjordia/luli.j
 
 > **get** **frontIndex**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L60)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L60)
 
 当前读取侧下标（0 或 1）
 
@@ -123,7 +123,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:60](https://github.com/mrjordia/luli.j
 
 > **get** **read**(): [`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md)
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L45)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L45)
 
 当前读取侧（上一次迭代的结果）
 
@@ -139,7 +139,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:45](https://github.com/mrjordia/luli.j
 
 > **get** **stride**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L70)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L70)
 
 单元素字节长度。
 
@@ -155,7 +155,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:70](https://github.com/mrjordia/luli.j
 
 > **get** **write**(): [`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md)
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L50)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L50)
 
 当前写入侧（本次迭代的输出目标）
 
@@ -169,7 +169,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:50](https://github.com/mrjordia/luli.j
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L102)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:102](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L102)
 
 销毁两侧缓冲。
 
@@ -183,7 +183,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:102](https://github.com/mrjordia/luli.
 
 > **getSource**(): [`DynamicVertexInputSource`](../../../geometry/vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L97)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:97](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L97)
 
 顶点输入源：取读取侧（便于把求解结果直接作为实例数据绘制）
 
@@ -197,7 +197,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:97](https://github.com/mrjordia/luli.j
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L91)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L91)
 
 两侧同步重建（设备恢复演练）
 
@@ -211,7 +211,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:91](https://github.com/mrjordia/luli.j
 
 > **reserve**(`minCapacity`): `void`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L85)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L85)
 
 两侧同步扩容
 
@@ -231,7 +231,7 @@ Defined in: [src/gpgpu/gpgpu-ping-pong.ts:85](https://github.com/mrjordia/luli.j
 
 > **swap**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-ping-pong.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-ping-pong.ts#L80)
+Defined in: [src/gpgpu/gpgpu-ping-pong.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-ping-pong.ts#L80)
 
 交换读写两侧（一次 dispatch 提交后调用）
 

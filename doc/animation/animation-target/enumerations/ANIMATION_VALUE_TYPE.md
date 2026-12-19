@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_VALUE\_TYPE
 
-Defined in: [src/animation/animation-target.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L19)
+Defined in: [src/animation/animation-target.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L19)
 
 动画值类型；决定插值策略与分量数量。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-target.ts:19](https://github.com/mrjordia/l
 
 > **COLOR3**: `"color3"`
 
-Defined in: [src/animation/animation-target.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L25)
+Defined in: [src/animation/animation-target.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L25)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-target.ts:25](https://github.com/mrjordia/l
 
 > **COLOR4**: `"color4"`
 
-Defined in: [src/animation/animation-target.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L26)
+Defined in: [src/animation/animation-target.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L26)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/animation/animation-target.ts:26](https://github.com/mrjordia/l
 
 > **FLOAT**: `"float"`
 
-Defined in: [src/animation/animation-target.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L20)
+Defined in: [src/animation/animation-target.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L20)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/animation/animation-target.ts:20](https://github.com/mrjordia/l
 
 > **FLOAT\_ARRAY**: `"floatArray"`
 
-Defined in: [src/animation/animation-target.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L29)
+Defined in: [src/animation/animation-target.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L29)
 
 动态分量数组，例如 morph weights；分量数由 channel.components 指定
 
@@ -50,7 +50,7 @@ Defined in: [src/animation/animation-target.ts:29](https://github.com/mrjordia/l
 
 > **MATRIX44**: `"matrix44"`
 
-Defined in: [src/animation/animation-target.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L27)
+Defined in: [src/animation/animation-target.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L27)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/animation/animation-target.ts:27](https://github.com/mrjordia/l
 
 > **QUATERNION**: `"quaternion"`
 
-Defined in: [src/animation/animation-target.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L24)
+Defined in: [src/animation/animation-target.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L24)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/animation/animation-target.ts:24](https://github.com/mrjordia/l
 
 > **VECTOR2**: `"vector2"`
 
-Defined in: [src/animation/animation-target.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L21)
+Defined in: [src/animation/animation-target.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L21)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/animation/animation-target.ts:21](https://github.com/mrjordia/l
 
 > **VECTOR3**: `"vector3"`
 
-Defined in: [src/animation/animation-target.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L22)
+Defined in: [src/animation/animation-target.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L22)
 
 ***
 
@@ -82,4 +82,4 @@ Defined in: [src/animation/animation-target.ts:22](https://github.com/mrjordia/l
 
 > **VECTOR4**: `"vector4"`
 
-Defined in: [src/animation/animation-target.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-target.ts#L23)
+Defined in: [src/animation/animation-target.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-target.ts#L23)

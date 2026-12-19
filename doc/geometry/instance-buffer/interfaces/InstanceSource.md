@@ -6,7 +6,7 @@
 
 # Interface: InstanceSource
 
-Defined in: [src/geometry/instance-buffer.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L47)
+Defined in: [src/geometry/instance-buffer.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L47)
 
 实例数据源（CPU InstanceBuffer 与 GPU 计算写入的实例缓冲共用）。
 `InstanceBinding` 只依赖该最小契约，不感知数据是在 CPU 还是 GPU 侧生成。
@@ -17,7 +17,7 @@ Defined in: [src/geometry/instance-buffer.ts:47](https://github.com/mrjordia/lul
 
 > `readonly` `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/geometry/instance-buffer.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L53)
+Defined in: [src/geometry/instance-buffer.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L53)
 
 每实例颜色输入空间；默认 SRGB。
 
@@ -27,7 +27,7 @@ Defined in: [src/geometry/instance-buffer.ts:53](https://github.com/mrjordia/lul
 
 > `readonly` **count**: `number`
 
-Defined in: [src/geometry/instance-buffer.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L49)
+Defined in: [src/geometry/instance-buffer.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L49)
 
 有效实例数
 
@@ -37,7 +37,7 @@ Defined in: [src/geometry/instance-buffer.ts:49](https://github.com/mrjordia/lul
 
 > `readonly` **strideBytes**: `number`
 
-Defined in: [src/geometry/instance-buffer.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L55)
+Defined in: [src/geometry/instance-buffer.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L55)
 
 每实例字节数（64 / 80）
 
@@ -47,7 +47,7 @@ Defined in: [src/geometry/instance-buffer.ts:55](https://github.com/mrjordia/lul
 
 > `readonly` **withColor**: `boolean`
 
-Defined in: [src/geometry/instance-buffer.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L51)
+Defined in: [src/geometry/instance-buffer.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L51)
 
 是否包含每实例颜色
 
@@ -57,7 +57,7 @@ Defined in: [src/geometry/instance-buffer.ts:51](https://github.com/mrjordia/lul
 
 > **getLayout**(): `GPUVertexBufferLayout`
 
-Defined in: [src/geometry/instance-buffer.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L57)
+Defined in: [src/geometry/instance-buffer.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L57)
 
 实例顶点布局
 
@@ -71,7 +71,7 @@ Defined in: [src/geometry/instance-buffer.ts:57](https://github.com/mrjordia/lul
 
 > **getSource**(): [`DynamicVertexInputSource`](../../vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/geometry/instance-buffer.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L59)
+Defined in: [src/geometry/instance-buffer.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L59)
 
 顶点输入源（扩容/设备恢复后必须返回最新缓冲）
 

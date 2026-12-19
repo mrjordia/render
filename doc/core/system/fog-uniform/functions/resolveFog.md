@@ -8,7 +8,7 @@
 
 > **resolveFog**(`sceneFog`, `viewportFog`): [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`FogConfig`](../../../scene/interfaces/FogConfig.md)\>
 
-Defined in: [src/core/system/fog-uniform.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/fog-uniform.ts#L24)
+Defined in: [src/core/system/fog-uniform.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/fog-uniform.ts#L24)
 
 解析实际生效的雾配置。
  - 视口未覆盖（undefined）→ 使用场景配置

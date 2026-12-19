@@ -8,6 +8,6 @@
 
 > **ShaderDefineSet** = `Set`\<`string`\>
 
-Defined in: [src/shader/shader-preprocessor.ts:7](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-preprocessor.ts#L7)
+Defined in: [src/shader/shader-preprocessor.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-preprocessor.ts#L7)
 
 着色器宏定义集合（define 名称）。

@@ -6,7 +6,7 @@
 
 # Interface: AssetValueMap
 
-Defined in: [src/asset/assets/index.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L22)
+Defined in: [src/asset/assets/index.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L22)
 
 ASSET_TYPE → 资产对象类型，供 AssetSystem / AssetLoader 做类型推断。
 
@@ -16,7 +16,7 @@ ASSET_TYPE → 资产对象类型，供 AssetSystem / AssetLoader 做类型推�
 
 > **audio**: [`AudioAsset`](../audio-asset/interfaces/AudioAsset.md)
 
-Defined in: [src/asset/assets/index.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L27)
+Defined in: [src/asset/assets/index.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L27)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/assets/index.ts:27](https://github.com/mrjordia/luli.js/b
 
 > **binary**: [`BinaryAsset`](../binary-asset/classes/BinaryAsset.md)
 
-Defined in: [src/asset/assets/index.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L30)
+Defined in: [src/asset/assets/index.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L30)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/assets/index.ts:30](https://github.com/mrjordia/luli.js/b
 
 > **hdr**: [`HdrAsset`](../hdr-asset/type-aliases/HdrAsset.md)
 
-Defined in: [src/asset/assets/index.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L25)
+Defined in: [src/asset/assets/index.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L25)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/assets/index.ts:25](https://github.com/mrjordia/luli.js/b
 
 > **image**: [`ImageAsset`](../image-asset/type-aliases/ImageAsset.md)
 
-Defined in: [src/asset/assets/index.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L24)
+Defined in: [src/asset/assets/index.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L24)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/assets/index.ts:24](https://github.com/mrjordia/luli.js/b
 
 > **json**: [`JsonAsset`](../json-asset/classes/JsonAsset.md)\<`unknown`\>
 
-Defined in: [src/asset/assets/index.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L28)
+Defined in: [src/asset/assets/index.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L28)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/assets/index.ts:28](https://github.com/mrjordia/luli.js/b
 
 > **model**: [`ModelAsset`](../model-asset/type-aliases/ModelAsset.md)
 
-Defined in: [src/asset/assets/index.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L23)
+Defined in: [src/asset/assets/index.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L23)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/asset/assets/index.ts:23](https://github.com/mrjordia/luli.js/b
 
 > **text**: [`TextAsset`](../text-asset/classes/TextAsset.md)
 
-Defined in: [src/asset/assets/index.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L29)
+Defined in: [src/asset/assets/index.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L29)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [src/asset/assets/index.ts:29](https://github.com/mrjordia/luli.js/b
 
 > **video**: [`VideoAsset`](../video-asset/interfaces/VideoAsset.md)
 
-Defined in: [src/asset/assets/index.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/index.ts#L26)
+Defined in: [src/asset/assets/index.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/index.ts#L26)

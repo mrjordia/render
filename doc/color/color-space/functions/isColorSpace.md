@@ -8,7 +8,7 @@
 
 > **isColorSpace**(`value`): `value is COLOR_SPACE`
 
-Defined in: [src/color/color-space.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-space.ts#L24)
+Defined in: [src/color/color-space.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-space.ts#L24)
 
 判断值是否为当前支持的颜色空间。
 

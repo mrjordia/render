@@ -6,7 +6,7 @@
 
 # Interface: RGResourceInfo
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:90](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L90)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L90)
 
 单个资源在编译后的信息。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:90](https://github.com/mr
 
 > **bytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L102)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:102](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L102)
 
 显存估算（字节）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:102](https://github.com/m
 
 > **culled**: `boolean`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:104](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L104)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:104](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L104)
 
 是否被裁剪。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:104](https://github.com/m
 
 > **desc**: [`RGTextureDesc`](RGTextureDesc.md)
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:94](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L94)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L94)
 
 原始资源声明。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:94](https://github.com/mr
 
 > **firstWriteIndex**: `number` \| `null`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L106)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:106](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L106)
 
 首个写入该资源的 Pass 序号（无写入为 null）。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:106](https://github.com/m
 
 > **height**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L99)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L99)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:99](https://github.com/mr
 
 > **lastUseIndex**: `number` \| `null`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:108](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L108)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:108](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L108)
 
 最后一次使用（读或写）的 Pass 序号。
 
@@ -74,7 +74,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:108](https://github.com/m
 
 > **lifetime**: [`RG_RESOURCE_LIFETIME`](../enumerations/RG_RESOURCE_LIFETIME.md)
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L96)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L96)
 
 生效的生命周期。
 
@@ -84,7 +84,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:96](https://github.com/mr
 
 > **name**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:92](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L92)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L92)
 
 资源键。
 
@@ -94,7 +94,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:92](https://github.com/mr
 
 > **readers**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:112](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L112)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:112](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L112)
 
 读取者（按执行顺序）。
 
@@ -104,7 +104,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:112](https://github.com/m
 
 > **sampleCount**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L100)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L100)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:100](https://github.com/m
 
 > **width**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L98)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L98)
 
 推导出的像素尺寸。
 
@@ -122,6 +122,6 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:98](https://github.com/mr
 
 > **writers**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L110)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:110](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L110)
 
 写入者（按执行顺序）。

@@ -6,7 +6,7 @@
 
 # Class: LineListIntersector
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L84)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L84)
 
 `LINE_LIST` 相交器：每 2 个索引（或顶点）构成一条独立线段。
 
@@ -34,7 +34,7 @@ Defined in: [src/core/raycast/intersectors/line-intersectors.ts:84](https://gith
 
 > `readonly` **name**: `"line-list"` = `'line-list'`
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L85)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L85)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [src/core/raycast/intersectors/line-intersectors.ts:85](https://gith
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L31)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L31)
 
 执行窄相位判定。
 

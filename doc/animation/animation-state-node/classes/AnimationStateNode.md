@@ -6,7 +6,7 @@
 
 # Class: AnimationStateNode
 
-Defined in: [src/animation/animation-state-node.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L31)
+Defined in: [src/animation/animation-state-node.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L31)
 
 动画图中的状态节点：负责创建/播放自身 clip 对应的 Action，
 并按混合树输出设置每个 Action 的权重。
@@ -17,7 +17,7 @@ Defined in: [src/animation/animation-state-node.ts:31](https://github.com/mrjord
 
 > **new AnimationStateNode**(`config`): `AnimationStateNode`
 
-Defined in: [src/animation/animation-state-node.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L42)
+Defined in: [src/animation/animation-state-node.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L42)
 
 #### Parameters
 
@@ -35,7 +35,7 @@ Defined in: [src/animation/animation-state-node.ts:42](https://github.com/mrjord
 
 > `readonly` **blendTree**: [`AnimationBlendTree`](../../animation-blend-tree/interfaces/AnimationBlendTree.md) \| `null`
 
-Defined in: [src/animation/animation-state-node.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L34)
+Defined in: [src/animation/animation-state-node.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L34)
 
 ***
 
@@ -43,7 +43,7 @@ Defined in: [src/animation/animation-state-node.ts:34](https://github.com/mrjord
 
 > `readonly` **clip**: [`AnimationClip`](../../animation-clip/classes/AnimationClip.md) \| `null`
 
-Defined in: [src/animation/animation-state-node.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L35)
+Defined in: [src/animation/animation-state-node.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L35)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/animation/animation-state-node.ts:35](https://github.com/mrjord
 
 > `readonly` **config**: `Readonly`\<[`AnimationStateNodeConfig`](../interfaces/AnimationStateNodeConfig.md)\>
 
-Defined in: [src/animation/animation-state-node.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L33)
+Defined in: [src/animation/animation-state-node.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L33)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [src/animation/animation-state-node.ts:33](https://github.com/mrjord
 
 > `readonly` **name**: `string`
 
-Defined in: [src/animation/animation-state-node.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L32)
+Defined in: [src/animation/animation-state-node.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L32)
 
 ## Accessors
 
@@ -69,7 +69,7 @@ Defined in: [src/animation/animation-state-node.ts:32](https://github.com/mrjord
 
 > **get** **actions**(): `ReadonlyMap`\<[`AnimationClip`](../../animation-clip/classes/AnimationClip.md), [`AnimationAction`](../../animation-action/classes/AnimationAction.md)\>
 
-Defined in: [src/animation/animation-state-node.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L54)
+Defined in: [src/animation/animation-state-node.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L54)
 
 ##### Returns
 
@@ -83,7 +83,7 @@ Defined in: [src/animation/animation-state-node.ts:54](https://github.com/mrjord
 
 > **get** **lastWeights**(): `ReadonlyMap`\<[`AnimationClip`](../../animation-clip/classes/AnimationClip.md), `number`\>
 
-Defined in: [src/animation/animation-state-node.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L58)
+Defined in: [src/animation/animation-state-node.ts:58](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L58)
 
 ##### Returns
 
@@ -95,7 +95,7 @@ Defined in: [src/animation/animation-state-node.ts:58](https://github.com/mrjord
 
 > **applyWeights**(`stateWeight`, `read`): `void`
 
-Defined in: [src/animation/animation-state-node.ts:105](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L105)
+Defined in: [src/animation/animation-state-node.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L105)
 
 应用本状态的权重。
 
@@ -121,7 +121,7 @@ Defined in: [src/animation/animation-state-node.ts:105](https://github.com/mrjor
 
 > **ensureActions**(`component`): `void`
 
-Defined in: [src/animation/animation-state-node.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L62)
+Defined in: [src/animation/animation-state-node.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L62)
 
 #### Parameters
 
@@ -139,7 +139,7 @@ Defined in: [src/animation/animation-state-node.ts:62](https://github.com/mrjord
 
 > **enter**(`component`): `void`
 
-Defined in: [src/animation/animation-state-node.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L84)
+Defined in: [src/animation/animation-state-node.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L84)
 
 #### Parameters
 
@@ -157,7 +157,7 @@ Defined in: [src/animation/animation-state-node.ts:84](https://github.com/mrjord
 
 > **exit**(`component`): `void`
 
-Defined in: [src/animation/animation-state-node.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L95)
+Defined in: [src/animation/animation-state-node.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L95)
 
 #### Parameters
 
@@ -175,7 +175,7 @@ Defined in: [src/animation/animation-state-node.ts:95](https://github.com/mrjord
 
 > **getClips**(): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)[]
 
-Defined in: [src/animation/animation-state-node.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L49)
+Defined in: [src/animation/animation-state-node.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L49)
 
 #### Returns
 
@@ -187,7 +187,7 @@ Defined in: [src/animation/animation-state-node.ts:49](https://github.com/mrjord
 
 > **getNormalizedTime**(): `number`
 
-Defined in: [src/animation/animation-state-node.ts:128](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L128)
+Defined in: [src/animation/animation-state-node.ts:128](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L128)
 
 用于 exitTime 判断；取第一个 Action 的归一化时间
 
@@ -201,7 +201,7 @@ Defined in: [src/animation/animation-state-node.ts:128](https://github.com/mrjor
 
 > **getWeightSum**(): `number`
 
-Defined in: [src/animation/animation-state-node.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-state-node.ts#L137)
+Defined in: [src/animation/animation-state-node.ts:137](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-state-node.ts#L137)
 
 #### Returns
 

@@ -8,7 +8,7 @@
 
 > **isMultiviewResourceMode**(`value`): `value is MULTIVIEW_RESOURCE_MODE`
 
-Defined in: [src/core/render/multiview-config.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L84)
+Defined in: [src/core/render/multiview-config.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-config.ts#L84)
 
 判断值是否为合法的多视口资源策略。
 

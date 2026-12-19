@@ -6,7 +6,7 @@
 
 # Interface: MaterialBindingLayoutItem
 
-Defined in: src/material/material-layout.ts:24
+Defined in: [src/material/material-layout.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L24)
 
 材质绑定布局项（显式 binding 编号）。
 
@@ -16,7 +16,7 @@ Defined in: src/material/material-layout.ts:24
 
 > `readonly` **binding**: `number`
 
-Defined in: src/material/material-layout.ts:26
+Defined in: [src/material/material-layout.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L26)
 
 group 3 内的 binding 编号（须符合冻结槽位契约）
 
@@ -26,7 +26,7 @@ group 3 内的 binding 编号（须符合冻结槽位契约）
 
 > `readonly` **kind**: [`MATERIAL_BIND_RESOURCE_KIND`](../../../constant/enumerations/MATERIAL_BIND_RESOURCE_KIND.md)
 
-Defined in: src/material/material-layout.ts:28
+Defined in: [src/material/material-layout.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L28)
 
 资源类型
 
@@ -36,7 +36,7 @@ Defined in: src/material/material-layout.ts:28
 
 > `readonly` `optional` **samplerType?**: `GPUSamplerBindingType`
 
-Defined in: src/material/material-layout.ts:36
+Defined in: [src/material/material-layout.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L36)
 
 采样器类型（仅采样器类型有效；省略时与旧内置材质一致使用默认 `{}`）
 
@@ -46,7 +46,7 @@ Defined in: src/material/material-layout.ts:36
 
 > `readonly` `optional` **sampleType?**: `GPUTextureSampleType`
 
-Defined in: src/material/material-layout.ts:34
+Defined in: [src/material/material-layout.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L34)
 
 贴图采样类型（仅贴图类型有效；省略时布局不显式声明）
 
@@ -56,7 +56,7 @@ Defined in: src/material/material-layout.ts:34
 
 > `readonly` `optional` **viewDimension?**: [`VIEW_DIMENSION`](../../../constant/enumerations/VIEW_DIMENSION.md)
 
-Defined in: src/material/material-layout.ts:32
+Defined in: [src/material/material-layout.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L32)
 
 贴图纹理视图维度（仅贴图类型有效；2D 默认 `TWO_D`，cube 默认 `CUBE`）
 
@@ -66,6 +66,6 @@ Defined in: src/material/material-layout.ts:32
 
 > `readonly` **visibility**: `number`
 
-Defined in: src/material/material-layout.ts:30
+Defined in: [src/material/material-layout.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L30)
 
 可见阶段

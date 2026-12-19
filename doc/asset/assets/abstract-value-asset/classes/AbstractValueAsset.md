@@ -6,7 +6,7 @@
 
 # Abstract Class: AbstractValueAsset
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L12)
+Defined in: [src/asset/assets/abstract-value-asset.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L12)
 
 轻量值资产基类（实现 [Asset](../../../asset-types/interfaces/Asset.md)）。
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:12](https://github.com/mrj
 
 > **assetKey**: `string` = `''`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L14)
+Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L14)
 
 资产唯一键（由 AssetStore 或调用方设置）。
 
@@ -58,7 +58,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrj
 
 > `abstract` `readonly` **assetType**: [`ASSET_TYPE`](../../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L16)
+Defined in: [src/asset/assets/abstract-value-asset.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L16)
 
 资产类型（由子类固定）。
 
@@ -74,7 +74,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:16](https://github.com/mrj
 
 > **get** **refCount**(): `number`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L21)
+Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L21)
 
 当前引用计数。
 
@@ -88,7 +88,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrj
 
 > `abstract` **destroy**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L41)
+Defined in: [src/asset/assets/abstract-value-asset.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L41)
 
 释放资产内部资源（引用归零时调用）。
 
@@ -102,7 +102,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:41](https://github.com/mrj
 
 > **release**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L35)
+Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L35)
 
 释放一次引用；计数归零时调用 [AbstractValueAsset.destroy](#destroy)。
 
@@ -120,7 +120,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrj
 
 > **retain**(): `this`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L27)
+Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L27)
 
 增加一次引用。
 

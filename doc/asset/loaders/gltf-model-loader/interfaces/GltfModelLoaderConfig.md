@@ -6,7 +6,7 @@
 
 # Interface: GltfModelLoaderConfig
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/gltf-model-loader.ts#L17)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L17)
 
 glTF 模型加载器配置。
 
@@ -20,7 +20,7 @@ glTF 模型加载器配置。
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L28)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L28)
 
 相对 URL 基准目录
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/m
 
 > `optional` **fetch?**: [`AssetFetch`](../../../asset-types/type-aliases/AssetFetch.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L29)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L29)
 
 #### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/m
 
 > `optional` **headers?**: `HeadersInit`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L35)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L35)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/m
 
 > `optional` **imageLoader?**: [`ImageLoader`](../../image-loader/classes/ImageLoader.md)
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/gltf-model-loader.ts#L19)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L19)
 
 贴图依赖 Loader；默认按需加载 ImageLoader.instance，需与 store 保持一致
 
@@ -68,7 +68,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:19](https://github.com/mrjor
 
 > `optional` **parser?**: [`GltfParser`](../../../formats/gltf/gltf-parser/classes/GltfParser.md)
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/gltf-model-loader.ts#L20)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L20)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:20](https://github.com/mrjor
 
 > `optional` **resolver?**: [`AssetResolver`](../../../asset-loader/interfaces/AssetResolver.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L32)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L32)
 
 依赖资产解析器（glTF 等需要）；普通 Loader 可省略
 
@@ -90,7 +90,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/m
 
 > `optional` **retry?**: [`RetryPolicy`](../../../asset-types/interfaces/RetryPolicy.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L33)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L33)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/m
 
 > `optional` **scheduler?**: [`AssetScheduler`](../../../asset-loader/interfaces/AssetScheduler.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L30)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L30)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/m
 
 > `optional` **store?**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L26)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L26)
 
 共享缓存；默认 AssetStore.global
 
@@ -128,7 +128,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/m
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L34)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L34)
 
 #### Inherited from
 

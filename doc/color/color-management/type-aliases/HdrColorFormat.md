@@ -8,6 +8,6 @@
 
 > **HdrColorFormat** = *typeof* [`SUPPORTED_HDR_COLOR_FORMATS`](../variables/SUPPORTED_HDR_COLOR_FORMATS.md)\[`number`\]
 
-Defined in: [src/color/color-management.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-management.ts#L28)
+Defined in: [src/color/color-management.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L28)
 
 支持的 HDR 颜色格式（`rgba16float` / `rgba32float`）。

@@ -8,7 +8,7 @@
 
 > **isKnownTextureFormat**(`format`): `boolean`
 
-Defined in: [src/core/render/texture-bytes.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/texture-bytes.ts#L40)
+Defined in: [src/core/render/texture-bytes.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/texture-bytes.ts#L40)
 
 判断纹理格式是否在已知表中（未命中时使用 [DEFAULT\_BYTES\_PER\_PIXEL](../variables/DEFAULT_BYTES_PER_PIXEL.md)）。
 

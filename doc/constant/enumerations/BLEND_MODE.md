@@ -6,7 +6,7 @@
 
 # Enumeration: BLEND\_MODE
 
-Defined in: [src/constant.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L85)
+Defined in: [src/constant.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L85)
 
 材质混合模式（仅在 `material.blend = true` 时生效）。
 - ALPHA：标准 src-alpha / one-minus-src-alpha
@@ -19,7 +19,7 @@ Defined in: [src/constant.ts:85](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **ADDITIVE**: `"additive"`
 
-Defined in: [src/constant.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L87)
+Defined in: [src/constant.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L87)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/constant.ts:87](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **ALPHA**: `"alpha"`
 
-Defined in: [src/constant.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L86)
+Defined in: [src/constant.ts:86](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L86)
 
 ***
 
@@ -35,4 +35,4 @@ Defined in: [src/constant.ts:86](https://github.com/mrjordia/luli.js/blob/bef0ed
 
 > **PREMULTIPLIED**: `"premultiplied"`
 
-Defined in: [src/constant.ts:88](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L88)
+Defined in: [src/constant.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L88)

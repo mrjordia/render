@@ -6,7 +6,7 @@
 
 # Interface: MaterialTextureSlotLayout
 
-Defined in: src/material/material-schema.ts:147
+Defined in: [src/material/material-schema.ts:147](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L147)
 
 编译后的自定义贴图槽布局。
 
@@ -16,7 +16,7 @@ Defined in: src/material/material-schema.ts:147
 
 > `readonly` **binding**: `number`
 
-Defined in: src/material/material-schema.ts:153
+Defined in: [src/material/material-schema.ts:153](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L153)
 
 贴图绑定槽位（9..12）
 
@@ -26,7 +26,7 @@ Defined in: src/material/material-schema.ts:153
 
 > `readonly` `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: src/material/material-schema.ts:165
+Defined in: [src/material/material-schema.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L165)
 
 颜色空间元数据
 
@@ -36,7 +36,7 @@ Defined in: src/material/material-schema.ts:165
 
 > `readonly` **hasCustomSampler**: `boolean`
 
-Defined in: src/material/material-schema.ts:157
+Defined in: [src/material/material-schema.ts:157](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L157)
 
 是否声明了自定义采样器
 
@@ -46,7 +46,7 @@ Defined in: src/material/material-schema.ts:157
 
 > `readonly` **kind**: [`MaterialTextureKind`](../type-aliases/MaterialTextureKind.md)
 
-Defined in: src/material/material-schema.ts:151
+Defined in: [src/material/material-schema.ts:151](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L151)
 
 贴图维度
 
@@ -56,7 +56,7 @@ Defined in: src/material/material-schema.ts:151
 
 > `readonly` **name**: `string`
 
-Defined in: src/material/material-schema.ts:149
+Defined in: [src/material/material-schema.ts:149](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L149)
 
 贴图名（WGSL 标识符）
 
@@ -66,7 +66,7 @@ Defined in: src/material/material-schema.ts:149
 
 > `readonly` **samplerBinding**: `number`
 
-Defined in: src/material/material-schema.ts:155
+Defined in: [src/material/material-schema.ts:155](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L155)
 
 采样器绑定槽位（默认共享采样器 1，或自定义采样器 13..16）
 
@@ -76,7 +76,7 @@ Defined in: src/material/material-schema.ts:155
 
 > `readonly` **samplerDescriptor**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUSamplerDescriptor`\>
 
-Defined in: src/material/material-schema.ts:163
+Defined in: [src/material/material-schema.ts:163](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L163)
 
 自定义采样器描述（归一化副本；无自定义采样器时为 null）
 
@@ -86,7 +86,7 @@ Defined in: src/material/material-schema.ts:163
 
 > `readonly` `optional` **samplerType?**: `GPUSamplerBindingType`
 
-Defined in: src/material/material-schema.ts:159
+Defined in: [src/material/material-schema.ts:159](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L159)
 
 自定义采样器布局类型（无自定义采样器时为 undefined）
 
@@ -96,6 +96,6 @@ Defined in: src/material/material-schema.ts:159
 
 > `readonly` **texture**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractTexture`](../../../texture/abstract-texture/classes/AbstractTexture.md)\<[`TextureCreateOptions`](../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>\>
 
-Defined in: src/material/material-schema.ts:161
+Defined in: [src/material/material-schema.ts:161](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L161)
 
 贴图资源（只读引用，材质不拥有）

@@ -6,7 +6,7 @@
 
 # Interface: GltfAccessorReaderOptions
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-accessor.ts#L19)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L19)
 
 glTF 访问器读取选项。
 
@@ -16,6 +16,6 @@ glTF 访问器读取选项。
 
 > `optional` **cache?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-accessor.ts#L21)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L21)
 
 是否缓存已解码/转换结果，默认 true

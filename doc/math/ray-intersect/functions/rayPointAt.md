@@ -8,7 +8,7 @@
 
 > **rayPointAt**(`ray`, `x`, `y`, `z`, `radius`): `number`
 
-Defined in: [src/math/ray-intersect.ts:346](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray-intersect.ts#L346)
+Defined in: [src/math/ray-intersect.ts:346](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray-intersect.ts#L346)
 
 射线 × 点（以 `radius` 为半径的球判据，用于点精灵 / 顶点拾取）。
 

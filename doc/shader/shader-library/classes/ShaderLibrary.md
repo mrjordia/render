@@ -6,7 +6,7 @@
 
 # Class: ShaderLibrary
 
-Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-library.ts#L109)
+Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-library.ts#L109)
 
 着色器库：注册 / 查询命名的 WGSL 着色器源。
 
@@ -51,7 +51,7 @@ Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/luli.
 
 > `static` **getShaderSource**(`key`): `string` \| `undefined`
 
-Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-library.ts#L198)
+Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-library.ts#L198)
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/luli.
 
 > `static` **initBuiltins**(): `void`
 
-Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-library.ts#L112)
+Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-library.ts#L112)
 
 #### Returns
 
@@ -81,7 +81,7 @@ Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/luli.
 
 > `static` **registerShaderSource**(`key`, `code`): `void`
 
-Defined in: [src/shader/shader-library.ts:194](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-library.ts#L194)
+Defined in: [src/shader/shader-library.ts:194](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-library.ts#L194)
 
 #### Parameters
 

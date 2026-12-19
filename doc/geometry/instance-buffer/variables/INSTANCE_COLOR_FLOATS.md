@@ -8,6 +8,6 @@
 
 > `const` **INSTANCE\_COLOR\_FLOATS**: `4` = `4`
 
-Defined in: [src/geometry/instance-buffer.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L14)
+Defined in: [src/geometry/instance-buffer.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L14)
 
 每实例颜色占用的 float 数量（vec4f）

@@ -8,7 +8,7 @@
 
 > **isTimestampQuerySupported**(`device?`): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L25)
+Defined in: [src/gpgpu/gpgpu-timer.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-timer.ts#L25)
 
 设备是否支持 `timestamp-query`（未注入设备时返回 false）
 

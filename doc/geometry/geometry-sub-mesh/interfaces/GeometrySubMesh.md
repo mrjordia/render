@@ -6,7 +6,7 @@
 
 # Interface: GeometrySubMesh
 
-Defined in: src/geometry/geometry-sub-mesh.ts:27
+Defined in: [src/geometry/geometry-sub-mesh.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L27)
 
 几何体子网格（材质分段）描述。
 
@@ -36,7 +36,7 @@ Defined in: src/geometry/geometry-sub-mesh.ts:27
 
 > `readonly` `optional` **aabb?**: [`Aabb`](../../../math/aabb/classes/Aabb.md)
 
-Defined in: src/geometry/geometry-sub-mesh.ts:41
+Defined in: [src/geometry/geometry-sub-mesh.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L41)
 
 可选：本地模型空间 AABB（预留给逐子网格剔除 / 阴影范围优化）
 
@@ -46,7 +46,7 @@ Defined in: src/geometry/geometry-sub-mesh.ts:41
 
 > `readonly` `optional` **baseVertex?**: `number`
 
-Defined in: src/geometry/geometry-sub-mesh.ts:35
+Defined in: [src/geometry/geometry-sub-mesh.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L35)
 
 WebGPU `drawIndexed` 的 `baseVertex`，默认 0；可为负整数，但需保证最终顶点索引有效
 
@@ -56,7 +56,7 @@ WebGPU `drawIndexed` 的 `baseVertex`，默认 0；可为负整数，但需保�
 
 > `readonly` `optional` **boundingSphere?**: [`Sphere`](../../../math/sphere/classes/Sphere.md)
 
-Defined in: src/geometry/geometry-sub-mesh.ts:39
+Defined in: [src/geometry/geometry-sub-mesh.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L39)
 
 可选：本地模型空间包围球（预留给逐子网格剔除 / 拾取加速）
 
@@ -66,7 +66,7 @@ Defined in: src/geometry/geometry-sub-mesh.ts:39
 
 > `readonly` **firstIndex**: `number`
 
-Defined in: src/geometry/geometry-sub-mesh.ts:31
+Defined in: [src/geometry/geometry-sub-mesh.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L31)
 
 索引缓冲起始索引（元素下标，非负整数）
 
@@ -76,7 +76,7 @@ Defined in: src/geometry/geometry-sub-mesh.ts:31
 
 > `readonly` **indexCount**: `number`
 
-Defined in: src/geometry/geometry-sub-mesh.ts:33
+Defined in: [src/geometry/geometry-sub-mesh.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L33)
 
 本子网格使用的索引数量（正整数）
 
@@ -86,7 +86,7 @@ Defined in: src/geometry/geometry-sub-mesh.ts:33
 
 > `readonly` **materialIndex**: `number`
 
-Defined in: src/geometry/geometry-sub-mesh.ts:29
+Defined in: [src/geometry/geometry-sub-mesh.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L29)
 
 对应 `GraphicComponent.materials` 的材质槽下标（非负整数）
 
@@ -96,6 +96,6 @@ Defined in: src/geometry/geometry-sub-mesh.ts:29
 
 > `readonly` `optional` **name?**: `string`
 
-Defined in: src/geometry/geometry-sub-mesh.ts:37
+Defined in: [src/geometry/geometry-sub-mesh.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/geometry-sub-mesh.ts#L37)
 
 可选：调试名称

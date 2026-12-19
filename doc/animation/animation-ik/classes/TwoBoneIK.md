@@ -6,7 +6,7 @@
 
 # Class: TwoBoneIK
 
-Defined in: [src/animation/animation-ik.ts:255](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L255)
+Defined in: [src/animation/animation-ik.ts:255](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L255)
 
 两点 IK：CCD 的专用封装，适用于手臂/腿部
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/animation-ik.ts:255](https://github.com/mrjordia/luli
 
 > **new TwoBoneIK**(`config`): `TwoBoneIK`
 
-Defined in: [src/animation/animation-ik.ts:256](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L256)
+Defined in: [src/animation/animation-ik.ts:256](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L256)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/animation/animation-ik.ts:256](https://github.com/mrjordia/luli
 
 > `readonly` **chain**: (`string` \| `number`)[]
 
-Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L188)
+Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L188)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli
 
 > **enabled**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L186)
+Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L186)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli
 
 > **influence**: `number`
 
-Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L192)
+Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L192)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli
 
 > **maxIterations**: `number`
 
-Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L190)
+Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L190)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L187)
+Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L187)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli
 
 > `readonly` **target**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L189)
+Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L189)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli
 
 > **tolerance**: `number`
 
-Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L191)
+Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L191)
 
 #### Inherited from
 
@@ -126,7 +126,7 @@ Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli
 
 > **solve**(`context`): `void`
 
-Defined in: [src/animation/animation-ik.ts:215](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L215)
+Defined in: [src/animation/animation-ik.ts:215](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L215)
 
 #### Parameters
 

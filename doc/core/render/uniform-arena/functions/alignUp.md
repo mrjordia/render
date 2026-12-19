@@ -8,7 +8,7 @@
 
 > **alignUp**(`value`, `alignment`): `number`
 
-Defined in: [src/core/render/uniform-arena.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L25)
+Defined in: [src/core/render/uniform-arena.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/uniform-arena.ts#L25)
 
 向上对齐到 `alignment` 的整数倍。
 

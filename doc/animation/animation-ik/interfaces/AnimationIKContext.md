@@ -6,7 +6,7 @@
 
 # Interface: AnimationIKContext
 
-Defined in: [src/animation/animation-ik.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L12)
+Defined in: [src/animation/animation-ik.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L12)
 
 IK 求解上下文（骨骼链 / 目标等）。
 
@@ -16,7 +16,7 @@ IK 求解上下文（骨骼链 / 目标等）。
 
 > **boneWorldMatrices**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)[]
 
-Defined in: [src/animation/animation-ik.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L17)
+Defined in: [src/animation/animation-ik.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L17)
 
 骨骼 mesh 空间世界矩阵
 
@@ -26,7 +26,7 @@ Defined in: [src/animation/animation-ik.ts:17](https://github.com/mrjordia/luli.
 
 > **pose**: [`AnimationPoseBuffer`](../../animation-pose-buffer/classes/AnimationPoseBuffer.md)
 
-Defined in: [src/animation/animation-ik.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L14)
+Defined in: [src/animation/animation-ik.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L14)
 
 当前局部姿态；IK/约束直接修改
 
@@ -36,7 +36,7 @@ Defined in: [src/animation/animation-ik.ts:14](https://github.com/mrjordia/luli.
 
 > **skeleton**: [`Skeleton`](../../skeleton/classes/Skeleton.md)
 
-Defined in: [src/animation/animation-ik.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L15)
+Defined in: [src/animation/animation-ik.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L15)
 
 ## Methods
 
@@ -44,7 +44,7 @@ Defined in: [src/animation/animation-ik.ts:15](https://github.com/mrjordia/luli.
 
 > **updateWorldMatrices**(): `void`
 
-Defined in: [src/animation/animation-ik.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L19)
+Defined in: [src/animation/animation-ik.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L19)
 
 姿态修改后重新计算骨骼世界矩阵
 

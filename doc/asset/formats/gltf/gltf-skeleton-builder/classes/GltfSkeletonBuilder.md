@@ -6,7 +6,7 @@
 
 # Class: GltfSkeletonBuilder
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L49)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-skeleton-builder.ts#L49)
 
 glTF skin -> Skeleton 构建器。
 负责读取 joints / inverseBindMatrices、建立骨骼父子关系、
@@ -18,7 +18,7 @@ glTF skin -> Skeleton 构建器。
 
 > **new GltfSkeletonBuilder**(`json`, `buffers`, `options?`, `reader?`): `GltfSkeletonBuilder`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L56)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:56](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-skeleton-builder.ts#L56)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:56](https://github.
 
 > **get** **reader**(): [`GltfAccessorReader`](../../gltf-accessor/classes/GltfAccessorReader.md)
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L67)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-skeleton-builder.ts#L67)
 
 ##### Returns
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:67](https://github.
 
 > **build**(`skinIndex`, `options?`): [`GltfSkeletonBuildResult`](../interfaces/GltfSkeletonBuildResult.md)
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L72)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-skeleton-builder.ts#L72)
 
 构建指定 skin
 
@@ -86,7 +86,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:72](https://github.
 
 > **buildAll**(`options?`): [`GltfSkeletonBuildResult`](../interfaces/GltfSkeletonBuildResult.md)[]
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L159)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:159](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-skeleton-builder.ts#L159)
 
 构建全部 skin
 

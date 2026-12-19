@@ -8,7 +8,7 @@
 
 > **AxisAngleToQuat**(`normalizedAxis`, `angle`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L101)
+Defined in: [src/math/algebra.ts:101](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L101)
 
 轴角转四元数。
 

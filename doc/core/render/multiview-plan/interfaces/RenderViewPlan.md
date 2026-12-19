@@ -6,7 +6,7 @@
 
 # Interface: RenderViewPlan
 
-Defined in: [src/core/render/multiview-plan.ts:209](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L209)
+Defined in: [src/core/render/multiview-plan.ts:209](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L209)
 
 单个视口的计划结果。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:209](https://github.com/mrjordia/
 
 > **canvasOutput**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:215](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L215)
+Defined in: [src/core/render/multiview-plan.ts:215](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L215)
 
 是否输出到 Canvas（等价于 `Viewport.canvasOutputMode !== null`）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/multiview-plan.ts:215](https://github.com/mrjordia/
 
 > **clearIntent**: [`CLEAR_INTENT`](../enumerations/CLEAR_INTENT.md)
 
-Defined in: [src/core/render/multiview-plan.ts:227](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L227)
+Defined in: [src/core/render/multiview-plan.ts:227](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L227)
 
 颜色清屏意图。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/multiview-plan.ts:227](https://github.com/mrjordia/
 
 > **depthShared**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:229](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L229)
+Defined in: [src/core/render/multiview-plan.ts:229](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L229)
 
 深度是否与组共享。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render/multiview-plan.ts:229](https://github.com/mrjordia/
 
 > **enabled**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:213](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L213)
+Defined in: [src/core/render/multiview-plan.ts:213](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L213)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/core/render/multiview-plan.ts:213](https://github.com/mrjordia/
 
 > **index**: `number`
 
-Defined in: [src/core/render/multiview-plan.ts:212](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L212)
+Defined in: [src/core/render/multiview-plan.ts:212](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L212)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/core/render/multiview-plan.ts:212](https://github.com/mrjordia/
 
 > **materialEncodesOutput**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:223](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L223)
+Defined in: [src/core/render/multiview-plan.ts:223](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L223)
 
 材质是否直接编码最终输出（`Viewport.materialEncodesOutput`）。
 
@@ -72,7 +72,7 @@ Defined in: [src/core/render/multiview-plan.ts:223](https://github.com/mrjordia/
 
 > **name**: `string`
 
-Defined in: [src/core/render/multiview-plan.ts:211](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L211)
+Defined in: [src/core/render/multiview-plan.ts:211](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L211)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/core/render/multiview-plan.ts:211](https://github.com/mrjordia/
 
 > **needsOutputPass**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:225](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L225)
+Defined in: [src/core/render/multiview-plan.ts:225](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L225)
 
 是否需要 `OutputPass` 输出。
 
@@ -90,7 +90,7 @@ Defined in: [src/core/render/multiview-plan.ts:225](https://github.com/mrjordia/
 
 > **postScope**: [`POST_SCOPE`](../enumerations/POST_SCOPE.md)
 
-Defined in: [src/core/render/multiview-plan.ts:231](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L231)
+Defined in: [src/core/render/multiview-plan.ts:231](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L231)
 
 后处理作用域（当前只有 NONE / VIEW）。
 
@@ -100,7 +100,7 @@ Defined in: [src/core/render/multiview-plan.ts:231](https://github.com/mrjordia/
 
 > **presentOwner**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:221](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L221)
+Defined in: [src/core/render/multiview-plan.ts:221](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L221)
 
 是否为最终 OutputPass 的所有者（过渡实现）。
 
@@ -110,7 +110,7 @@ Defined in: [src/core/render/multiview-plan.ts:221](https://github.com/mrjordia/
 
 > **presentTarget**: [`PRESENT_TARGET_KIND`](../enumerations/PRESENT_TARGET_KIND.md)
 
-Defined in: [src/core/render/multiview-plan.ts:217](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L217)
+Defined in: [src/core/render/multiview-plan.ts:217](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L217)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [src/core/render/multiview-plan.ts:217](https://github.com/mrjordia/
 
 > **sceneTarget**: [`SCENE_TARGET_KIND`](../enumerations/SCENE_TARGET_KIND.md)
 
-Defined in: [src/core/render/multiview-plan.ts:216](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L216)
+Defined in: [src/core/render/multiview-plan.ts:216](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L216)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [src/core/render/multiview-plan.ts:216](https://github.com/mrjordia/
 
 > **shared**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:219](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L219)
+Defined in: [src/core/render/multiview-plan.ts:219](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L219)
 
 是否使用 Canvas 级共享场景目标。
 
@@ -136,4 +136,4 @@ Defined in: [src/core/render/multiview-plan.ts:219](https://github.com/mrjordia/
 
 > **viewId**: `string`
 
-Defined in: [src/core/render/multiview-plan.ts:210](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L210)
+Defined in: [src/core/render/multiview-plan.ts:210](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L210)

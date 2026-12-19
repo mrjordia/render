@@ -8,7 +8,7 @@
 
 > **generateMaterialUniformWgsl**(`layout`, `options?`): `string`
 
-Defined in: src/material/material-schema.ts:592
+Defined in: [src/material/material-schema.ts:592](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L592)
 
 生成材质 uniform 的 WGSL 结构体与 binding 声明。
 

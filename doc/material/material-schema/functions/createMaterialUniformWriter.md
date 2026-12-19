@@ -8,7 +8,7 @@
 
 > **createMaterialUniformWriter**(`schema?`): [`MaterialUniformWriter`](../classes/MaterialUniformWriter.md)
 
-Defined in: src/material/material-schema.ts:580
+Defined in: [src/material/material-schema.ts:580](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L580)
 
 根据 schema 创建 uniform 写入器（自动按默认值初始化）。
 

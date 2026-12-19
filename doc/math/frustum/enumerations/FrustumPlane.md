@@ -6,7 +6,7 @@
 
 # Enumeration: FrustumPlane
 
-Defined in: [src/math/frustum.ts:6](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L6)
+Defined in: [src/math/frustum.ts:6](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L6)
 
 视锥的 6 个裁剪面对应的索引。
 
@@ -16,7 +16,7 @@ Defined in: [src/math/frustum.ts:6](https://github.com/mrjordia/luli.js/blob/bef
 
 > **BOTTOM**: `3`
 
-Defined in: [src/math/frustum.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L10)
+Defined in: [src/math/frustum.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L10)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/math/frustum.ts:10](https://github.com/mrjordia/luli.js/blob/be
 
 > **FAR**: `5`
 
-Defined in: [src/math/frustum.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L12)
+Defined in: [src/math/frustum.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L12)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/math/frustum.ts:12](https://github.com/mrjordia/luli.js/blob/be
 
 > **LEFT**: `0`
 
-Defined in: [src/math/frustum.ts:7](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L7)
+Defined in: [src/math/frustum.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L7)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/math/frustum.ts:7](https://github.com/mrjordia/luli.js/blob/bef
 
 > **NEAR**: `4`
 
-Defined in: [src/math/frustum.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L11)
+Defined in: [src/math/frustum.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L11)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/math/frustum.ts:11](https://github.com/mrjordia/luli.js/blob/be
 
 > **RIGHT**: `1`
 
-Defined in: [src/math/frustum.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L8)
+Defined in: [src/math/frustum.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L8)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/math/frustum.ts:8](https://github.com/mrjordia/luli.js/blob/bef
 
 > **TOP**: `2`
 
-Defined in: [src/math/frustum.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/frustum.ts#L9)
+Defined in: [src/math/frustum.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L9)

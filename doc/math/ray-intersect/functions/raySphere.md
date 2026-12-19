@@ -8,7 +8,7 @@
 
 > **raySphere**(`ray`, `center`, `radius`): `number`
 
-Defined in: [src/math/ray-intersect.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray-intersect.ts#L72)
+Defined in: [src/math/ray-intersect.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray-intersect.ts#L72)
 
 射线 × 球（`Vector3` 便利版）。
 

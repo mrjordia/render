@@ -6,7 +6,7 @@
 
 # Enumeration: LIGHT\_BINDING\_INDEX
 
-Defined in: [src/constant.ts:463](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L463)
+Defined in: [src/constant.ts:463](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L463)
 
 Light/Environment BindGroup（`@group(1)`）内的 binding 索引。
 
@@ -16,7 +16,7 @@ Light/Environment BindGroup（`@group(1)`）内的 binding 索引。
 
 > **ENV\_BRDF\_LUT**: `6`
 
-Defined in: [src/constant.ts:473](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L473)
+Defined in: [src/constant.ts:473](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L473)
 
 BRDF LUT（split-sum 的 DFG）
 
@@ -26,7 +26,7 @@ BRDF LUT（split-sum 的 DFG）
 
 > **ENV\_SAMPLER**: `7`
 
-Defined in: [src/constant.ts:475](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L475)
+Defined in: [src/constant.ts:475](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L475)
 
 环境采样器（LINEAR + CLAMP_TO_EDGE，cube 需要）
 
@@ -36,7 +36,7 @@ Defined in: [src/constant.ts:475](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **ENV\_SPECULAR**: `5`
 
-Defined in: [src/constant.ts:471](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L471)
+Defined in: [src/constant.ts:471](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L471)
 
 预过滤镜面 cube（PMREM mip 链）
 
@@ -46,7 +46,7 @@ Defined in: [src/constant.ts:471](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **ENVIRONMENT**: `4`
 
-Defined in: [src/constant.ts:469](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L469)
+Defined in: [src/constant.ts:469](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L469)
 
 环境参数 UBO（SH9 + params，160B）
 
@@ -56,7 +56,7 @@ Defined in: [src/constant.ts:469](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **LIGHT\_PARAMS**: `8`
 
-Defined in: [src/constant.ts:480](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L480)
+Defined in: [src/constant.ts:480](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L480)
 
 本帧实际灯数（16B UBO：`count` + 3 个保留）。
 片元循环用它提前 `break`，避免灯少时也付满 `MAX_LIGHTS` 次代价。
@@ -67,7 +67,7 @@ Defined in: [src/constant.ts:480](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **LIGHTS\_IN**: `0`
 
-Defined in: [src/constant.ts:464](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L464)
+Defined in: [src/constant.ts:464](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L464)
 
 ***
 
@@ -75,7 +75,7 @@ Defined in: [src/constant.ts:464](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **LIGHTS\_SHADOW**: `1`
 
-Defined in: [src/constant.ts:465](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L465)
+Defined in: [src/constant.ts:465](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L465)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: [src/constant.ts:465](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **SHADOW\_SAMPLER**: `2`
 
-Defined in: [src/constant.ts:466](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L466)
+Defined in: [src/constant.ts:466](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L466)
 
 ***
 
@@ -91,4 +91,4 @@ Defined in: [src/constant.ts:466](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **SHADOW\_TEXTURE**: `3`
 
-Defined in: [src/constant.ts:467](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L467)
+Defined in: [src/constant.ts:467](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L467)

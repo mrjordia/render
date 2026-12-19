@@ -6,7 +6,7 @@
 
 # Class: Skeleton
 
-Defined in: [src/animation/skeleton.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L12)
+Defined in: [src/animation/skeleton.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L12)
 
 骨架（Skeleton）：管理整套骨骼层级。
 
@@ -21,7 +21,7 @@ Defined in: [src/animation/skeleton.ts:12](https://github.com/mrjordia/luli.js/b
 
 > **new Skeleton**(): `Skeleton`
 
-Defined in: [src/animation/skeleton.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L25)
+Defined in: [src/animation/skeleton.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L25)
 
 创建一个空骨架（无骨骼）。
 
@@ -35,7 +35,7 @@ Defined in: [src/animation/skeleton.ts:25](https://github.com/mrjordia/luli.js/b
 
 > **bones**: [`Bone`](../../bone/classes/Bone.md)[]
 
-Defined in: [src/animation/skeleton.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L14)
+Defined in: [src/animation/skeleton.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L14)
 
 全部骨骼（要求父先于子的拓扑顺序）。
 
@@ -45,7 +45,7 @@ Defined in: [src/animation/skeleton.ts:14](https://github.com/mrjordia/luli.js/b
 
 > **rootBoneIndex**: `number`
 
-Defined in: [src/animation/skeleton.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L16)
+Defined in: [src/animation/skeleton.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L16)
 
 根骨骼索引（`-1` 表示未设置）。
 
@@ -55,7 +55,7 @@ Defined in: [src/animation/skeleton.ts:16](https://github.com/mrjordia/luli.js/b
 
 > **rootParentMatrices**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)[]
 
-Defined in: [src/animation/skeleton.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L22)
+Defined in: [src/animation/skeleton.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L22)
 
 根骨骼的父空间矩阵，按骨骼索引存放。
 用于把骨骼世界矩阵从“骨骼根父节点空间”转换到“蒙皮网格节点空间”。
@@ -67,7 +67,7 @@ Defined in: [src/animation/skeleton.ts:22](https://github.com/mrjordia/luli.js/b
 
 > **addBone**(`bone`): `void`
 
-Defined in: [src/animation/skeleton.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L35)
+Defined in: [src/animation/skeleton.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L35)
 
 追加一根骨骼。
 
@@ -89,7 +89,7 @@ Defined in: [src/animation/skeleton.ts:35](https://github.com/mrjordia/luli.js/b
 
 > **getBoneByIndex**(`idx`): [`Bone`](../../bone/classes/Bone.md) \| `null`
 
-Defined in: [src/animation/skeleton.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L53)
+Defined in: [src/animation/skeleton.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L53)
 
 按索引查找骨骼。
 
@@ -113,7 +113,7 @@ Defined in: [src/animation/skeleton.ts:53](https://github.com/mrjordia/luli.js/b
 
 > **getBoneByName**(`name`): [`Bone`](../../bone/classes/Bone.md) \| `null`
 
-Defined in: [src/animation/skeleton.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L44)
+Defined in: [src/animation/skeleton.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L44)
 
 按名称查找骨骼。
 
@@ -137,7 +137,7 @@ Defined in: [src/animation/skeleton.ts:44](https://github.com/mrjordia/luli.js/b
 
 > **getBoneByNodeIndex**(`nodeIndex`): [`Bone`](../../bone/classes/Bone.md) \| `null`
 
-Defined in: [src/animation/skeleton.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L62)
+Defined in: [src/animation/skeleton.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L62)
 
 通过 glTF 节点索引查找骨骼。
 
@@ -161,7 +161,7 @@ glTF 节点索引
 
 > **getBoneCount**(): `number`
 
-Defined in: [src/animation/skeleton.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L70)
+Defined in: [src/animation/skeleton.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L70)
 
 骨骼数量。
 
@@ -177,7 +177,7 @@ Defined in: [src/animation/skeleton.ts:70](https://github.com/mrjordia/luli.js/b
 
 > **validateBoneOrder**(): `boolean`
 
-Defined in: [src/animation/skeleton.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/skeleton.ts#L80)
+Defined in: [src/animation/skeleton.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton.ts#L80)
 
 校验骨骼是否按“父先于子”的拓扑顺序排列。
 AnimationSystem 按数组顺序累乘世界矩阵，因此要求 parentIndex < index。

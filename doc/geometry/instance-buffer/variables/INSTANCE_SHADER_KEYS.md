@@ -8,7 +8,7 @@
 
 > `const` **INSTANCE\_SHADER\_KEYS**: `object`
 
-Defined in: [src/geometry/instance-buffer.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-buffer.ts#L20)
+Defined in: [src/geometry/instance-buffer.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L20)
 
 实例属性在着色器中的占位符键。
 布局（InstanceBuffer）与着色器（材质 / 阴影 Pass）共用同一组键，避免字符串漂移。

@@ -6,7 +6,7 @@
 
 # Class: PostPassUniforms
 
-Defined in: [src/effect/post-pass-uniforms.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L27)
+Defined in: [src/effect/post-pass-uniforms.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L27)
 
 只负责「pipeline / bind group layout / sampler」——按 `shader × 格式` 缓存，
 **不持有 uniform buffer**：参数由 `UniformArena` 的每 Pass 槽位提供（动态偏移）。
@@ -26,7 +26,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:27](https://github.com/mrjordia/lu
 
 > **new PostPassUniforms**(`shaderKey`, `extraTextureCount?`): `PostPassUniforms`
 
-Defined in: [src/effect/post-pass-uniforms.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L45)
+Defined in: [src/effect/post-pass-uniforms.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L45)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:45](https://github.com/mrjordia/lu
 
 > `readonly` `static` **EXTRA\_BINDING\_BASE**: `3` = `3`
 
-Defined in: [src/effect/post-pass-uniforms.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L31)
+Defined in: [src/effect/post-pass-uniforms.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L31)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:31](https://github.com/mrjordia/lu
 
 > `readonly` `static` **FRAME\_BINDING**: `2` = `2`
 
-Defined in: [src/effect/post-pass-uniforms.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L30)
+Defined in: [src/effect/post-pass-uniforms.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L30)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:30](https://github.com/mrjordia/lu
 
 > `readonly` `static` **FRAME\_BYTES**: `48` = `48`
 
-Defined in: [src/effect/post-pass-uniforms.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L33)
+Defined in: [src/effect/post-pass-uniforms.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L33)
 
 `PostFrame` 的字节大小（`resolution`+pad+`p0`+`p1`）。
 
@@ -74,7 +74,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:33](https://github.com/mrjordia/lu
 
 > `readonly` `static` **SAMPLER\_BINDING**: `1` = `1`
 
-Defined in: [src/effect/post-pass-uniforms.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L29)
+Defined in: [src/effect/post-pass-uniforms.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L29)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:29](https://github.com/mrjordia/lu
 
 > `readonly` `static` **SRC\_BINDING**: `0` = `0`
 
-Defined in: [src/effect/post-pass-uniforms.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L28)
+Defined in: [src/effect/post-pass-uniforms.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L28)
 
 ## Accessors
 
@@ -92,7 +92,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:28](https://github.com/mrjordia/lu
 
 > **get** **shaderKey**(): `string`
 
-Defined in: [src/effect/post-pass-uniforms.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L62)
+Defined in: [src/effect/post-pass-uniforms.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L62)
 
 着色器名。
 
@@ -106,7 +106,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:62](https://github.com/mrjordia/lu
 
 > **bind**(`views`, `uniformBuffer`, `slot`): `object`
 
-Defined in: [src/effect/post-pass-uniforms.ts:119](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L119)
+Defined in: [src/effect/post-pass-uniforms.ts:119](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L119)
 
 为一个 Pass 的槽位创建 bind group。
 
@@ -150,7 +150,7 @@ bind group 与需要一并传给 `setBindGroup` 的动态偏移
 
 > **destroy**(): `void`
 
-Defined in: [src/effect/post-pass-uniforms.ts:207](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L207)
+Defined in: [src/effect/post-pass-uniforms.ts:207](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L207)
 
 释放采样器、BindGroup 布局、全部管线与兜底 buffer。
 
@@ -164,7 +164,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:207](https://github.com/mrjordia/l
 
 > **hasPipeline**(`format`): `boolean`
 
-Defined in: [src/effect/post-pass-uniforms.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L71)
+Defined in: [src/effect/post-pass-uniforms.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L71)
 
 指定格式的管线是否已就绪。
 
@@ -188,7 +188,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:71](https://github.com/mrjordia/lu
 
 > **pipeline**(`format`): `GPURenderPipeline`
 
-Defined in: [src/effect/post-pass-uniforms.ts:105](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L105)
+Defined in: [src/effect/post-pass-uniforms.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L105)
 
 取指定格式的输出管线（须先 `prepare`）。
 
@@ -216,7 +216,7 @@ Defined in: [src/effect/post-pass-uniforms.ts:105](https://github.com/mrjordia/l
 
 > **prepare**(`format`): `void`
 
-Defined in: [src/effect/post-pass-uniforms.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-pass-uniforms.ts#L79)
+Defined in: [src/effect/post-pass-uniforms.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/post-pass-uniforms.ts#L79)
 
 确保 layout / sampler / 目标格式 pipeline 就绪（惰性创建）。
 

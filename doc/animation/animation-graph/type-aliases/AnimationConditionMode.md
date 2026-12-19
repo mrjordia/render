@@ -8,6 +8,6 @@
 
 > **AnimationConditionMode** = `"greater"` \| `"greaterEqual"` \| `"less"` \| `"lessEqual"` \| `"equal"` \| `"notEqual"` \| `"true"` \| `"false"`
 
-Defined in: [src/animation/animation-graph.ts:7](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L7)
+Defined in: [src/animation/animation-graph.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-graph.ts#L7)
 
 动画过渡条件的比较模式（>、<、== 等）。

@@ -6,7 +6,7 @@
 
 # Class: RotationConstraint
 
-Defined in: [src/animation/animation-ik.ts:514](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L514)
+Defined in: [src/animation/animation-ik.ts:514](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L514)
 
 将骨骼世界旋转约束到目标旋转
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/animation-ik.ts:514](https://github.com/mrjordia/luli
 
 > **new RotationConstraint**(`config`): `RotationConstraint`
 
-Defined in: [src/animation/animation-ik.ts:521](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L521)
+Defined in: [src/animation/animation-ik.ts:521](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L521)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/animation/animation-ik.ts:521](https://github.com/mrjordia/luli
 
 > `readonly` **bone**: `string` \| `number`
 
-Defined in: [src/animation/animation-ik.ts:517](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L517)
+Defined in: [src/animation/animation-ik.ts:517](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L517)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/animation-ik.ts:517](https://github.com/mrjordia/luli
 
 > **enabled**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:515](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L515)
+Defined in: [src/animation/animation-ik.ts:515](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L515)
 
 #### Implementation of
 
@@ -58,7 +58,7 @@ Defined in: [src/animation/animation-ik.ts:515](https://github.com/mrjordia/luli
 
 > **influence**: `number`
 
-Defined in: [src/animation/animation-ik.ts:519](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L519)
+Defined in: [src/animation/animation-ik.ts:519](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L519)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/animation/animation-ik.ts:519](https://github.com/mrjordia/luli
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-ik.ts:516](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L516)
+Defined in: [src/animation/animation-ik.ts:516](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L516)
 
 #### Implementation of
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/animation-ik.ts:516](https://github.com/mrjordia/luli
 
 > `readonly` **target**: [`Quaternion`](../../../math/quaternion/classes/Quaternion.md)
 
-Defined in: [src/animation/animation-ik.ts:518](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L518)
+Defined in: [src/animation/animation-ik.ts:518](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L518)
 
 ## Methods
 
@@ -86,7 +86,7 @@ Defined in: [src/animation/animation-ik.ts:518](https://github.com/mrjordia/luli
 
 > **apply**(`context`): `void`
 
-Defined in: [src/animation/animation-ik.ts:529](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L529)
+Defined in: [src/animation/animation-ik.ts:529](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L529)
 
 #### Parameters
 

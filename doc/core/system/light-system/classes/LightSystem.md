@@ -6,7 +6,7 @@
 
 # Class: LightSystem
 
-Defined in: [src/core/system/light-system.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L70)
+Defined in: [src/core/system/light-system.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L70)
 
 灯光系统：收集、排序、打包灯光与环境（IBL）数据并上传 UBO，并做灯光预算选择。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/system/light-system.ts:70](https://github.com/mrjordia/lul
 
 > **new LightSystem**(): `LightSystem`
 
-Defined in: [src/core/system/light-system.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L135)
+Defined in: [src/core/system/light-system.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L135)
 
 #### Returns
 
@@ -36,7 +36,7 @@ Defined in: [src/core/system/light-system.ts:135](https://github.com/mrjordia/lu
 
 > **currentLights**: [`AbstractLightComponent`](../../../../light/abstract-light-component/classes/AbstractLightComponent.md)[] = `[]`
 
-Defined in: [src/core/system/light-system.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L74)
+Defined in: [src/core/system/light-system.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L74)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/core/system/light-system.ts:74](https://github.com/mrjordia/lul
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`LIGHT`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#light) = `SYSTEM_PRIORITY.LIGHT`
 
-Defined in: [src/core/system/light-system.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L72)
+Defined in: [src/core/system/light-system.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L72)
 
 #### Overrides
 
@@ -68,7 +68,7 @@ Defined in: [src/core/system/light-system.ts:72](https://github.com/mrjordia/lul
 
 > **selectionHysteresis**: `number` = `0.1`
 
-Defined in: [src/core/system/light-system.ts:130](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L130)
+Defined in: [src/core/system/light-system.ts:130](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L130)
 
 迟滞系数（0 ~ 1）：上一帧入选的灯打分乘以 `1 + selectionHysteresis`
 
@@ -78,7 +78,7 @@ Defined in: [src/core/system/light-system.ts:130](https://github.com/mrjordia/lu
 
 > `readonly` **type**: [`LIGHT`](../../../../constant/enumerations/SYSTEM_TYPE.md#light) = `SYSTEM_TYPE.LIGHT`
 
-Defined in: [src/core/system/light-system.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L71)
+Defined in: [src/core/system/light-system.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L71)
 
 #### Overrides
 
@@ -92,7 +92,7 @@ Defined in: [src/core/system/light-system.ts:71](https://github.com/mrjordia/lul
 
 > **get** **bindGroup**(): `GPUBindGroup`
 
-Defined in: [src/core/system/light-system.ts:574](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L574)
+Defined in: [src/core/system/light-system.ts:574](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L574)
 
 ##### Returns
 
@@ -106,7 +106,7 @@ Defined in: [src/core/system/light-system.ts:574](https://github.com/mrjordia/lu
 
 > **get** **bindGroupLayout**(): `GPUBindGroupLayout`
 
-Defined in: [src/core/system/light-system.ts:578](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L578)
+Defined in: [src/core/system/light-system.ts:578](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L578)
 
 ##### Returns
 
@@ -120,7 +120,7 @@ Defined in: [src/core/system/light-system.ts:578](https://github.com/mrjordia/lu
 
 > **get** **environment**(): [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`EnvironmentBinding`](../interfaces/EnvironmentBinding.md)\>
 
-Defined in: [src/core/system/light-system.ts:422](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L422)
+Defined in: [src/core/system/light-system.ts:422](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L422)
 
 当前环境（只读，诊断用）。
 
@@ -136,7 +136,7 @@ Defined in: [src/core/system/light-system.ts:422](https://github.com/mrjordia/lu
 
 > **get** **environmentRotation**(): `number`
 
-Defined in: [src/core/system/light-system.ts:417](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L417)
+Defined in: [src/core/system/light-system.ts:417](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L417)
 
 当前环境旋转（弧度，绕 +Y）。
 
@@ -152,7 +152,7 @@ Defined in: [src/core/system/light-system.ts:417](https://github.com/mrjordia/lu
 
 > **get** **selectedLights**(): readonly [`AbstractLightComponent`](../../../../light/abstract-light-component/classes/AbstractLightComponent.md)[]
 
-Defined in: [src/core/system/light-system.ts:510](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L510)
+Defined in: [src/core/system/light-system.ts:510](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L510)
 
 本帧实际参与着色的灯（预算内）。`ShadowPass` 从这里选投影灯，保证是它的子集。
 
@@ -168,7 +168,7 @@ readonly [`AbstractLightComponent`](../../../../light/abstract-light-component/c
 
 > **get** **shadowMapSize**(): `number`
 
-Defined in: [src/core/system/light-system.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L140)
+Defined in: [src/core/system/light-system.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L140)
 
 ##### Returns
 
@@ -178,7 +178,7 @@ Defined in: [src/core/system/light-system.ts:140](https://github.com/mrjordia/lu
 
 > **set** **shadowMapSize**(`size`): `void`
 
-Defined in: [src/core/system/light-system.ts:144](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L144)
+Defined in: [src/core/system/light-system.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L144)
 
 ##### Parameters
 
@@ -196,7 +196,7 @@ Defined in: [src/core/system/light-system.ts:144](https://github.com/mrjordia/lu
 
 > **addShadowEntity**(`viewProj`, `shadowBias`, `lightRef`, `cascadeCount?`, `cascadeSplits?`): `void`
 
-Defined in: [src/core/system/light-system.ts:149](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L149)
+Defined in: [src/core/system/light-system.ts:149](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L149)
 
 #### Parameters
 
@@ -230,7 +230,7 @@ Defined in: [src/core/system/light-system.ts:149](https://github.com/mrjordia/lu
 
 > **clearShadowEntries**(): `void`
 
-Defined in: [src/core/system/light-system.ts:582](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L582)
+Defined in: [src/core/system/light-system.ts:582](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L582)
 
 #### Returns
 
@@ -242,7 +242,7 @@ Defined in: [src/core/system/light-system.ts:582](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/light-system.ts:586](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L586)
+Defined in: [src/core/system/light-system.ts:586](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L586)
 
 #### Returns
 
@@ -258,7 +258,7 @@ Defined in: [src/core/system/light-system.ts:586](https://github.com/mrjordia/lu
 
 > **ensureShadowLayers**(`requiredLayers`): `void`
 
-Defined in: [src/core/system/light-system.ts:287](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L287)
+Defined in: [src/core/system/light-system.ts:287](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L287)
 
 按"本次渲染需要多少层"预分配阴影图。
 由 ShadowPass 在收集任务前调用，避免逐个图层触发多次重建。
@@ -279,7 +279,7 @@ Defined in: [src/core/system/light-system.ts:287](https://github.com/mrjordia/lu
 
 > **getShadowArrayLayerView**(`layerIndex`): `GPUTextureView`
 
-Defined in: [src/core/system/light-system.ts:349](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L349)
+Defined in: [src/core/system/light-system.ts:349](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L349)
 
 #### Parameters
 
@@ -297,7 +297,7 @@ Defined in: [src/core/system/light-system.ts:349](https://github.com/mrjordia/lu
 
 > **rebuildShadowArrayTexture**(): `void`
 
-Defined in: [src/core/system/light-system.ts:295](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L295)
+Defined in: [src/core/system/light-system.ts:295](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L295)
 
 标记阴影图需要按新尺寸/层数重建（惰性）。
 无投影灯的场景不会分配真实阴影图：默认配置下曾是 1024²×24 ≈ 96 MiB/视口。
@@ -312,7 +312,7 @@ Defined in: [src/core/system/light-system.ts:295](https://github.com/mrjordia/lu
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -338,7 +338,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **setEnvironment**(`environment`, `lut?`, `rotation?`): `void`
 
-Defined in: [src/core/system/light-system.ts:399](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L399)
+Defined in: [src/core/system/light-system.ts:399](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L399)
 
 - `environment` 为 null 时回落到 1×1 占位 + `flags = 0`（材质侧 `USE_IBL` 会得到 0 贡献）；
 - `lut` 通常是 `EnvironmentRegistry.instance.getBrdfLut()`（全局单例）。
@@ -369,7 +369,7 @@ Defined in: [src/core/system/light-system.ts:399](https://github.com/mrjordia/lu
 
 > **update**(`_delta`, `entities`): `void`
 
-Defined in: [src/core/system/light-system.ts:555](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L555)
+Defined in: [src/core/system/light-system.ts:555](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L555)
 
 #### Parameters
 
@@ -397,7 +397,7 @@ Defined in: [src/core/system/light-system.ts:555](https://github.com/mrjordia/lu
 
 > **updateData**(`colorManagement?`): `void`
 
-Defined in: [src/core/system/light-system.ts:450](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L450)
+Defined in: [src/core/system/light-system.ts:450](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L450)
 
 #### Parameters
 
@@ -415,7 +415,7 @@ Defined in: [src/core/system/light-system.ts:450](https://github.com/mrjordia/lu
 
 > **updateSelection**(`camera`): `void`
 
-Defined in: [src/core/system/light-system.ts:520](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L520)
+Defined in: [src/core/system/light-system.ts:520](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/light-system.ts#L520)
 
 计算本帧灯选择。
 

@@ -8,7 +8,7 @@
 
 > **evaluateIrradianceSh9**(`sh`, `x`, `y`, `z`, `out?`): \[`number`, `number`, `number`\]
 
-Defined in: [src/environment/sh9.ts:123](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L123)
+Defined in: [src/environment/sh9.ts:123](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/sh9.ts#L123)
 
 用 SH9 求某方向的**辐照度**（已含余弦卷积，可直接乘 albedo）。
 

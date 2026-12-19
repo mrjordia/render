@@ -8,7 +8,7 @@
 
 > **isSupportedPostScope**(`scope`): `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:126](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L126)
+Defined in: [src/core/render/multiview-plan.ts:126](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L126)
 
 该后处理作用域当前是否已实现。
 

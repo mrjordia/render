@@ -6,7 +6,7 @@
 
 # Interface: MaterialShadowShaderSource
 
-Defined in: src/material/material-shadow.ts:73
+Defined in: [src/material/material-shadow.ts:73](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shadow.ts#L73)
 
 材质向阴影 Pass 暴露的自定义阴影着色器来源。
 
@@ -22,7 +22,7 @@ Defined in: src/material/material-shadow.ts:73
 
 > `readonly` **defines**: readonly `string`[]
 
-Defined in: src/material/material-shadow.ts:81
+Defined in: [src/material/material-shadow.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shadow.ts#L81)
 
 额外阴影 define（会与几何能力自动 define 合并去重）
 
@@ -32,7 +32,7 @@ Defined in: src/material/material-shadow.ts:81
 
 > `readonly` `optional` **fragmentShader?**: `string`
 
-Defined in: src/material/material-shadow.ts:79
+Defined in: [src/material/material-shadow.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shadow.ts#L79)
 
 自定义阴影片元源码；省略时无片元阶段
 
@@ -42,7 +42,7 @@ Defined in: src/material/material-shadow.ts:79
 
 > `readonly` **signature**: `string`
 
-Defined in: src/material/material-shadow.ts:75
+Defined in: [src/material/material-shadow.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shadow.ts#L75)
 
 阴影着色器签名（进入阴影 Pass 管线缓存键）
 
@@ -52,6 +52,6 @@ Defined in: src/material/material-shadow.ts:75
 
 > `readonly` `optional` **vertexShader?**: `string`
 
-Defined in: src/material/material-shadow.ts:77
+Defined in: [src/material/material-shadow.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shadow.ts#L77)
 
 自定义阴影顶点源码；省略时阴影 Pass 回退到标准阴影顶点

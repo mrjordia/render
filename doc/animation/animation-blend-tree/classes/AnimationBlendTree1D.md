@@ -6,7 +6,7 @@
 
 # Class: AnimationBlendTree1D
 
-Defined in: [src/animation/animation-blend-tree.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L45)
+Defined in: [src/animation/animation-blend-tree.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L45)
 
 1D 混合树：按单个参数在相邻阈值之间线性混合
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/animation-blend-tree.ts:45](https://github.com/mrjord
 
 > **new AnimationBlendTree1D**(`parameter`, `samples`): `AnimationBlendTree1D`
 
-Defined in: [src/animation/animation-blend-tree.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L49)
+Defined in: [src/animation/animation-blend-tree.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L49)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/animation/animation-blend-tree.ts:49](https://github.com/mrjord
 
 > `readonly` **parameterNames**: readonly `string`[]
 
-Defined in: [src/animation/animation-blend-tree.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L46)
+Defined in: [src/animation/animation-blend-tree.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L46)
 
 #### Implementation of
 
@@ -54,7 +54,7 @@ Defined in: [src/animation/animation-blend-tree.ts:46](https://github.com/mrjord
 
 > `readonly` **samples**: readonly [`AnimationBlendSample1D`](../interfaces/AnimationBlendSample1D.md)[]
 
-Defined in: [src/animation/animation-blend-tree.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L47)
+Defined in: [src/animation/animation-blend-tree.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L47)
 
 ## Methods
 
@@ -62,7 +62,7 @@ Defined in: [src/animation/animation-blend-tree.ts:47](https://github.com/mrjord
 
 > **evaluate**(`read`, `out`): `void`
 
-Defined in: [src/animation/animation-blend-tree.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L63)
+Defined in: [src/animation/animation-blend-tree.ts:63](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L63)
 
 将当前参数映射为 clip -> 权重；out 会被清空。
 同一 clip 多次出现时权重累加。
@@ -91,7 +91,7 @@ Defined in: [src/animation/animation-blend-tree.ts:63](https://github.com/mrjord
 
 > **getClips**(): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)[]
 
-Defined in: [src/animation/animation-blend-tree.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L57)
+Defined in: [src/animation/animation-blend-tree.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L57)
 
 #### Returns
 

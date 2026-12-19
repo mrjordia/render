@@ -6,7 +6,7 @@
 
 # Interface: SpatialIndexStats
 
-Defined in: [src/core/spatial/spatial-index.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L37)
+Defined in: [src/core/spatial/spatial-index.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L37)
 
 空间索引统计（节点数 / 条目数 / 重建与查询次数等）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/spatial/spatial-index.ts:37](https://github.com/mrjordia/l
 
 > **entries**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L39)
+Defined in: [src/core/spatial/spatial-index.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L39)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/spatial/spatial-index.ts:39](https://github.com/mrjordia/l
 
 > **lastRebuildFrame**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L40)
+Defined in: [src/core/spatial/spatial-index.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L40)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/spatial/spatial-index.ts:40](https://github.com/mrjordia/l
 
 > **lastRefreshMs**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L41)
+Defined in: [src/core/spatial/spatial-index.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L41)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/core/spatial/spatial-index.ts:41](https://github.com/mrjordia/l
 
 > **nodes**: `number`
 
-Defined in: [src/core/spatial/spatial-index.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L38)
+Defined in: [src/core/spatial/spatial-index.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/spatial-index.ts#L38)

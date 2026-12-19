@@ -6,7 +6,7 @@
 
 # Enumeration: VERTEX\_FORMAT
 
-Defined in: [src/constant.ts:734](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L734)
+Defined in: [src/constant.ts:734](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L734)
 
 顶点属性格式（对应 WebGPU `GPUVertexFormat`）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:734](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **FLOAT32**: `"float32"`
 
-Defined in: [src/constant.ts:738](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L738)
+Defined in: [src/constant.ts:738](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L738)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:738](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **FLOAT32X2**: `"float32x2"`
 
-Defined in: [src/constant.ts:736](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L736)
+Defined in: [src/constant.ts:736](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L736)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:736](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **FLOAT32X3**: `"float32x3"`
 
-Defined in: [src/constant.ts:735](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L735)
+Defined in: [src/constant.ts:735](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L735)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:735](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **FLOAT32X4**: `"float32x4"`
 
-Defined in: [src/constant.ts:737](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L737)
+Defined in: [src/constant.ts:737](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L737)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/constant.ts:737](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **UINT16X4**: `"uint16x4"`
 
-Defined in: [src/constant.ts:740](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L740)
+Defined in: [src/constant.ts:740](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L740)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/constant.ts:740](https://github.com/mrjordia/luli.js/blob/bef0e
 
 > **UINT8X4**: `"uint8x4"`
 
-Defined in: [src/constant.ts:739](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L739)
+Defined in: [src/constant.ts:739](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L739)

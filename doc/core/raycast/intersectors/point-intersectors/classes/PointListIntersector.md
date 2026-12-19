@@ -6,7 +6,7 @@
 
 # Class: PointListIntersector
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/point-intersectors.ts#L20)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L20)
 
 `POINT_LIST` 相交器：把每个顶点当作半径可配的球判定。
 
@@ -35,7 +35,7 @@ Defined in: [src/core/raycast/intersectors/point-intersectors.ts:20](https://git
 
 > `readonly` **name**: `"point-list"` = `'point-list'`
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/point-intersectors.ts#L22)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L22)
 
 相交器名称（用于调试与统计）
 
@@ -49,7 +49,7 @@ Defined in: [src/core/raycast/intersectors/point-intersectors.ts:22](https://git
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/point-intersectors.ts#L26)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L26)
 
 执行窄相位判定。
 

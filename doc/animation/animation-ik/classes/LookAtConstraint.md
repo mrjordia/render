@@ -6,7 +6,7 @@
 
 # Class: LookAtConstraint
 
-Defined in: [src/animation/animation-ik.ts:414](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L414)
+Defined in: [src/animation/animation-ik.ts:414](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L414)
 
 让骨骼前向轴始终朝向目标
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/animation-ik.ts:414](https://github.com/mrjordia/luli
 
 > **new LookAtConstraint**(`config`): `LookAtConstraint`
 
-Defined in: [src/animation/animation-ik.ts:422](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L422)
+Defined in: [src/animation/animation-ik.ts:422](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L422)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/animation/animation-ik.ts:422](https://github.com/mrjordia/luli
 
 > `readonly` **bone**: `string` \| `number`
 
-Defined in: [src/animation/animation-ik.ts:417](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L417)
+Defined in: [src/animation/animation-ik.ts:417](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L417)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/animation-ik.ts:417](https://github.com/mrjordia/luli
 
 > **enabled**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:415](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L415)
+Defined in: [src/animation/animation-ik.ts:415](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L415)
 
 #### Implementation of
 
@@ -58,7 +58,7 @@ Defined in: [src/animation/animation-ik.ts:415](https://github.com/mrjordia/luli
 
 > `readonly` **forwardAxis**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:419](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L419)
+Defined in: [src/animation/animation-ik.ts:419](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L419)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/animation/animation-ik.ts:419](https://github.com/mrjordia/luli
 
 > **influence**: `number`
 
-Defined in: [src/animation/animation-ik.ts:420](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L420)
+Defined in: [src/animation/animation-ik.ts:420](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L420)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/animation/animation-ik.ts:420](https://github.com/mrjordia/luli
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-ik.ts:416](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L416)
+Defined in: [src/animation/animation-ik.ts:416](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L416)
 
 #### Implementation of
 
@@ -86,7 +86,7 @@ Defined in: [src/animation/animation-ik.ts:416](https://github.com/mrjordia/luli
 
 > `readonly` **target**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:418](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L418)
+Defined in: [src/animation/animation-ik.ts:418](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L418)
 
 ## Methods
 
@@ -94,7 +94,7 @@ Defined in: [src/animation/animation-ik.ts:418](https://github.com/mrjordia/luli
 
 > **apply**(`context`): `void`
 
-Defined in: [src/animation/animation-ik.ts:433](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L433)
+Defined in: [src/animation/animation-ik.ts:433](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L433)
 
 #### Parameters
 

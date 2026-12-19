@@ -8,7 +8,7 @@
 
 > **resolveStencilState**(`mode`): [`ResolvedStencilState`](../interfaces/ResolvedStencilState.md)
 
-Defined in: [src/core/render/stencil-state.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/stencil-state.ts#L51)
+Defined in: [src/core/render/stencil-state.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/stencil-state.ts#L51)
 
 把语义化模式解析为完整的模板状态。
 正面/背面默认一致（双面材质封口时由后续 capping 组件按需拆分）。

@@ -6,7 +6,7 @@
 
 # Class: PerspectiveCameraComponent
 
-Defined in: [src/camera/perspective-camera-component.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L21)
+Defined in: [src/camera/perspective-camera-component.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L21)
 
 透视相机组件（近大远小，模拟真实投影）。
 
@@ -24,7 +24,7 @@ Defined in: [src/camera/perspective-camera-component.ts:21](https://github.com/m
 
 > **new PerspectiveCameraComponent**(`config?`): `PerspectiveCameraComponent`
 
-Defined in: [src/camera/perspective-camera-component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L25)
+Defined in: [src/camera/perspective-camera-component.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L25)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/camera/perspective-camera-component.ts:25](https://github.com/m
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **frustum**: [`Frustum`](../../../math/frustum/classes/Frustum.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L50)
+Defined in: [src/camera/abstract-camera-component.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L50)
 
 当前视锥（由 View-Projection 推导，用于剔除）。
 
@@ -84,7 +84,7 @@ Defined in: [src/camera/abstract-camera-component.ts:50](https://github.com/mrjo
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **inverseProjectionMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L45)
+Defined in: [src/camera/abstract-camera-component.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L45)
 
 投影矩阵的逆（用于反投影重建射线）。
 
@@ -110,7 +110,7 @@ Defined in: [src/camera/abstract-camera-component.ts:45](https://github.com/mrjo
 
 > `readonly` **inverseViewMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L41)
+Defined in: [src/camera/abstract-camera-component.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L41)
 
 视图矩阵的逆（相机 → 世界空间）。
 
@@ -124,7 +124,7 @@ Defined in: [src/camera/abstract-camera-component.ts:41](https://github.com/mrjo
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -136,7 +136,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > **needUpdate**: `boolean` = `true`
 
-Defined in: [src/camera/abstract-camera-component.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L53)
+Defined in: [src/camera/abstract-camera-component.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L53)
 
 是否需要重算相机矩阵（投影参数或变换变化时置 true）。
 
@@ -150,7 +150,7 @@ Defined in: [src/camera/abstract-camera-component.ts:53](https://github.com/mrjo
 
 > `readonly` **projectionMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L43)
+Defined in: [src/camera/abstract-camera-component.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L43)
 
 投影矩阵（相机 → 裁剪空间）。
 
@@ -164,7 +164,7 @@ Defined in: [src/camera/abstract-camera-component.ts:43](https://github.com/mrjo
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -176,7 +176,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **viewMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L39)
+Defined in: [src/camera/abstract-camera-component.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L39)
 
 视图矩阵（世界 → 相机空间）。
 
@@ -190,7 +190,7 @@ Defined in: [src/camera/abstract-camera-component.ts:39](https://github.com/mrjo
 
 > `readonly` **viewProjectionMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L47)
+Defined in: [src/camera/abstract-camera-component.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L47)
 
 视图-投影矩阵（`projection * view`，世界 → 裁剪空间）。
 
@@ -206,7 +206,7 @@ Defined in: [src/camera/abstract-camera-component.ts:47](https://github.com/mrjo
 
 > **get** **aspect**(): `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L60)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L60)
 
 宽高比（宽 / 高；设置时校验 > 0 并触发重算）
 
@@ -218,7 +218,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:60](https://github.
 
 > **set** **aspect**(`aspectRatio`): `void`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L64)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:64](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L64)
 
 ##### Parameters
 
@@ -242,7 +242,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:64](https://github.
 
 > **get** **far**(): `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L49)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L49)
 
 远裁剪面距离（设置时校验 > 0 并触发重算）
 
@@ -254,7 +254,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:49](https://github.
 
 > **set** **far**(`far`): `void`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L53)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L53)
 
 ##### Parameters
 
@@ -278,7 +278,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:53](https://github.
 
 > **get** **fov**(): `number`
 
-Defined in: [src/camera/perspective-camera-component.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L31)
+Defined in: [src/camera/perspective-camera-component.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L31)
 
 垂直视场角（弧度）
 
@@ -290,7 +290,7 @@ Defined in: [src/camera/perspective-camera-component.ts:31](https://github.com/m
 
 > **set** **fov**(`fovInRadian`): `void`
 
-Defined in: [src/camera/perspective-camera-component.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L35)
+Defined in: [src/camera/perspective-camera-component.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L35)
 
 ##### Parameters
 
@@ -310,7 +310,7 @@ Defined in: [src/camera/perspective-camera-component.ts:35](https://github.com/m
 
 > **get** **layerMask**(): `number`
 
-Defined in: [src/camera/abstract-camera-component.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L79)
+Defined in: [src/camera/abstract-camera-component.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L79)
 
 相机可见层掩码（32 位）。
 
@@ -327,7 +327,7 @@ Defined in: [src/camera/abstract-camera-component.ts:79](https://github.com/mrjo
 
 > **set** **layerMask**(`value`): `void`
 
-Defined in: [src/camera/abstract-camera-component.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L83)
+Defined in: [src/camera/abstract-camera-component.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L83)
 
 ##### Parameters
 
@@ -351,7 +351,7 @@ Defined in: [src/camera/abstract-camera-component.ts:83](https://github.com/mrjo
 
 > **get** **near**(): `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L38)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L38)
 
 近裁剪面距离（设置时校验 > 0 并触发重算）
 
@@ -363,7 +363,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:38](https://github.
 
 > **set** **near**(`near`): `void`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L42)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-frustum-camera-component.ts#L42)
 
 ##### Parameters
 
@@ -385,7 +385,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:42](https://github.
 
 > **destroy**(): `void`
 
-Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L46)
+Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L46)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -404,7 +404,7 @@ Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -426,7 +426,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L38)
 
 #### Returns
 
@@ -442,7 +442,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **setPerspectiveParams**(`fovInRadian?`, `aspect?`, `near?`, `far?`): `void`
 
-Defined in: [src/camera/perspective-camera-component.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L47)
+Defined in: [src/camera/perspective-camera-component.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L47)
 
 一次性设置透视投影参数。
 
@@ -482,7 +482,7 @@ Defined in: [src/camera/perspective-camera-component.ts:47](https://github.com/m
 
 > **updateMatrices**(): `void`
 
-Defined in: [src/camera/abstract-camera-component.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L103)
+Defined in: [src/camera/abstract-camera-component.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L103)
 
 按需重算视图矩阵、投影矩阵及其派生矩阵与视锥。
 
@@ -505,7 +505,7 @@ Defined in: [src/camera/abstract-camera-component.ts:103](https://github.com/mrj
 
 > **worldPerPixelAt**(`distance`, `pixelHeight`): `number`
 
-Defined in: [src/camera/perspective-camera-component.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L71)
+Defined in: [src/camera/perspective-camera-component.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/perspective-camera-component.ts#L71)
 
 指定深度处单像素对应的世界长度。
 
@@ -544,7 +544,7 @@ Defined in: [src/camera/perspective-camera-component.ts:71](https://github.com/m
 
 > **createRay**(`ndcX`, `ndcY`, `out`): [`Ray`](../../../math/ray/classes/Ray.md)
 
-Defined in: [src/camera/abstract-camera-component.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L139)
+Defined in: [src/camera/abstract-camera-component.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L139)
 
 由 NDC 构造世界空间射线并写入 `out`（不分配对象）。
 

@@ -8,7 +8,7 @@
 
 > **ProjectVecOnPlane**(`v`, `planeNormal`, `out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/algebra.ts:952](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L952)
+Defined in: [src/math/algebra.ts:952](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L952)
 
 向量 `v` 在平面上的投影（`planeNormal` 应归一化）。
 

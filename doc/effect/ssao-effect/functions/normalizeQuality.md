@@ -8,7 +8,7 @@
 
 > **normalizeQuality**(`value`): [`SSAO_QUALITY`](../enumerations/SSAO_QUALITY.md)
 
-Defined in: [src/effect/ssao-effect.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L68)
+Defined in: [src/effect/ssao-effect.ts:68](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L68)
 
 非法 / 未知档位回落到 `medium`（不抛错，避免配置拼写导致渲染中断）。
 

@@ -6,7 +6,7 @@
 
 # Enumeration: GPGPU\_STAGE
 
-Defined in: [src/gpgpu/gpgpu-config.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L14)
+Defined in: [src/gpgpu/gpgpu-config.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L14)
 
 计算作业在帧内的提交阶段
 
@@ -16,7 +16,7 @@ Defined in: [src/gpgpu/gpgpu-config.ts:14](https://github.com/mrjordia/luli.js/b
 
 > **POST\_GEOMETRY**: `"post-geometry"`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L18)
+Defined in: [src/gpgpu/gpgpu-config.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L18)
 
 几何之后、后处理之前：需要读取几何/深度结果的屏幕空间计算（预留）
 
@@ -26,7 +26,7 @@ Defined in: [src/gpgpu/gpgpu-config.ts:18](https://github.com/mrjordia/luli.js/b
 
 > **POST\_RENDER**: `"post-render"`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L20)
+Defined in: [src/gpgpu/gpgpu-config.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L20)
 
 后处理之后：帧级统计与回读（预留）
 
@@ -36,6 +36,6 @@ Defined in: [src/gpgpu/gpgpu-config.ts:20](https://github.com/mrjordia/luli.js/b
 
 > **PRE\_RENDER**: `"pre-render"`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L16)
+Defined in: [src/gpgpu/gpgpu-config.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L16)
 
 渲染之前（几何/阴影前）：迭代求解、模拟积分、空间哈希（首期唯一使用）

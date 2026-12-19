@@ -8,7 +8,7 @@
 
 > **createAbortError**(`message?`): `Error`
 
-Defined in: [src/asset/core/abort.ts:5](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/abort.ts#L5)
+Defined in: [src/asset/core/abort.ts:5](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/abort.ts#L5)
 
 统一的中止错误工具。
 浏览器与 Node 均可能提供 DOMException；没有时退回普通 Error。

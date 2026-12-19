@@ -8,7 +8,7 @@
 
 > **layerMaskOf**(...`indices`): `number`
 
-Defined in: src/layer.ts:67
+Defined in: [src/layer.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/layer.ts#L67)
 
 把若干层索引合并为一个掩码。
 

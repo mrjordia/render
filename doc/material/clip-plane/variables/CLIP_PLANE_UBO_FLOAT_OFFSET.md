@@ -8,6 +8,6 @@
 
 > `const` **CLIP\_PLANE\_UBO\_FLOAT\_OFFSET**: `number`
 
-Defined in: [src/material/clip-plane.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/clip-plane.ts#L22)
+Defined in: [src/material/clip-plane.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L22)
 
 clip 数据块在材质 UBO 中的起始 float 下标（32B / 4）

@@ -8,7 +8,7 @@
 
 > `const` **normalizeUrl**: (`url`, `baseUrl?`) => `string` = `normalizeAssetUrl`
 
-Defined in: [src/asset/core/asset-key.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-key.ts#L35)
+Defined in: [src/asset/core/asset-key.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-key.ts#L35)
 
 兼容简短命名。
 
