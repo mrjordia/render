@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / Set2
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / Set2
 
 # Function: Set2()
 
 > **Set2**(`out`, `v0`, `v1`): [`Vector2`](../../vector2/classes/Vector2.md)
 
-Defined in: [src/math/algebra.ts:1043](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L1043)
+Defined in: [src/math/algebra.ts:1043](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L1043)
 
 一次性设置 Vector2 的两个分量。
 

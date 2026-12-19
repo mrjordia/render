@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/entity](../README.md) / EntityQueryOptions
+[@fubojiao/render API文档](../../../modules.md) / [core/entity](../README.md) / EntityQueryOptions
 
 # Interface: EntityQueryOptions
 
-Defined in: [src/core/entity.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/entity.ts#L21)
+Defined in: [src/core/entity.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/entity.ts#L21)
 
 实体查询条件。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/entity.ts:21](https://github.com/mrjordia/luli.js/blob/581
 
 > `optional` **componentTypes?**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)[]
 
-Defined in: [src/core/entity.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/entity.ts#L25)
+Defined in: [src/core/entity.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/entity.ts#L25)
 
 需同时具备的组件类型集合（可选）
 
@@ -26,7 +26,7 @@ Defined in: [src/core/entity.ts:25](https://github.com/mrjordia/luli.js/blob/581
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/entity.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/entity.ts#L23)
+Defined in: [src/core/entity.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/entity.ts#L23)
 
 按名称精确匹配（可选）
 
@@ -36,6 +36,6 @@ Defined in: [src/core/entity.ts:23](https://github.com/mrjordia/luli.js/blob/581
 
 > `optional` **recursive?**: `boolean`
 
-Defined in: [src/core/entity.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/entity.ts#L27)
+Defined in: [src/core/entity.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/entity.ts#L27)
 
 是否递归查询子实体，默认 true

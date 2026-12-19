@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / FILTER\_MODE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / FILTER\_MODE
 
 # Enumeration: FILTER\_MODE
 
-Defined in: [src/constant.ts:702](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L702)
+Defined in: [src/constant.ts:702](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L702)
 
 过滤模式（线性 / 最近邻）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:702](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LINEAR**: `"linear"`
 
-Defined in: [src/constant.ts:703](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L703)
+Defined in: [src/constant.ts:703](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L703)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:703](https://github.com/mrjordia/luli.js/blob/58175
 
 > **NEAREST**: `"nearest"`
 
-Defined in: [src/constant.ts:704](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L704)
+Defined in: [src/constant.ts:704](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L704)

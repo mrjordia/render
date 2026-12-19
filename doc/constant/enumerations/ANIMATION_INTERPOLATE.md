@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / ANIMATION\_INTERPOLATE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / ANIMATION\_INTERPOLATE
 
 # Enumeration: ANIMATION\_INTERPOLATE
 
-Defined in: [src/constant.ts:795](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L795)
+Defined in: [src/constant.ts:795](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L795)
 
 动画关键帧插值方式（线性 / 步进 / 三次样条）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:795](https://github.com/mrjordia/luli.js/blob/58175
 
 > **CUBIC\_SPLINE**: `2`
 
-Defined in: [src/constant.ts:796](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L796)
+Defined in: [src/constant.ts:796](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L796)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:796](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LINEAR**: `0`
 
-Defined in: [src/constant.ts:796](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L796)
+Defined in: [src/constant.ts:796](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L796)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:796](https://github.com/mrjordia/luli.js/blob/58175
 
 > **STEP**: `1`
 
-Defined in: [src/constant.ts:796](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L796)
+Defined in: [src/constant.ts:796](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L796)

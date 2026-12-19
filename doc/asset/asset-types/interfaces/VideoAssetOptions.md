@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [asset/asset-types](../README.md) / VideoAssetOptions
+[@fubojiao/render API文档](../../../modules.md) / [asset/asset-types](../README.md) / VideoAssetOptions
 
 # Interface: VideoAssetOptions
 
-Defined in: [src/asset/asset-types.ts:107](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L107)
+Defined in: [src/asset/asset-types.ts:107](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L107)
 
 视频资产选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-types.ts:107](https://github.com/mrjordia/luli.js/b
 
 > `optional` **autoplay?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L111)
+Defined in: [src/asset/asset-types.ts:111](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L111)
 
 加载完成是否自动播放，默认 false
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/asset-types.ts:111](https://github.com/mrjordia/luli.js/b
 
 > `optional` **autoUpdate?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:116](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L116)
+Defined in: [src/asset/asset-types.ts:116](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L116)
 
 是否由 VideoAsset 自动上传视频帧，默认 true
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/asset-types.ts:116](https://github.com/mrjordia/luli.js/b
 
 > `optional` **crossOrigin?**: `string`
 
-Defined in: [src/asset/asset-types.ts:113](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L113)
+Defined in: [src/asset/asset-types.ts:113](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L113)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/asset-types.ts:113](https://github.com/mrjordia/luli.js/b
 
 > `optional` **fallback?**: `"reject"` \| `"black"`
 
-Defined in: [src/asset/asset-types.ts:118](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L118)
+Defined in: [src/asset/asset-types.ts:118](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L118)
 
 加载失败策略，默认 'reject'；暂未实现 black 兜底
 
@@ -54,7 +54,7 @@ Defined in: [src/asset/asset-types.ts:118](https://github.com/mrjordia/luli.js/b
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:108](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L108)
+Defined in: [src/asset/asset-types.ts:108](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L108)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/asset-types.ts:108](https://github.com/mrjordia/luli.js/b
 
 > `optional` **muted?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L109)
+Defined in: [src/asset/asset-types.ts:109](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L109)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/asset-types.ts:109](https://github.com/mrjordia/luli.js/b
 
 > `optional` **playsInline?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:112](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L112)
+Defined in: [src/asset/asset-types.ts:112](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L112)
 
 ***
 
@@ -78,4 +78,4 @@ Defined in: [src/asset/asset-types.ts:112](https://github.com/mrjordia/luli.js/b
 
 > `optional` **texture?**: `Partial`\<[`TextureCreateOptions`](../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>
 
-Defined in: [src/asset/asset-types.ts:114](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L114)
+Defined in: [src/asset/asset-types.ts:114](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L114)

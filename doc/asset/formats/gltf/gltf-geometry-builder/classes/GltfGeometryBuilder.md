@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-geometry-builder](../README.md) / GltfGeometryBuilder
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-geometry-builder](../README.md) / GltfGeometryBuilder
 
 # Class: GltfGeometryBuilder
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L82)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L82)
 
 glTF primitive -> 运行时几何体构建器。
 一次构建可复用同一个 AccessorReader 解码缓存。
@@ -17,7 +17,7 @@ glTF primitive -> 运行时几何体构建器。
 
 > **new GltfGeometryBuilder**(`json`, `buffers`, `options?`, `reader?`): `GltfGeometryBuilder`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L87)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L87)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:87](https://github.
 
 > **get** **reader**(): [`GltfAccessorReader`](../../gltf-accessor/classes/GltfAccessorReader.md)
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L98)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:98](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L98)
 
 ##### Returns
 
@@ -61,7 +61,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:98](https://github.
 
 > **buildAll**(`options?`): [`GltfGeometryBuildResult`](../interfaces/GltfGeometryBuildResult.md)[]
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:149](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L149)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:149](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L149)
 
 构建全部 mesh；默认先完成全部 CPU 解码，再统一创建 GPU Buffer
 
@@ -81,7 +81,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:149](https://github
 
 > **buildMesh**(`meshIndex`, `options?`): [`GltfGeometryBuildResult`](../interfaces/GltfGeometryBuildResult.md)[]
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:120](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L120)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:120](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L120)
 
 构建指定 mesh 的全部 primitive
 
@@ -105,7 +105,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:120](https://github
 
 > **buildPrimitive**(`meshIndex`, `primitiveIndex`, `options?`): [`GltfGeometryBuildResult`](../interfaces/GltfGeometryBuildResult.md) \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:103](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L103)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:103](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-geometry-builder.ts#L103)
 
 构建单个 primitive，失败时返回 null 并输出警告
 

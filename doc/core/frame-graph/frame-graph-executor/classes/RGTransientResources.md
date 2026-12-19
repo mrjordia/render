@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-executor](../README.md) / RGTransientResources
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-executor](../README.md) / RGTransientResources
 
 # Class: RGTransientResources
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:149](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L149)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:149](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L149)
 
 瞬态资源集合：按别名规划持有物理纹理，并按逻辑名解析视图。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:149](https://github.co
 
 > **new RGTransientResources**(`plan`, `createTexture`): `RGTransientResources`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:154](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L154)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:154](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L154)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:154](https://github.co
 
 > **get** **physicalBytes**(): `number`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:173](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L173)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:173](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L173)
 
 实际占用的物理字节。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:173](https://github.co
 
 > **get** **plan**(): [`RGAliasPlan`](../../frame-graph-memory/interfaces/RGAliasPlan.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:163](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L163)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:163](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L163)
 
 ##### Returns
 
@@ -70,7 +70,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:163](https://github.co
 
 > **get** **textureCount**(): `number`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:168](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L168)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:168](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L168)
 
 已创建的物理纹理数量。
 
@@ -84,7 +84,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:168](https://github.co
 
 > **destroy**(): `void`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:192](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L192)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:192](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L192)
 
 #### Returns
 
@@ -96,7 +96,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:192](https://github.co
 
 > **viewOf**(`name`): `GPUTextureView`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:178](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L178)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:178](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L178)
 
 逻辑资源 → 物理视图。
 

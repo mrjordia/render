@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/pass/post-chain-pass](../README.md) / PostChainPass
+[@fubojiao/render API文档](../../../../modules.md) / [core/pass/post-chain-pass](../README.md) / PostChainPass
 
 # Class: PostChainPass
 
-Defined in: [src/core/pass/post-chain-pass.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L88)
+Defined in: [src/core/pass/post-chain-pass.ts:88](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L88)
 
 与旧 `PostProcessPass` 的关系：
 - 复用同一 `PASS_NAME.POST_PROCESS` / `PASS_PRIORITY.POST_PROCESS`，
@@ -39,7 +39,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:88](https://github.com/mrjordia/lu
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -51,7 +51,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -63,7 +63,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > **lastExecuted**: `string`[] = `[]`
 
-Defined in: [src/core/pass/post-chain-pass.ts:118](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L118)
+Defined in: [src/core/pass/post-chain-pass.ts:118](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L118)
 
 上一帧执行诊断（统计消费）。
 
@@ -73,7 +73,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:118](https://github.com/mrjordia/l
 
 > **lastSkipped**: `string`[] = `[]`
 
-Defined in: [src/core/pass/post-chain-pass.ts:119](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L119)
+Defined in: [src/core/pass/post-chain-pass.ts:119](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L119)
 
 ***
 
@@ -81,7 +81,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:119](https://github.com/mrjordia/l
 
 > `readonly` **name**: [`POST_PROCESS`](../../../../constant/enumerations/PASS_NAME.md#post_process) = `PASS_NAME.POST_PROCESS`
 
-Defined in: [src/core/pass/post-chain-pass.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L89)
+Defined in: [src/core/pass/post-chain-pass.ts:89](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L89)
 
 #### Overrides
 
@@ -93,7 +93,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:89](https://github.com/mrjordia/lu
 
 > `readonly` **priority**: [`POST_PROCESS`](../../../../constant/enumerations/PASS_PRIORITY.md#post_process) = `PASS_PRIORITY.POST_PROCESS`
 
-Defined in: [src/core/pass/post-chain-pass.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L90)
+Defined in: [src/core/pass/post-chain-pass.ts:90](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L90)
 
 #### Overrides
 
@@ -107,7 +107,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:90](https://github.com/mrjordia/lu
 
 > **get** **aliasPlan**(): [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`RGAliasPlan`](../../../frame-graph/frame-graph-memory/interfaces/RGAliasPlan.md)\>
 
-Defined in: [src/core/pass/post-chain-pass.ts:152](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L152)
+Defined in: [src/core/pass/post-chain-pass.ts:152](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L152)
 
 别名规划（诊断用）。
 
@@ -123,7 +123,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:152](https://github.com/mrjordia/l
 
 > **get** **compileResult**(): [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`RGCompileResult`](../../../frame-graph/frame-graph-types/interfaces/RGCompileResult.md)\>
 
-Defined in: [src/core/pass/post-chain-pass.ts:147](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L147)
+Defined in: [src/core/pass/post-chain-pass.ts:147](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L147)
 
 编译结果（诊断用）。
 
@@ -139,7 +139,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:147](https://github.com/mrjordia/l
 
 > **get** **effects**(): readonly [`RGPostEffect`](../../../frame-graph/frame-graph-chain/interfaces/RGPostEffect.md)[]
 
-Defined in: [src/core/pass/post-chain-pass.ts:142](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L142)
+Defined in: [src/core/pass/post-chain-pass.ts:142](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L142)
 
 ##### Returns
 
@@ -153,7 +153,7 @@ readonly [`RGPostEffect`](../../../frame-graph/frame-graph-chain/interfaces/RGPo
 
 > **get** **stats**(): [`FrameGraphStatsSnapshot`](../../../frame-graph/frame-graph-stats/interfaces/FrameGraphStatsSnapshot.md)
 
-Defined in: [src/core/pass/post-chain-pass.ts:248](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L248)
+Defined in: [src/core/pass/post-chain-pass.ts:248](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L248)
 
 最近一次统计快照（`engine.frameGraphStats` 消费）。
 
@@ -167,7 +167,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:248](https://github.com/mrjordia/l
 
 > **addEffect**(`effect`): `this`
 
-Defined in: [src/core/pass/post-chain-pass.ts:136](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L136)
+Defined in: [src/core/pass/post-chain-pass.ts:136](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L136)
 
 添加后处理效果（按添加顺序执行）。
 
@@ -187,7 +187,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:136](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/post-chain-pass.ts:271](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L271)
+Defined in: [src/core/pass/post-chain-pass.ts:271](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L271)
 
 #### Returns
 
@@ -203,7 +203,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:271](https://github.com/mrjordia/l
 
 > **getResultView**(): `GPUTextureView` \| `null`
 
-Defined in: [src/core/pass/post-chain-pass.ts:157](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L157)
+Defined in: [src/core/pass/post-chain-pass.ts:157](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L157)
 
 链的最终颜色视图；无有效效果时为 null。
 
@@ -217,7 +217,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:157](https://github.com/mrjordia/l
 
 > **prepare**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/post-chain-pass.ts:161](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L161)
+Defined in: [src/core/pass/post-chain-pass.ts:161](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L161)
 
 #### Parameters
 
@@ -243,7 +243,7 @@ Defined in: [src/core/pass/post-chain-pass.ts:161](https://github.com/mrjordia/l
 
 > **render**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/post-chain-pass.ts:178](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L178)
+Defined in: [src/core/pass/post-chain-pass.ts:178](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L178)
 
 #### Parameters
 

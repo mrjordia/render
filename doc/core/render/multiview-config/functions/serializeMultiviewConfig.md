@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/multiview-config](../README.md) / serializeMultiviewConfig
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/multiview-config](../README.md) / serializeMultiviewConfig
 
 # Function: serializeMultiviewConfig()
 
 > **serializeMultiviewConfig**(`config`): [`MultiviewConfig`](../interfaces/MultiviewConfig.md)
 
-Defined in: [src/core/render/multiview-config.ts:170](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-config.ts#L170)
+Defined in: [src/core/render/multiview-config.ts:170](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-config.ts#L170)
 
 序列化为纯数据配置（只含已知字段，可写入 JSON / 配置存储）。
 

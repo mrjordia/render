@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [animation/animation-clip](../README.md) / AnimationClip
+[@fubojiao/render API文档](../../../modules.md) / [animation/animation-clip](../README.md) / AnimationClip
 
 # Class: AnimationClip
 
-Defined in: [src/animation/animation-clip.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L28)
+Defined in: [src/animation/animation-clip.ts:28](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L28)
 
 AnimationClip：一组通用动画通道 + 关键帧事件。
 
@@ -19,7 +19,7 @@ AnimationClip：一组通用动画通道 + 关键帧事件。
 
 > **new AnimationClip**(`name`, `wrapMode`): `AnimationClip`
 
-Defined in: [src/animation/animation-clip.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L42)
+Defined in: [src/animation/animation-clip.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L42)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/animation/animation-clip.ts:42](https://github.com/mrjordia/lul
 
 > `readonly` **channels**: [`AnimationChannel`](../../animation-channel/interfaces/AnimationChannel.md)[] = `[]`
 
-Defined in: [src/animation/animation-clip.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L32)
+Defined in: [src/animation/animation-clip.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L32)
 
 ***
 
@@ -49,7 +49,7 @@ Defined in: [src/animation/animation-clip.ts:32](https://github.com/mrjordia/lul
 
 > **duration**: `number`
 
-Defined in: [src/animation/animation-clip.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L30)
+Defined in: [src/animation/animation-clip.ts:30](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L30)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/animation/animation-clip.ts:30](https://github.com/mrjordia/lul
 
 > **events**: [`AnimationKeyframeEvent`](../interfaces/AnimationKeyframeEvent.md)[] = `[]`
 
-Defined in: [src/animation/animation-clip.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L36)
+Defined in: [src/animation/animation-clip.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L36)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [src/animation/animation-clip.ts:36](https://github.com/mrjordia/lul
 
 > **hasBoneChannels**: `boolean` = `false`
 
-Defined in: [src/animation/animation-clip.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L35)
+Defined in: [src/animation/animation-clip.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L35)
 
 是否包含骨骼 TRS 通道（决定是否需要骨架求解）
 
@@ -75,7 +75,7 @@ Defined in: [src/animation/animation-clip.ts:35](https://github.com/mrjordia/lul
 
 > **name**: `string`
 
-Defined in: [src/animation/animation-clip.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L29)
+Defined in: [src/animation/animation-clip.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L29)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: [src/animation/animation-clip.ts:29](https://github.com/mrjordia/lul
 
 > `readonly` **nonBoneChannels**: [`AnimationChannel`](../../animation-channel/interfaces/AnimationChannel.md)[] = `[]`
 
-Defined in: [src/animation/animation-clip.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L33)
+Defined in: [src/animation/animation-clip.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L33)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [src/animation/animation-clip.ts:33](https://github.com/mrjordia/lul
 
 > **wrapMode**: [`ANIMATION_WRAP`](../../../constant/enumerations/ANIMATION_WRAP.md)
 
-Defined in: [src/animation/animation-clip.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L31)
+Defined in: [src/animation/animation-clip.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L31)
 
 ## Methods
 
@@ -99,7 +99,7 @@ Defined in: [src/animation/animation-clip.ts:31](https://github.com/mrjordia/lul
 
 > **addChannel**(`channel`): `boolean`
 
-Defined in: [src/animation/animation-clip.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L51)
+Defined in: [src/animation/animation-clip.ts:51](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L51)
 
 添加通道；目标重复时拒绝并返回 false。
 
@@ -121,7 +121,7 @@ Defined in: [src/animation/animation-clip.ts:51](https://github.com/mrjordia/lul
 
 > **addEvent**(`event`): `this`
 
-Defined in: [src/animation/animation-clip.ts:108](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L108)
+Defined in: [src/animation/animation-clip.ts:108](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L108)
 
 ##### Parameters
 
@@ -137,7 +137,7 @@ Defined in: [src/animation/animation-clip.ts:108](https://github.com/mrjordia/lu
 
 > **addEvent**(`name`, `time`, `data?`): `this`
 
-Defined in: [src/animation/animation-clip.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L109)
+Defined in: [src/animation/animation-clip.ts:109](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L109)
 
 ##### Parameters
 
@@ -163,7 +163,7 @@ Defined in: [src/animation/animation-clip.ts:109](https://github.com/mrjordia/lu
 
 > **clearEvents**(): `this`
 
-Defined in: [src/animation/animation-clip.ts:141](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L141)
+Defined in: [src/animation/animation-clip.ts:141](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L141)
 
 #### Returns
 
@@ -175,7 +175,7 @@ Defined in: [src/animation/animation-clip.ts:141](https://github.com/mrjordia/lu
 
 > **getBoneChannel**(`boneIndex`, `trackType`): [`AnimationChannel`](../../animation-channel/interfaces/AnimationChannel.md) \| `null`
 
-Defined in: [src/animation/animation-clip.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L89)
+Defined in: [src/animation/animation-clip.ts:89](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L89)
 
 O(1) 获取骨骼 TRS 通道
 
@@ -199,7 +199,7 @@ O(1) 获取骨骼 TRS 通道
 
 > **getChannel**(`target`): [`AnimationChannel`](../../animation-channel/interfaces/AnimationChannel.md) \| `null`
 
-Defined in: [src/animation/animation-clip.ts:97](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L97)
+Defined in: [src/animation/animation-clip.ts:97](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L97)
 
 按 target 获取通道
 
@@ -219,7 +219,7 @@ Defined in: [src/animation/animation-clip.ts:97](https://github.com/mrjordia/lul
 
 > **getChannelsByKindAndKey**(`kind`, `key`): [`AnimationChannel`](../../animation-channel/interfaces/AnimationChannel.md)[]
 
-Defined in: [src/animation/animation-clip.ts:102](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L102)
+Defined in: [src/animation/animation-clip.ts:102](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L102)
 
 获取某个 target 的通道列表（同一 target 的 index 不同）
 
@@ -243,7 +243,7 @@ Defined in: [src/animation/animation-clip.ts:102](https://github.com/mrjordia/lu
 
 > **getEventsByName**(`name`): [`AnimationKeyframeEvent`](../interfaces/AnimationKeyframeEvent.md)[]
 
-Defined in: [src/animation/animation-clip.ts:137](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L137)
+Defined in: [src/animation/animation-clip.ts:137](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L137)
 
 #### Parameters
 
@@ -261,7 +261,7 @@ Defined in: [src/animation/animation-clip.ts:137](https://github.com/mrjordia/lu
 
 > **removeEvent**(`name`): `this`
 
-Defined in: [src/animation/animation-clip.ts:130](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-clip.ts#L130)
+Defined in: [src/animation/animation-clip.ts:130](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-clip.ts#L130)
 
 #### Parameters
 

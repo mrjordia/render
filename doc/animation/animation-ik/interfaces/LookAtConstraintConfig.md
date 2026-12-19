@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [animation/animation-ik](../README.md) / LookAtConstraintConfig
+[@fubojiao/render API文档](../../../modules.md) / [animation/animation-ik](../README.md) / LookAtConstraintConfig
 
 # Interface: LookAtConstraintConfig
 
-Defined in: [src/animation/animation-ik.ts:402](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L402)
+Defined in: [src/animation/animation-ik.ts:402](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L402)
 
 LookAt 约束配置。
 
@@ -16,7 +16,7 @@ LookAt 约束配置。
 
 > **bone**: `string` \| `number`
 
-Defined in: [src/animation/animation-ik.ts:403](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L403)
+Defined in: [src/animation/animation-ik.ts:403](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L403)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-ik.ts:403](https://github.com/mrjordia/luli
 
 > `optional` **enabled?**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:409](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L409)
+Defined in: [src/animation/animation-ik.ts:409](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L409)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/animation/animation-ik.ts:409](https://github.com/mrjordia/luli
 
 > `optional` **forwardAxis?**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:407](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L407)
+Defined in: [src/animation/animation-ik.ts:407](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L407)
 
 骨骼本地前向轴，默认 +Z
 
@@ -42,7 +42,7 @@ Defined in: [src/animation/animation-ik.ts:407](https://github.com/mrjordia/luli
 
 > `optional` **influence?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:408](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L408)
+Defined in: [src/animation/animation-ik.ts:408](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L408)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/animation/animation-ik.ts:408](https://github.com/mrjordia/luli
 
 > `optional` **order?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:410](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L410)
+Defined in: [src/animation/animation-ik.ts:410](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L410)
 
 ***
 
@@ -58,6 +58,6 @@ Defined in: [src/animation/animation-ik.ts:410](https://github.com/mrjordia/luli
 
 > **target**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:405](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L405)
+Defined in: [src/animation/animation-ik.ts:405](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-ik.ts#L405)
 
 mesh 空间目标点

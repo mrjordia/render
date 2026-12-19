@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / RESOURCE\_TYPE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / RESOURCE\_TYPE
 
 # Enumeration: RESOURCE\_TYPE
 
-Defined in: [src/constant.ts:316](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L316)
+Defined in: [src/constant.ts:316](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L316)
 
 资源类型标识（GPU 资源与部分 CPU 资源，供 ResourceManager 分类管理）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:316](https://github.com/mrjordia/luli.js/blob/58175
 
 > **ANIMATION\_CLIP**: `"animationClip"`
 
-Defined in: [src/constant.ts:327](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L327)
+Defined in: [src/constant.ts:327](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L327)
 
 动画剪辑（CPU 资源，可复用于多个动画实例）
 
@@ -26,7 +26,7 @@ Defined in: [src/constant.ts:327](https://github.com/mrjordia/luli.js/blob/58175
 
 > **BIND\_GROUP\_LAYOUT**: `"bindGroupLayout"`
 
-Defined in: [src/constant.ts:323](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L323)
+Defined in: [src/constant.ts:323](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L323)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/constant.ts:323](https://github.com/mrjordia/luli.js/blob/58175
 
 > **BUFFER**: `"buffer"`
 
-Defined in: [src/constant.ts:317](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L317)
+Defined in: [src/constant.ts:317](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L317)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/constant.ts:317](https://github.com/mrjordia/luli.js/blob/58175
 
 > **COMPUTE\_PIPELINE**: `"computePipeline"`
 
-Defined in: [src/constant.ts:322](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L322)
+Defined in: [src/constant.ts:322](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L322)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/constant.ts:322](https://github.com/mrjordia/luli.js/blob/58175
 
 > **MODEL**: `"model"`
 
-Defined in: [src/constant.ts:329](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L329)
+Defined in: [src/constant.ts:329](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L329)
 
 模型资源（glTF/GLB 解析结果及其实例化模板）
 
@@ -60,7 +60,7 @@ Defined in: [src/constant.ts:329](https://github.com/mrjordia/luli.js/blob/58175
 
 > **PIPELINE\_LAYOUT**: `"pipelineLayout"`
 
-Defined in: [src/constant.ts:320](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L320)
+Defined in: [src/constant.ts:320](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L320)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/constant.ts:320](https://github.com/mrjordia/luli.js/blob/58175
 
 > **RENDER\_PIPELINE**: `"renderPipeline"`
 
-Defined in: [src/constant.ts:321](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L321)
+Defined in: [src/constant.ts:321](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L321)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/constant.ts:321](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SAMPLER**: `"sampler"`
 
-Defined in: [src/constant.ts:319](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L319)
+Defined in: [src/constant.ts:319](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L319)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/constant.ts:319](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SKELETON**: `"skeleton"`
 
-Defined in: [src/constant.ts:325](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L325)
+Defined in: [src/constant.ts:325](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L325)
 
 骨架（CPU 资源，可复用于多个蒙皮实例）
 
@@ -94,4 +94,4 @@ Defined in: [src/constant.ts:325](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TEXTURE**: `"texture"`
 
-Defined in: [src/constant.ts:318](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L318)
+Defined in: [src/constant.ts:318](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L318)

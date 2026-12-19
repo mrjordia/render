@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfBuffer
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfBuffer
 
 # Interface: GltfBuffer
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:128](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L128)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:128](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L128)
 
 glTF 缓冲（外部 / 内嵌二进制数据）。
 
@@ -20,7 +20,7 @@ glTF 缓冲（外部 / 内嵌二进制数据）。
 
 > **byteLength**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:131](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L131)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:131](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L131)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:131](https://github.com/mrjord
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > `optional` **name?**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:129](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L129)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:129](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L129)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:129](https://github.com/mrjord
 
 > `optional` **uri?**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:130](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L130)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:130](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L130)

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-resources](../README.md) / AnimationClipResource
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-resources](../README.md) / AnimationClipResource
 
 # Class: AnimationClipResource
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L61)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L61)
 
 可复用的动画剪辑资源包装。
 
@@ -25,7 +25,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:61](https://github.com/mrj
 
 > **new AnimationClipResource**(`name`, `result`): `AnimationClipResource`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L69)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:69](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L69)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:69](https://github.com/mrj
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L16)
+Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L16)
 
 #### Inherited from
 
@@ -67,7 +67,7 @@ Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjor
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -79,7 +79,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > `readonly` **name**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L70)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:70](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L70)
 
 资源名称（用于调试 / 缓存键）
 
@@ -89,7 +89,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:70](https://github.com/mrj
 
 > `readonly` **result**: [`GltfAnimationBuildResult`](../../gltf-animation-builder/interfaces/GltfAnimationBuildResult.md)
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L71)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:71](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L71)
 
 动画构建结果
 
@@ -99,7 +99,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:71](https://github.com/mrj
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -114,7 +114,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`ANIMATION_CLIP`](../../../../../constant/enumerations/RESOURCE_TYPE.md#animation_clip) = `RESOURCE_TYPE.ANIMATION_CLIP`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L63)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:63](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L63)
 
 资源类型（`ANIMATION_CLIP`）。
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:63](https://github.com/mrj
 
 > **get** **clip**(): [`AnimationClip`](../../../../../animation/animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L81)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:81](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L81)
 
 底层动画剪辑对象。
 
@@ -146,7 +146,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:81](https://github.com/mrj
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L86)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:86](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L86)
 
 标记为已销毁（纯 CPU 数据，无 GPU 资源需要释放）。
 
@@ -164,7 +164,7 @@ Defined in: [src/asset/formats/gltf/gltf-resources.ts:86](https://github.com/mrj
 
 > **recreate**(): `void`
 
-Defined in: [src/asset/formats/gltf/gltf-resources.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-resources.ts#L91)
+Defined in: [src/asset/formats/gltf/gltf-resources.ts:91](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-resources.ts#L91)
 
 设备恢复时调用：纯 CPU 数据无需重建，仅递增 revision 通知依赖方。
 

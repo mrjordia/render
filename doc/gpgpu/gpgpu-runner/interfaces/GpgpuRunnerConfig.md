@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [gpgpu/gpgpu-runner](../README.md) / GpgpuRunnerConfig
+[@fubojiao/render API文档](../../../modules.md) / [gpgpu/gpgpu-runner](../README.md) / GpgpuRunnerConfig
 
 # Interface: GpgpuRunnerConfig
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L8)
+Defined in: [src/gpgpu/gpgpu-runner.ts:8](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L8)
 
 GPGPU 运行器配置。
 
@@ -16,7 +16,7 @@ GPGPU 运行器配置。
 
 > `optional` **name?**: `string`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L10)
+Defined in: [src/gpgpu/gpgpu-runner.ts:10](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L10)
 
 调试标签
 
@@ -26,7 +26,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:10](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onEnqueue?**: (`queue`) => `number`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L17)
+Defined in: [src/gpgpu/gpgpu-runner.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L17)
 
 自定义入队（用于 Ping-Pong 多步迭代等无法用固定作业列表表达的场景）。
 在固定作业之后、回读之前调用；返回值计入入队数量。
@@ -47,7 +47,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:17](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onUpdate?**: (`delta`, `frameId`) => `void`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L12)
+Defined in: [src/gpgpu/gpgpu-runner.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L12)
 
 每帧更新回调（打包 uniform / 更新 dispatch 规模）
 
@@ -71,7 +71,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:12](https://github.com/mrjordia/luli.js/b
 
 > `optional` **readback?**: [`GpgpuReadback`](../../gpgpu-readback/classes/GpgpuReadback.md)
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L19)
+Defined in: [src/gpgpu/gpgpu-runner.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L19)
 
 共享回读队列；省略时 Runner 自建并负责销毁
 
@@ -81,6 +81,6 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:19](https://github.com/mrjordia/luli.js/b
 
 > `optional` **readbackConfig?**: [`GpgpuReadbackConfig`](../../gpgpu-readback/interfaces/GpgpuReadbackConfig.md)
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L21)
+Defined in: [src/gpgpu/gpgpu-runner.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L21)
 
 自建回读队列的配置（提供 `readback` 时忽略）

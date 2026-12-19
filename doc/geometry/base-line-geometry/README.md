@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / geometry/base-line-geometry
+[@fubojiao/render API文档](../../modules.md) / geometry/base-line-geometry
 
 # geometry/base-line-geometry
 

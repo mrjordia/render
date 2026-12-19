@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / color/tone-mapping
+[@fubojiao/render API文档](../../modules.md) / color/tone-mapping
 
 # color/tone-mapping
 

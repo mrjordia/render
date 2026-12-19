@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / GPU\_POWER\_PREFERENCE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / GPU\_POWER\_PREFERENCE
 
 # Enumeration: GPU\_POWER\_PREFERENCE
 
-Defined in: [src/constant.ts:164](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L164)
+Defined in: [src/constant.ts:164](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L164)
 
 GPU 功耗偏好（对应 `requestAdapter` 的 `powerPreference`）。
 
@@ -16,7 +16,7 @@ GPU 功耗偏好（对应 `requestAdapter` 的 `powerPreference`）。
 
 > **HIGH\_PERFORMANCE**: `"high-performance"`
 
-Defined in: [src/constant.ts:165](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L165)
+Defined in: [src/constant.ts:165](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L165)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:165](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LOW\_POWER**: `"low-power"`
 
-Defined in: [src/constant.ts:166](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L166)
+Defined in: [src/constant.ts:166](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L166)

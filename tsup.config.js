@@ -1,9 +1,9 @@
 const { defineConfig } = require('tsup');
 
 module.exports = defineConfig({
-  entry: { luli: 'src/index.ts' },
+  entry: { render: 'src/index.ts' },
   format: ['cjs', 'esm', 'iife'],
-  globalName: 'luli',
+  globalName: 'render',
   dts: true,
   splitting: false,
   bundle: true,

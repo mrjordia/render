@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BIND\_RESOURCE\_KIND
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BIND\_RESOURCE\_KIND
 
 # Enumeration: MATERIAL\_BIND\_RESOURCE\_KIND
 
-Defined in: [src/constant.ts:667](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L667)
+Defined in: [src/constant.ts:667](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L667)
 
 材质绑定资源种类（UBO / 采样器 / 2D 纹理 / cube 纹理）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:667](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SAMPLER**: `1`
 
-Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L668)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L668)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TEXTURE\_2D**: `2`
 
-Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L668)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L668)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TEXTURE\_CUBE**: `3`
 
-Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L668)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L668)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/58175
 
 > **UBO**: `0`
 
-Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L668)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L668)

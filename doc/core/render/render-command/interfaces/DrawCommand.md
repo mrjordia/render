@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/render-command](../README.md) / DrawCommand
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/render-command](../README.md) / DrawCommand
 
 # Interface: DrawCommand
 
-Defined in: [src/core/render/render-command.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L51)
+Defined in: [src/core/render/render-command.ts:51](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L51)
 
 绘制命令：几何 + 材质 + 变换 + 相机 / 灯光系统，供队列排序后编码为 draw。
 
@@ -25,7 +25,7 @@ Defined in: [src/core/render/render-command.ts:51](https://github.com/mrjordia/l
 
 > **cameraSystem**: [`CameraSystem`](../../../system/camera-system/classes/CameraSystem.md)
 
-Defined in: [src/core/render/render-command.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L65)
+Defined in: [src/core/render/render-command.ts:65](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L65)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/core/render/render-command.ts:65](https://github.com/mrjordia/l
 
 > `optional` **drawRange?**: `object`
 
-Defined in: [src/core/render/render-command.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L72)
+Defined in: [src/core/render/render-command.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L72)
 
 子网格索引绘制范围；省略时绘制整几何体。
 
@@ -55,7 +55,7 @@ Defined in: [src/core/render/render-command.ts:72](https://github.com/mrjordia/l
 
 > **geometry**: [`RenderableGeometry`](../../../../geometry/renderable-geometry/interfaces/RenderableGeometry.md)
 
-Defined in: [src/core/render/render-command.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L62)
+Defined in: [src/core/render/render-command.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L62)
 
 ***
 
@@ -63,7 +63,7 @@ Defined in: [src/core/render/render-command.ts:62](https://github.com/mrjordia/l
 
 > **lightSystem**: [`LightSystem`](../../../system/light-system/classes/LightSystem.md)
 
-Defined in: [src/core/render/render-command.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L66)
+Defined in: [src/core/render/render-command.ts:66](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L66)
 
 ***
 
@@ -71,7 +71,7 @@ Defined in: [src/core/render/render-command.ts:66](https://github.com/mrjordia/l
 
 > **material**: [`AbstractMaterial`](../../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/core/render/render-command.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L63)
+Defined in: [src/core/render/render-command.ts:63](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L63)
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/core/render/render-command.ts:63](https://github.com/mrjordia/l
 
 > **objectData**: [`ObjectData`](../../../system/object-data/classes/ObjectData.md)
 
-Defined in: [src/core/render/render-command.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L64)
+Defined in: [src/core/render/render-command.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L64)
 
 ***
 
@@ -87,7 +87,7 @@ Defined in: [src/core/render/render-command.ts:64](https://github.com/mrjordia/l
 
 > **passPriority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/render/render-command.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L53)
+Defined in: [src/core/render/render-command.ts:53](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L53)
 
 ***
 
@@ -95,7 +95,7 @@ Defined in: [src/core/render/render-command.ts:53](https://github.com/mrjordia/l
 
 > **renderingGroupId**: `number`
 
-Defined in: [src/core/render/render-command.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L54)
+Defined in: [src/core/render/render-command.ts:54](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L54)
 
 ***
 
@@ -103,7 +103,7 @@ Defined in: [src/core/render/render-command.ts:54](https://github.com/mrjordia/l
 
 > `optional` **sortOrder?**: `number`
 
-Defined in: [src/core/render/render-command.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L60)
+Defined in: [src/core/render/render-command.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L60)
 
 绘制顺序（= 组件 renderOrder + 材质 renderOrder）。
 作为排序的首关键字，用于多趟绘制（模板 mask → 封口 → 正常物体）；
@@ -115,7 +115,7 @@ Defined in: [src/core/render/render-command.ts:60](https://github.com/mrjordia/l
 
 > `optional` **subMeshIndex?**: `number`
 
-Defined in: [src/core/render/render-command.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L70)
+Defined in: [src/core/render/render-command.ts:70](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L70)
 
 子网格下标（`geometry.subMeshes` 下标；整几何体绘制时省略），用作排序稳定 tie-breaker。
 
@@ -125,7 +125,7 @@ Defined in: [src/core/render/render-command.ts:70](https://github.com/mrjordia/l
 
 > **type**: [`DRAW`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#draw) \| [`DRAW_INDEXED`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#draw_indexed)
 
-Defined in: [src/core/render/render-command.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L52)
+Defined in: [src/core/render/render-command.ts:52](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L52)
 
 ***
 
@@ -133,7 +133,7 @@ Defined in: [src/core/render/render-command.ts:52](https://github.com/mrjordia/l
 
 > **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/render/render-command.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L67)
+Defined in: [src/core/render/render-command.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L67)
 
 ***
 
@@ -141,7 +141,7 @@ Defined in: [src/core/render/render-command.ts:67](https://github.com/mrjordia/l
 
 > **viewZ**: `number`
 
-Defined in: [src/core/render/render-command.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L61)
+Defined in: [src/core/render/render-command.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L61)
 
 ***
 
@@ -149,4 +149,4 @@ Defined in: [src/core/render/render-command.ts:61](https://github.com/mrjordia/l
 
 > **worldMatrix**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/render/render-command.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L68)
+Defined in: [src/core/render/render-command.ts:68](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L68)

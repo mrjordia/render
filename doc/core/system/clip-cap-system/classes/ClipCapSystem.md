@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/system/clip-cap-system](../README.md) / ClipCapSystem
+[@fubojiao/render API文档](../../../../modules.md) / [core/system/clip-cap-system](../README.md) / ClipCapSystem
 
 # Class: ClipCapSystem
 
-Defined in: [src/core/system/clip-cap-system.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/clip-cap-system.ts#L17)
+Defined in: [src/core/system/clip-cap-system.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/clip-cap-system.ts#L17)
 
 裁剪封口同步系统。
 
@@ -37,7 +37,7 @@ Defined in: [src/core/system/clip-cap-system.ts:17](https://github.com/mrjordia/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -49,7 +49,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`CLIP_CAP`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#clip_cap) = `SYSTEM_PRIORITY.CLIP_CAP`
 
-Defined in: [src/core/system/clip-cap-system.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/clip-cap-system.ts#L19)
+Defined in: [src/core/system/clip-cap-system.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/clip-cap-system.ts#L19)
 
 #### Overrides
 
@@ -61,7 +61,7 @@ Defined in: [src/core/system/clip-cap-system.ts:19](https://github.com/mrjordia/
 
 > `readonly` **type**: [`CLIP_CAP`](../../../../constant/enumerations/SYSTEM_TYPE.md#clip_cap) = `SYSTEM_TYPE.CLIP_CAP`
 
-Defined in: [src/core/system/clip-cap-system.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/clip-cap-system.ts#L18)
+Defined in: [src/core/system/clip-cap-system.ts:18](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/clip-cap-system.ts#L18)
 
 #### Overrides
 
@@ -73,7 +73,7 @@ Defined in: [src/core/system/clip-cap-system.ts:18](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L31)
+Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L31)
 
 #### Returns
 
@@ -89,7 +89,7 @@ Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`_delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/clip-cap-system.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/clip-cap-system.ts#L21)
+Defined in: [src/core/system/clip-cap-system.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/clip-cap-system.ts#L21)
 
 #### Parameters
 

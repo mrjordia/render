@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [layer](../README.md) / layerMaskOf
+[@fubojiao/render API文档](../../modules.md) / [layer](../README.md) / layerMaskOf
 
 # Function: layerMaskOf()
 
 > **layerMaskOf**(...`indices`): `number`
 
-Defined in: [src/layer.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/layer.ts#L67)
+Defined in: [src/layer.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/layer.ts#L67)
 
 把若干层索引合并为一个掩码。
 

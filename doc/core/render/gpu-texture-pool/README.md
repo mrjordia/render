@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/render/gpu-texture-pool
+[@fubojiao/render API文档](../../../modules.md) / core/render/gpu-texture-pool
 
 # core/render/gpu-texture-pool
 

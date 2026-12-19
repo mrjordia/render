@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [animation/animation-target](../README.md) / AnimationTarget
+[@fubojiao/render API文档](../../../modules.md) / [animation/animation-target](../README.md) / AnimationTarget
 
 # Interface: AnimationTarget
 
-Defined in: [src/animation/animation-target.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-target.ts#L41)
+Defined in: [src/animation/animation-target.ts:41](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-target.ts#L41)
 
 通用动画目标。
 - BONE：key = 骨骼索引，property = translation / rotation / scale；
@@ -21,7 +21,7 @@ Defined in: [src/animation/animation-target.ts:41](https://github.com/mrjordia/l
 
 > `optional` **index?**: `number`
 
-Defined in: [src/animation/animation-target.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-target.ts#L49)
+Defined in: [src/animation/animation-target.ts:49](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-target.ts#L49)
 
 可选数组下标（morph 权重、材质数组属性等）
 
@@ -31,7 +31,7 @@ Defined in: [src/animation/animation-target.ts:49](https://github.com/mrjordia/l
 
 > **key**: `string` \| `number`
 
-Defined in: [src/animation/animation-target.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-target.ts#L45)
+Defined in: [src/animation/animation-target.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-target.ts#L45)
 
 目标标识（骨骼索引 / 节点 key / 材质 key 等）。
 
@@ -41,7 +41,7 @@ Defined in: [src/animation/animation-target.ts:45](https://github.com/mrjordia/l
 
 > **kind**: [`ANIMATION_TARGET_KIND`](../enumerations/ANIMATION_TARGET_KIND.md)
 
-Defined in: [src/animation/animation-target.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-target.ts#L43)
+Defined in: [src/animation/animation-target.ts:43](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-target.ts#L43)
 
 目标种类。
 
@@ -51,6 +51,6 @@ Defined in: [src/animation/animation-target.ts:43](https://github.com/mrjordia/l
 
 > **property**: `string`
 
-Defined in: [src/animation/animation-target.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-target.ts#L47)
+Defined in: [src/animation/animation-target.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-target.ts#L47)
 
 属性名（如 translation / rotation / scale / weights）。

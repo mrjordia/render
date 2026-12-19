@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [asset/asset-loader](../README.md) / AssetLoader
+[@fubojiao/render API文档](../../../modules.md) / [asset/asset-loader](../README.md) / AssetLoader
 
 # Interface: AssetLoader\<K, V\>
 
-Defined in: [src/asset/asset-loader.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L68)
+Defined in: [src/asset/asset-loader.ts:68](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L68)
 
 分散入口：带缓存与引用计数。
 实现类必须通过 AssetStore 获取/释放资产，不得自行维护缓存 Map。
@@ -31,7 +31,7 @@ Defined in: [src/asset/asset-loader.ts:68](https://github.com/mrjordia/luli.js/b
 
 > `readonly` `optional` **extensions?**: readonly `string`[]
 
-Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L55)
+Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L55)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/asset-loader.ts:55](https://github.com/mrjordia/luli.js/b
 
 > `readonly` `optional` **mimeTypes?**: readonly `string`[]
 
-Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L57)
+Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L57)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -59,7 +59,7 @@ Defined in: [src/asset/asset-loader.ts:57](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **type**: `K`
 
-Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L53)
+Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L53)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [src/asset/asset-loader.ts:53](https://github.com/mrjordia/luli.js/b
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L58)
+Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L58)
 
 #### Parameters
 
@@ -93,7 +93,7 @@ Defined in: [src/asset/asset-loader.ts:58](https://github.com/mrjordia/luli.js/b
 
 > **create**(`descriptor`, `ctx`): `Promise`\<`V`\>
 
-Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L59)
+Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L59)
 
 #### Parameters
 
@@ -119,7 +119,7 @@ Defined in: [src/asset/asset-loader.ts:59](https://github.com/mrjordia/luli.js/b
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L60)
+Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L60)
 
 #### Parameters
 
@@ -141,7 +141,7 @@ Defined in: [src/asset/asset-loader.ts:60](https://github.com/mrjordia/luli.js/b
 
 > **load**(`descriptor`, `options?`): `Promise`\<`V`\>
 
-Defined in: [src/asset/asset-loader.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L70)
+Defined in: [src/asset/asset-loader.ts:70](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L70)
 
 #### Parameters
 
@@ -163,7 +163,7 @@ Defined in: [src/asset/asset-loader.ts:70](https://github.com/mrjordia/luli.js/b
 
 > **peek**(`key`): `V` \| `null`
 
-Defined in: [src/asset/asset-loader.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L72)
+Defined in: [src/asset/asset-loader.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L72)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -183,7 +183,7 @@ Defined in: [src/asset/asset-loader.ts:72](https://github.com/mrjordia/luli.js/b
 
 > `optional` **recreate**(`asset`): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/asset/asset-loader.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L61)
+Defined in: [src/asset/asset-loader.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L61)
 
 #### Parameters
 

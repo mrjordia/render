@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/pass/post-chain-pass
+[@fubojiao/render API文档](../../../modules.md) / core/pass/post-chain-pass
 
 # core/pass/post-chain-pass
 

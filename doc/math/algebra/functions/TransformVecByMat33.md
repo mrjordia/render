@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / TransformVecByMat33
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / TransformVecByMat33
 
 # Function: TransformVecByMat33()
 
 > **TransformVecByMat33**(`v`, `m`, `out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/algebra.ts:1248](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L1248)
+Defined in: [src/math/algebra.ts:1248](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L1248)
 
 用 3×3 矩阵线性变换三维向量（不含平移）。
 

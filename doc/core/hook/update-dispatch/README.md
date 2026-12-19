@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/hook/update-dispatch
+[@fubojiao/render API文档](../../../modules.md) / core/hook/update-dispatch
 
 # core/hook/update-dispatch
 

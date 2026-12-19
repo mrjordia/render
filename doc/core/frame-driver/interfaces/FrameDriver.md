@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/frame-driver](../README.md) / FrameDriver
+[@fubojiao/render API文档](../../../modules.md) / [core/frame-driver](../README.md) / FrameDriver
 
 # Interface: FrameDriver
 
-Defined in: [src/core/frame-driver.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L14)
+Defined in: [src/core/frame-driver.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L14)
 
 帧调度驱动抽象。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-driver.ts:14](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` `optional` **name?**: `string`
 
-Defined in: [src/core/frame-driver.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L16)
+Defined in: [src/core/frame-driver.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L16)
 
 驱动名称（用于调试 / 日志，可选）。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/frame-driver.ts:16](https://github.com/mrjordia/luli.js/bl
 
 > **start**(`onFrame`): `void`
 
-Defined in: [src/core/frame-driver.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L25)
+Defined in: [src/core/frame-driver.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L25)
 
 开始调度。
 
@@ -63,7 +63,7 @@ Defined in: [src/core/frame-driver.ts:25](https://github.com/mrjordia/luli.js/bl
 
 > **stop**(): `void`
 
-Defined in: [src/core/frame-driver.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L32)
+Defined in: [src/core/frame-driver.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L32)
 
 停止调度。
 

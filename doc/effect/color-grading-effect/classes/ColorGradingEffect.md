@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [effect/color-grading-effect](../README.md) / ColorGradingEffect
+[@fubojiao/render API文档](../../../modules.md) / [effect/color-grading-effect](../README.md) / ColorGradingEffect
 
 # Class: ColorGradingEffect
 
-Defined in: [src/effect/color-grading-effect.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L12)
+Defined in: [src/effect/color-grading-effect.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L12)
 
 参数化调色：曝光 / 对比度 / gamma / 饱和度 / 色调 / 提亮。
 
@@ -33,7 +33,7 @@ Defined in: [src/effect/color-grading-effect.ts:12](https://github.com/mrjordia/
 
 > **contrast**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L19)
+Defined in: [src/effect/color-grading-effect.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L19)
 
 对比度（1 = 不变）。
 
@@ -43,7 +43,7 @@ Defined in: [src/effect/color-grading-effect.ts:19](https://github.com/mrjordia/
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/effect/color-grading-effect.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L14)
+Defined in: [src/effect/color-grading-effect.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L14)
 
 关闭时不产生任何资源与 Pass。
 
@@ -57,7 +57,7 @@ Defined in: [src/effect/color-grading-effect.ts:14](https://github.com/mrjordia/
 
 > **exposure**: `number` = `0`
 
-Defined in: [src/effect/color-grading-effect.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L17)
+Defined in: [src/effect/color-grading-effect.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L17)
 
 曝光（EV）。
 
@@ -67,7 +67,7 @@ Defined in: [src/effect/color-grading-effect.ts:17](https://github.com/mrjordia/
 
 > **gamma**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L23)
+Defined in: [src/effect/color-grading-effect.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L23)
 
 gamma（1 = 不变，>1 提亮暗部）。
 
@@ -77,7 +77,7 @@ gamma（1 = 不变，>1 提亮暗部）。
 
 > **lift**: `number` = `0`
 
-Defined in: [src/effect/color-grading-effect.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L29)
+Defined in: [src/effect/color-grading-effect.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L29)
 
 提亮（线性加项）。
 
@@ -87,7 +87,7 @@ Defined in: [src/effect/color-grading-effect.ts:29](https://github.com/mrjordia/
 
 > `readonly` **name**: `"ColorGradingEffect"` = `'ColorGradingEffect'`
 
-Defined in: [src/effect/color-grading-effect.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L13)
+Defined in: [src/effect/color-grading-effect.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L13)
 
 #### Implementation of
 
@@ -99,7 +99,7 @@ Defined in: [src/effect/color-grading-effect.ts:13](https://github.com/mrjordia/
 
 > **saturation**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L21)
+Defined in: [src/effect/color-grading-effect.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L21)
 
 饱和度（1 = 不变，0 = 灰度）。
 
@@ -109,7 +109,7 @@ Defined in: [src/effect/color-grading-effect.ts:21](https://github.com/mrjordia/
 
 > **tintB**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L27)
+Defined in: [src/effect/color-grading-effect.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L27)
 
 ***
 
@@ -117,7 +117,7 @@ Defined in: [src/effect/color-grading-effect.ts:27](https://github.com/mrjordia/
 
 > **tintG**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L26)
+Defined in: [src/effect/color-grading-effect.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L26)
 
 ***
 
@@ -125,7 +125,7 @@ Defined in: [src/effect/color-grading-effect.ts:26](https://github.com/mrjordia/
 
 > **tintR**: `number` = `1`
 
-Defined in: [src/effect/color-grading-effect.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L25)
+Defined in: [src/effect/color-grading-effect.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L25)
 
 通道乘算（色调）。
 
@@ -135,7 +135,7 @@ Defined in: [src/effect/color-grading-effect.ts:25](https://github.com/mrjordia/
 
 > **declare**(`ctx`): `void`
 
-Defined in: [src/effect/color-grading-effect.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L33)
+Defined in: [src/effect/color-grading-effect.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L33)
 
 #### Parameters
 
@@ -157,7 +157,7 @@ Defined in: [src/effect/color-grading-effect.ts:33](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/effect/color-grading-effect.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/color-grading-effect.ts#L67)
+Defined in: [src/effect/color-grading-effect.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/color-grading-effect.ts#L67)
 
 释放 effect 持有的 GPU 资源（可选）。
 

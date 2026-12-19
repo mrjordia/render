@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BINDING\_SLOT
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BINDING\_SLOT
 
 # Enumeration: MATERIAL\_BINDING\_SLOT
 
-Defined in: [src/constant.ts:397](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L397)
+Defined in: [src/constant.ts:397](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L397)
 
 材质 BindGroup（group 3）内的冻结 binding 槽位编号。
 
@@ -27,7 +27,7 @@ Defined in: [src/constant.ts:397](https://github.com/mrjordia/luli.js/blob/58175
 
 > **BUILTIN\_TEXTURE\_END**: `7`
 
-Defined in: [src/constant.ts:401](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L401)
+Defined in: [src/constant.ts:401](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L401)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [src/constant.ts:401](https://github.com/mrjordia/luli.js/blob/58175
 
 > **BUILTIN\_TEXTURE\_START**: `2`
 
-Defined in: [src/constant.ts:400](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L400)
+Defined in: [src/constant.ts:400](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L400)
 
 ***
 
@@ -43,7 +43,7 @@ Defined in: [src/constant.ts:400](https://github.com/mrjordia/luli.js/blob/58175
 
 > **CUSTOM\_SAMPLER\_START**: `13`
 
-Defined in: [src/constant.ts:404](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L404)
+Defined in: [src/constant.ts:404](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L404)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/constant.ts:404](https://github.com/mrjordia/luli.js/blob/58175
 
 > **CUSTOM\_TEXTURE\_START**: `9`
 
-Defined in: [src/constant.ts:403](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L403)
+Defined in: [src/constant.ts:403](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L403)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [src/constant.ts:403](https://github.com/mrjordia/luli.js/blob/58175
 
 > **DEFAULT\_SAMPLER**: `1`
 
-Defined in: [src/constant.ts:399](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L399)
+Defined in: [src/constant.ts:399](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L399)
 
 ***
 
@@ -67,7 +67,7 @@ Defined in: [src/constant.ts:399](https://github.com/mrjordia/luli.js/blob/58175
 
 > **EXTENSION\_UBO**: `8`
 
-Defined in: [src/constant.ts:402](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L402)
+Defined in: [src/constant.ts:402](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L402)
 
 ***
 
@@ -75,7 +75,7 @@ Defined in: [src/constant.ts:402](https://github.com/mrjordia/luli.js/blob/58175
 
 > **MATERIAL\_UBO**: `0`
 
-Defined in: [src/constant.ts:398](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L398)
+Defined in: [src/constant.ts:398](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L398)
 
 ***
 
@@ -83,4 +83,4 @@ Defined in: [src/constant.ts:398](https://github.com/mrjordia/luli.js/blob/58175
 
 > **RESERVED\_START**: `17`
 
-Defined in: [src/constant.ts:405](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L405)
+Defined in: [src/constant.ts:405](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L405)

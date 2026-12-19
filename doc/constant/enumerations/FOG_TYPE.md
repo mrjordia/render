@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / FOG\_TYPE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / FOG\_TYPE
 
 # Enumeration: FOG\_TYPE
 
-Defined in: [src/constant.ts:99](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L99)
+Defined in: [src/constant.ts:99](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L99)
 
 雾类型。
 
@@ -21,7 +21,7 @@ Defined in: [src/constant.ts:99](https://github.com/mrjordia/luli.js/blob/581751
 
 > **EXPONENTIAL**: `1`
 
-Defined in: [src/constant.ts:101](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L101)
+Defined in: [src/constant.ts:101](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L101)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [src/constant.ts:101](https://github.com/mrjordia/luli.js/blob/58175
 
 > **EXPONENTIAL\_CLASSIC**: `2`
 
-Defined in: [src/constant.ts:102](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L102)
+Defined in: [src/constant.ts:102](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L102)
 
 ***
 
@@ -37,4 +37,4 @@ Defined in: [src/constant.ts:102](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LINEAR**: `0`
 
-Defined in: [src/constant.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L100)
+Defined in: [src/constant.ts:100](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L100)

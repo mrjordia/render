@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/abstract-algebra-primitive](../README.md) / AbstractAlgebraPrimitive
+[@fubojiao/render API文档](../../../modules.md) / [math/abstract-algebra-primitive](../README.md) / AbstractAlgebraPrimitive
 
 # Abstract Class: AbstractAlgebraPrimitive
 
-Defined in: [src/math/abstract-algebra-primitive.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L14)
+Defined in: [src/math/abstract-algebra-primitive.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L14)
 
 代数图元抽象基类。
 
@@ -32,7 +32,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:14](https://github.com/mrjor
 
 > **new AbstractAlgebraPrimitive**(): `AbstractAlgebraPrimitive`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L19)
+Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L19)
 
 #### Returns
 
@@ -44,7 +44,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjor
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -56,7 +56,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** `abstract` **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/abstract-algebra-primitive.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L24)
+Defined in: [src/math/abstract-algebra-primitive.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L24)
 
 图元类型标识。
 
@@ -70,7 +70,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:24](https://github.com/mrjor
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 

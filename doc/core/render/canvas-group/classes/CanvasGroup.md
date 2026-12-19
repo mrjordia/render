@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/canvas-group](../README.md) / CanvasGroup
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/canvas-group](../README.md) / CanvasGroup
 
 # Class: CanvasGroup
 
-Defined in: [src/core/render/canvas-group.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L62)
+Defined in: [src/core/render/canvas-group.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L62)
 
 把「共享 HDR 场景目标的创建 / resize / 释放」从 `Engine` 内联逻辑收敛为
 一个显式的组对象，统一负责：
@@ -36,7 +36,7 @@ Defined in: [src/core/render/canvas-group.ts:62](https://github.com/mrjordia/lul
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/render/canvas-group.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L64)
+Defined in: [src/core/render/canvas-group.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L64)
 
 组 id（诊断 / 日志）。
 
@@ -48,7 +48,7 @@ Defined in: [src/core/render/canvas-group.ts:64](https://github.com/mrjordia/lul
 
 > **get** **presenter**(): [`GroupPresenter`](../../group-presenter/classes/GroupPresenter.md)
 
-Defined in: [src/core/render/canvas-group.ts:73](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L73)
+Defined in: [src/core/render/canvas-group.ts:73](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L73)
 
 组级最终输出执行者。
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/canvas-group.ts:73](https://github.com/mrjordia/lul
 
 > **get** **revision**(): `number`
 
-Defined in: [src/core/render/canvas-group.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L83)
+Defined in: [src/core/render/canvas-group.ts:83](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L83)
 
 共享目标创建/重建次数。
 
@@ -80,7 +80,7 @@ Defined in: [src/core/render/canvas-group.ts:83](https://github.com/mrjordia/lul
 
 > **get** **sharedTarget**(): [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/render/canvas-group.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L78)
+Defined in: [src/core/render/canvas-group.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L78)
 
 当前共享目标引用（只读；用于诊断/测试）。
 
@@ -94,7 +94,7 @@ Defined in: [src/core/render/canvas-group.ts:78](https://github.com/mrjordia/lul
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/canvas-group.ts:203](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L203)
+Defined in: [src/core/render/canvas-group.ts:203](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L203)
 
 释放全部资源（共享目标 + Presenter 的 GPU 资源）。
 
@@ -108,7 +108,7 @@ Defined in: [src/core/render/canvas-group.ts:203](https://github.com/mrjordia/lu
 
 > **detach**(`viewport`): `void`
 
-Defined in: [src/core/render/canvas-group.ts:197](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L197)
+Defined in: [src/core/render/canvas-group.ts:197](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L197)
 
 解除单个视口的共享引用（视口被移除/销毁前调用）。
 
@@ -128,7 +128,7 @@ Defined in: [src/core/render/canvas-group.ts:197](https://github.com/mrjordia/lu
 
 > **release**(`viewports?`): `void`
 
-Defined in: [src/core/render/canvas-group.ts:187](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L187)
+Defined in: [src/core/render/canvas-group.ts:187](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L187)
 
 释放共享目标并清除视口引用。
 
@@ -150,7 +150,7 @@ readonly [`Viewport`](../../../viewport/classes/Viewport.md)[] = `[]`
 
 > **status**(): [`CanvasGroupStatus`](../interfaces/CanvasGroupStatus.md)
 
-Defined in: [src/core/render/canvas-group.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L88)
+Defined in: [src/core/render/canvas-group.ts:88](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L88)
 
 生命周期诊断快照。
 
@@ -164,7 +164,7 @@ Defined in: [src/core/render/canvas-group.ts:88](https://github.com/mrjordia/lul
 
 > **sync**(`renderer`, `plan`, `viewports`): `boolean`
 
-Defined in: [src/core/render/canvas-group.ts:131](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L131)
+Defined in: [src/core/render/canvas-group.ts:131](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/canvas-group.ts#L131)
 
 依据计划同步共享目标与视口引用。
 

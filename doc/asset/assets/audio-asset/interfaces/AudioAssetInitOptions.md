@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [asset/assets/audio-asset](../README.md) / AudioAssetInitOptions
+[@fubojiao/render API文档](../../../../modules.md) / [asset/assets/audio-asset](../README.md) / AudioAssetInitOptions
 
 # Interface: AudioAssetInitOptions
 
-Defined in: [src/asset/assets/audio-asset.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L45)
+Defined in: [src/asset/assets/audio-asset.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L45)
 
 音频资产初始化选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/assets/audio-asset.ts:45](https://github.com/mrjordia/lul
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/asset/assets/audio-asset.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L46)
+Defined in: [src/asset/assets/audio-asset.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L46)
 
 ***
 
@@ -24,6 +24,6 @@ Defined in: [src/asset/assets/audio-asset.ts:46](https://github.com/mrjordia/lul
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L48)
+Defined in: [src/asset/assets/audio-asset.ts:48](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L48)
 
 0~1

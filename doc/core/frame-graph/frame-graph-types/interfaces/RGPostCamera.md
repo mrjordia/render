@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGPostCamera
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGPostCamera
 
 # Interface: RGPostCamera
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:195](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L195)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:195](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L195)
 
 后处理 Pass 需要的相机参数。
 
@@ -24,7 +24,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:195](https://github.com/m
 
 > **aspect**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:199](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L199)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:199](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L199)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:199](https://github.com/m
 
 > **far**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:197](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L197)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:197](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L197)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:197](https://github.com/m
 
 > **near**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:196](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L196)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:196](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L196)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:196](https://github.com/m
 
 > **tanHalfFov**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:198](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L198)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:198](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L198)

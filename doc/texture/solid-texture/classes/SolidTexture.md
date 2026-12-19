@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [texture/solid-texture](../README.md) / SolidTexture
+[@fubojiao/render API文档](../../../modules.md) / [texture/solid-texture](../README.md) / SolidTexture
 
 # Class: SolidTexture
 
-Defined in: [src/texture/solid-texture.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L20)
+Defined in: [src/texture/solid-texture.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L20)
 
 纯色纹理（1×1 占位，如白 / 品红 / 默认法线）。
 
@@ -20,7 +20,7 @@ Defined in: [src/texture/solid-texture.ts:20](https://github.com/mrjordia/luli.j
 
 > **new SolidTexture**(`type`, `opt`, `pixelData`): `SolidTexture`
 
-Defined in: [src/texture/solid-texture.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L23)
+Defined in: [src/texture/solid-texture.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L23)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/texture/solid-texture.ts:23](https://github.com/mrjordia/luli.j
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L16)
+Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L16)
 
 #### Inherited from
 
@@ -62,7 +62,7 @@ Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjor
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -74,7 +74,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > `readonly` **name**: `string`
 
-Defined in: [src/texture/abstract-texture.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L17)
+Defined in: [src/texture/abstract-texture.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L17)
 
 #### Inherited from
 
@@ -86,7 +86,7 @@ Defined in: [src/texture/abstract-texture.ts:17](https://github.com/mrjordia/lul
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -101,7 +101,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **solidType**: [`SOLID_TEXTURE_TYPE`](../../../constant/enumerations/SOLID_TEXTURE_TYPE.md)
 
-Defined in: [src/texture/solid-texture.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L21)
+Defined in: [src/texture/solid-texture.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L21)
 
 ***
 
@@ -109,7 +109,7 @@ Defined in: [src/texture/solid-texture.ts:21](https://github.com/mrjordia/luli.j
 
 > `readonly` **sourcePath**: `string`
 
-Defined in: [src/texture/abstract-texture.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L18)
+Defined in: [src/texture/abstract-texture.ts:18](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L18)
 
 #### Inherited from
 
@@ -121,7 +121,7 @@ Defined in: [src/texture/abstract-texture.ts:18](https://github.com/mrjordia/lul
 
 > `readonly` **type**: [`TEXTURE`](../../../constant/enumerations/RESOURCE_TYPE.md#texture) = `RESOURCE_TYPE.TEXTURE`
 
-Defined in: [src/texture/abstract-texture.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L16)
+Defined in: [src/texture/abstract-texture.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L16)
 
 #### Inherited from
 
@@ -133,7 +133,7 @@ Defined in: [src/texture/abstract-texture.ts:16](https://github.com/mrjordia/lul
 
 > **uvOffset**: \[`number`, `number`\]
 
-Defined in: [src/texture/abstract-texture.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L19)
+Defined in: [src/texture/abstract-texture.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L19)
 
 #### Inherited from
 
@@ -145,7 +145,7 @@ Defined in: [src/texture/abstract-texture.ts:19](https://github.com/mrjordia/lul
 
 > **uvRotation**: `number`
 
-Defined in: [src/texture/abstract-texture.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L21)
+Defined in: [src/texture/abstract-texture.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L21)
 
 #### Inherited from
 
@@ -157,7 +157,7 @@ Defined in: [src/texture/abstract-texture.ts:21](https://github.com/mrjordia/lul
 
 > **uvScale**: \[`number`, `number`\]
 
-Defined in: [src/texture/abstract-texture.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L20)
+Defined in: [src/texture/abstract-texture.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L20)
 
 #### Inherited from
 
@@ -171,7 +171,7 @@ Defined in: [src/texture/abstract-texture.ts:20](https://github.com/mrjordia/lul
 
 > **get** **colorSpace**(): [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/texture/abstract-texture.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L66)
+Defined in: [src/texture/abstract-texture.ts:66](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L66)
 
 纹理颜色空间；省略时按线性处理。
 
@@ -191,7 +191,7 @@ Defined in: [src/texture/abstract-texture.ts:66](https://github.com/mrjordia/lul
 
 > **get** **format**(): `GPUTextureFormat`
 
-Defined in: [src/texture/abstract-texture.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L61)
+Defined in: [src/texture/abstract-texture.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L61)
 
 ##### Returns
 
@@ -209,7 +209,7 @@ Defined in: [src/texture/abstract-texture.ts:61](https://github.com/mrjordia/lul
 
 > **get** **isDestroyed**(): `boolean`
 
-Defined in: [src/texture/abstract-texture.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L72)
+Defined in: [src/texture/abstract-texture.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L72)
 
 ##### Returns
 
@@ -227,7 +227,7 @@ Defined in: [src/texture/abstract-texture.ts:72](https://github.com/mrjordia/lul
 
 > **get** **mipLevelCount**(): `number`
 
-Defined in: [src/texture/abstract-texture.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L42)
+Defined in: [src/texture/abstract-texture.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L42)
 
 ##### Returns
 
@@ -245,7 +245,7 @@ Defined in: [src/texture/abstract-texture.ts:42](https://github.com/mrjordia/lul
 
 > **get** **textureResource**(): [`GPUTextureResource`](../../../core/resource/gpu-texture-resource/classes/GPUTextureResource.md)
 
-Defined in: [src/texture/abstract-texture.ts:56](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L56)
+Defined in: [src/texture/abstract-texture.ts:56](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L56)
 
 ##### Returns
 
@@ -261,7 +261,7 @@ Defined in: [src/texture/abstract-texture.ts:56](https://github.com/mrjordia/lul
 
 > **decRef**(): `void`
 
-Defined in: [src/texture/abstract-texture.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L100)
+Defined in: [src/texture/abstract-texture.ts:100](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L100)
 
 #### Returns
 
@@ -281,7 +281,7 @@ Defined in: [src/texture/abstract-texture.ts:100](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/texture/solid-texture.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L94)
+Defined in: [src/texture/solid-texture.ts:94](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L94)
 
 #### Returns
 
@@ -297,7 +297,7 @@ Defined in: [src/texture/solid-texture.ts:94](https://github.com/mrjordia/luli.j
 
 > **generateMipmap**(): `void`
 
-Defined in: [src/texture/abstract-texture.ts:123](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L123)
+Defined in: [src/texture/abstract-texture.ts:123](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L123)
 
 #### Returns
 
@@ -313,7 +313,7 @@ Defined in: [src/texture/abstract-texture.ts:123](https://github.com/mrjordia/lu
 
 > **getSize**(): \[`number`, `number`\]
 
-Defined in: [src/texture/abstract-texture.ts:108](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L108)
+Defined in: [src/texture/abstract-texture.ts:108](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L108)
 
 #### Returns
 
@@ -329,7 +329,7 @@ Defined in: [src/texture/abstract-texture.ts:108](https://github.com/mrjordia/lu
 
 > **getView**(`desc?`): `GPUTextureView`
 
-Defined in: [src/texture/abstract-texture.ts:104](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L104)
+Defined in: [src/texture/abstract-texture.ts:104](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L104)
 
 #### Parameters
 
@@ -351,7 +351,7 @@ Defined in: [src/texture/abstract-texture.ts:104](https://github.com/mrjordia/lu
 
 > **incRef**(): `void`
 
-Defined in: [src/texture/abstract-texture.ts:95](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L95)
+Defined in: [src/texture/abstract-texture.ts:95](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L95)
 
 #### Returns
 
@@ -371,7 +371,7 @@ Defined in: [src/texture/abstract-texture.ts:95](https://github.com/mrjordia/lul
 
 > **recreate**(): `void`
 
-Defined in: [src/texture/solid-texture.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L87)
+Defined in: [src/texture/solid-texture.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L87)
 
 设备丢失/尺寸/来源变化后重建 GPU 资源。
 
@@ -389,7 +389,7 @@ Defined in: [src/texture/solid-texture.ts:87](https://github.com/mrjordia/luli.j
 
 > **release**(): `void`
 
-Defined in: [src/texture/abstract-texture.ts:84](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L84)
+Defined in: [src/texture/abstract-texture.ts:84](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L84)
 
 释放引用；归零时销毁。
 
@@ -407,7 +407,7 @@ Defined in: [src/texture/abstract-texture.ts:84](https://github.com/mrjordia/lul
 
 > **resize**(`width`, `height`): `void`
 
-Defined in: [src/texture/solid-texture.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L50)
+Defined in: [src/texture/solid-texture.ts:50](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L50)
 
 #### Parameters
 
@@ -433,7 +433,7 @@ Defined in: [src/texture/solid-texture.ts:50](https://github.com/mrjordia/luli.j
 
 > **retain**(): `this`
 
-Defined in: [src/texture/abstract-texture.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L77)
+Defined in: [src/texture/abstract-texture.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L77)
 
 增加引用；AssetScope / AssetStore 使用。
 
@@ -451,7 +451,7 @@ Defined in: [src/texture/abstract-texture.ts:77](https://github.com/mrjordia/lul
 
 > **uploadMipData**(`data`, `layout`, `extent`, `mipLevel?`): `void`
 
-Defined in: [src/texture/abstract-texture.ts:113](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/abstract-texture.ts#L113)
+Defined in: [src/texture/abstract-texture.ts:113](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/abstract-texture.ts#L113)
 
 #### Parameters
 
@@ -485,7 +485,7 @@ Defined in: [src/texture/abstract-texture.ts:113](https://github.com/mrjordia/lu
 
 > `static` **create**(`type`): `SolidTexture`
 
-Defined in: [src/texture/solid-texture.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/solid-texture.ts#L53)
+Defined in: [src/texture/solid-texture.ts:53](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/solid-texture.ts#L53)
 
 #### Parameters
 

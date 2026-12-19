@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / BLEND\_MODE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / BLEND\_MODE
 
 # Enumeration: BLEND\_MODE
 
-Defined in: [src/constant.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L85)
+Defined in: [src/constant.ts:85](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L85)
 
 材质混合模式（仅在 `material.blend = true` 时生效）。
 - ALPHA：标准 src-alpha / one-minus-src-alpha
@@ -19,7 +19,7 @@ Defined in: [src/constant.ts:85](https://github.com/mrjordia/luli.js/blob/581751
 
 > **ADDITIVE**: `"additive"`
 
-Defined in: [src/constant.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L87)
+Defined in: [src/constant.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L87)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/constant.ts:87](https://github.com/mrjordia/luli.js/blob/581751
 
 > **ALPHA**: `"alpha"`
 
-Defined in: [src/constant.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L86)
+Defined in: [src/constant.ts:86](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L86)
 
 ***
 
@@ -35,4 +35,4 @@ Defined in: [src/constant.ts:86](https://github.com/mrjordia/luli.js/blob/581751
 
 > **PREMULTIPLIED**: `"premultiplied"`
 
-Defined in: [src/constant.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L88)
+Defined in: [src/constant.ts:88](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L88)

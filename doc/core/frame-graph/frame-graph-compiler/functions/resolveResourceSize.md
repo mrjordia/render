@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-compiler](../README.md) / resolveResourceSize
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-compiler](../README.md) / resolveResourceSize
 
 # Function: resolveResourceSize()
 
 > **resolveResourceSize**(`desc`, `viewWidth`, `viewHeight`): `object`
 
-Defined in: [src/core/frame-graph/frame-graph-compiler.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-compiler.ts#L32)
+Defined in: [src/core/frame-graph/frame-graph-compiler.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-compiler.ts#L32)
 
 计算资源尺寸（`fixedSize` 优先，其次按 `scale` 缩放视口）。
 

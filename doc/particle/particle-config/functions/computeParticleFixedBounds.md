@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [particle/particle-config](../README.md) / computeParticleFixedBounds
+[@fubojiao/render API文档](../../../modules.md) / [particle/particle-config](../README.md) / computeParticleFixedBounds
 
 # Function: computeParticleFixedBounds()
 
 > **computeParticleFixedBounds**(`config`, `outSphere`, `outAabb`, `sizeRadiusFactor?`): `void`
 
-Defined in: [src/particle/particle-config.ts:250](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L250)
+Defined in: [src/particle/particle-config.ts:250](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/particle/particle-config.ts#L250)
 
 计算保守固定包围体（FIXED 模式）。
 CPU 与 GPU 后端共用，保证两条路径的剔除范围一致。

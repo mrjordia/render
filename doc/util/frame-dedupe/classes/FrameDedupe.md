@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [util/frame-dedupe](../README.md) / FrameDedupe
+[@fubojiao/render API文档](../../../modules.md) / [util/frame-dedupe](../README.md) / FrameDedupe
 
 # Class: FrameDedupe
 
-Defined in: [src/util/frame-dedupe.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/util/frame-dedupe.ts#L11)
+Defined in: [src/util/frame-dedupe.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/util/frame-dedupe.ts#L11)
 
 按对象身份 + 帧号去重的通用工具。
 
@@ -33,7 +33,7 @@ Defined in: [src/util/frame-dedupe.ts:11](https://github.com/mrjordia/luli.js/bl
 
 > **clear**(): `void`
 
-Defined in: [src/util/frame-dedupe.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/util/frame-dedupe.ts#L35)
+Defined in: [src/util/frame-dedupe.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/util/frame-dedupe.ts#L35)
 
 清除全部去重状态。
 
@@ -47,7 +47,7 @@ Defined in: [src/util/frame-dedupe.ts:35](https://github.com/mrjordia/luli.js/bl
 
 > **forget**(`key`): `void`
 
-Defined in: [src/util/frame-dedupe.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/util/frame-dedupe.ts#L30)
+Defined in: [src/util/frame-dedupe.ts:30](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/util/frame-dedupe.ts#L30)
 
 清除单个键的去重状态。
 
@@ -69,7 +69,7 @@ Defined in: [src/util/frame-dedupe.ts:30](https://github.com/mrjordia/luli.js/bl
 
 > **shouldRun**(`key`, `frameId`): `boolean`
 
-Defined in: [src/util/frame-dedupe.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/util/frame-dedupe.ts#L20)
+Defined in: [src/util/frame-dedupe.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/util/frame-dedupe.ts#L20)
 
 判断并登记：同一 `key` 在 `frameId` 内首次调用返回 `true`。
 

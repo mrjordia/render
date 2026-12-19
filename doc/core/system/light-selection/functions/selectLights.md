@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/system/light-selection](../README.md) / selectLights
+[@fubojiao/render API文档](../../../../modules.md) / [core/system/light-selection](../README.md) / selectLights
 
 # Function: selectLights()
 
 > **selectLights**(`options`, `out`): `number`
 
-Defined in: [src/core/system/light-selection.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/light-selection.ts#L62)
+Defined in: [src/core/system/light-selection.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/light-selection.ts#L62)
 
 把选中的灯写入 `out`（复用数组，不返回新数组）。
 

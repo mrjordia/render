@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [graphic/lod-mesh-component](../README.md) / LODSelectable
+[@fubojiao/render API文档](../../../modules.md) / [graphic/lod-mesh-component](../README.md) / LODSelectable
 
 # Interface: LODSelectable
 
-Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L54)
+Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L54)
 
 `RenderSystem` 识别的 LOD 协议。
 
@@ -19,7 +19,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/l
 
 > **selectLOD**(`viewZ`): `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L55)
+Defined in: [src/graphic/lod-mesh-component.ts:55](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L55)
 
 #### Parameters
 

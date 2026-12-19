@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / texture/equirectangular-cube-texture
+[@fubojiao/render API文档](../../modules.md) / texture/equirectangular-cube-texture
 
 # texture/equirectangular-cube-texture
 

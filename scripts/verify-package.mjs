@@ -50,11 +50,11 @@ function checkDistArtifacts() {
     'dist/cjs/core.cjs',
     'dist/types/esm/core.d.mts',
     'dist/types/cjs/core.d.cts',
-    'dist/bundle/luli.mjs',
-    'dist/bundle/luli.cjs',
-    'dist/bundle/luli.global.js',
-    'dist/bundle/luli.d.mts',
-    'dist/bundle/luli.d.ts',
+    'dist/bundle/render.mjs',
+    'dist/bundle/render.cjs',
+    'dist/bundle/render.global.js',
+    'dist/bundle/render.d.mts',
+    'dist/bundle/render.d.ts',
   ];
   for (const relativePath of requiredFiles) {
     assert(fs.existsSync(path.join(rootDir, relativePath)), `缺少构建产物: ${relativePath}`);
@@ -65,9 +65,9 @@ function checkDistArtifacts() {
   const runtimeFiles = [
     ...walkFiles(path.join(distDir, 'esm'), filePath => filePath.endsWith('.mjs')),
     ...walkFiles(path.join(distDir, 'cjs'), filePath => filePath.endsWith('.cjs')),
-    path.join(distDir, 'bundle/luli.mjs'),
-    path.join(distDir, 'bundle/luli.cjs'),
-    path.join(distDir, 'bundle/luli.global.js'),
+    path.join(distDir, 'bundle/render.mjs'),
+    path.join(distDir, 'bundle/render.cjs'),
+    path.join(distDir, 'bundle/render.global.js'),
   ];
 
   const specifierPatterns = [
@@ -145,7 +145,7 @@ function checkPackDryRun() {
     'dist/cjs/index.cjs',
     'dist/types/esm/index.d.mts',
     'dist/types/cjs/index.d.cts',
-    'dist/bundle/luli.global.js',
+    'dist/bundle/render.global.js',
   ]) {
     assert(paths.has(required), `发布包缺少文件: ${required}`);
   }
@@ -154,13 +154,13 @@ function checkPackDryRun() {
 
 function prepareConsumer(tempRoot) {
   const consumerDir = path.join(tempRoot, 'consumer');
-  const packageDir = path.join(consumerDir, 'node_modules/@mrjordia/luli.js');
+  const packageDir = path.join(consumerDir, 'node_modules/@fubojiao/render');
   fs.mkdirSync(packageDir, { recursive: true });
   fs.copyFileSync(path.join(rootDir, 'package.json'), path.join(packageDir, 'package.json'));
   fs.cpSync(distDir, path.join(packageDir, 'dist'), { recursive: true });
   fs.writeFileSync(
     path.join(consumerDir, 'package.json'),
-    JSON.stringify({ name: 'luli-verify-consumer', private: true, type: 'module' }, null, 2)
+    JSON.stringify({ name: 'render-verify-consumer', private: true, type: 'module' }, null, 2)
   );
 
   const webgpuTypesDir = path.join(rootDir, 'node_modules/@webgpu/types');
@@ -173,26 +173,26 @@ function prepareConsumer(tempRoot) {
 
 function checkRuntimeImports(consumerDir) {
   fs.writeFileSync(path.join(consumerDir, 'runtime-esm.mjs'), `
-const root = await import('@mrjordia/luli.js');
-const core = await import('@mrjordia/luli.js/modules/core');
-const math = await import('@mrjordia/luli.js/modules/math');
-const loaders = await import('@mrjordia/luli.js/modules/asset/loaders');
-const component = await import('@mrjordia/luli.js/modules/core/component');
-const gltf = await import('@mrjordia/luli.js/modules/asset/formats/gltf');
-const bundle = await import('@mrjordia/luli.js/bundle');
+const root = await import('@fubojiao/render');
+const core = await import('@fubojiao/render/modules/core');
+const math = await import('@fubojiao/render/modules/math');
+const loaders = await import('@fubojiao/render/modules/asset/loaders');
+const component = await import('@fubojiao/render/modules/core/component');
+const gltf = await import('@fubojiao/render/modules/asset/formats/gltf');
+const bundle = await import('@fubojiao/render/bundle');
 if (!root.Engine || !core.Engine || !math.Vector3 || !loaders.GltfLoader || !component.Component || !gltf.GltfParser || !bundle.Engine) {
   throw new Error('ESM 导出缺失');
 }
 console.log('ESM runtime OK');
 `);
   fs.writeFileSync(path.join(consumerDir, 'runtime-cjs.cjs'), `
-const root = require('@mrjordia/luli.js');
-const core = require('@mrjordia/luli.js/modules/core');
-const math = require('@mrjordia/luli.js/modules/math');
-const loaders = require('@mrjordia/luli.js/modules/asset/loaders');
-const component = require('@mrjordia/luli.js/modules/core/component');
-const gltf = require('@mrjordia/luli.js/modules/asset/formats/gltf');
-const bundle = require('@mrjordia/luli.js/bundle');
+const root = require('@fubojiao/render');
+const core = require('@fubojiao/render/modules/core');
+const math = require('@fubojiao/render/modules/math');
+const loaders = require('@fubojiao/render/modules/asset/loaders');
+const component = require('@fubojiao/render/modules/core/component');
+const gltf = require('@fubojiao/render/modules/asset/formats/gltf');
+const bundle = require('@fubojiao/render/bundle');
 if (!root.Engine || !core.Engine || !math.Vector3 || !loaders.GltfLoader || !component.Component || !gltf.GltfParser || !bundle.Engine) {
   throw new Error('CJS 导出缺失');
 }
@@ -202,11 +202,11 @@ console.log('CJS runtime OK');
   runNode([path.join(consumerDir, 'runtime-esm.mjs')], consumerDir);
   runNode([path.join(consumerDir, 'runtime-cjs.cjs')], consumerDir);
 
-  const globalCode = fs.readFileSync(path.join(distDir, 'bundle/luli.global.js'), 'utf8');
+  const globalCode = fs.readFileSync(path.join(distDir, 'bundle/render.global.js'), 'utf8');
   const context = { console };
   vm.createContext(context);
   vm.runInContext(globalCode, context);
-  assert(context.luli && typeof context.luli.Engine === 'function', 'IIFE 全局 bundle 导出异常');
+  assert(context.render && typeof context.render.Engine === 'function', 'IIFE 全局 bundle 导出异常');
   assert(!/(^|\n)\s*import\s*\(/.test(globalCode), 'IIFE bundle 不应包含动态 import()');
   assert(!/(^|[^\w.])require\s*\(/.test(globalCode), 'IIFE bundle 不应包含 require()');
   console.log('✅ ESM/CJS 子路径导入与 IIFE 全局 bundle 检查通过');
@@ -214,11 +214,11 @@ console.log('CJS runtime OK');
 
 function checkTypeScript(consumerDir) {
   fs.writeFileSync(path.join(consumerDir, 'index.ts'), `
-import { Engine, Vector3 } from '@mrjordia/luli.js';
-import { Component } from '@mrjordia/luli.js/modules/core';
-import { Matrix44 } from '@mrjordia/luli.js/modules/math';
-import { GltfParser } from '@mrjordia/luli.js/modules/asset/formats/gltf';
-import { Engine as BundleEngine } from '@mrjordia/luli.js/bundle';
+import { Engine, Vector3 } from '@fubojiao/render';
+import { Component } from '@fubojiao/render/modules/core';
+import { Matrix44 } from '@fubojiao/render/modules/math';
+import { GltfParser } from '@fubojiao/render/modules/asset/formats/gltf';
+import { Engine as BundleEngine } from '@fubojiao/render/bundle';
 const engineCtor: typeof Engine = Engine;
 const vec = new Vector3();
 const componentCtor: typeof Component = Component;
@@ -228,11 +228,11 @@ const bundleEngineCtor: typeof BundleEngine = BundleEngine;
 console.log(engineCtor, vec, componentCtor, matrix, parserCtor, bundleEngineCtor);
 `);
   fs.writeFileSync(path.join(consumerDir, 'index.cts'), `
-import { Engine, Vector3 } from '@mrjordia/luli.js';
-import { Component } from '@mrjordia/luli.js/modules/core';
-import { Matrix44 } from '@mrjordia/luli.js/modules/math';
-import { GltfParser } from '@mrjordia/luli.js/modules/asset/formats/gltf';
-import { Engine as BundleEngine } from '@mrjordia/luli.js/bundle';
+import { Engine, Vector3 } from '@fubojiao/render';
+import { Component } from '@fubojiao/render/modules/core';
+import { Matrix44 } from '@fubojiao/render/modules/math';
+import { GltfParser } from '@fubojiao/render/modules/asset/formats/gltf';
+import { Engine as BundleEngine } from '@fubojiao/render/bundle';
 const engineCtor: typeof Engine = Engine;
 const vec = new Vector3();
 const componentCtor: typeof Component = Component;
@@ -255,11 +255,11 @@ console.log(engineCtor, vec, componentCtor, matrix, parserCtor, bundleEngineCtor
 async function checkTreeShaking(consumerDir) {
   fs.writeFileSync(
     path.join(consumerDir, 'tree-math.mjs'),
-    "import { Vector3 } from '@mrjordia/luli.js/modules/math';\nconsole.log(Vector3);\n"
+    "import { Vector3 } from '@fubojiao/render/modules/math';\nconsole.log(Vector3);\n"
   );
   fs.writeFileSync(
     path.join(consumerDir, 'tree-root.mjs'),
-    "import { Vector3 } from '@mrjordia/luli.js';\nconsole.log(Vector3);\n"
+    "import { Vector3 } from '@fubojiao/render';\nconsole.log(Vector3);\n"
   );
 
   const forbiddenModules = [
@@ -305,7 +305,7 @@ async function checkTreeShaking(consumerDir) {
   console.log('✅ 按需导入与 tree-shaking 检查通过');
 }
 
-const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'luli-verify-'));
+const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'render-verify-'));
 
 try {
   checkDistArtifacts();

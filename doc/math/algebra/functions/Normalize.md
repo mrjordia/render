@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / Normalize
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / Normalize
 
 # Function: Normalize()
 
 > **Normalize**\<`T`\>(`a`, `out`): `number`
 
-Defined in: [src/math/algebra.ts:907](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L907)
+Defined in: [src/math/algebra.ts:907](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L907)
 
 归一化图元：将 `a` 归一化写入 `out`。
 

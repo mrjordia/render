@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/hook/hook-order](../README.md) / HOOK\_ORDER
+[@fubojiao/render API文档](../../../../modules.md) / [core/hook/hook-order](../README.md) / HOOK\_ORDER
 
 # Variable: HOOK\_ORDER
 
 > `const` **HOOK\_ORDER**: `object`
 
-Defined in: [src/core/hook/hook-order.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-order.ts#L15)
+Defined in: [src/core/hook/hook-order.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/hook/hook-order.ts#L15)
 
 `UPDATE` 相位内与系统优先级同轴的建议锚点。
 

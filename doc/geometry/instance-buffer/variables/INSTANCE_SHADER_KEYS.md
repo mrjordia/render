@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [geometry/instance-buffer](../README.md) / INSTANCE\_SHADER\_KEYS
+[@fubojiao/render API文档](../../../modules.md) / [geometry/instance-buffer](../README.md) / INSTANCE\_SHADER\_KEYS
 
 # Variable: INSTANCE\_SHADER\_KEYS
 
 > `const` **INSTANCE\_SHADER\_KEYS**: `object`
 
-Defined in: [src/geometry/instance-buffer.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L20)
+Defined in: [src/geometry/instance-buffer.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/instance-buffer.ts#L20)
 
 实例属性在着色器中的占位符键。
 布局（InstanceBuffer）与着色器（材质 / 阴影 Pass）共用同一组键，避免字符串漂移。

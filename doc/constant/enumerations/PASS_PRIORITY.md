@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / PASS\_PRIORITY
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / PASS\_PRIORITY
 
 # Enumeration: PASS\_PRIORITY
 
-Defined in: [src/constant.ts:284](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L284)
+Defined in: [src/constant.ts:284](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L284)
 
 渲染 Pass 的提交优先级（数值越大越晚执行）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:284](https://github.com/mrjordia/luli.js/blob/58175
 
 > **CLEAR**: `0`
 
-Defined in: [src/constant.ts:285](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L285)
+Defined in: [src/constant.ts:285](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L285)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:285](https://github.com/mrjordia/luli.js/blob/58175
 
 > **COMPUTE**: `25`
 
-Defined in: [src/constant.ts:289](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L289)
+Defined in: [src/constant.ts:289](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L289)
 
 在阴影/几何之前提交 GPU 计算（粒子模拟等）
 
@@ -34,7 +34,7 @@ Defined in: [src/constant.ts:289](https://github.com/mrjordia/luli.js/blob/58175
 
 > **COPY\_SCREEN**: `400`
 
-Defined in: [src/constant.ts:296](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L296)
+Defined in: [src/constant.ts:296](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L296)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/constant.ts:296](https://github.com/mrjordia/luli.js/blob/58175
 
 > **FINAL**: `500`
 
-Defined in: [src/constant.ts:297](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L297)
+Defined in: [src/constant.ts:297](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L297)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/constant.ts:297](https://github.com/mrjordia/luli.js/blob/58175
 
 > **GEOMETRY**: `100`
 
-Defined in: [src/constant.ts:293](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L293)
+Defined in: [src/constant.ts:293](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L293)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/constant.ts:293](https://github.com/mrjordia/luli.js/blob/58175
 
 > **GPGPU**: `20`
 
-Defined in: [src/constant.ts:287](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L287)
+Defined in: [src/constant.ts:287](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L287)
 
 GPGPU 作业入队（早于粒子 compute，保证"通用计算产出 → 粒子消费"的顺序）
 
@@ -68,7 +68,7 @@ GPGPU 作业入队（早于粒子 compute，保证"通用计算产出 → 粒子
 
 > **LIGHTING**: `200`
 
-Defined in: [src/constant.ts:294](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L294)
+Defined in: [src/constant.ts:294](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L294)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/constant.ts:294](https://github.com/mrjordia/luli.js/blob/58175
 
 > **POST\_PROCESS**: `300`
 
-Defined in: [src/constant.ts:295](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L295)
+Defined in: [src/constant.ts:295](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L295)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/constant.ts:295](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SHADOW**: `50`
 
-Defined in: [src/constant.ts:290](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L290)
+Defined in: [src/constant.ts:290](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L290)
 
 ***
 
@@ -92,6 +92,6 @@ Defined in: [src/constant.ts:290](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SKYBOX**: `60`
 
-Defined in: [src/constant.ts:292](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L292)
+Defined in: [src/constant.ts:292](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L292)
 
 天空盒：清屏之后、几何之前（`depthWrite = false`，几何随后覆盖）

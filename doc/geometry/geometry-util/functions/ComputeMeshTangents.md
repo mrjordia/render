@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [geometry/geometry-util](../README.md) / ComputeMeshTangents
+[@fubojiao/render API文档](../../../modules.md) / [geometry/geometry-util](../README.md) / ComputeMeshTangents
 
 # Function: ComputeMeshTangents()
 
 > **ComputeMeshTangents**(`positions`, `uvs`, `indices`, `vertexCount`, `out`): `void`
 
-Defined in: [src/geometry/geometry-util.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/geometry-util.ts#L12)
+Defined in: [src/geometry/geometry-util.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/geometry-util.ts#L12)
 
 由位置 / UV / 索引计算每顶点切线（带符号的 vec4 切线，供法线贴图使用）。
 

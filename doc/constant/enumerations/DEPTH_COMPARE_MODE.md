@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / DEPTH\_COMPARE\_MODE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / DEPTH\_COMPARE\_MODE
 
 # Enumeration: DEPTH\_COMPARE\_MODE
 
-Defined in: [src/constant.ts:210](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L210)
+Defined in: [src/constant.ts:210](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L210)
 
 深度比较函数（值与 WebGPU `GPUCompareFunction` 一致）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:210](https://github.com/mrjordia/luli.js/blob/58175
 
 > **ALWAYS**: `"always"`
 
-Defined in: [src/constant.ts:218](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L218)
+Defined in: [src/constant.ts:218](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L218)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:218](https://github.com/mrjordia/luli.js/blob/58175
 
 > **EQUAL**: `"equal"`
 
-Defined in: [src/constant.ts:213](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L213)
+Defined in: [src/constant.ts:213](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L213)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:213](https://github.com/mrjordia/luli.js/blob/58175
 
 > **GREATER**: `"greater"`
 
-Defined in: [src/constant.ts:215](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L215)
+Defined in: [src/constant.ts:215](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L215)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:215](https://github.com/mrjordia/luli.js/blob/58175
 
 > **GREATER\_EQUAL**: `"greater-equal"`
 
-Defined in: [src/constant.ts:217](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L217)
+Defined in: [src/constant.ts:217](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L217)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/constant.ts:217](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LESS**: `"less"`
 
-Defined in: [src/constant.ts:212](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L212)
+Defined in: [src/constant.ts:212](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L212)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/constant.ts:212](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LESS\_EQUAL**: `"less-equal"`
 
-Defined in: [src/constant.ts:214](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L214)
+Defined in: [src/constant.ts:214](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L214)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/constant.ts:214](https://github.com/mrjordia/luli.js/blob/58175
 
 > **NEVER**: `"never"`
 
-Defined in: [src/constant.ts:211](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L211)
+Defined in: [src/constant.ts:211](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L211)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [src/constant.ts:211](https://github.com/mrjordia/luli.js/blob/58175
 
 > **NOT\_EQUAL**: `"not-equal"`
 
-Defined in: [src/constant.ts:216](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L216)
+Defined in: [src/constant.ts:216](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L216)

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/scene](../README.md) / FogConfig
+[@fubojiao/render API文档](../../../modules.md) / [core/scene](../README.md) / FogConfig
 
 # Interface: FogConfig
 
-Defined in: [src/core/scene.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L15)
+Defined in: [src/core/scene.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L15)
 
 雾配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/scene.ts:15](https://github.com/mrjordia/luli.js/blob/5817
 
 > **color**: `number`
 
-Defined in: [src/core/scene.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L19)
+Defined in: [src/core/scene.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L19)
 
 雾颜色（`0xRRGGBB`）
 
@@ -26,7 +26,7 @@ Defined in: [src/core/scene.ts:19](https://github.com/mrjordia/luli.js/blob/5817
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/core/scene.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L21)
+Defined in: [src/core/scene.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L21)
 
 雾色输入空间；默认 SRGB（新管线转换为线性）。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/scene.ts:21](https://github.com/mrjordia/luli.js/blob/5817
 
 > **density**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`number`\>
 
-Defined in: [src/core/scene.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L27)
+Defined in: [src/core/scene.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L27)
 
 指数雾的密度（`EXPONENTIAL` / `EXPONENTIAL_CLASSIC` 时使用）
 
@@ -46,7 +46,7 @@ Defined in: [src/core/scene.ts:27](https://github.com/mrjordia/luli.js/blob/5817
 
 > **far**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`number`\>
 
-Defined in: [src/core/scene.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L25)
+Defined in: [src/core/scene.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L25)
 
 线性雾的远端距离（`type = LINEAR` 时使用）
 
@@ -56,7 +56,7 @@ Defined in: [src/core/scene.ts:25](https://github.com/mrjordia/luli.js/blob/5817
 
 > **near**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`number`\>
 
-Defined in: [src/core/scene.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L23)
+Defined in: [src/core/scene.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L23)
 
 线性雾的近端距离（`type = LINEAR` 时使用）
 
@@ -66,6 +66,6 @@ Defined in: [src/core/scene.ts:23](https://github.com/mrjordia/luli.js/blob/5817
 
 > **type**: [`FOG_TYPE`](../../../constant/enumerations/FOG_TYPE.md)
 
-Defined in: [src/core/scene.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L17)
+Defined in: [src/core/scene.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L17)
 
 雾类型（线性 / 指数 / 经典指数）

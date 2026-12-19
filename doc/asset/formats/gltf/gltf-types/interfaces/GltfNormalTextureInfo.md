@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfNormalTextureInfo
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfNormalTextureInfo
 
 # Interface: GltfNormalTextureInfo
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:239](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L239)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:239](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L239)
 
 glTF 法线纹理引用（带 scale）。
 
@@ -20,7 +20,7 @@ glTF 法线纹理引用（带 scale）。
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > **index**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L234)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L234)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjord
 
 > `optional` **scale?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:240](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L240)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:240](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L240)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:240](https://github.com/mrjord
 
 > `optional` **texCoord?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:235](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L235)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:235](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L235)
 
 #### Inherited from
 

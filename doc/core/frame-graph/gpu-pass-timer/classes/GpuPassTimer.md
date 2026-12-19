@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/gpu-pass-timer](../README.md) / GpuPassTimer
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/gpu-pass-timer](../README.md) / GpuPassTimer
 
 # Class: GpuPassTimer
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L19)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L19)
 
 设计要点：
 - **可选能力**：设备未启用 `timestamp-query` 时 `available === false`，所有方法退化为 no-op；
@@ -27,7 +27,7 @@ const ms = timer.poll();                       // 下一帧读取
 
 > **new GpuPassTimer**(`device`, `maxPasses?`): `GpuPassTimer`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L36)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L36)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ GPU 设备（可为 `null`，此时计时器不可用）
 
 > **get** **available**(): `boolean`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L78)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L78)
 
 计时器当前是否可用（已成功创建 query 与回读缓冲）。
 
@@ -71,7 +71,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:78](https://github.com/mrjor
 
 > **get** **latest**(): `Float32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L94)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:94](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L94)
 
 最近一次成功回读的每 Pass 毫秒。
 
@@ -89,7 +89,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:94](https://github.com/mrjor
 
 > **get** **maxPasses**(): `number`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L86)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:86](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L86)
 
 预留的最大 Pass 数。
 
@@ -103,7 +103,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:86](https://github.com/mrjor
 
 > **destroy**(): `void`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:220](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L220)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:220](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L220)
 
 销毁计时资源并清空结果。
 
@@ -117,7 +117,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:220](https://github.com/mrjo
 
 > **poll**(): `Float32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:215](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L215)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:215](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L215)
 
 读取最近一次完成的时间戳（不阻塞）。
 
@@ -133,7 +133,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:215](https://github.com/mrjo
 
 > **resolve**(`encoder`, `usedSlots`): `void`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:173](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L173)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:173](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L173)
 
 在提交前 resolve 时间戳并拷到可读缓冲。
 
@@ -159,7 +159,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:173](https://github.com/mrjo
 
 > **resolvePrevious**(`usedSlots`): `void`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:122](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L122)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:122](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L122)
 
 在**本帧开始时**回读上一帧的时间戳。
 
@@ -185,7 +185,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:122](https://github.com/mrjo
 
 > **writesFor**(`slot`): `GPURenderPassTimestampWrites` \| `undefined`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:103](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L103)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:103](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L103)
 
 取某个槽位对应的 `timestampWrites`。
 
@@ -209,7 +209,7 @@ Defined in: [src/core/frame-graph/gpu-pass-timer.ts:103](https://github.com/mrjo
 
 > `static` **isSupported**(`device`): `boolean`
 
-Defined in: [src/core/frame-graph/gpu-pass-timer.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/gpu-pass-timer.ts#L71)
+Defined in: [src/core/frame-graph/gpu-pass-timer.ts:71](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/gpu-pass-timer.ts#L71)
 
 判断设备是否支持 `timestamp-query` 计时。
 

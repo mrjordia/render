@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / graphic/base-points-component
+[@fubojiao/render API文档](../../modules.md) / graphic/base-points-component
 
 # graphic/base-points-component
 

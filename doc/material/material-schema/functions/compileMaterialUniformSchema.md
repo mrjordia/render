@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [material/material-schema](../README.md) / compileMaterialUniformSchema
+[@fubojiao/render API文档](../../../modules.md) / [material/material-schema](../README.md) / compileMaterialUniformSchema
 
 # Function: compileMaterialUniformSchema()
 
 > **compileMaterialUniformSchema**(`schema?`): [`MaterialUniformLayout`](../interfaces/MaterialUniformLayout.md)
 
-Defined in: [src/material/material-schema.ts:366](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L366)
+Defined in: [src/material/material-schema.ts:366](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-schema.ts#L366)
 
 编译材质 uniform schema。
 

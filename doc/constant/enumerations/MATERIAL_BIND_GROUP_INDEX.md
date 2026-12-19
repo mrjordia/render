@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BIND\_GROUP\_INDEX
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / MATERIAL\_BIND\_GROUP\_INDEX
 
 # Enumeration: MATERIAL\_BIND\_GROUP\_INDEX
 
-Defined in: [src/constant.ts:376](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L376)
+Defined in: [src/constant.ts:376](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L376)
 
 材质相关 BindGroup 的组索引（与 WGSL `@group` 一致）。
 
@@ -36,7 +36,7 @@ group 3 内的 binding 槽位契约（冻结；扩展 / 自定义材质须遵守
 
 > **CAMERA**: `0`
 
-Defined in: [src/constant.ts:377](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L377)
+Defined in: [src/constant.ts:377](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L377)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/constant.ts:377](https://github.com/mrjordia/luli.js/blob/58175
 
 > **LIGHT**: `1`
 
-Defined in: [src/constant.ts:378](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L378)
+Defined in: [src/constant.ts:378](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L378)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/constant.ts:378](https://github.com/mrjordia/luli.js/blob/58175
 
 > **MATERIAL**: `3`
 
-Defined in: [src/constant.ts:380](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L380)
+Defined in: [src/constant.ts:380](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L380)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/constant.ts:380](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TRANSFORM**: `2`
 
-Defined in: [src/constant.ts:379](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L379)
+Defined in: [src/constant.ts:379](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L379)

@@ -1,14 +1,14 @@
 {
-  "name": "@mrjordia/luli.js",
-  "version": "0.0.5",
+  "name": "@fubojiao/render",
+  "version": "0.1.1",
   "description": "a lightweight WebGPU rendering engine.",
   "type": "commonjs",
   "sideEffects": false,
   "main": "./dist/cjs/index.cjs",
   "module": "./dist/esm/index.mjs",
   "types": "./dist/types/cjs/index.d.cts",
-  "unpkg": "./dist/bundle/luli.global.js",
-  "jsdelivr": "./dist/bundle/luli.global.js",
+  "unpkg": "./dist/bundle/render.global.js",
+  "jsdelivr": "./dist/bundle/render.global.js",
   "exports": {
     ".": {
       "import": {
@@ -32,12 +32,12 @@
     },
     "./bundle": {
       "import": {
-        "types": "./dist/bundle/luli.d.mts",
-        "default": "./dist/bundle/luli.mjs"
+        "types": "./dist/bundle/render.d.mts",
+        "default": "./dist/bundle/render.mjs"
       },
       "require": {
-        "types": "./dist/bundle/luli.d.ts",
-        "default": "./dist/bundle/luli.cjs"
+        "types": "./dist/bundle/render.d.ts",
+        "default": "./dist/bundle/render.cjs"
       }
     },
     "./package.json": "./package.json"
@@ -66,12 +66,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrjordia/luli.js.git"
+    "url": "https://github.com/mrjordia/render.git"
   },
   "bugs": {
-    "url": "https://github.com/mrjordia/luli.js/issues"
+    "url": "https://github.com/mrjordia/render/issues"
   },
-  "homepage": "https://github.com/mrjordia/luli.js#readme",
+  "homepage": "https://github.com/mrjordia/render#readme",
   "devDependencies": {
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@types/jest": "^30.0.0",

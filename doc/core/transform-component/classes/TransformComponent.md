@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/transform-component](../README.md) / TransformComponent
+[@fubojiao/render API文档](../../../modules.md) / [core/transform-component](../README.md) / TransformComponent
 
 # Class: TransformComponent
 
-Defined in: [src/core/transform-component.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L17)
+Defined in: [src/core/transform-component.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L17)
 
 变换组件：维护实体的本地 TRS（position / rotation / scale）与世界矩阵。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/transform-component.ts:17](https://github.com/mrjordia/lul
 
 > **new TransformComponent**(): `TransformComponent`
 
-Defined in: [src/core/transform-component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L34)
+Defined in: [src/core/transform-component.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L34)
 
 #### Returns
 
@@ -42,7 +42,7 @@ Defined in: [src/core/transform-component.ts:34](https://github.com/mrjordia/lul
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > **needUpdate**: `boolean` = `true`
 
-Defined in: [src/core/transform-component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L27)
+Defined in: [src/core/transform-component.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L27)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/core/transform-component.ts:27](https://github.com/mrjordia/lul
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -112,7 +112,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **localMatrix**(): [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/transform-component.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L78)
+Defined in: [src/core/transform-component.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L78)
 
 ##### Returns
 
@@ -122,7 +122,7 @@ Defined in: [src/core/transform-component.ts:78](https://github.com/mrjordia/lul
 
 > **set** **localMatrix**(`value`): `void`
 
-Defined in: [src/core/transform-component.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L82)
+Defined in: [src/core/transform-component.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L82)
 
 ##### Parameters
 
@@ -142,7 +142,7 @@ Defined in: [src/core/transform-component.ts:82](https://github.com/mrjordia/lul
 
 > **get** **position**(): [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/transform-component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L38)
+Defined in: [src/core/transform-component.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L38)
 
 ##### Returns
 
@@ -152,7 +152,7 @@ Defined in: [src/core/transform-component.ts:38](https://github.com/mrjordia/lul
 
 > **set** **position**(`value`): `void`
 
-Defined in: [src/core/transform-component.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L42)
+Defined in: [src/core/transform-component.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L42)
 
 ##### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/core/transform-component.ts:42](https://github.com/mrjordia/lul
 
 > **get** **rotation**(): [`Quaternion`](../../../math/quaternion/classes/Quaternion.md)
 
-Defined in: [src/core/transform-component.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L47)
+Defined in: [src/core/transform-component.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L47)
 
 ##### Returns
 
@@ -182,7 +182,7 @@ Defined in: [src/core/transform-component.ts:47](https://github.com/mrjordia/lul
 
 > **set** **rotation**(`value`): `void`
 
-Defined in: [src/core/transform-component.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L51)
+Defined in: [src/core/transform-component.ts:51](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L51)
 
 ##### Parameters
 
@@ -202,7 +202,7 @@ Defined in: [src/core/transform-component.ts:51](https://github.com/mrjordia/lul
 
 > **get** **scale**(): [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/transform-component.ts:56](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L56)
+Defined in: [src/core/transform-component.ts:56](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L56)
 
 ##### Returns
 
@@ -212,7 +212,7 @@ Defined in: [src/core/transform-component.ts:56](https://github.com/mrjordia/lul
 
 > **set** **scale**(`value`): `void`
 
-Defined in: [src/core/transform-component.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L60)
+Defined in: [src/core/transform-component.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L60)
 
 ##### Parameters
 
@@ -232,7 +232,7 @@ Defined in: [src/core/transform-component.ts:60](https://github.com/mrjordia/lul
 
 > **get** **worldMatrix**(): [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/transform-component.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L65)
+Defined in: [src/core/transform-component.ts:65](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L65)
 
 ##### Returns
 
@@ -246,7 +246,7 @@ Defined in: [src/core/transform-component.ts:65](https://github.com/mrjordia/lul
 
 > **get** **worldVersion**(): `number`
 
-Defined in: [src/core/transform-component.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L74)
+Defined in: [src/core/transform-component.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L74)
 
 世界矩阵版本号：每次真正重算 worldMatrix 时自增。
 供 Camera/Attachment 等"跟随世界矩阵"的消费者做变更检测，
@@ -262,7 +262,7 @@ Defined in: [src/core/transform-component.ts:74](https://github.com/mrjordia/lul
 
 > **destroy**(): `void`
 
-Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L46)
+Defined in: [src/core/component.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L46)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -281,7 +281,7 @@ Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/
 
 > **getWorldPosition**(`out?`): [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/transform-component.ts:93](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L93)
+Defined in: [src/core/transform-component.ts:93](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L93)
 
 #### Parameters
 
@@ -299,7 +299,7 @@ Defined in: [src/core/transform-component.ts:93](https://github.com/mrjordia/lul
 
 > **getWorldRotation**(`out?`): [`Quaternion`](../../../math/quaternion/classes/Quaternion.md)
 
-Defined in: [src/core/transform-component.ts:99](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L99)
+Defined in: [src/core/transform-component.ts:99](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L99)
 
 #### Parameters
 
@@ -317,7 +317,7 @@ Defined in: [src/core/transform-component.ts:99](https://github.com/mrjordia/lul
 
 > **getWorldScale**(`out?`): [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/transform-component.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L87)
+Defined in: [src/core/transform-component.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L87)
 
 #### Parameters
 
@@ -335,7 +335,7 @@ Defined in: [src/core/transform-component.ts:87](https://github.com/mrjordia/lul
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -357,7 +357,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -373,7 +373,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **updateWorldMatrix**(`parentWorldMatrix?`): `void`
 
-Defined in: [src/core/transform-component.ts:105](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/transform-component.ts#L105)
+Defined in: [src/core/transform-component.ts:105](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/transform-component.ts#L105)
 
 #### Parameters
 

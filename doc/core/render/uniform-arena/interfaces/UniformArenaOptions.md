@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/uniform-arena](../README.md) / UniformArenaOptions
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/uniform-arena](../README.md) / UniformArenaOptions
 
 # Interface: UniformArenaOptions
 
-Defined in: [src/core/render/uniform-arena.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L74)
+Defined in: [src/core/render/uniform-arena.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L74)
 
 构造参数。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/uniform-arena.ts:74](https://github.com/mrjordia/lu
 
 > `optional` **alignment?**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L78)
+Defined in: [src/core/render/uniform-arena.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L78)
 
 动态偏移对齐；默认 256（`device.limits.minUniformBufferOffsetAlignment`）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/uniform-arena.ts:78](https://github.com/mrjordia/lu
 
 > `optional` **frames?**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L82)
+Defined in: [src/core/render/uniform-arena.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L82)
 
 帧环形数；默认 3，最小 2。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/uniform-arena.ts:82](https://github.com/mrjordia/lu
 
 > `optional` **slotsPerFrame?**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L80)
+Defined in: [src/core/render/uniform-arena.ts:80](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L80)
 
 每帧槽位上限；默认 64。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render/uniform-arena.ts:80](https://github.com/mrjordia/lu
 
 > `optional` **structBytes?**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L76)
+Defined in: [src/core/render/uniform-arena.ts:76](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L76)
 
 单槽数据大小（字节）；默认 48。必须能放进一个 stride。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/uniform-arena.ts:76](https://github.com/mrjordia/lu
 
 > `optional` **warn?**: (`message`) => `void`
 
-Defined in: [src/core/render/uniform-arena.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L90)
+Defined in: [src/core/render/uniform-arena.ts:90](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L90)
 
 告警出口；默认 `console.warn`。
 
@@ -76,7 +76,7 @@ Defined in: [src/core/render/uniform-arena.ts:90](https://github.com/mrjordia/lu
 
 > `optional` **write?**: (`data`, `byteOffset`) => `void`
 
-Defined in: [src/core/render/uniform-arena.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L88)
+Defined in: [src/core/render/uniform-arena.ts:88](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L88)
 
 上传回调：`data` 恰好是本帧使用的连续区间，`byteOffset` 为该区间在 GPU buffer 中的字节偏移。
 

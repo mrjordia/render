@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfSampler
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GltfSampler
 
 # Interface: GltfSampler
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:286](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L286)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:286](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L286)
 
 glTF 采样器（过滤 / 环绕模式）。
 
@@ -20,7 +20,7 @@ glTF 采样器（过滤 / 环绕模式）。
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > `optional` **magFilter?**: [`GLTF_TEXTURE_FILTER`](../enumerations/GLTF_TEXTURE_FILTER.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:288](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L288)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:288](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L288)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:288](https://github.com/mrjord
 
 > `optional` **minFilter?**: [`GLTF_TEXTURE_FILTER`](../enumerations/GLTF_TEXTURE_FILTER.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:289](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L289)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:289](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L289)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:289](https://github.com/mrjord
 
 > `optional` **name?**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:287](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L287)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:287](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L287)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:287](https://github.com/mrjord
 
 > `optional` **wrapS?**: [`GLTF_TEXTURE_WRAP`](../enumerations/GLTF_TEXTURE_WRAP.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:290](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L290)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:290](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L290)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:290](https://github.com/mrjord
 
 > `optional` **wrapT?**: [`GLTF_TEXTURE_WRAP`](../enumerations/GLTF_TEXTURE_WRAP.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:291](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L291)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:291](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L291)

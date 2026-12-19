@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [material/material-layout](../README.md) / addMaterialResourceLayoutItems
+[@fubojiao/render API文档](../../../modules.md) / [material/material-layout](../README.md) / addMaterialResourceLayoutItems
 
 # Function: addMaterialResourceLayoutItems()
 
 > **addMaterialResourceLayoutItems**(`builder`, `compiled`, `options?`): [`MaterialBindGroupLayoutBuilder`](../classes/MaterialBindGroupLayoutBuilder.md)
 
-Defined in: [src/material/material-layout.ts:381](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L381)
+Defined in: [src/material/material-layout.ts:381](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-layout.ts#L381)
 
 将编译后的扩展 / 自定义资源 schema 追加到材质绑定布局构造器。
 

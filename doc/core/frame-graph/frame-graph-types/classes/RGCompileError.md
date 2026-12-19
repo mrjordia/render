@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGCompileError
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGCompileError
 
 # Class: RGCompileError
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L223)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L223)
 
 编译错误（带结构化细节，便于测试与诊断）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/m
 
 > **new RGCompileError**(`code`, `message`, `details?`): `RGCompileError`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L234)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L234)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/m
 
 > `readonly` **code**: [`RG_COMPILE_ERROR`](../enumerations/RG_COMPILE_ERROR.md)
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L225)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L225)
 
 错误码。
 
@@ -66,7 +66,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/m
 
 > `readonly` **details**: `Record`\<`string`, `unknown`\>
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:227](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L227)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:227](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L227)
 
 结构化细节（如涉及的资源 / Pass 名）。
 

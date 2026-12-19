@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / animation/animation-blend-tree
+[@fubojiao/render API文档](../../modules.md) / animation/animation-blend-tree
 
 # animation/animation-blend-tree
 

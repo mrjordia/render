@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/color3](../README.md) / Color3
+[@fubojiao/render API文档](../../../modules.md) / [math/color3](../README.md) / Color3
 
 # Class: Color3
 
-Defined in: [src/math/color3.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L12)
+Defined in: [src/math/color3.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L12)
 
 三通道颜色（r, g, b）。
 
@@ -29,7 +29,7 @@ Defined in: [src/math/color3.ts:12](https://github.com/mrjordia/luli.js/blob/581
 
 > **new Color3**(`r?`, `g?`, `b?`): `Color3`
 
-Defined in: [src/math/color3.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L19)
+Defined in: [src/math/color3.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L19)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ Defined in: [src/math/color3.ts:19](https://github.com/mrjordia/luli.js/blob/581
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -81,7 +81,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **b**(): `number`
 
-Defined in: [src/math/color3.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L49)
+Defined in: [src/math/color3.ts:49](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L49)
 
 蓝色分量
 
@@ -93,7 +93,7 @@ Defined in: [src/math/color3.ts:49](https://github.com/mrjordia/luli.js/blob/581
 
 > **set** **b**(`b`): `void`
 
-Defined in: [src/math/color3.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L52)
+Defined in: [src/math/color3.ts:52](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L52)
 
 ##### Parameters
 
@@ -113,7 +113,7 @@ Defined in: [src/math/color3.ts:52](https://github.com/mrjordia/luli.js/blob/581
 
 > **get** **g**(): `number`
 
-Defined in: [src/math/color3.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L42)
+Defined in: [src/math/color3.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L42)
 
 绿色分量
 
@@ -125,7 +125,7 @@ Defined in: [src/math/color3.ts:42](https://github.com/mrjordia/luli.js/blob/581
 
 > **set** **g**(`g`): `void`
 
-Defined in: [src/math/color3.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L45)
+Defined in: [src/math/color3.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L45)
 
 ##### Parameters
 
@@ -145,7 +145,7 @@ Defined in: [src/math/color3.ts:45](https://github.com/mrjordia/luli.js/blob/581
 
 > **get** **r**(): `number`
 
-Defined in: [src/math/color3.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L35)
+Defined in: [src/math/color3.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L35)
 
 红色分量
 
@@ -157,7 +157,7 @@ Defined in: [src/math/color3.ts:35](https://github.com/mrjordia/luli.js/blob/581
 
 > **set** **r**(`r`): `void`
 
-Defined in: [src/math/color3.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L38)
+Defined in: [src/math/color3.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L38)
 
 ##### Parameters
 
@@ -177,7 +177,7 @@ Defined in: [src/math/color3.ts:38](https://github.com/mrjordia/luli.js/blob/581
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/color3.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/color3.ts#L26)
+Defined in: [src/math/color3.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/color3.ts#L26)
 
 图元类型标识。
 
@@ -195,7 +195,7 @@ Defined in: [src/math/color3.ts:26](https://github.com/mrjordia/luli.js/blob/581
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 

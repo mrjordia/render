@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / ANIMATION\_TRACK\_TYPE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / ANIMATION\_TRACK\_TYPE
 
 # Enumeration: ANIMATION\_TRACK\_TYPE
 
-Defined in: [src/constant.ts:830](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L830)
+Defined in: [src/constant.ts:830](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L830)
 
 动画轨道类型（平移 / 旋转 / 缩放）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:830](https://github.com/mrjordia/luli.js/blob/58175
 
 > **ROTATION**: `1`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L831)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/58175
 
 > **SCALE**: `2`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L831)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TRANSLATION**: `0`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L831)

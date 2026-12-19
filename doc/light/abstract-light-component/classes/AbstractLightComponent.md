@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [light/abstract-light-component](../README.md) / AbstractLightComponent
+[@fubojiao/render API文档](../../../modules.md) / [light/abstract-light-component](../README.md) / AbstractLightComponent
 
 # Abstract Class: AbstractLightComponent
 
-Defined in: [src/light/abstract-light-component.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L37)
+Defined in: [src/light/abstract-light-component.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L37)
 
 灯光组件抽象基类。
 
@@ -33,7 +33,7 @@ Defined in: [src/light/abstract-light-component.ts:37](https://github.com/mrjord
 
 > **new AbstractLightComponent**(`config?`): `AbstractLightComponent`
 
-Defined in: [src/light/abstract-light-component.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L44)
+Defined in: [src/light/abstract-light-component.ts:44](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L44)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/light/abstract-light-component.ts:44](https://github.com/mrjord
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -67,7 +67,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -79,7 +79,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -91,7 +91,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `abstract` **lightType**: [`LIGHT_TYPE`](../../../constant/enumerations/LIGHT_TYPE.md)
 
-Defined in: [src/light/abstract-light-component.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L39)
+Defined in: [src/light/abstract-light-component.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L39)
 
 灯光类型（由子类固定）。
 
@@ -101,7 +101,7 @@ Defined in: [src/light/abstract-light-component.ts:39](https://github.com/mrjord
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -113,7 +113,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -127,7 +127,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **castShadow**(): `boolean`
 
-Defined in: [src/light/abstract-light-component.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L65)
+Defined in: [src/light/abstract-light-component.ts:65](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L65)
 
 是否投射阴影
 
@@ -143,7 +143,7 @@ Defined in: [src/light/abstract-light-component.ts:65](https://github.com/mrjord
 
 > **get** **color**(): [`Color3`](../../../math/color3/classes/Color3.md)
 
-Defined in: [src/light/abstract-light-component.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L70)
+Defined in: [src/light/abstract-light-component.ts:70](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L70)
 
 灯光颜色（读取引用；写入时拷贝到内部实例）
 
@@ -155,7 +155,7 @@ Defined in: [src/light/abstract-light-component.ts:70](https://github.com/mrjord
 
 > **set** **color**(`color`): `void`
 
-Defined in: [src/light/abstract-light-component.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L74)
+Defined in: [src/light/abstract-light-component.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L74)
 
 ##### Parameters
 
@@ -175,7 +175,7 @@ Defined in: [src/light/abstract-light-component.ts:74](https://github.com/mrjord
 
 > **get** **intensity**(): `number`
 
-Defined in: [src/light/abstract-light-component.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L79)
+Defined in: [src/light/abstract-light-component.ts:79](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L79)
 
 光照强度（设置时同步内部 π 缩放值）
 
@@ -187,7 +187,7 @@ Defined in: [src/light/abstract-light-component.ts:79](https://github.com/mrjord
 
 > **set** **intensity**(`intensity`): `void`
 
-Defined in: [src/light/abstract-light-component.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L83)
+Defined in: [src/light/abstract-light-component.ts:83](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L83)
 
 ##### Parameters
 
@@ -207,7 +207,7 @@ Defined in: [src/light/abstract-light-component.ts:83](https://github.com/mrjord
 
 > **get** **minimizeByOnlyCaster**(): `boolean`
 
-Defined in: [src/light/abstract-light-component.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L98)
+Defined in: [src/light/abstract-light-component.ts:98](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L98)
 
 是否仅在存在投射者时启用阴影（优化）
 
@@ -219,7 +219,7 @@ Defined in: [src/light/abstract-light-component.ts:98](https://github.com/mrjord
 
 > **set** **minimizeByOnlyCaster**(`val`): `void`
 
-Defined in: [src/light/abstract-light-component.ts:102](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L102)
+Defined in: [src/light/abstract-light-component.ts:102](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L102)
 
 ##### Parameters
 
@@ -239,7 +239,7 @@ Defined in: [src/light/abstract-light-component.ts:102](https://github.com/mrjor
 
 > **get** **shadowBias**(): `number`
 
-Defined in: [src/light/abstract-light-component.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L60)
+Defined in: [src/light/abstract-light-component.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L60)
 
 阴影深度偏移（bias）
 
@@ -255,7 +255,7 @@ Defined in: [src/light/abstract-light-component.ts:60](https://github.com/mrjord
 
 > **get** **shadowDepthOffset**(): `number`
 
-Defined in: [src/light/abstract-light-component.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L89)
+Defined in: [src/light/abstract-light-component.ts:89](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L89)
 
 阴影深度偏移量（用于稳定阴影贴图采样）
 
@@ -267,7 +267,7 @@ Defined in: [src/light/abstract-light-component.ts:89](https://github.com/mrjord
 
 > **set** **shadowDepthOffset**(`offset`): `void`
 
-Defined in: [src/light/abstract-light-component.ts:93](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L93)
+Defined in: [src/light/abstract-light-component.ts:93](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L93)
 
 ##### Parameters
 
@@ -285,7 +285,7 @@ Defined in: [src/light/abstract-light-component.ts:93](https://github.com/mrjord
 
 > **destroy**(): `void`
 
-Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L46)
+Defined in: [src/core/component.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L46)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -304,7 +304,7 @@ Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/
 
 > `abstract` **getLightData**(`out`, `offset`, `linearizeColor?`): `void`
 
-Defined in: [src/light/abstract-light-component.ts:112](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/light/abstract-light-component.ts#L112)
+Defined in: [src/light/abstract-light-component.ts:112](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/light/abstract-light-component.ts#L112)
 
 将灯光数据写入 UBO。
 
@@ -338,7 +338,7 @@ Defined in: [src/light/abstract-light-component.ts:112](https://github.com/mrjor
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L38)
 
 #### Returns
 

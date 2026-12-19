@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [core/raycast/intersectors/intersect-utils](../README.md) / readVertexWorld
+[@fubojiao/render API文档](../../../../../modules.md) / [core/raycast/intersectors/intersect-utils](../README.md) / readVertexWorld
 
 # Function: readVertexWorld()
 
 > **readVertexWorld**(`ctx`, `positions`, `vertexIndex`, `out`): [`Vector3`](../../../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/intersect-utils.ts#L29)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/intersect-utils.ts#L29)
 
 从顶点缓冲读出一个顶点并变换到世界空间。
 

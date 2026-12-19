@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [asset/core/asset-store](../README.md) / IAssetStore
+[@fubojiao/render API文档](../../../../modules.md) / [asset/core/asset-store](../README.md) / IAssetStore
 
 # Interface: IAssetStore
 
-Defined in: [src/asset/core/asset-store.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L64)
+Defined in: [src/asset/core/asset-store.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L64)
 
 双入口共享的缓存与引用计数核心。
 
@@ -21,7 +21,7 @@ Defined in: [src/asset/core/asset-store.ts:64](https://github.com/mrjordia/luli.
 
 > **acquire**\<`T`\>(`key`, `factory`, `options?`): `Promise`\<`T`\>
 
-Defined in: [src/asset/core/asset-store.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L67)
+Defined in: [src/asset/core/asset-store.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L67)
 
 #### Type Parameters
 
@@ -53,7 +53,7 @@ Defined in: [src/asset/core/asset-store.ts:67](https://github.com/mrjordia/luli.
 
 > **configure**(`config`): `void`
 
-Defined in: [src/asset/core/asset-store.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L65)
+Defined in: [src/asset/core/asset-store.ts:65](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L65)
 
 #### Parameters
 
@@ -71,7 +71,7 @@ Defined in: [src/asset/core/asset-store.ts:65](https://github.com/mrjordia/luli.
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/core/asset-store.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L94)
+Defined in: [src/asset/core/asset-store.ts:94](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L94)
 
 销毁全部条目；忽略引用计数
 
@@ -85,7 +85,7 @@ Defined in: [src/asset/core/asset-store.ts:94](https://github.com/mrjordia/luli.
 
 > **entries**(): readonly [`AssetStoreEntrySnapshot`](AssetStoreEntrySnapshot.md)[]
 
-Defined in: [src/asset/core/asset-store.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L88)
+Defined in: [src/asset/core/asset-store.ts:88](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L88)
 
 当前缓存条目快照
 
@@ -99,7 +99,7 @@ readonly [`AssetStoreEntrySnapshot`](AssetStoreEntrySnapshot.md)[]
 
 > **evict**(`key`): `void`
 
-Defined in: [src/asset/core/asset-store.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L83)
+Defined in: [src/asset/core/asset-store.ts:83](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L83)
 
 强制移出缓存；引用未归零时先标记，归零后销毁
 
@@ -119,7 +119,7 @@ Defined in: [src/asset/core/asset-store.ts:83](https://github.com/mrjordia/luli.
 
 > **peek**\<`T`\>(`key`): `T` \| `null`
 
-Defined in: [src/asset/core/asset-store.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L74)
+Defined in: [src/asset/core/asset-store.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L74)
 
 查看已缓存资产，不增加引用
 
@@ -145,7 +145,7 @@ Defined in: [src/asset/core/asset-store.ts:74](https://github.com/mrjordia/luli.
 
 > **recreate**(`key`): `Promise`\<`void`\>
 
-Defined in: [src/asset/core/asset-store.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L91)
+Defined in: [src/asset/core/asset-store.ts:91](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L91)
 
 设备丢失恢复等场景下重建单个条目
 
@@ -165,7 +165,7 @@ Defined in: [src/asset/core/asset-store.ts:91](https://github.com/mrjordia/luli.
 
 > **release**(`asset`): `void`
 
-Defined in: [src/asset/core/asset-store.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L80)
+Defined in: [src/asset/core/asset-store.ts:80](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L80)
 
 释放一次引用；归零后按 idleReleaseMs 决定立即销毁或延迟销毁
 
@@ -185,7 +185,7 @@ Defined in: [src/asset/core/asset-store.ts:80](https://github.com/mrjordia/luli.
 
 > **retain**\<`T`\>(`asset`): `T`
 
-Defined in: [src/asset/core/asset-store.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L77)
+Defined in: [src/asset/core/asset-store.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L77)
 
 增加一次引用；用于 AssetScope / 生命周期包装
 
@@ -211,7 +211,7 @@ Defined in: [src/asset/core/asset-store.ts:77](https://github.com/mrjordia/luli.
 
 > **stats**(): [`AssetSystemStats`](../../../asset-types/interfaces/AssetSystemStats.md)
 
-Defined in: [src/asset/core/asset-store.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L85)
+Defined in: [src/asset/core/asset-store.ts:85](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-store.ts#L85)
 
 #### Returns
 

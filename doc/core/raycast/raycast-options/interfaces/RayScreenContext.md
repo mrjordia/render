@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/raycast/raycast-options](../README.md) / RayScreenContext
+[@fubojiao/render API文档](../../../../modules.md) / [core/raycast/raycast-options](../README.md) / RayScreenContext
 
 # Interface: RayScreenContext
 
-Defined in: [src/core/raycast/raycast-options.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycast-options.ts#L13)
+Defined in: [src/core/raycast/raycast-options.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/raycast-options.ts#L13)
 
 屏幕空间换算上下文（点 / 线命中的像素容差需要它）。
 
@@ -21,7 +21,7 @@ WebGPU 的线宽固定 1px、点精灵按像素尺寸绘制，"所见即所得"�
 
 > **camera**: [`AbstractCameraComponent`](../../../../camera/abstract-camera-component/classes/AbstractCameraComponent.md)
 
-Defined in: [src/core/raycast/raycast-options.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycast-options.ts#L15)
+Defined in: [src/core/raycast/raycast-options.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/raycast-options.ts#L15)
 
 提供像素 ↔ 世界长度换算的相机
 
@@ -31,6 +31,6 @@ Defined in: [src/core/raycast/raycast-options.ts:15](https://github.com/mrjordia
 
 > **pixelHeight**: `number`
 
-Defined in: [src/core/raycast/raycast-options.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycast-options.ts#L17)
+Defined in: [src/core/raycast/raycast-options.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/raycast-options.ts#L17)
 
 画布像素高度（用于 `worldPerPixelAt`）

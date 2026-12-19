@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-stats](../README.md) / buildFrameGraphStats
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-stats](../README.md) / buildFrameGraphStats
 
 # Function: buildFrameGraphStats()
 
 > **buildFrameGraphStats**(`input`): [`FrameGraphStatsSnapshot`](../interfaces/FrameGraphStatsSnapshot.md)
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:142](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-stats.ts#L142)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:142](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-stats.ts#L142)
 
 构建统计快照。
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_BUFFER\_VIEW\_TARGET
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_BUFFER\_VIEW\_TARGET
 
 # Enumeration: GLTF\_BUFFER\_VIEW\_TARGET
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L67)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L67)
 
 glTF bufferView.target
 
@@ -16,7 +16,7 @@ glTF bufferView.target
 
 > **ARRAY\_BUFFER**: `34962`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L68)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:68](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L68)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:68](https://github.com/mrjordi
 
 > **ELEMENT\_ARRAY\_BUFFER**: `34963`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L69)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:69](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L69)

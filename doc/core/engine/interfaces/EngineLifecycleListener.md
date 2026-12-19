@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/engine](../README.md) / EngineLifecycleListener
+[@fubojiao/render API文档](../../../modules.md) / [core/engine](../README.md) / EngineLifecycleListener
 
 # Interface: EngineLifecycleListener
 
-Defined in: [src/core/engine.ts:141](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L141)
+Defined in: [src/core/engine.ts:141](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/engine.ts#L141)
 
 引擎生命周期监听器（设备丢失 / 恢复 / 销毁）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/engine.ts:141](https://github.com/mrjordia/luli.js/blob/58
 
 > `optional` **onDestroy**(): `void`
 
-Defined in: [src/core/engine.ts:163](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L163)
+Defined in: [src/core/engine.ts:163](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/engine.ts#L163)
 
 引擎销毁时回调。
 
@@ -30,7 +30,7 @@ Defined in: [src/core/engine.ts:163](https://github.com/mrjordia/luli.js/blob/58
 
 > `optional` **onDeviceLost**(): `void`
 
-Defined in: [src/core/engine.ts:148](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L148)
+Defined in: [src/core/engine.ts:148](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/engine.ts#L148)
 
 GPU 设备丢失时回调。
 
@@ -48,7 +48,7 @@ GPU 设备丢失时回调。
 
 > `optional` **onDeviceRestored**(): `void`
 
-Defined in: [src/core/engine.ts:161](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L161)
+Defined in: [src/core/engine.ts:161](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/engine.ts#L161)
 
 GPU 设备恢复后回调。
 

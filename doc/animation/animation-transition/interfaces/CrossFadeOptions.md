@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [animation/animation-transition](../README.md) / CrossFadeOptions
+[@fubojiao/render API文档](../../../modules.md) / [animation/animation-transition](../README.md) / CrossFadeOptions
 
 # Interface: CrossFadeOptions
 
-Defined in: [src/animation/animation-transition.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L25)
+Defined in: [src/animation/animation-transition.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L25)
 
 交叉淡化（cross-fade）过渡选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-transition.ts:25](https://github.com/mrjord
 
 > `optional` **easing?**: [`CrossFadeEasing`](../type-aliases/CrossFadeEasing.md)
 
-Defined in: [src/animation/animation-transition.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L31)
+Defined in: [src/animation/animation-transition.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L31)
 
 缓动函数，默认线性
 
@@ -26,7 +26,7 @@ Defined in: [src/animation/animation-transition.ts:31](https://github.com/mrjord
 
 > `optional` **fadeMode?**: [`TransitionFadeMode`](../type-aliases/TransitionFadeMode.md)
 
-Defined in: [src/animation/animation-transition.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L39)
+Defined in: [src/animation/animation-transition.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L39)
 
 淡入方式，默认 weight
 
@@ -36,7 +36,7 @@ Defined in: [src/animation/animation-transition.ts:39](https://github.com/mrjord
 
 > `optional` **fromWeight?**: `number`
 
-Defined in: [src/animation/animation-transition.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L27)
+Defined in: [src/animation/animation-transition.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L27)
 
 起始动画的初始权重，默认取其当前权重（为 0 时使用 1）
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/animation-transition.ts:27](https://github.com/mrjord
 
 > `optional` **interrupt?**: [`TransitionInterruptMode`](../type-aliases/TransitionInterruptMode.md)
 
-Defined in: [src/animation/animation-transition.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L41)
+Defined in: [src/animation/animation-transition.ts:41](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L41)
 
 打断策略，默认 none
 
@@ -56,7 +56,7 @@ Defined in: [src/animation/animation-transition.ts:41](https://github.com/mrjord
 
 > `optional` **onComplete?**: () => `void`
 
-Defined in: [src/animation/animation-transition.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L43)
+Defined in: [src/animation/animation-transition.ts:43](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L43)
 
 过渡完成回调
 
@@ -70,7 +70,7 @@ Defined in: [src/animation/animation-transition.ts:43](https://github.com/mrjord
 
 > `optional` **stopFromOnComplete?**: `boolean`
 
-Defined in: [src/animation/animation-transition.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L33)
+Defined in: [src/animation/animation-transition.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L33)
 
 过渡完成后是否停止起始动画，默认 true
 
@@ -80,7 +80,7 @@ Defined in: [src/animation/animation-transition.ts:33](https://github.com/mrjord
 
 > `optional` **syncMarker?**: `number`
 
-Defined in: [src/animation/animation-transition.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L37)
+Defined in: [src/animation/animation-transition.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L37)
 
 marker 模式下目标动画要跳转到的时间（秒）
 
@@ -90,7 +90,7 @@ marker 模式下目标动画要跳转到的时间（秒）
 
 > `optional` **syncMode?**: [`TransitionSyncMode`](../type-aliases/TransitionSyncMode.md)
 
-Defined in: [src/animation/animation-transition.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L35)
+Defined in: [src/animation/animation-transition.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L35)
 
 同步模式，默认 none
 
@@ -100,6 +100,6 @@ Defined in: [src/animation/animation-transition.ts:35](https://github.com/mrjord
 
 > `optional` **toWeight?**: `number`
 
-Defined in: [src/animation/animation-transition.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-transition.ts#L29)
+Defined in: [src/animation/animation-transition.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-transition.ts#L29)
 
 目标动画的最终权重，默认 1

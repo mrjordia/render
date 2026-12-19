@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [asset/asset-types](../README.md) / AssetFetchRequest
+[@fubojiao/render API文档](../../../modules.md) / [asset/asset-types](../README.md) / AssetFetchRequest
 
 # Interface: AssetFetchRequest
 
-Defined in: [src/asset/asset-types.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L59)
+Defined in: [src/asset/asset-types.ts:59](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L59)
 
 AssetFetch 的请求扩展；自定义字段不会传给原生 fetch
 
@@ -20,7 +20,7 @@ AssetFetch 的请求扩展；自定义字段不会传给原生 fetch
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/asset-types.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L64)
+Defined in: [src/asset/asset-types.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L64)
 
 覆盖 AssetFetcher 的 baseUrl
 
@@ -142,7 +142,7 @@ A string to indicate whether the request will use CORS, or will be restricted to
 
 > `optional` **onProgress?**: [`AssetFetchProgress`](../type-aliases/AssetFetchProgress.md)
 
-Defined in: [src/asset/asset-types.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L60)
+Defined in: [src/asset/asset-types.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L60)
 
 ***
 
@@ -204,7 +204,7 @@ A referrer policy to set request's referrerPolicy.
 
 > `optional` **retry?**: [`RetryPolicy`](RetryPolicy.md)
 
-Defined in: [src/asset/asset-types.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L61)
+Defined in: [src/asset/asset-types.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L61)
 
 ***
 
@@ -226,7 +226,7 @@ An AbortSignal to set request's signal.
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/asset-types.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L62)
+Defined in: [src/asset/asset-types.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L62)
 
 ***
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/scene](../README.md) / SceneConfig
+[@fubojiao/render API文档](../../../modules.md) / [core/scene](../README.md) / SceneConfig
 
 # Interface: SceneConfig
 
-Defined in: [src/core/scene.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L45)
+Defined in: [src/core/scene.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L45)
 
 场景配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/scene.ts:45](https://github.com/mrjordia/luli.js/blob/5817
 
 > `optional` **background?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`SceneBackground`](../type-aliases/SceneBackground.md)\>
 
-Defined in: [src/core/scene.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L55)
+Defined in: [src/core/scene.ts:55](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L55)
 
 天空盒；`null` = 不画（保留清屏色）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/scene.ts:55](https://github.com/mrjordia/luli.js/blob/5817
 
 > `optional` **environment?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`Environment`](../../../environment/environment/classes/Environment.md)\>
 
-Defined in: [src/core/scene.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L53)
+Defined in: [src/core/scene.ts:53](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L53)
 
 全局环境：`null` = 不启用（既有示例零变化）。
 
@@ -38,7 +38,7 @@ Defined in: [src/core/scene.ts:53](https://github.com/mrjordia/luli.js/blob/5817
 
 > `optional` **environmentRotation?**: `number`
 
-Defined in: [src/core/scene.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L62)
+Defined in: [src/core/scene.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L62)
 
 环境（IBL + 天空）绕 +Y 的旋转弧度。默认 0。
 
@@ -51,6 +51,6 @@ Defined in: [src/core/scene.ts:62](https://github.com/mrjordia/luli.js/blob/5817
 
 > **fog**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`FogConfig`](FogConfig.md)\>
 
-Defined in: [src/core/scene.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/scene.ts#L47)
+Defined in: [src/core/scene.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/scene.ts#L47)
 
 雾配置；null 表示无雾

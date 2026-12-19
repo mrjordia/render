@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / MultiplyQuat
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / MultiplyQuat
 
 # Function: MultiplyQuat()
 
 > **MultiplyQuat**(`a`, `b`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:693](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L693)
+Defined in: [src/math/algebra.ts:693](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L693)
 
 四元数乘法（组合两次旋转，`out = a * b`）。
 

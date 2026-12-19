@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/system/fog-uniform
+[@fubojiao/render API文档](../../../modules.md) / core/system/fog-uniform
 
 # core/system/fog-uniform
 

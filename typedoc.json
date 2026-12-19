@@ -3,7 +3,8 @@
     "src/**/*.ts"
   ],
   "out": "./doc",
-  "name": "luli.js API文档",
+  "name": "@fubojiao/render API文档",
+  "sourceLinkTemplate": "https://github.com/mrjordia/render/blob/{gitRevision}/{path}#L{line}",
   "tsconfig": "./tsconfig.json",
   "excludePrivate": true,
   "excludeProtected": true,

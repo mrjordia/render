@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/render/render-command
+[@fubojiao/render API文档](../../../modules.md) / core/render/render-command
 
 # core/render/render-command
 

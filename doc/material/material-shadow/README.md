@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / material/material-shadow
+[@fubojiao/render API文档](../../modules.md) / material/material-shadow
 
 # material/material-shadow
 

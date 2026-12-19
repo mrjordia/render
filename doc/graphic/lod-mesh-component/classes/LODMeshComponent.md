@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [graphic/lod-mesh-component](../README.md) / LODMeshComponent
+[@fubojiao/render API文档](../../../modules.md) / [graphic/lod-mesh-component](../README.md) / LODMeshComponent
 
 # Class: LODMeshComponent
 
-Defined in: [src/graphic/lod-mesh-component.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L71)
+Defined in: [src/graphic/lod-mesh-component.ts:71](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L71)
 
 LOD 网格组件。
 
@@ -34,7 +34,7 @@ LOD 网格组件。
 
 > **new LODMeshComponent**(`config`): `LODMeshComponent`
 
-Defined in: [src/graphic/lod-mesh-component.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L85)
+Defined in: [src/graphic/lod-mesh-component.ts:85](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L85)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:85](https://github.com/mrjordia/l
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > **geometry**: [`AbstractGeometry`](../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L75)
+Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L75)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/lu
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -104,7 +104,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **onLevelChanged?**: (`level`) => `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L78)
+Defined in: [src/graphic/lod-mesh-component.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L78)
 
 级别变化回调
 
@@ -136,7 +136,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:78](https://github.com/mrjordia/l
 
 > **ownsGeometry**: `boolean` = `false`
 
-Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L89)
+Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L89)
 
 资源所有权标记。
 默认 false：glTF 实例会共享同一份 geometry/material，组件销毁时绝不能触碰；
@@ -152,7 +152,7 @@ Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/lu
 
 > **ownsMaterial**: `boolean` = `false`
 
-Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L90)
+Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L90)
 
 #### Inherited from
 
@@ -164,7 +164,7 @@ Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/lu
 
 > **renderingGroupId**: `number` = `0`
 
-Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L82)
+Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L82)
 
 #### Inherited from
 
@@ -176,7 +176,7 @@ Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/lu
 
 > **renderOrder**: `number` = `0`
 
-Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L81)
+Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L81)
 
 #### Inherited from
 
@@ -188,7 +188,7 @@ Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/lu
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -202,7 +202,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **castShadow**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L259)
+Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L259)
 
 ##### Returns
 
@@ -212,7 +212,7 @@ Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/l
 
 > **set** **castShadow**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L263)
+Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L263)
 
 ##### Parameters
 
@@ -236,7 +236,7 @@ Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/l
 
 > **get** **hysteresis**(): `number`
 
-Defined in: [src/graphic/lod-mesh-component.ts:106](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L106)
+Defined in: [src/graphic/lod-mesh-component.ts:106](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L106)
 
 滞回系数
 
@@ -252,7 +252,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:106](https://github.com/mrjordia/
 
 > **get** **layerMask**(): `number`
 
-Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L299)
+Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L299)
 
 渲染层掩码（32 位）。
 
@@ -273,7 +273,7 @@ Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/l
 
 > **set** **layerMask**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L304)
+Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L304)
 
 ##### Parameters
 
@@ -297,7 +297,7 @@ Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/l
 
 > **get** **level**(): `number`
 
-Defined in: [src/graphic/lod-mesh-component.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L96)
+Defined in: [src/graphic/lod-mesh-component.ts:96](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L96)
 
 当前级别下标
 
@@ -313,7 +313,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:96](https://github.com/mrjordia/l
 
 > **get** **levels**(): readonly [`LODLevel`](../interfaces/LODLevel.md)[]
 
-Defined in: [src/graphic/lod-mesh-component.ts:101](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L101)
+Defined in: [src/graphic/lod-mesh-component.ts:101](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L101)
 
 级别列表（只读）
 
@@ -329,7 +329,7 @@ readonly [`LODLevel`](../interfaces/LODLevel.md)[]
 
 > **get** **localAabb**(): [`Aabb`](../../../math/aabb/classes/Aabb.md)
 
-Defined in: [src/graphic/lod-mesh-component.ts:167](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L167)
+Defined in: [src/graphic/lod-mesh-component.ts:167](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L167)
 
 阴影范围计算用 AABB（本地空间）。
 语义同 [localBoundingSphere](../../graphic-component/classes/GraphicComponent.md#localboundingsphere)：默认取几何体，实例化组件覆盖为聚合包围盒。
@@ -350,7 +350,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:167](https://github.com/mrjordia/
 
 > **get** **localBoundingSphere**(): [`Sphere`](../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/graphic/lod-mesh-component.ts:162](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L162)
+Defined in: [src/graphic/lod-mesh-component.ts:162](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L162)
 
 剔除用包围球（本地空间）。
 默认取几何体的模型包围球；实例化组件覆盖为"全部实例聚合"的包围球，
@@ -372,7 +372,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:162](https://github.com/mrjordia/
 
 > **get** **material**(): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:133](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L133)
+Defined in: [src/graphic/graphic-component.ts:133](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L133)
 
 主材质访问器（`materials[0]`）。
 
@@ -389,7 +389,7 @@ getter 始终返回材质数组首项；setter 仅替换主材质槽位（不改
 
 > **set** **material**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L137)
+Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L137)
 
 ##### Parameters
 
@@ -413,7 +413,7 @@ Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/l
 
 > **get** **materials**(): readonly [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:144](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L144)
+Defined in: [src/graphic/graphic-component.ts:144](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L144)
 
 当前材质数组（只读视图；至少包含一个材质；顺序即子网格 `materialIndex` 槽位顺序）。
 
@@ -433,7 +433,7 @@ readonly [`AbstractMaterial`](../../../material/abstract-material/classes/Abstra
 
 > **get** **passMaterials**(): readonly [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:231](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L231)
+Defined in: [src/graphic/graphic-component.ts:231](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L231)
 
 额外绘制趟材质（只读视图）
 
@@ -453,7 +453,7 @@ readonly [`AbstractMaterial`](../../../material/abstract-material/classes/Abstra
 
 > **get** **pickable**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L280)
+Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L280)
 
 是否参与射线 / 交互查询（默认 `true`）。
 
@@ -476,7 +476,7 @@ Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/l
 
 > **set** **pickable**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L284)
+Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L284)
 
 ##### Parameters
 
@@ -500,7 +500,7 @@ Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/l
 
 > **get** **receiveShadow**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L251)
+Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L251)
 
 ##### Returns
 
@@ -510,7 +510,7 @@ Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/l
 
 > **set** **receiveShadow**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L255)
+Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L255)
 
 ##### Parameters
 
@@ -534,7 +534,7 @@ Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/l
 
 > **get** **renderable**(): [`RenderableGeometry`](../../../geometry/renderable-geometry/interfaces/RenderableGeometry.md)
 
-Defined in: [src/graphic/lod-mesh-component.ts:158](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L158)
+Defined in: [src/graphic/lod-mesh-component.ts:158](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L158)
 
 本次绘制的顶点输入源。
 默认直接使用几何体；实例化组件覆盖为"几何体 + 实例缓冲"的组合对象，
@@ -556,7 +556,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:158](https://github.com/mrjordia/
 
 > **get** **visible**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L327)
+Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L327)
 
 可见性开关（与 three.js `Object3D.visible` / Babylon `isVisible` 同名）。
 
@@ -573,7 +573,7 @@ Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/l
 
 > **set** **visible**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L331)
+Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L331)
 
 ##### Parameters
 
@@ -595,7 +595,7 @@ Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/l
 
 > **addPassMaterial**(`material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L236)
+Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L236)
 
 追加一个绘制趟（重复材质忽略）；变更在下一帧生效
 
@@ -619,7 +619,7 @@ Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/l
 
 > **clearLayerMaskOverride**(): `void`
 
-Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L315)
+Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L315)
 
 清除组件级 layerMask 覆盖，恢复为跟随 [Entity.layerMask](../../../core/entity/classes/Entity.md#layermask)。
 
@@ -641,7 +641,7 @@ Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/l
 
 > **clearPassMaterials**(): `void`
 
-Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L247)
+Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L247)
 
 #### Returns
 
@@ -657,7 +657,7 @@ Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:208](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L208)
+Defined in: [src/graphic/lod-mesh-component.ts:208](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L208)
 
 释放状态的只是缓存标记；级别几何体 / 材质默认共享，由资产所有者管理
 
@@ -675,7 +675,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:208](https://github.com/mrjordia/
 
 > **getMaterialAt**(`index`): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L191)
+Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L191)
 
 按材质槽位取材质；越界（负数 / 非整数 / >= 数组长度）回退主材质 `materials[0]` 并告警一次。
 
@@ -699,7 +699,7 @@ Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/l
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -721,7 +721,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -737,7 +737,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **removePassMaterial**(`material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L241)
+Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L241)
 
 #### Parameters
 
@@ -759,7 +759,7 @@ Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/l
 
 > **resolveMaterialForSubMesh**(`subMesh`): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L200)
+Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L200)
 
 按子网格描述解析材质；等价于 `getMaterialAt(subMesh.materialIndex)`。
 越界时回退主材质并告警一次。
@@ -784,7 +784,7 @@ Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/l
 
 > **resolveMaterialIndex**(`index`): `number`
 
-Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L210)
+Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L210)
 
 解析材质槽位下标：合法时原样返回；越界时告警一次并回退 `0`（主材质）。
 
@@ -812,7 +812,7 @@ Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/l
 
 > **selectLOD**(`viewZ`): `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:116](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L116)
+Defined in: [src/graphic/lod-mesh-component.ts:116](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/lod-mesh-component.ts#L116)
 
 按视图空间 Z 选级（`viewZ` 为**负值**，与 `RenderSystem` 口径一致）。
 
@@ -839,7 +839,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:116](https://github.com/mrjordia/
 
 > **setMaterialAt**(`index`, `material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L177)
+Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L177)
 
 替换指定材质槽位（下标必须已存在）。
 
@@ -871,7 +871,7 @@ Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/l
 
 > **setMaterials**(`materials`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:155](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L155)
+Defined in: [src/graphic/graphic-component.ts:155](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L155)
 
 替换组件材质数组。
 

@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / core/frame-graph/frame-graph-compiler
+[@fubojiao/render API文档](../../../modules.md) / core/frame-graph/frame-graph-compiler
 
 # core/frame-graph/frame-graph-compiler
 

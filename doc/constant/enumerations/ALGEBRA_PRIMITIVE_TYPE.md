@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / ALGEBRA\_PRIMITIVE\_TYPE
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / ALGEBRA\_PRIMITIVE\_TYPE
 
 # Enumeration: ALGEBRA\_PRIMITIVE\_TYPE
 
-Defined in: [src/constant.ts:5](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L5)
+Defined in: [src/constant.ts:5](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L5)
 
 代数图元类型标识（与底层存储长度/语义对应，用于泛型运算分发）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:5](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **AABB**: `3`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **COLOR3**: `4`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **COLOR4**: `5`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **FRUSTUM**: `6`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **MATRIX33**: `7`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **MATRIX44**: `8`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **PLANE**: `9`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **QUATERNION**: `10`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **SPHERE**: `11`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **VECTOR2**: `0`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -96,7 +96,7 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **VECTOR3**: `1`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)
 
 ***
 
@@ -104,4 +104,4 @@ Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f
 
 > **VECTOR4**: `2`
 
-Defined in: [src/constant.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L6)
+Defined in: [src/constant.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L6)

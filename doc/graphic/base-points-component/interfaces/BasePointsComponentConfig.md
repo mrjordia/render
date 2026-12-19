@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [graphic/base-points-component](../README.md) / BasePointsComponentConfig
+[@fubojiao/render API文档](../../../modules.md) / [graphic/base-points-component](../README.md) / BasePointsComponentConfig
 
 # Interface: BasePointsComponentConfig
 
-Defined in: [src/graphic/base-points-component.ts:7](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/base-points-component.ts#L7)
+Defined in: [src/graphic/base-points-component.ts:7](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/base-points-component.ts#L7)
 
 点图形组件配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/graphic/base-points-component.ts:7](https://github.com/mrjordia
 
 > **castShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L18)
+Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L18)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/lu
 
 > `optional` **layerMask?**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L39)
+Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L39)
 
 渲染层掩码（32 位）。
 
@@ -53,7 +53,7 @@ Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/lu
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -67,7 +67,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **ownsGeometry?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L20)
+Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L20)
 
 是否由组件负责销毁 geometry（默认 false，共享资源由资产/调用方管理）
 
@@ -81,7 +81,7 @@ Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/lu
 
 > `optional` **ownsMaterial?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L22)
+Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L22)
 
 是否由组件负责销毁 material（默认 false）
 
@@ -95,7 +95,7 @@ Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/lu
 
 > `optional` **passMaterials?**: [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L48)
+Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L48)
 
 额外的绘制趟材质：同一几何体 / 同一世界变换再画 N 次。
 
@@ -114,7 +114,7 @@ Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/lu
 
 > `optional` **pickable?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L29)
+Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L29)
 
 是否参与射线 / 交互查询（默认 `true`）。
 
@@ -131,7 +131,7 @@ Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/lu
 
 > **receiveShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L17)
+Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L17)
 
 #### Inherited from
 
@@ -143,7 +143,7 @@ Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/lu
 
 > **renderingGroupId**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L16)
+Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L16)
 
 #### Inherited from
 
@@ -155,7 +155,7 @@ Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/lu
 
 > **renderOrder**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L15)
+Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/graphic/graphic-component.ts#L15)
 
 #### Inherited from
 

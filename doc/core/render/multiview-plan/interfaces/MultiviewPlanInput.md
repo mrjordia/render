@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/multiview-plan](../README.md) / MultiviewPlanInput
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/multiview-plan](../README.md) / MultiviewPlanInput
 
 # Interface: MultiviewPlanInput
 
-Defined in: [src/core/render/multiview-plan.ts:180](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L180)
+Defined in: [src/core/render/multiview-plan.ts:180](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L180)
 
 计划器输入。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:180](https://github.com/mrjordia/
 
 > `optional` **colorScope?**: [`COLOR_SCOPE`](../enumerations/COLOR_SCOPE.md)
 
-Defined in: [src/core/render/multiview-plan.ts:205](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L205)
+Defined in: [src/core/render/multiview-plan.ts:205](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L205)
 
 颜色作用域策略；默认 `auto`。
 
@@ -30,7 +30,7 @@ Defined in: [src/core/render/multiview-plan.ts:205](https://github.com/mrjordia/
 
 > **hdrSupported**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:183](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L183)
+Defined in: [src/core/render/multiview-plan.ts:183](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L183)
 
 设备是否支持 HDR 场景目标。
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/multiview-plan.ts:183](https://github.com/mrjordia/
 
 > **pixelHeight**: `number`
 
-Defined in: [src/core/render/multiview-plan.ts:187](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L187)
+Defined in: [src/core/render/multiview-plan.ts:187](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L187)
 
 Canvas 像素高（共享目标尺寸）。
 
@@ -50,7 +50,7 @@ Canvas 像素高（共享目标尺寸）。
 
 > **pixelWidth**: `number`
 
-Defined in: [src/core/render/multiview-plan.ts:185](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L185)
+Defined in: [src/core/render/multiview-plan.ts:185](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L185)
 
 Canvas 像素宽（共享目标尺寸）。
 
@@ -60,7 +60,7 @@ Canvas 像素宽（共享目标尺寸）。
 
 > `optional` **resourceMode?**: [`MULTIVIEW_RESOURCE_MODE`](../enumerations/MULTIVIEW_RESOURCE_MODE.md)
 
-Defined in: [src/core/render/multiview-plan.ts:189](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L189)
+Defined in: [src/core/render/multiview-plan.ts:189](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L189)
 
 组级资源策略；默认 `AUTO`。
 
@@ -70,7 +70,7 @@ Defined in: [src/core/render/multiview-plan.ts:189](https://github.com/mrjordia/
 
 > `optional` **sharedColor?**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:195](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L195)
+Defined in: [src/core/render/multiview-plan.ts:195](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L195)
 
 组级颜色共享意图；默认 `true`。
 首期只支持与 `sharedDepth` 同时为 `true`；否则给出
@@ -82,7 +82,7 @@ Defined in: [src/core/render/multiview-plan.ts:195](https://github.com/mrjordia/
 
 > `optional` **sharedDepth?**: `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:197](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L197)
+Defined in: [src/core/render/multiview-plan.ts:197](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L197)
 
 组级深度共享意图；默认 `true`。语义同 `sharedColor`。
 
@@ -92,4 +92,4 @@ Defined in: [src/core/render/multiview-plan.ts:197](https://github.com/mrjordia/
 
 > **views**: [`RenderViewDescriptor`](RenderViewDescriptor.md)[]
 
-Defined in: [src/core/render/multiview-plan.ts:181](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L181)
+Defined in: [src/core/render/multiview-plan.ts:181](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/multiview-plan.ts#L181)

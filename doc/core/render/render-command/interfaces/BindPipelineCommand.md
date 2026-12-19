@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/render-command](../README.md) / BindPipelineCommand
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/render-command](../README.md) / BindPipelineCommand
 
 # Interface: BindPipelineCommand
 
-Defined in: [src/core/render/render-command.ts:125](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L125)
+Defined in: [src/core/render/render-command.ts:125](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L125)
 
 绑定管线命令（原始命令）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-command.ts:125](https://github.com/mrjordia/
 
 > **pipeline**: `GPURenderPipeline`
 
-Defined in: [src/core/render/render-command.ts:127](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L127)
+Defined in: [src/core/render/render-command.ts:127](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L127)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/core/render/render-command.ts:127](https://github.com/mrjordia/
 
 > **type**: [`BIND_PIPELINE`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#bind_pipeline)
 
-Defined in: [src/core/render/render-command.ts:126](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L126)
+Defined in: [src/core/render/render-command.ts:126](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command.ts#L126)

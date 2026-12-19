@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [gpgpu/gpgpu-bind-group](../README.md) / GpgpuBufferBindingValue
+[@fubojiao/render API文档](../../../modules.md) / [gpgpu/gpgpu-bind-group](../README.md) / GpgpuBufferBindingValue
 
 # Interface: GpgpuBufferBindingValue
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bind-group.ts#L9)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:9](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-bind-group.ts#L9)
 
 GPGPU 缓冲绑定值。
 
@@ -16,7 +16,7 @@ GPGPU 缓冲绑定值。
 
 > **buffer**: [`GpgpuBuffer`](../../gpgpu-buffer/classes/GpgpuBuffer.md)
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bind-group.ts#L11)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-bind-group.ts#L11)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:11](https://github.com/mrjordia/luli.
 
 > **kind**: `"buffer"`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bind-group.ts#L10)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:10](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-bind-group.ts#L10)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:10](https://github.com/mrjordia/luli.
 
 > `optional` **offset?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bind-group.ts#L13)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-bind-group.ts#L13)
 
 字节偏移（必须是 4 的倍数）
 
@@ -42,6 +42,6 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:13](https://github.com/mrjordia/luli.
 
 > `optional` **size?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bind-group.ts#L15)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-bind-group.ts#L15)
 
 绑定字节数；省略时使用缓冲剩余长度

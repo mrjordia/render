@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/ray-intersect](../README.md) / rayAabb
+[@fubojiao/render API文档](../../../modules.md) / [math/ray-intersect](../README.md) / rayAabb
 
 # Function: rayAabb()
 
 > **rayAabb**(`ray`, `min`, `max`): `number`
 
-Defined in: [src/math/ray-intersect.ts:142](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/ray-intersect.ts#L142)
+Defined in: [src/math/ray-intersect.ts:142](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/ray-intersect.ts#L142)
 
 射线 × AABB（`Vector3` 便利版）。
 

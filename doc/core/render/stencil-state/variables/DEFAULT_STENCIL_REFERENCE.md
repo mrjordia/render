@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/stencil-state](../README.md) / DEFAULT\_STENCIL\_REFERENCE
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/stencil-state](../README.md) / DEFAULT\_STENCIL\_REFERENCE
 
 # Variable: DEFAULT\_STENCIL\_REFERENCE
 
 > `const` **DEFAULT\_STENCIL\_REFERENCE**: `1` = `1`
 
-Defined in: [src/core/render/stencil-state.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/stencil-state.ts#L13)
+Defined in: [src/core/render/stencil-state.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/stencil-state.ts#L13)
 
 模板状态解析（S0 基础设施）。
 

@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [environment/brdf-lut](../README.md) / integrateBrdf
+[@fubojiao/render API文档](../../../modules.md) / [environment/brdf-lut](../README.md) / integrateBrdf
 
 # Function: integrateBrdf()
 
 > **integrateBrdf**(`ndotv`, `roughness`, `samples?`): \[`number`, `number`\]
 
-Defined in: [src/environment/brdf-lut.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/brdf-lut.ts#L32)
+Defined in: [src/environment/brdf-lut.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/environment/brdf-lut.ts#L32)
 
 单个 `(NdotV, roughness)` 的 DFG 积分（蒙特卡洛，Smith-Schlick 几何项）。
 

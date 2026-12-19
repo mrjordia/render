@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [core/raycast/intersectors/bounds-intersector](../README.md) / BoundsIntersector
+[@fubojiao/render API文档](../../../../../modules.md) / [core/raycast/intersectors/bounds-intersector](../README.md) / BoundsIntersector
 
 # Class: BoundsIntersector
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/bounds-intersector.ts#L15)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/bounds-intersector.ts#L15)
 
 包围体兜底相交器。
 
@@ -35,7 +35,7 @@ Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:15](https://git
 
 > `readonly` **name**: `"bounds"` = `'bounds'`
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/bounds-intersector.ts#L17)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/bounds-intersector.ts#L17)
 
 相交器名称（用于调试与统计）
 
@@ -49,7 +49,7 @@ Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:17](https://git
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/bounds-intersector.ts#L21)
+Defined in: [src/core/raycast/intersectors/bounds-intersector.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/bounds-intersector.ts#L21)
 
 执行窄相位判定。
 

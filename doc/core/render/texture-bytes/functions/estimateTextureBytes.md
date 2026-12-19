@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/texture-bytes](../README.md) / estimateTextureBytes
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/texture-bytes](../README.md) / estimateTextureBytes
 
 # Function: estimateTextureBytes()
 
 > **estimateTextureBytes**(`format`, `width`, `height`, `sampleCount?`): `number`
 
-Defined in: [src/core/render/texture-bytes.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/texture-bytes.ts#L66)
+Defined in: [src/core/render/texture-bytes.ts:66](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/texture-bytes.ts#L66)
 
 估算单张纹理的显存占用（字节）。
 

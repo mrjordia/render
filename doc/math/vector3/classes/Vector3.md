@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/vector3](../README.md) / Vector3
+[@fubojiao/render API文档](../../../modules.md) / [math/vector3](../README.md) / Vector3
 
 # Class: Vector3
 
-Defined in: [src/math/vector3.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L12)
+Defined in: [src/math/vector3.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector3.ts#L12)
 
 三维向量（x, y, z）。
 
@@ -31,7 +31,7 @@ Defined in: [src/math/vector3.ts:12](https://github.com/mrjordia/luli.js/blob/58
 
 > **new Vector3**(`x?`, `y?`, `z?`): `Vector3`
 
-Defined in: [src/math/vector3.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L19)
+Defined in: [src/math/vector3.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector3.ts#L19)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Z 分量，默认 0
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -83,7 +83,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/vector3.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L24)
+Defined in: [src/math/vector3.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector3.ts#L24)
 
 图元类型标识。
 
@@ -103,7 +103,7 @@ Defined in: [src/math/vector3.ts:24](https://github.com/mrjordia/luli.js/blob/58
 
 > **get** **x**(): `number`
 
-Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L32)
+Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector2.ts#L32)
 
 X 分量
 
@@ -115,7 +115,7 @@ X 分量
 
 > **set** **x**(`x`): `void`
 
-Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L35)
+Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector2.ts#L35)
 
 ##### Parameters
 
@@ -139,7 +139,7 @@ Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/58
 
 > **get** **y**(): `number`
 
-Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L39)
+Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector2.ts#L39)
 
 Y 分量
 
@@ -151,7 +151,7 @@ Y 分量
 
 > **set** **y**(`y`): `void`
 
-Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L42)
+Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector2.ts#L42)
 
 ##### Parameters
 
@@ -175,7 +175,7 @@ Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/58
 
 > **get** **z**(): `number`
 
-Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L33)
+Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector3.ts#L33)
 
 Z 分量
 
@@ -187,7 +187,7 @@ Z 分量
 
 > **set** **z**(`z`): `void`
 
-Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L36)
+Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/vector3.ts#L36)
 
 ##### Parameters
 
@@ -205,7 +205,7 @@ Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/58
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 

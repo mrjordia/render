@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / Set9
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / Set9
 
 # Function: Set9()
 
 > **Set9**(`out`, `c0r0`, `c0r1`, `c0r2`, `c1r0`, `c1r1`, `c1r2`, `c2r0`, `c2r1`, `c2r2`): [`Matrix33`](../../matrix33/classes/Matrix33.md)
 
-Defined in: [src/math/algebra.ts:1118](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L1118)
+Defined in: [src/math/algebra.ts:1118](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L1118)
 
 一次性设置 3×3 矩阵的 9 个分量（参数按列主序：`c{列}r{行}`）。
 

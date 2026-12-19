@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [geometry/vertex-input-bundle](../README.md) / VertexAttributeDesc
+[@fubojiao/render API文档](../../../modules.md) / [geometry/vertex-input-bundle](../README.md) / VertexAttributeDesc
 
 # Interface: VertexAttributeDesc
 
-Defined in: [src/geometry/vertex-input-bundle.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L10)
+Defined in: [src/geometry/vertex-input-bundle.ts:10](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/vertex-input-bundle.ts#L10)
 
 顶点属性描述（shader location / 偏移 / 格式）。
 
@@ -16,7 +16,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:10](https://github.com/mrjordia
 
 > **format**: `GPUVertexFormat`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L13)
+Defined in: [src/geometry/vertex-input-bundle.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/vertex-input-bundle.ts#L13)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:13](https://github.com/mrjordia
 
 > **offset**: `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L12)
+Defined in: [src/geometry/vertex-input-bundle.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/vertex-input-bundle.ts#L12)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/geometry/vertex-input-bundle.ts:12](https://github.com/mrjordia
 
 > **shaderLocation**: `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L11)
+Defined in: [src/geometry/vertex-input-bundle.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/vertex-input-bundle.ts#L11)

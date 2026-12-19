@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGCompileInput
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-types](../README.md) / RGCompileInput
 
 # Interface: RGCompileInput
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L69)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:69](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L69)
 
 编译输入。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:69](https://github.com/mr
 
 > **height**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:73](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L73)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:73](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L73)
 
 视口像素高。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:73](https://github.com/mr
 
 > `optional` **outputs?**: readonly `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L83)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:83](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L83)
 
 必须保留的资源根（可达性分析的起点）。
 
@@ -38,7 +38,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:83](https://github.com/mr
 
 > **passes**: readonly [`RGPassDesc`](RGPassDesc.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L77)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L77)
 
 Pass 声明（声明顺序即同优先级时的稳定排序依据）。
 
@@ -48,7 +48,7 @@ Pass 声明（声明顺序即同优先级时的稳定排序依据）。
 
 > **resources**: readonly [`RGTextureDesc`](RGTextureDesc.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L75)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:75](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L75)
 
 资源声明。
 
@@ -58,6 +58,6 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:75](https://github.com/mr
 
 > **width**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L71)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:71](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-types.ts#L71)
 
 视口像素宽（用于按 `scale` 推导资源尺寸）。

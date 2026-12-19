@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [gpgpu/gpgpu-job](../README.md) / GpgpuJob
+[@fubojiao/render API文档](../../../modules.md) / [gpgpu/gpgpu-job](../README.md) / GpgpuJob
 
 # Class: GpgpuJob
 
-Defined in: [src/gpgpu/gpgpu-job.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L45)
+Defined in: [src/gpgpu/gpgpu-job.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L45)
 
 一次计算分发作业。
 
@@ -23,7 +23,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:45](https://github.com/mrjordia/luli.js/blob
 
 > **new GpgpuJob**(`config`): `GpgpuJob`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L55)
+Defined in: [src/gpgpu/gpgpu-job.ts:55](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L55)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:55](https://github.com/mrjordia/luli.js/blob
 
 > **enabled**: `boolean`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L48)
+Defined in: [src/gpgpu/gpgpu-job.ts:48](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L48)
 
 ***
 
@@ -49,7 +49,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:48](https://github.com/mrjordia/luli.js/blob
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L46)
+Defined in: [src/gpgpu/gpgpu-job.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L46)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:46](https://github.com/mrjordia/luli.js/blob
 
 > **order**: `number`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L49)
+Defined in: [src/gpgpu/gpgpu-job.ts:49](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L49)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:49](https://github.com/mrjordia/luli.js/blob
 
 > `readonly` **pipeline**: [`GpgpuComputePipeline`](../../gpgpu-pipeline/classes/GpgpuComputePipeline.md)
 
-Defined in: [src/gpgpu/gpgpu-job.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L47)
+Defined in: [src/gpgpu/gpgpu-job.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L47)
 
 ## Accessors
 
@@ -75,7 +75,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:47](https://github.com/mrjordia/luli.js/blob
 
 > **get** **bindings**(): readonly [`GpgpuJobBinding`](../interfaces/GpgpuJobBinding.md)[]
 
-Defined in: [src/gpgpu/gpgpu-job.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L72)
+Defined in: [src/gpgpu/gpgpu-job.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L72)
 
 ##### Returns
 
@@ -89,7 +89,7 @@ readonly [`GpgpuJobBinding`](../interfaces/GpgpuJobBinding.md)[]
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L64)
+Defined in: [src/gpgpu/gpgpu-job.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L64)
 
 ##### Returns
 
@@ -103,7 +103,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:64](https://github.com/mrjordia/luli.js/blob
 
 > **get** **dispatch**(): [`GpgpuDispatch`](../../gpgpu-config/type-aliases/GpgpuDispatch.md)
 
-Defined in: [src/gpgpu/gpgpu-job.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L68)
+Defined in: [src/gpgpu/gpgpu-job.ts:68](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L68)
 
 ##### Returns
 
@@ -115,7 +115,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:68](https://github.com/mrjordia/luli.js/blob
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:134](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L134)
+Defined in: [src/gpgpu/gpgpu-job.ts:134](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L134)
 
 #### Returns
 
@@ -127,7 +127,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:134](https://github.com/mrjordia/luli.js/blo
 
 > **enqueue**(`queue`): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L90)
+Defined in: [src/gpgpu/gpgpu-job.ts:90](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L90)
 
 入队一次 dispatch。
 
@@ -149,7 +149,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:90](https://github.com/mrjordia/luli.js/blob
 
 > **setBindings**(`bindings`): `void`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L82)
+Defined in: [src/gpgpu/gpgpu-job.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L82)
 
 更新绑定组（Ping-Pong 每帧交换读写侧时使用）
 
@@ -169,7 +169,7 @@ Defined in: [src/gpgpu/gpgpu-job.ts:82](https://github.com/mrjordia/luli.js/blob
 
 > **setDispatch**(`dispatch`): `void`
 
-Defined in: [src/gpgpu/gpgpu-job.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-job.ts#L77)
+Defined in: [src/gpgpu/gpgpu-job.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-job.ts#L77)
 
 更新 dispatch 规模（每帧网格变化时使用）
 

@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/spatial/world-bounds](../README.md) / writeComponentWorldSphere
+[@fubojiao/render API文档](../../../../modules.md) / [core/spatial/world-bounds](../README.md) / writeComponentWorldSphere
 
 # Function: writeComponentWorldSphere()
 
 > **writeComponentWorldSphere**(`component`, `out`): [`Sphere`](../../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/core/spatial/world-bounds.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/world-bounds.ts#L21)
+Defined in: [src/core/spatial/world-bounds.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/spatial/world-bounds.ts#L21)
 
 把图形组件的**聚合包围球**变换到世界空间。
 

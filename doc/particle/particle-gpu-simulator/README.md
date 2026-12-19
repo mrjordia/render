@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / particle/particle-gpu-simulator
+[@fubojiao/render API文档](../../modules.md) / particle/particle-gpu-simulator
 
 # particle/particle-gpu-simulator
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-chain](../README.md) / RGPostEffectContext
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-chain](../README.md) / RGPostEffectContext
 
 # Interface: RGPostEffectContext
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L26)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L26)
 
 effect 声明上下文（由链在构建时提供给每个 effect）。
 
@@ -16,7 +16,7 @@ effect 声明上下文（由链在构建时提供给每个 effect）。
 
 > `readonly` **input**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L28)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:28](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L28)
 
 当前链输入资源名。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:28](https://github.com/mr
 
 > **hasInput**(`name`): `boolean`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L37)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L37)
 
 该外部输入是否可用（例如 `scene.depth`）。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:37](https://github.com/mr
 
 > **name**(`suffix`): `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L30)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:30](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L30)
 
 生成带 effect 前缀的唯一名字（用于 Pass 名）。
 
@@ -69,7 +69,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:30](https://github.com/mr
 
 > **output**(`options?`): `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L41)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:41](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L41)
 
 声明本 effect 的输出资源（返回资源名）；每 effect 只能调用一次。
 
@@ -95,7 +95,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:41](https://github.com/mr
 
 > **pass**(`desc`): `void`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L43)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:43](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L43)
 
 声明一个 Pass。
 
@@ -115,7 +115,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:43](https://github.com/mr
 
 > **resource**(`name`, `options?`): `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L39)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L39)
 
 声明一个中间资源（返回资源名）。
 

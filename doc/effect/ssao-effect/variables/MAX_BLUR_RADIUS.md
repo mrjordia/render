@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [effect/ssao-effect](../README.md) / MAX\_BLUR\_RADIUS
+[@fubojiao/render API文档](../../../modules.md) / [effect/ssao-effect](../README.md) / MAX\_BLUR\_RADIUS
 
 # Variable: MAX\_BLUR\_RADIUS
 
 > `const` **MAX\_BLUR\_RADIUS**: `8` = `8`
 
-Defined in: [src/effect/ssao-effect.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/ssao-effect.ts#L36)
+Defined in: [src/effect/ssao-effect.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/ssao-effect.ts#L36)
 
 双边模糊半径上限（与 `shader/post/ssao/blur` 的 `MAX_RADIUS` 保持一致）。
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-asset](../README.md) / GltfInstantiateOptions
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-asset](../README.md) / GltfInstantiateOptions
 
 # Interface: GltfInstantiateOptions
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L57)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:57](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L57)
 
 glTF 实例化选项。
 
@@ -16,7 +16,7 @@ glTF 实例化选项。
 
 > `optional` **attachAnimationComponent?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L64)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L64)
 
 是否为骨骼节点自动挂载 AnimationComponent，默认 true
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:64](https://github.com/mrjordi
 
 > `optional` **castShadow?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L60)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L60)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:60](https://github.com/mrjordi
 
 > `optional` **layerMask?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L72)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L72)
 
 所有 primitive 实体的渲染层掩码（32 位）。
 
@@ -49,7 +49,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:72](https://github.com/mrjordi
 
 > `optional` **receiveShadow?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L61)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L61)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:61](https://github.com/mrjordi
 
 > `optional` **rootName?**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L62)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L62)
 
 ***
 
@@ -65,6 +65,6 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:62](https://github.com/mrjordi
 
 > `optional` **sceneIndex?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-asset.ts#L59)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:59](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-asset.ts#L59)
 
 要实例化的 scene 索引，默认 glTF scene 字段或 0

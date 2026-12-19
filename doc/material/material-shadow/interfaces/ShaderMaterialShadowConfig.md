@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [material/material-shadow](../README.md) / ShaderMaterialShadowConfig
+[@fubojiao/render API文档](../../../modules.md) / [material/material-shadow](../README.md) / ShaderMaterialShadowConfig
 
 # Interface: ShaderMaterialShadowConfig
 
-Defined in: [src/material/material-shadow.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shadow.ts#L52)
+Defined in: [src/material/material-shadow.ts:52](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-shadow.ts#L52)
 
 `ShaderMaterial` 自定义阴影投射配置（用于让顶点位移 / alpha discard 与阴影匹配）。
 
@@ -64,7 +64,7 @@ const material = new ShaderMaterial({
 
 > `readonly` `optional` **defines?**: readonly `string`[]
 
-Defined in: [src/material/material-shadow.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shadow.ts#L61)
+Defined in: [src/material/material-shadow.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-shadow.ts#L61)
 
 额外阴影 shader define（存在性开关，仅支持 `#ifdef` 集合语义）。
 
@@ -74,7 +74,7 @@ Defined in: [src/material/material-shadow.ts:61](https://github.com/mrjordia/lul
 
 > `readonly` `optional` **fragmentShader?**: `string`
 
-Defined in: [src/material/material-shadow.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shadow.ts#L59)
+Defined in: [src/material/material-shadow.ts:59](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-shadow.ts#L59)
 
 自定义阴影片元 WGSL 源码（必须包含 `@fragment fn fragmentMain`，无颜色输出，可 `discard`）。
 省略时管线无片元阶段（仅写深度）。
@@ -85,6 +85,6 @@ Defined in: [src/material/material-shadow.ts:59](https://github.com/mrjordia/lul
 
 > `readonly` `optional` **vertexShader?**: `string`
 
-Defined in: [src/material/material-shadow.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shadow.ts#L54)
+Defined in: [src/material/material-shadow.ts:54](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/material-shadow.ts#L54)
 
 自定义阴影顶点 WGSL 源码（必须包含 `@vertex fn vertexMain`）；省略时使用引擎标准阴影顶点。

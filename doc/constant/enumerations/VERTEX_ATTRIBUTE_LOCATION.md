@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [constant](../README.md) / VERTEX\_ATTRIBUTE\_LOCATION
+[@fubojiao/render API文档](../../modules.md) / [constant](../README.md) / VERTEX\_ATTRIBUTE\_LOCATION
 
 # Enumeration: VERTEX\_ATTRIBUTE\_LOCATION
 
-Defined in: [src/constant.ts:765](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L765)
+Defined in: [src/constant.ts:765](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L765)
 
 通用网格渲染的顶点 `@location` 预算（集中登记，避免不同组件互相占位冲突）。
 
@@ -26,7 +26,7 @@ Defined in: [src/constant.ts:765](https://github.com/mrjordia/luli.js/blob/58175
 
 > **INSTANCE\_COLOR**: `10`
 
-Defined in: [src/constant.ts:776](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L776)
+Defined in: [src/constant.ts:776](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L776)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/constant.ts:776](https://github.com/mrjordia/luli.js/blob/58175
 
 > **INSTANCE\_MATRIX\_0**: `6`
 
-Defined in: [src/constant.ts:772](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L772)
+Defined in: [src/constant.ts:772](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L772)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/constant.ts:772](https://github.com/mrjordia/luli.js/blob/58175
 
 > **INSTANCE\_MATRIX\_1**: `7`
 
-Defined in: [src/constant.ts:773](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L773)
+Defined in: [src/constant.ts:773](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L773)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/constant.ts:773](https://github.com/mrjordia/luli.js/blob/58175
 
 > **INSTANCE\_MATRIX\_2**: `8`
 
-Defined in: [src/constant.ts:774](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L774)
+Defined in: [src/constant.ts:774](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L774)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/constant.ts:774](https://github.com/mrjordia/luli.js/blob/58175
 
 > **INSTANCE\_MATRIX\_3**: `9`
 
-Defined in: [src/constant.ts:775](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L775)
+Defined in: [src/constant.ts:775](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L775)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/constant.ts:775](https://github.com/mrjordia/luli.js/blob/58175
 
 > **JOINTS**: `4`
 
-Defined in: [src/constant.ts:770](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L770)
+Defined in: [src/constant.ts:770](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L770)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/constant.ts:770](https://github.com/mrjordia/luli.js/blob/58175
 
 > **NORMAL**: `2`
 
-Defined in: [src/constant.ts:768](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L768)
+Defined in: [src/constant.ts:768](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L768)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/constant.ts:768](https://github.com/mrjordia/luli.js/blob/58175
 
 > **POSITION**: `0`
 
-Defined in: [src/constant.ts:766](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L766)
+Defined in: [src/constant.ts:766](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L766)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/constant.ts:766](https://github.com/mrjordia/luli.js/blob/58175
 
 > **TANGENT**: `3`
 
-Defined in: [src/constant.ts:769](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L769)
+Defined in: [src/constant.ts:769](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L769)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/constant.ts:769](https://github.com/mrjordia/luli.js/blob/58175
 
 > **UV**: `1`
 
-Defined in: [src/constant.ts:767](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L767)
+Defined in: [src/constant.ts:767](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L767)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/constant.ts:767](https://github.com/mrjordia/luli.js/blob/58175
 
 > **UV2**: `12`
 
-Defined in: [src/constant.ts:780](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L780)
+Defined in: [src/constant.ts:780](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L780)
 
 第二套 UV（lightmap 采样；占用预留区第一个槽）
 
@@ -116,7 +116,7 @@ Defined in: [src/constant.ts:780](https://github.com/mrjordia/luli.js/blob/58175
 
 > **VERTEX\_COLOR**: `11`
 
-Defined in: [src/constant.ts:778](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L778)
+Defined in: [src/constant.ts:778](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L778)
 
 每顶点颜色（网格几何体可选属性，占用第 7 个基础槽）
 
@@ -126,4 +126,4 @@ Defined in: [src/constant.ts:778](https://github.com/mrjordia/luli.js/blob/58175
 
 > **WEIGHTS**: `5`
 
-Defined in: [src/constant.ts:771](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L771)
+Defined in: [src/constant.ts:771](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/constant.ts#L771)

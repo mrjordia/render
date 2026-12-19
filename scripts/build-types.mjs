@@ -190,8 +190,8 @@ for (const relDir of indexDirs) {
   writeAliasTypes(cjsTypesDir, relDir, 'd.cts', '.cjs');
 }
 
-prependGpuReference(path.join(rootDir, 'dist/bundle/luli.d.ts'));
-prependGpuReference(path.join(rootDir, 'dist/bundle/luli.d.mts'));
+prependGpuReference(path.join(rootDir, 'dist/bundle/render.d.ts'));
+prependGpuReference(path.join(rootDir, 'dist/bundle/render.d.mts'));
 
 fs.rmSync(tempDir, { recursive: true, force: true });
 

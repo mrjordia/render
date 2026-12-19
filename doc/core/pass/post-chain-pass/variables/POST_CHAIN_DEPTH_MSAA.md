@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/pass/post-chain-pass](../README.md) / POST\_CHAIN\_DEPTH\_MSAA
+[@fubojiao/render API文档](../../../../modules.md) / [core/pass/post-chain-pass](../README.md) / POST\_CHAIN\_DEPTH\_MSAA
 
 # Variable: POST\_CHAIN\_DEPTH\_MSAA
 
 > `const` **POST\_CHAIN\_DEPTH\_MSAA**: `"scene.depth.msaa"` = `'scene.depth.msaa'`
 
-Defined in: [src/core/pass/post-chain-pass.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L45)
+Defined in: [src/core/pass/post-chain-pass.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/post-chain-pass.ts#L45)
 
 MSAA 深度的**原始**外部资源名（S4）。
 

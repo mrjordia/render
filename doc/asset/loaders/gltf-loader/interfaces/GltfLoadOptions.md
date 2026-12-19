@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [asset/loaders/gltf-loader](../README.md) / GltfLoadOptions
+[@fubojiao/render API文档](../../../../modules.md) / [asset/loaders/gltf-loader](../README.md) / GltfLoadOptions
 
 # Interface: GltfLoadOptions
 
-Defined in: [src/asset/loaders/gltf-loader.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L23)
+Defined in: [src/asset/loaders/gltf-loader.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L23)
 
 glTF 加载选项。
 
@@ -16,7 +16,7 @@ glTF 加载选项。
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L27)
+Defined in: [src/asset/loaders/gltf-loader.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L27)
 
 相对资源基准目录
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:27](https://github.com/mrjordia/lu
 
 > `optional` **defaultWrapMode?**: [`ANIMATION_WRAP`](../../../../constant/enumerations/ANIMATION_WRAP.md)
 
-Defined in: [src/asset/loaders/gltf-loader.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L31)
+Defined in: [src/asset/loaders/gltf-loader.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L31)
 
 动画默认循环模式
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:31](https://github.com/mrjordia/lu
 
 > `optional` **deferWebGPUInit?**: `boolean`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L39)
+Defined in: [src/asset/loaders/gltf-loader.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L39)
 
 延迟 GPU 初始化，仅供测试或自行控制上传时机
 
@@ -46,7 +46,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:39](https://github.com/mrjordia/lu
 
 > `optional` **fetch?**: [`GltfFetch`](../../../formats/gltf/gltf-container/type-aliases/GltfFetch.md)
 
-Defined in: [src/asset/loaders/gltf-loader.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L25)
+Defined in: [src/asset/loaders/gltf-loader.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L25)
 
 自定义 glTF 容器 fetch；函数不会参与自动 key
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:25](https://github.com/mrjordia/lu
 
 > `optional` **generateTangents?**: `boolean`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L33)
+Defined in: [src/asset/loaders/gltf-loader.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L33)
 
 是否自动生成切线，默认 true
 
@@ -66,7 +66,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:33](https://github.com/mrjordia/lu
 
 > `optional` **key?**: `string`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L41)
+Defined in: [src/asset/loaders/gltf-loader.ts:41](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L41)
 
 显式缓存 key；自定义 resolver/fetch 时建议提供
 
@@ -76,7 +76,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:41](https://github.com/mrjordia/lu
 
 > `optional` **material?**: [`GltfMaterialBuildOptions`](../../../formats/gltf/gltf-material-builder/interfaces/GltfMaterialBuildOptions.md)
 
-Defined in: [src/asset/loaders/gltf-loader.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L35)
+Defined in: [src/asset/loaders/gltf-loader.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L35)
 
 材质构建选项
 
@@ -86,7 +86,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:35](https://github.com/mrjordia/lu
 
 > `optional` **maxBones?**: `number`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L29)
+Defined in: [src/asset/loaders/gltf-loader.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L29)
 
 最大骨骼数，默认 MAX_BONES
 
@@ -96,7 +96,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:29](https://github.com/mrjordia/lu
 
 > `optional` **onProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L43)
+Defined in: [src/asset/loaders/gltf-loader.ts:43](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L43)
 
 #### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:43](https://github.com/mrjordia/lu
 
 > `optional` **retry?**: [`RetryPolicy`](../../../asset-types/interfaces/RetryPolicy.md)
 
-Defined in: [src/asset/loaders/gltf-loader.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L44)
+Defined in: [src/asset/loaders/gltf-loader.ts:44](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L44)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:44](https://github.com/mrjordia/lu
 
 > `optional` **scheduler?**: [`AssetScheduler`](../../../asset-loader/interfaces/AssetScheduler.md) \| `null`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L46)
+Defined in: [src/asset/loaders/gltf-loader.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L46)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:46](https://github.com/mrjordia/lu
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L42)
+Defined in: [src/asset/loaders/gltf-loader.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L42)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [src/asset/loaders/gltf-loader.ts:42](https://github.com/mrjordia/lu
 
 > `optional` **textureResolver?**: [`GltfTextureResolver`](../../../formats/gltf/gltf-material-builder/type-aliases/GltfTextureResolver.md)
 
-Defined in: [src/asset/loaders/gltf-loader.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L37)
+Defined in: [src/asset/loaders/gltf-loader.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L37)
 
 自定义纹理解析器；函数不会参与自动 key
 
@@ -148,4 +148,4 @@ Defined in: [src/asset/loaders/gltf-loader.ts:37](https://github.com/mrjordia/lu
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/loaders/gltf-loader.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-loader.ts#L45)
+Defined in: [src/asset/loaders/gltf-loader.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/loaders/gltf-loader.ts#L45)

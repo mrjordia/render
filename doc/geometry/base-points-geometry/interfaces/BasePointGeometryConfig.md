@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [geometry/base-points-geometry](../README.md) / BasePointGeometryConfig
+[@fubojiao/render API文档](../../../modules.md) / [geometry/base-points-geometry](../README.md) / BasePointGeometryConfig
 
 # Interface: BasePointGeometryConfig
 
-Defined in: [src/geometry/base-points-geometry.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/base-points-geometry.ts#L10)
+Defined in: [src/geometry/base-points-geometry.ts:10](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/base-points-geometry.ts#L10)
 
 点几何体配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/geometry/base-points-geometry.ts:10](https://github.com/mrjordi
 
 > **colors**: `Float32Array`
 
-Defined in: [src/geometry/base-points-geometry.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/base-points-geometry.ts#L12)
+Defined in: [src/geometry/base-points-geometry.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/base-points-geometry.ts#L12)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/geometry/base-points-geometry.ts:12](https://github.com/mrjordi
 
 > `optional` **colorsColorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/geometry/base-points-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/base-points-geometry.ts#L14)
+Defined in: [src/geometry/base-points-geometry.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/base-points-geometry.ts#L14)
 
 顶点颜色输入空间；默认 SRGB。
 
@@ -38,7 +38,7 @@ Defined in: [src/geometry/base-points-geometry.ts:14](https://github.com/mrjordi
 
 > `optional` **deferWebGPUInit?**: `boolean`
 
-Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L19)
+Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/abstract-geometry.ts#L19)
 
 是否延迟创建 GPU 顶点/索引缓冲。
 批量资源导入时可先完成全部 CPU 数据准备，再统一调用 initWebGPUBuffers()。
@@ -53,7 +53,7 @@ Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/l
 
 > **name**: `string`
 
-Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L14)
+Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/abstract-geometry.ts#L14)
 
 #### Inherited from
 
@@ -65,7 +65,7 @@ Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/l
 
 > **positions**: `Float32Array`
 
-Defined in: [src/geometry/base-points-geometry.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/base-points-geometry.ts#L11)
+Defined in: [src/geometry/base-points-geometry.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/base-points-geometry.ts#L11)
 
 ***
 
@@ -73,7 +73,7 @@ Defined in: [src/geometry/base-points-geometry.ts:11](https://github.com/mrjordi
 
 > `optional` **subMeshes?**: readonly [`GeometrySubMesh`](../../geometry-sub-mesh/interfaces/GeometrySubMesh.md)[]
 
-Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L27)
+Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/geometry/abstract-geometry.ts#L27)
 
 可选：子网格 / 材质分段（仅索引几何体有效）。
 

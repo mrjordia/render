@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/render-command-queue](../README.md) / GroupTransitionLoadOps
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/render-command-queue](../README.md) / GroupTransitionLoadOps
 
 # Interface: GroupTransitionLoadOps
 
-Defined in: [src/core/render/render-command-queue.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command-queue.ts#L27)
+Defined in: [src/core/render/render-command-queue.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command-queue.ts#L27)
 
 渲染组切换（开启新 RenderPass）时的附件加载 / 存储操作。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-command-queue.ts:27](https://github.com/mrjo
 
 > **depthLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/render/render-command-queue.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command-queue.ts#L28)
+Defined in: [src/core/render/render-command-queue.ts:28](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command-queue.ts#L28)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command-queue.ts:28](https://github.com/mrjo
 
 > **stencilLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/render/render-command-queue.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command-queue.ts#L29)
+Defined in: [src/core/render/render-command-queue.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command-queue.ts#L29)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/core/render/render-command-queue.ts:29](https://github.com/mrjo
 
 > **stencilStoreOp**: [`ATTACHMENT_STORE_OP`](../../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/render/render-command-queue.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command-queue.ts#L30)
+Defined in: [src/core/render/render-command-queue.ts:30](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/render-command-queue.ts#L30)

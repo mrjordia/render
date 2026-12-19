@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [texture/image-source](../README.md) / createSolidImageBitmap
+[@fubojiao/render API文档](../../../modules.md) / [texture/image-source](../README.md) / createSolidImageBitmap
 
 # Function: createSolidImageBitmap()
 
 > **createSolidImageBitmap**(`rgba`): `Promise`\<`ImageBitmap`\>
 
-Defined in: [src/texture/image-source.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/image-source.ts#L71)
+Defined in: [src/texture/image-source.ts:71](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/image-source.ts#L71)
 
 创建 1x1 纯色 ImageBitmap，供品红兜底使用。
 

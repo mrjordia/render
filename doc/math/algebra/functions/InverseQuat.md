@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / InverseQuat
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / InverseQuat
 
 # Function: InverseQuat()
 
 > **InverseQuat**(`target`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:458](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L458)
+Defined in: [src/math/algebra.ts:458](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L458)
 
 四元数求逆（共轭除以模长平方）。
 

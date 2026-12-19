@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [effect/ssao-effect](../README.md) / FALLBACK\_CAMERA
+[@fubojiao/render API文档](../../../modules.md) / [effect/ssao-effect](../README.md) / FALLBACK\_CAMERA
 
 # Variable: FALLBACK\_CAMERA
 
 > `const` **FALLBACK\_CAMERA**: `Readonly`\<[`RGPostCamera`](../../../core/frame-graph/frame-graph-types/interfaces/RGPostCamera.md)\>
 
-Defined in: [src/effect/ssao-effect.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/ssao-effect.ts#L87)
+Defined in: [src/effect/ssao-effect.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/effect/ssao-effect.ts#L87)
 
 拿不到相机参数时的兜底值（near/far 与常见场景一致，fov 53°）。
 

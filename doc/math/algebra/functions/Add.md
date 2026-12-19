@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / Add
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / Add
 
 # Function: Add()
 
 > **Add**\<`T`\>(`a`, `b`, `out`): `T`
 
-Defined in: [src/math/algebra.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L69)
+Defined in: [src/math/algebra.ts:69](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L69)
 
 逐分量相加：`out = a + b`。
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [asset/assets/audio-asset](../README.md) / AudioAsset
+[@fubojiao/render API文档](../../../../modules.md) / [asset/assets/audio-asset](../README.md) / AudioAsset
 
 # Interface: AudioAsset
 
-Defined in: [src/asset/assets/audio-asset.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L33)
+Defined in: [src/asset/assets/audio-asset.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L33)
 
 音频资产；支持解码模式与流式模式。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/assets/audio-asset.ts:33](https://github.com/mrjordia/lul
 
 > `readonly` **assetKey**: `string`
 
-Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L79)
+Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L79)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **assetType**: [`ASSET_TYPE`](../../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L80)
+Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L80)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **buffer**: `AudioBuffer` \| `null`
 
-Defined in: [src/asset/assets/audio-asset.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L38)
+Defined in: [src/asset/assets/audio-asset.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L38)
 
 解码模式下的 PCM 数据；流式模式为 null
 
@@ -54,7 +54,7 @@ Defined in: [src/asset/assets/audio-asset.ts:38](https://github.com/mrjordia/lul
 
 > `readonly` **channels**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L36)
+Defined in: [src/asset/assets/audio-asset.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L36)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/assets/audio-asset.ts:36](https://github.com/mrjordia/lul
 
 > `readonly` **duration**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L34)
+Defined in: [src/asset/assets/audio-asset.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L34)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/assets/audio-asset.ts:34](https://github.com/mrjordia/lul
 
 > `readonly` **element**: `HTMLAudioElement` \| `null`
 
-Defined in: [src/asset/assets/audio-asset.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L40)
+Defined in: [src/asset/assets/audio-asset.ts:40](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L40)
 
 流式模式下的媒体元素；解码模式为 null
 
@@ -80,7 +80,7 @@ Defined in: [src/asset/assets/audio-asset.ts:40](https://github.com/mrjordia/lul
 
 > `readonly` **sampleRate**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L35)
+Defined in: [src/asset/assets/audio-asset.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L35)
 
 ## Methods
 
@@ -88,7 +88,7 @@ Defined in: [src/asset/assets/audio-asset.ts:35](https://github.com/mrjordia/lul
 
 > **play**(`options?`): [`AudioPlayback`](AudioPlayback.md)
 
-Defined in: [src/asset/assets/audio-asset.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L41)
+Defined in: [src/asset/assets/audio-asset.ts:41](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/assets/audio-asset.ts#L41)
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [src/asset/assets/audio-asset.ts:41](https://github.com/mrjordia/lul
 
 > **release**(): `void`
 
-Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L82)
+Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L82)
 
 #### Returns
 
@@ -122,7 +122,7 @@ Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/bl
 
 > **retain**(): `this`
 
-Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L81)
+Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-types.ts#L81)
 
 #### Returns
 

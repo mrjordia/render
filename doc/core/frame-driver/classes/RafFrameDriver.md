@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/frame-driver](../README.md) / RafFrameDriver
+[@fubojiao/render API文档](../../../modules.md) / [core/frame-driver](../README.md) / RafFrameDriver
 
 # Class: RafFrameDriver
 
-Defined in: [src/core/frame-driver.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L45)
+Defined in: [src/core/frame-driver.ts:45](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L45)
 
 基于 `requestAnimationFrame` 的默认帧驱动。
 
@@ -37,7 +37,7 @@ Defined in: [src/core/frame-driver.ts:45](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **name**: `"raf"` = `'raf'`
 
-Defined in: [src/core/frame-driver.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L46)
+Defined in: [src/core/frame-driver.ts:46](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L46)
 
 驱动名称（用于调试 / 日志，可选）。
 
@@ -53,7 +53,7 @@ Defined in: [src/core/frame-driver.ts:46](https://github.com/mrjordia/luli.js/bl
 
 > **get** **running**(): `boolean`
 
-Defined in: [src/core/frame-driver.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L55)
+Defined in: [src/core/frame-driver.ts:55](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L55)
 
 当前是否处于调度中。
 
@@ -67,7 +67,7 @@ Defined in: [src/core/frame-driver.ts:55](https://github.com/mrjordia/luli.js/bl
 
 > **start**(`onFrame`): `void`
 
-Defined in: [src/core/frame-driver.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L59)
+Defined in: [src/core/frame-driver.ts:59](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L59)
 
 开始调度。
 
@@ -98,7 +98,7 @@ Defined in: [src/core/frame-driver.ts:59](https://github.com/mrjordia/luli.js/bl
 
 > **stop**(): `void`
 
-Defined in: [src/core/frame-driver.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-driver.ts#L80)
+Defined in: [src/core/frame-driver.ts:80](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-driver.ts#L80)
 
 停止调度。
 

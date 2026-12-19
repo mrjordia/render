@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/system/abstract-system](../README.md) / AbstractSystem
+[@fubojiao/render API文档](../../../../modules.md) / [core/system/abstract-system](../README.md) / AbstractSystem
 
 # Abstract Class: AbstractSystem
 
-Defined in: [src/core/system/abstract-system.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L11)
+Defined in: [src/core/system/abstract-system.ts:11](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L11)
 
 系统抽象基类（实现 [DestroyableResource](../../../../util/destroyable/interfaces/DestroyableResource.md)）：按 `priority` 每帧执行 update / render。
 
@@ -42,7 +42,7 @@ Defined in: [src/core/system/abstract-system.ts:11](https://github.com/mrjordia/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L12)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `abstract` `readonly` **priority**: `number`
 
-Defined in: [src/core/system/abstract-system.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L14)
+Defined in: [src/core/system/abstract-system.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L14)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/system/abstract-system.ts:14](https://github.com/mrjordia/
 
 > `abstract` `readonly` **type**: [`SYSTEM_TYPE`](../../../../constant/enumerations/SYSTEM_TYPE.md)
 
-Defined in: [src/core/system/abstract-system.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L13)
+Defined in: [src/core/system/abstract-system.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L13)
 
 ## Methods
 
@@ -66,7 +66,7 @@ Defined in: [src/core/system/abstract-system.ts:13](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L31)
+Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L31)
 
 #### Returns
 
@@ -82,7 +82,7 @@ Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > `optional` **update**(`delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L27)
+Defined in: [src/core/system/abstract-system.ts:27](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/abstract-system.ts#L27)
 
 #### Parameters
 

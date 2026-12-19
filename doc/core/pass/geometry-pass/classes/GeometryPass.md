@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/pass/geometry-pass](../README.md) / GeometryPass
+[@fubojiao/render API文档](../../../../modules.md) / [core/pass/geometry-pass](../README.md) / GeometryPass
 
 # Class: GeometryPass
 
-Defined in: [src/core/pass/geometry-pass.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L14)
+Defined in: [src/core/pass/geometry-pass.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L14)
 
 几何 Pass：遍历场景实体、收集绘制命令并提交不透明 / 透明几何。
 
@@ -24,7 +24,7 @@ Defined in: [src/core/pass/geometry-pass.ts:14](https://github.com/mrjordia/luli
 
 > **new GeometryPass**(`renderSystem`): `GeometryPass`
 
-Defined in: [src/core/pass/geometry-pass.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L20)
+Defined in: [src/core/pass/geometry-pass.ts:20](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L20)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/core/pass/geometry-pass.ts:20](https://github.com/mrjordia/luli
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: [`GEOMETRY`](../../../../constant/enumerations/PASS_NAME.md#geometry) = `PASS_NAME.GEOMETRY`
 
-Defined in: [src/core/pass/geometry-pass.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L15)
+Defined in: [src/core/pass/geometry-pass.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L15)
 
 #### Overrides
 
@@ -82,7 +82,7 @@ Defined in: [src/core/pass/geometry-pass.ts:15](https://github.com/mrjordia/luli
 
 > `readonly` **priority**: [`GEOMETRY`](../../../../constant/enumerations/PASS_PRIORITY.md#geometry) = `PASS_PRIORITY.GEOMETRY`
 
-Defined in: [src/core/pass/geometry-pass.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L16)
+Defined in: [src/core/pass/geometry-pass.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L16)
 
 #### Overrides
 
@@ -94,7 +94,7 @@ Defined in: [src/core/pass/geometry-pass.ts:16](https://github.com/mrjordia/luli
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/geometry-pass.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L31)
+Defined in: [src/core/pass/geometry-pass.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L31)
 
 #### Returns
 
@@ -110,7 +110,7 @@ Defined in: [src/core/pass/geometry-pass.ts:31](https://github.com/mrjordia/luli
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L21)
+Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/render-pass.ts#L21)
 
 #### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.j
 
 > **render**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/geometry-pass.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/geometry-pass.ts#L25)
+Defined in: [src/core/pass/geometry-pass.ts:25](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/pass/geometry-pass.ts#L25)
 
 #### Parameters
 

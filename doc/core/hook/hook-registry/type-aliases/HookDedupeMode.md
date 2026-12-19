@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/hook/hook-registry](../README.md) / HookDedupeMode
+[@fubojiao/render API文档](../../../../modules.md) / [core/hook/hook-registry](../README.md) / HookDedupeMode
 
 # Type Alias: HookDedupeMode
 
 > **HookDedupeMode** = `"none"` \| `"hook"` \| `"scene"`
 
-Defined in: [src/core/hook/hook-registry.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L19)
+Defined in: [src/core/hook/hook-registry.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/hook/hook-registry.ts#L19)
 
 钩子去重模式。
 

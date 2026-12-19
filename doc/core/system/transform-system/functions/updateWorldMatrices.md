@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/system/transform-system](../README.md) / updateWorldMatrices
+[@fubojiao/render API文档](../../../../modules.md) / [core/system/transform-system](../README.md) / updateWorldMatrices
 
 # Function: updateWorldMatrices()
 
 > **updateWorldMatrices**(`entities`, `delta?`): `void`
 
-Defined in: [src/core/system/transform-system.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/transform-system.ts#L33)
+Defined in: [src/core/system/transform-system.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/system/transform-system.ts#L33)
 
 递归刷新实体树的世界矩阵，并驱动 `Entity.update`。
 

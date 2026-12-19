@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [core/raycast/intersectors/triangle-intersectors](../README.md) / TriangleListIntersector
+[@fubojiao/render API文档](../../../../../modules.md) / [core/raycast/intersectors/triangle-intersectors](../README.md) / TriangleListIntersector
 
 # Class: TriangleListIntersector
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/triangle-intersectors.ts#L171)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/triangle-intersectors.ts#L171)
 
 `TRIANGLE_LIST` 相交器：每 3 个索引（或顶点）构成一个三角形。
 
@@ -34,7 +34,7 @@ Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:171](https:/
 
 > `readonly` **name**: `"triangle-list"` = `'triangle-list'`
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/triangle-intersectors.ts#L172)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/triangle-intersectors.ts#L172)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:172](https:/
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/triangle-intersectors.ts#L39)
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/intersectors/triangle-intersectors.ts#L39)
 
 执行窄相位判定。
 

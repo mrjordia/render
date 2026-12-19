@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [color/color-management](../README.md) / COLOR\_PIPELINE\_MODE
+[@fubojiao/render API文档](../../../modules.md) / [color/color-management](../README.md) / COLOR\_PIPELINE\_MODE
 
 # Enumeration: COLOR\_PIPELINE\_MODE
 
-Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L13)
+Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/color/color-management.ts#L13)
 
 渲染颜色管线模式。
 
@@ -20,7 +20,7 @@ Defined in: [src/color/color-management.ts:13](https://github.com/mrjordia/luli.
 
 > **AUTO**: `"auto"`
 
-Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L19)
+Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/color/color-management.ts#L19)
 
 自动：支持 HDR 时用 HDR，否则 LDR_SRGB。
 
@@ -30,7 +30,7 @@ Defined in: [src/color/color-management.ts:19](https://github.com/mrjordia/luli.
 
 > **HDR**: `"hdr"`
 
-Defined in: [src/color/color-management.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L17)
+Defined in: [src/color/color-management.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/color/color-management.ts#L17)
 
 HDR：内部 rgba16float RT + Present/OutputPass。
 
@@ -40,6 +40,6 @@ HDR：内部 rgba16float RT + Present/OutputPass。
 
 > **LDR\_SRGB**: `"ldr-srgb"`
 
-Defined in: [src/color/color-management.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L15)
+Defined in: [src/color/color-management.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/color/color-management.ts#L15)
 
 LDR：输入解码 + tonemap + sRGB 编码（直接写 Canvas）。

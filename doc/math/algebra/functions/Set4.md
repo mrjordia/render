@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / Set4
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / Set4
 
 # Function: Set4()
 
 > **Set4**\<`T`\>(`out`, `v0`, `v1`, `v2`, `v3`): `T`
 
-Defined in: [src/math/algebra.ts:1073](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L1073)
+Defined in: [src/math/algebra.ts:1073](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L1073)
 
 一次性设置四分量图元（Vector4 / Color4 / Quaternion / Sphere / Plane 等）。
 

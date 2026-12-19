@@ -1,8 +1,8 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / audio/audio-playback
+[@fubojiao/render API文档](../../modules.md) / audio/audio-playback
 
 # audio/audio-playback
 

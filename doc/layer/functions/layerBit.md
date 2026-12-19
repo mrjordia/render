@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [layer](../README.md) / layerBit
+[@fubojiao/render API文档](../../modules.md) / [layer](../README.md) / layerBit
 
 # Function: layerBit()
 
 > **layerBit**(`index`): `number`
 
-Defined in: [src/layer.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/layer.ts#L53)
+Defined in: [src/layer.ts:53](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/layer.ts#L53)
 
 把层索引转换为单层掩码。
 

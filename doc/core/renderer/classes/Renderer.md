@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [core/renderer](../README.md) / Renderer
+[@fubojiao/render API文档](../../../modules.md) / [core/renderer](../README.md) / Renderer
 
 # Class: Renderer
 
-Defined in: [src/core/renderer.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L77)
+Defined in: [src/core/renderer.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L77)
 
 渲染器：封装 Canvas / WebGPU 上下文、交换链、渲染附件、管线与 Pass 控制器。
 
@@ -21,7 +21,7 @@ Defined in: [src/core/renderer.ts:77](https://github.com/mrjordia/luli.js/blob/5
 
 > **new Renderer**(`config`): `Renderer`
 
-Defined in: [src/core/renderer.ts:110](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L110)
+Defined in: [src/core/renderer.ts:110](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L110)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/core/renderer.ts:110](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **antialias**(): `boolean`
 
-Defined in: [src/core/renderer.ts:333](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L333)
+Defined in: [src/core/renderer.ts:333](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L333)
 
 ##### Returns
 
@@ -55,7 +55,7 @@ Defined in: [src/core/renderer.ts:333](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **colorManagement**(): [`ResolvedColorManagementConfig`](../../../color/color-management/type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/core/renderer.ts:318](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L318)
+Defined in: [src/core/renderer.ts:318](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L318)
 
 已解析的颜色管理配置
 
@@ -71,7 +71,7 @@ Defined in: [src/core/renderer.ts:318](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **context**(): `GPUCanvasContext` \| `null`
 
-Defined in: [src/core/renderer.ts:323](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L323)
+Defined in: [src/core/renderer.ts:323](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L323)
 
 ##### Returns
 
@@ -85,7 +85,7 @@ Defined in: [src/core/renderer.ts:323](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **currentPass**(): `GPURenderPassEncoder` \| `null`
 
-Defined in: [src/core/renderer.ts:329](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L329)
+Defined in: [src/core/renderer.ts:329](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L329)
 
 ##### Returns
 
@@ -99,7 +99,7 @@ Defined in: [src/core/renderer.ts:329](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **currentTextureView**(): `GPUTextureView`
 
-Defined in: [src/core/renderer.ts:307](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L307)
+Defined in: [src/core/renderer.ts:307](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L307)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [src/core/renderer.ts:307](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **depthEnabled**(): `boolean`
 
-Defined in: [src/core/renderer.ts:334](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L334)
+Defined in: [src/core/renderer.ts:334](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L334)
 
 ##### Returns
 
@@ -127,7 +127,7 @@ Defined in: [src/core/renderer.ts:334](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **format**(): `GPUTextureFormat` \| `null`
 
-Defined in: [src/core/renderer.ts:316](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L316)
+Defined in: [src/core/renderer.ts:316](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L316)
 
 ##### Returns
 
@@ -141,7 +141,7 @@ Defined in: [src/core/renderer.ts:316](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **hdrSampleCount**(): `number`
 
-Defined in: [src/core/renderer.ts:322](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L322)
+Defined in: [src/core/renderer.ts:322](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L322)
 
 HDR 可用采样数（4 或 1；0 = 不支持）
 
@@ -157,7 +157,7 @@ HDR 可用采样数（4 或 1；0 = 不支持）
 
 > **get** **hdrSupported**(): `boolean`
 
-Defined in: [src/core/renderer.ts:320](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L320)
+Defined in: [src/core/renderer.ts:320](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L320)
 
 是否支持 rgba16float 场景目标（0 = 不支持）
 
@@ -173,7 +173,7 @@ Defined in: [src/core/renderer.ts:320](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **passController**(): [`PassController`](../../render/pass-controller/classes/PassController.md)
 
-Defined in: [src/core/renderer.ts:330](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L330)
+Defined in: [src/core/renderer.ts:330](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L330)
 
 ##### Returns
 
@@ -187,7 +187,7 @@ Defined in: [src/core/renderer.ts:330](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pipelineManager**(): [`PipelineManager`](../../render/pipeline-manager/classes/PipelineManager.md)
 
-Defined in: [src/core/renderer.ts:332](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L332)
+Defined in: [src/core/renderer.ts:332](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L332)
 
 ##### Returns
 
@@ -201,7 +201,7 @@ Defined in: [src/core/renderer.ts:332](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelHeight**(): `number`
 
-Defined in: [src/core/renderer.ts:327](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L327)
+Defined in: [src/core/renderer.ts:327](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L327)
 
 ##### Returns
 
@@ -215,7 +215,7 @@ Defined in: [src/core/renderer.ts:327](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelRatio**(): `number`
 
-Defined in: [src/core/renderer.ts:328](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L328)
+Defined in: [src/core/renderer.ts:328](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L328)
 
 ##### Returns
 
@@ -229,7 +229,7 @@ Defined in: [src/core/renderer.ts:328](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelWidth**(): `number`
 
-Defined in: [src/core/renderer.ts:326](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L326)
+Defined in: [src/core/renderer.ts:326](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L326)
 
 ##### Returns
 
@@ -243,7 +243,7 @@ Defined in: [src/core/renderer.ts:326](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **renderAttachmentManager**(): [`RenderAttachmentManager`](../../render/render-attachment-manager/classes/RenderAttachmentManager.md)
 
-Defined in: [src/core/renderer.ts:331](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L331)
+Defined in: [src/core/renderer.ts:331](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L331)
 
 ##### Returns
 
@@ -257,7 +257,7 @@ Defined in: [src/core/renderer.ts:331](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **renderHeight**(): `number`
 
-Defined in: [src/core/renderer.ts:325](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L325)
+Defined in: [src/core/renderer.ts:325](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L325)
 
 ##### Returns
 
@@ -271,7 +271,7 @@ Defined in: [src/core/renderer.ts:325](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **renderWidth**(): `number`
 
-Defined in: [src/core/renderer.ts:324](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L324)
+Defined in: [src/core/renderer.ts:324](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L324)
 
 ##### Returns
 
@@ -285,7 +285,7 @@ Defined in: [src/core/renderer.ts:324](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **sharedSceneNeedsInit**(): `boolean`
 
-Defined in: [src/core/renderer.ts:282](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L282)
+Defined in: [src/core/renderer.ts:282](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L282)
 
 共享场景目标当前是否仍待初始化（诊断用）。
 
@@ -301,7 +301,7 @@ Defined in: [src/core/renderer.ts:282](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **uniformArena**(): [`UniformArena`](../../render/uniform-arena/classes/UniformArena.md)
 
-Defined in: [src/core/renderer.ts:204](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L204)
+Defined in: [src/core/renderer.ts:204](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L204)
 
 后处理每 Pass 参数 arena（懒创建）。
 
@@ -319,7 +319,7 @@ Defined in: [src/core/renderer.ts:204](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **uniformBuffer**(): `GPUBuffer`
 
-Defined in: [src/core/renderer.ts:237](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L237)
+Defined in: [src/core/renderer.ts:237](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L237)
 
 arena 的底层 buffer（供 `PostPassUniforms.bind` 使用）。
 
@@ -333,7 +333,7 @@ arena 的底层 buffer（供 `PostPassUniforms.bind` 使用）。
 
 > **beginFrame**(): `void`
 
-Defined in: [src/core/renderer.ts:192](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L192)
+Defined in: [src/core/renderer.ts:192](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L192)
 
 每帧开始时重置颜色清屏令牌（Canvas 与共享场景目标相互独立）。
 
@@ -347,7 +347,7 @@ Defined in: [src/core/renderer.ts:192](https://github.com/mrjordia/luli.js/blob/
 
 > **beginViewportRenderPass**(`viewport`): `void`
 
-Defined in: [src/core/renderer.ts:173](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L173)
+Defined in: [src/core/renderer.ts:173](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L173)
 
 #### Parameters
 
@@ -365,7 +365,7 @@ Defined in: [src/core/renderer.ts:173](https://github.com/mrjordia/luli.js/blob/
 
 > **claimCanvasClear**(): `boolean`
 
-Defined in: [src/core/renderer.ts:252](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L252)
+Defined in: [src/core/renderer.ts:252](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L252)
 
 申请本帧第一次 Canvas 颜色清屏；返回 true 表示本次应使用 loadOp=clear。
 
@@ -379,7 +379,7 @@ Defined in: [src/core/renderer.ts:252](https://github.com/mrjordia/luli.js/blob/
 
 > **claimSharedSceneClear**(): `boolean`
 
-Defined in: [src/core/renderer.ts:263](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L263)
+Defined in: [src/core/renderer.ts:263](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L263)
 
 申请本帧第一次共享 HDR 场景目标的颜色清屏。
 
@@ -395,7 +395,7 @@ Defined in: [src/core/renderer.ts:263](https://github.com/mrjordia/luli.js/blob/
 
 > **clearDepthAttachment**(): `void`
 
-Defined in: [src/core/renderer.ts:181](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L181)
+Defined in: [src/core/renderer.ts:181](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L181)
 
 #### Returns
 
@@ -407,7 +407,7 @@ Defined in: [src/core/renderer.ts:181](https://github.com/mrjordia/luli.js/blob/
 
 > **consumeSharedSceneInit**(): `boolean`
 
-Defined in: [src/core/renderer.ts:275](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L275)
+Defined in: [src/core/renderer.ts:275](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L275)
 
 共享场景目标是否需要强制初始化深度（只命中一次）。
 
@@ -421,7 +421,7 @@ Defined in: [src/core/renderer.ts:275](https://github.com/mrjordia/luli.js/blob/
 
 > **createRenderTarget**(`config`): [`RenderTarget`](../../render-target/classes/RenderTarget.md)
 
-Defined in: [src/core/renderer.ts:185](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L185)
+Defined in: [src/core/renderer.ts:185](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L185)
 
 #### Parameters
 
@@ -439,7 +439,7 @@ Defined in: [src/core/renderer.ts:185](https://github.com/mrjordia/luli.js/blob/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/renderer.ts:286](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L286)
+Defined in: [src/core/renderer.ts:286](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L286)
 
 #### Returns
 
@@ -451,7 +451,7 @@ Defined in: [src/core/renderer.ts:286](https://github.com/mrjordia/luli.js/blob/
 
 > **endViewportRenderPass**(): `void`
 
-Defined in: [src/core/renderer.ts:177](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L177)
+Defined in: [src/core/renderer.ts:177](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L177)
 
 #### Returns
 
@@ -463,7 +463,7 @@ Defined in: [src/core/renderer.ts:177](https://github.com/mrjordia/luli.js/blob/
 
 > **flushUniforms**(): `void`
 
-Defined in: [src/core/renderer.ts:247](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L247)
+Defined in: [src/core/renderer.ts:247](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L247)
 
 把本帧的 uniform 暂存一次性上传（在 `queue.submit` 之前调用）。
 
@@ -479,7 +479,7 @@ Defined in: [src/core/renderer.ts:247](https://github.com/mrjordia/luli.js/blob/
 
 > **markSharedSceneTargetRebuilt**(): `void`
 
-Defined in: [src/core/renderer.ts:270](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L270)
+Defined in: [src/core/renderer.ts:270](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L270)
 
 共享 HDR 场景目标已新建/重建：首帧需要强制清深度。
 
@@ -493,7 +493,7 @@ Defined in: [src/core/renderer.ts:270](https://github.com/mrjordia/luli.js/blob/
 
 > **releaseGPUResources**(): `void`
 
-Defined in: [src/core/renderer.ts:291](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L291)
+Defined in: [src/core/renderer.ts:291](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L291)
 
 #### Returns
 
@@ -505,7 +505,7 @@ Defined in: [src/core/renderer.ts:291](https://github.com/mrjordia/luli.js/blob/
 
 > **setPixelRatio**(`ratio`): `void`
 
-Defined in: [src/core/renderer.ts:167](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L167)
+Defined in: [src/core/renderer.ts:167](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L167)
 
 #### Parameters
 
@@ -523,7 +523,7 @@ Defined in: [src/core/renderer.ts:167](https://github.com/mrjordia/luli.js/blob/
 
 > **setSize**(`width`, `height`): `void`
 
-Defined in: [src/core/renderer.ts:157](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L157)
+Defined in: [src/core/renderer.ts:157](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/renderer.ts#L157)
 
 #### Parameters
 

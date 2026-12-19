@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [material/shader-material](../README.md) / ShaderMaterialVertexFeatures
+[@fubojiao/render API文档](../../../modules.md) / [material/shader-material](../README.md) / ShaderMaterialVertexFeatures
 
 # Interface: ShaderMaterialVertexFeatures
 
-Defined in: [src/material/shader-material.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L64)
+Defined in: [src/material/shader-material.ts:64](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L64)
 
 `ShaderMaterial` 顶点阶段可选引擎特性声明。
 
@@ -22,7 +22,7 @@ Defined in: [src/material/shader-material.ts:64](https://github.com/mrjordia/lul
 
 > `optional` **instanceColor?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L70)
+Defined in: [src/material/shader-material.ts:70](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L70)
 
 每实例颜色（`USE_INSTANCE_COLOR`；要求 `geometry.isInstanced && geometry.hasInstanceColor`）
 
@@ -32,7 +32,7 @@ Defined in: [src/material/shader-material.ts:70](https://github.com/mrjordia/lul
 
 > `optional` **instancing?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L68)
+Defined in: [src/material/shader-material.ts:68](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L68)
 
 实例化（`USE_INSTANCING`；要求 `geometry.isInstanced`，可使用 `instanceMatrix0..3`）
 
@@ -42,7 +42,7 @@ Defined in: [src/material/shader-material.ts:68](https://github.com/mrjordia/lul
 
 > `optional` **skinning?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L66)
+Defined in: [src/material/shader-material.ts:66](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L66)
 
 蒙皮（`USE_SKINNING`；要求 `geometry.isSkinned`，可使用 `jointsLocation` / `weightsLocation`）
 
@@ -52,7 +52,7 @@ Defined in: [src/material/shader-material.ts:66](https://github.com/mrjordia/lul
 
 > `optional` **tangents?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L74)
+Defined in: [src/material/shader-material.ts:74](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L74)
 
 切线（`USE_TANGENT`；要求 `geometry.hasTangents`，可使用 `tangentLocation`）
 
@@ -62,7 +62,7 @@ Defined in: [src/material/shader-material.ts:74](https://github.com/mrjordia/lul
 
 > `optional` **uv2?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L76)
+Defined in: [src/material/shader-material.ts:76](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L76)
 
 第二套 UV（`USE_UV2`；要求 `geometry.hasUv2 === true`，可使用 `uv2Location`）
 
@@ -72,6 +72,6 @@ Defined in: [src/material/shader-material.ts:76](https://github.com/mrjordia/lul
 
 > `optional` **vertexColors?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L72)
+Defined in: [src/material/shader-material.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/material/shader-material.ts#L72)
 
 每顶点颜色（`USE_VERTEX_COLOR`；要求 `geometry.hasVertexColors`，可使用 `vertexColorLocation`）

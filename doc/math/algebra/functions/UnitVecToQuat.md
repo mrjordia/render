@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / UnitVecToQuat
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / UnitVecToQuat
 
 # Function: UnitVecToQuat()
 
 > **UnitVecToQuat**(`from`, `to`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:1366](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L1366)
+Defined in: [src/math/algebra.ts:1366](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L1366)
 
 由两个单位向量构造「把 `from` 旋转到 `to`」的四元数。
 

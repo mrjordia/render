@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [texture/mip-compute](../README.md) / MipComputePipelines
+[@fubojiao/render API文档](../../../modules.md) / [texture/mip-compute](../README.md) / MipComputePipelines
 
 # Interface: MipComputePipelines
 
-Defined in: src/texture/mip-compute.ts:4
+Defined in: [src/texture/mip-compute.ts:4](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/mip-compute.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: src/texture/mip-compute.ts:4
 
 > **linearLayout**: `GPUBindGroupLayout` \| `null`
 
-Defined in: src/texture/mip-compute.ts:6
+Defined in: [src/texture/mip-compute.ts:6](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/mip-compute.ts#L6)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: src/texture/mip-compute.ts:6
 
 > **linearPipeline**: `GPUComputePipeline` \| `null`
 
-Defined in: src/texture/mip-compute.ts:5
+Defined in: [src/texture/mip-compute.ts:5](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/mip-compute.ts#L5)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: src/texture/mip-compute.ts:5
 
 > **srgbLayout**: `GPUBindGroupLayout` \| `null`
 
-Defined in: src/texture/mip-compute.ts:8
+Defined in: [src/texture/mip-compute.ts:8](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/mip-compute.ts#L8)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: src/texture/mip-compute.ts:8
 
 > **srgbPipeline**: `GPUComputePipeline` \| `null`
 
-Defined in: src/texture/mip-compute.ts:7
+Defined in: [src/texture/mip-compute.ts:7](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/texture/mip-compute.ts#L7)

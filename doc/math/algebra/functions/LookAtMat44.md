@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [math/algebra](../README.md) / LookAtMat44
+[@fubojiao/render API文档](../../../modules.md) / [math/algebra](../README.md) / LookAtMat44
 
 # Function: LookAtMat44()
 
 > **LookAtMat44**(`eye`, `target`, `up`, `out`): [`Matrix44`](../../matrix44/classes/Matrix44.md)
 
-Defined in: [src/math/algebra.ts:635](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L635)
+Defined in: [src/math/algebra.ts:635](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/math/algebra.ts#L635)
 
 构建视图矩阵（相机位于 `eye`，看向 `target`，`up` 为上方向）。
 

@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-executor](../README.md) / createRenderTargetTransients
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-executor](../README.md) / createRenderTargetTransients
 
 # Function: createRenderTargetTransients()
 
 > **createRenderTargetTransients**(`renderer`, `plan`): [`RGTransientResources`](../classes/RGTransientResources.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:207](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L207)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:207](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-executor.ts#L207)
 
 用 [RenderTarget](../../../render-target/classes/RenderTarget.md) 创建瞬态物理纹理（单采样、无深度）。
 

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-container](../README.md) / GltfFetchResponse
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-container](../README.md) / GltfFetchResponse
 
 # Interface: GltfFetchResponse
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L13)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-container.ts#L13)
 
 用于测试或自定义网络层的最小 fetch 响应接口
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:13](https://github.com/mrj
 
 > **ok**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L14)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-container.ts#L14)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:14](https://github.com/mrj
 
 > **status**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L15)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-container.ts#L15)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:15](https://github.com/mrj
 
 > **statusText**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L16)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-container.ts#L16)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:16](https://github.com/mrj
 
 > **arrayBuffer**(): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L17)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-container.ts#L17)
 
 #### Returns
 

@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [environment/brdf-lut](../README.md) / computeBrdfLut
+[@fubojiao/render API文档](../../../modules.md) / [environment/brdf-lut](../README.md) / computeBrdfLut
 
 # Function: computeBrdfLut()
 
 > **computeBrdfLut**(`size?`, `samples?`): `Float32Array`
 
-Defined in: [src/environment/brdf-lut.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/brdf-lut.ts#L76)
+Defined in: [src/environment/brdf-lut.ts:76](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/environment/brdf-lut.ts#L76)
 
 生成整张 LUT（`size × size`，RGBA float）。
 

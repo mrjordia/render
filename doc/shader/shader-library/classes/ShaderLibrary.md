@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [shader/shader-library](../README.md) / ShaderLibrary
+[@fubojiao/render API文档](../../../modules.md) / [shader/shader-library](../README.md) / ShaderLibrary
 
 # Class: ShaderLibrary
 
-Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-library.ts#L109)
+Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-library.ts#L109)
 
 着色器库：注册 / 查询命名的 WGSL 着色器源。
 
@@ -51,7 +51,7 @@ Defined in: [src/shader/shader-library.ts:109](https://github.com/mrjordia/luli.
 
 > `static` **getShaderSource**(`key`): `string` \| `undefined`
 
-Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-library.ts#L198)
+Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-library.ts#L198)
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Defined in: [src/shader/shader-library.ts:198](https://github.com/mrjordia/luli.
 
 > `static` **initBuiltins**(): `void`
 
-Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-library.ts#L112)
+Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-library.ts#L112)
 
 #### Returns
 
@@ -81,7 +81,7 @@ Defined in: [src/shader/shader-library.ts:112](https://github.com/mrjordia/luli.
 
 > `static` **registerShaderSource**(`key`, `code`): `void`
 
-Defined in: [src/shader/shader-library.ts:194](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-library.ts#L194)
+Defined in: [src/shader/shader-library.ts:194](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-library.ts#L194)
 
 #### Parameters
 

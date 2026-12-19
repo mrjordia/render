@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [shader/shader-preprocessor](../README.md) / ShaderPreprocessor
+[@fubojiao/render API文档](../../../modules.md) / [shader/shader-preprocessor](../README.md) / ShaderPreprocessor
 
 # Class: ShaderPreprocessor
 
-Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-preprocessor.ts#L22)
+Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-preprocessor.ts#L22)
 
 着色器预处理器：轻量文本预处理并生成最终 WGSL 源码（不是完整 WGSL 宏系统）。
 
@@ -36,7 +36,7 @@ Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/l
 
 > `static` **process**(`source`, `defines?`, `shaderPublic?`): `string`
 
-Defined in: [src/shader/shader-preprocessor.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-preprocessor.ts#L36)
+Defined in: [src/shader/shader-preprocessor.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/shader/shader-preprocessor.ts#L36)
 
 #### Parameters
 

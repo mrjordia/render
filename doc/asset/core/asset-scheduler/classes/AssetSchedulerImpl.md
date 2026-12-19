@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [asset/core/asset-scheduler](../README.md) / AssetSchedulerImpl
+[@fubojiao/render API文档](../../../../modules.md) / [asset/core/asset-scheduler](../README.md) / AssetSchedulerImpl
 
 # Class: AssetSchedulerImpl
 
-Defined in: [src/asset/core/asset-scheduler.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L24)
+Defined in: [src/asset/core/asset-scheduler.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L24)
 
 并发调度器实现。
 
@@ -23,7 +23,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:24](https://github.com/mrjordia/l
 
 > **new AssetSchedulerImpl**(`config?`): `AssetSchedulerImpl`
 
-Defined in: [src/asset/core/asset-scheduler.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L31)
+Defined in: [src/asset/core/asset-scheduler.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L31)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:31](https://github.com/mrjordia/l
 
 > **get** **maxConcurrent**(): `number`
 
-Defined in: [src/asset/core/asset-scheduler.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L35)
+Defined in: [src/asset/core/asset-scheduler.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L35)
 
 ##### Returns
 
@@ -57,7 +57,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:35](https://github.com/mrjordia/l
 
 > **get** **pending**(): `number`
 
-Defined in: [src/asset/core/asset-scheduler.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L37)
+Defined in: [src/asset/core/asset-scheduler.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L37)
 
 ##### Returns
 
@@ -71,7 +71,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:37](https://github.com/mrjordia/l
 
 > **get** **running**(): `number`
 
-Defined in: [src/asset/core/asset-scheduler.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L36)
+Defined in: [src/asset/core/asset-scheduler.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L36)
 
 ##### Returns
 
@@ -83,7 +83,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:36](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/core/asset-scheduler.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L85)
+Defined in: [src/asset/core/asset-scheduler.ts:85](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L85)
 
 #### Returns
 
@@ -95,7 +95,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:85](https://github.com/mrjordia/l
 
 > **onIdle**(): `Promise`\<`void`\>
 
-Defined in: [src/asset/core/asset-scheduler.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L78)
+Defined in: [src/asset/core/asset-scheduler.ts:78](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L78)
 
 等待当前队列与运行中的任务全部结束。
 
@@ -109,7 +109,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:78](https://github.com/mrjordia/l
 
 > **schedule**\<`T`\>(`task`, `signal?`): `Promise`\<`T`\>
 
-Defined in: [src/asset/core/asset-scheduler.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L44)
+Defined in: [src/asset/core/asset-scheduler.ts:44](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L44)
 
 #### Type Parameters
 
@@ -141,7 +141,7 @@ Defined in: [src/asset/core/asset-scheduler.ts:44](https://github.com/mrjordia/l
 
 > **setMaxConcurrent**(`value`): `void`
 
-Defined in: [src/asset/core/asset-scheduler.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L39)
+Defined in: [src/asset/core/asset-scheduler.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/core/asset-scheduler.ts#L39)
 
 #### Parameters
 

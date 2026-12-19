@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_TEXTURE\_WRAP
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_TEXTURE\_WRAP
 
 # Enumeration: GLTF\_TEXTURE\_WRAP
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L60)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:60](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L60)
 
 glTF sampler 环绕模式
 
@@ -16,7 +16,7 @@ glTF sampler 环绕模式
 
 > **CLAMP\_TO\_EDGE**: `33071`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L61)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L61)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:61](https://github.com/mrjordi
 
 > **MIRRORED\_REPEAT**: `33648`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L62)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L62)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:62](https://github.com/mrjordi
 
 > **REPEAT**: `10497`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L63)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:63](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L63)

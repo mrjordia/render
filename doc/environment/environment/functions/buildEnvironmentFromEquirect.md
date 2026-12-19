@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [environment/environment](../README.md) / buildEnvironmentFromEquirect
+[@fubojiao/render API文档](../../../modules.md) / [environment/environment](../README.md) / buildEnvironmentFromEquirect
 
 # Function: buildEnvironmentFromEquirect()
 
 > **buildEnvironmentFromEquirect**(`source`, `options?`, `key?`): [`Environment`](../classes/Environment.md)
 
-Defined in: [src/environment/environment.ts:143](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/environment.ts#L143)
+Defined in: [src/environment/environment.ts:143](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/environment/environment.ts#L143)
 
 由 equirect 线性数据构建环境（CPU 预过滤 + 上传）。
 

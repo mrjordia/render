@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [gpgpu/gpgpu-runner](../README.md) / GpgpuRunner
+[@fubojiao/render API文档](../../../modules.md) / [gpgpu/gpgpu-runner](../README.md) / GpgpuRunner
 
 # Class: GpgpuRunner
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L36)
+Defined in: [src/gpgpu/gpgpu-runner.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L36)
 
 GPGPU 作业运行器。
 
@@ -25,7 +25,7 @@ GPGPU 作业运行器。
 
 > **new GpgpuRunner**(`config?`): `GpgpuRunner`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L47)
+Defined in: [src/gpgpu/gpgpu-runner.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L47)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:47](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L37)
+Defined in: [src/gpgpu/gpgpu-runner.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L37)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:37](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **readback**: [`GpgpuReadback`](../../gpgpu-readback/classes/GpgpuReadback.md)
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L38)
+Defined in: [src/gpgpu/gpgpu-runner.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L38)
 
 ## Accessors
 
@@ -61,7 +61,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:38](https://github.com/mrjordia/luli.js/b
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L62)
+Defined in: [src/gpgpu/gpgpu-runner.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L62)
 
 ##### Returns
 
@@ -75,7 +75,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:62](https://github.com/mrjordia/luli.js/b
 
 > **get** **frameId**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L67)
+Defined in: [src/gpgpu/gpgpu-runner.ts:67](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L67)
 
 最近一次 `update` 的帧号（回读结果会带上该帧号）
 
@@ -91,7 +91,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:67](https://github.com/mrjordia/luli.js/b
 
 > **get** **jobs**(): readonly [`GpgpuJob`](../../gpgpu-job/classes/GpgpuJob.md)[]
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:58](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L58)
+Defined in: [src/gpgpu/gpgpu-runner.ts:58](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L58)
 
 ##### Returns
 
@@ -103,7 +103,7 @@ readonly [`GpgpuJob`](../../gpgpu-job/classes/GpgpuJob.md)[]
 
 > **addJob**(`config`): [`GpgpuJob`](../../gpgpu-job/classes/GpgpuJob.md)
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L72)
+Defined in: [src/gpgpu/gpgpu-runner.ts:72](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L72)
 
 添加作业（同 `order` 时按添加顺序执行）
 
@@ -123,7 +123,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:72](https://github.com/mrjordia/luli.js/b
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L111)
+Defined in: [src/gpgpu/gpgpu-runner.ts:111](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L111)
 
 #### Returns
 
@@ -135,7 +135,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:111](https://github.com/mrjordia/luli.js/
 
 > **enqueue**(`queue`): `number`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L98)
+Defined in: [src/gpgpu/gpgpu-runner.ts:98](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L98)
 
 把全部作业与回读请求转成命令。
 
@@ -157,7 +157,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:98](https://github.com/mrjordia/luli.js/b
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:120](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L120)
+Defined in: [src/gpgpu/gpgpu-runner.ts:120](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L120)
 
 设备恢复：重建回读暂存池（作业绑定由使用方通过 `setBindings` 刷新）
 
@@ -171,7 +171,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:120](https://github.com/mrjordia/luli.js/
 
 > **removeJob**(`job`): `void`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L79)
+Defined in: [src/gpgpu/gpgpu-runner.ts:79](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L79)
 
 #### Parameters
 
@@ -189,7 +189,7 @@ Defined in: [src/gpgpu/gpgpu-runner.ts:79](https://github.com/mrjordia/luli.js/b
 
 > **update**(`delta`, `frameId?`): `void`
 
-Defined in: [src/gpgpu/gpgpu-runner.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-runner.ts#L87)
+Defined in: [src/gpgpu/gpgpu-runner.ts:87](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/gpgpu/gpgpu-runner.ts#L87)
 
 每帧更新（由 GpgpuSystem / 组件调用）
 

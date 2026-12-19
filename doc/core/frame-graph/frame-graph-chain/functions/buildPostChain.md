@@ -1,14 +1,14 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/frame-graph/frame-graph-chain](../README.md) / buildPostChain
+[@fubojiao/render API文档](../../../../modules.md) / [core/frame-graph/frame-graph-chain](../README.md) / buildPostChain
 
 # Function: buildPostChain()
 
 > **buildPostChain**(`options`): [`RGChainBuildResult`](../interfaces/RGChainBuildResult.md)
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:133](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L133)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:133](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/frame-graph/frame-graph-chain.ts#L133)
 
 构建后处理链（纯声明构建：只产出资源 / Pass 声明，不创建 GPU 资源、不录制命令）。
 

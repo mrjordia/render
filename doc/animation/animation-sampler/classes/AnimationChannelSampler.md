@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [animation/animation-sampler](../README.md) / AnimationChannelSampler
+[@fubojiao/render API文档](../../../modules.md) / [animation/animation-sampler](../README.md) / AnimationChannelSampler
 
 # Class: AnimationChannelSampler
 
-Defined in: [src/animation/animation-sampler.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L57)
+Defined in: [src/animation/animation-sampler.ts:57](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-sampler.ts#L57)
 
 SoA 通道采样器。
 只依赖 channel 的 times/values/切线与 components，不关心目标对象类型。
@@ -27,7 +27,7 @@ SoA 通道采样器。
 
 > `static` **blend**(`a`, `aOffset`, `b`, `bOffset`, `t`, `out`, `outOffset`, `components`, `quaternion`): `void`
 
-Defined in: [src/animation/animation-sampler.ts:174](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L174)
+Defined in: [src/animation/animation-sampler.ts:174](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-sampler.ts#L174)
 
 将 a / b 按 t 混合到 out。
 quaternion=true 时使用最短弧球面插值，否则逐分量线性。
@@ -80,7 +80,7 @@ quaternion=true 时使用最短弧球面插值，否则逐分量线性。
 
 > `static` **normalizeQuaternion**(`buffer`, `offset`): `void`
 
-Defined in: [src/animation/animation-sampler.ts:233](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L233)
+Defined in: [src/animation/animation-sampler.ts:233](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-sampler.ts#L233)
 
 #### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [src/animation/animation-sampler.ts:233](https://github.com/mrjordia
 
 > `static` **sample**(`channel`, `time`, `out`, `offset?`): `void`
 
-Defined in: [src/animation/animation-sampler.ts:58](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L58)
+Defined in: [src/animation/animation-sampler.ts:58](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/animation/animation-sampler.ts#L58)
 
 #### Parameters
 

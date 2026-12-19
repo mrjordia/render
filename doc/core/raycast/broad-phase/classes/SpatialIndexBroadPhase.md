@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/raycast/broad-phase](../README.md) / SpatialIndexBroadPhase
+[@fubojiao/render API文档](../../../../modules.md) / [core/raycast/broad-phase](../README.md) / SpatialIndexBroadPhase
 
 # Class: SpatialIndexBroadPhase
 
-Defined in: [src/core/raycast/broad-phase.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L54)
+Defined in: [src/core/raycast/broad-phase.ts:54](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/broad-phase.ts#L54)
 
 基于 `SpatialIndex` 的粗相位（结果按包围盒入口距离升序）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/raycast/broad-phase.ts:54](https://github.com/mrjordia/lul
 
 > **new SpatialIndexBroadPhase**(`scene`): `SpatialIndexBroadPhase`
 
-Defined in: [src/core/raycast/broad-phase.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L61)
+Defined in: [src/core/raycast/broad-phase.ts:61](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/broad-phase.ts#L61)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/core/raycast/broad-phase.ts:61](https://github.com/mrjordia/lul
 
 > `readonly` **ordered**: `true` = `true`
 
-Defined in: [src/core/raycast/broad-phase.ts:56](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L56)
+Defined in: [src/core/raycast/broad-phase.ts:56](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/broad-phase.ts#L56)
 
 产出的候选是否已按 `distance` 升序排列。
 
@@ -54,7 +54,7 @@ Defined in: [src/core/raycast/broad-phase.ts:56](https://github.com/mrjordia/lul
 
 > **query**(`ray`, `out`): `void`
 
-Defined in: [src/core/raycast/broad-phase.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L65)
+Defined in: [src/core/raycast/broad-phase.ts:65](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/broad-phase.ts#L65)
 
 查询候选。
 

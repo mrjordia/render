@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/hdr/rgbe-decoder](../README.md) / HdrImageData
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/hdr/rgbe-decoder](../README.md) / HdrImageData
 
 # Interface: HdrImageData
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/hdr/rgbe-decoder.ts#L15)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/hdr/rgbe-decoder.ts#L15)
 
 Radiance `.hdr`（RGBE）解码器。
 
@@ -26,7 +26,7 @@ Radiance `.hdr`（RGBE）解码器。
 
 > **data**: `Float32Array`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/hdr/rgbe-decoder.ts#L24)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:24](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/hdr/rgbe-decoder.ts#L24)
 
 RGBA，线性浮点，行主序。
 
@@ -39,7 +39,7 @@ RGBA，线性浮点，行主序。
 
 > **height**: `number`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/hdr/rgbe-decoder.ts#L17)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/hdr/rgbe-decoder.ts#L17)
 
 ***
 
@@ -47,4 +47,4 @@ Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:17](https://github.com/mrjord
 
 > **width**: `number`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/hdr/rgbe-decoder.ts#L16)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/hdr/rgbe-decoder.ts#L16)

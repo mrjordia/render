@@ -1,13 +1,17 @@
-**luli.js API文档**
+**@fubojiao/render API文档**
 
-# luli.js（WebGPU 渲染库）
+# @fubojiao/render（WebGPU 渲染库）
 
-`luli.js` 是一个基于 **原生 WebGPU** 的实时渲染引擎，采用
+`@fubojiao/render` 是一个基于 **原生 WebGPU** 的实时渲染引擎，采用
 **ECS（Entity / Component / System）** 架构，覆盖几何、PBR 材质、光照与阴影、动画、
 粒子、GPGPU、后处理与资产管理，并内置 HDR 颜色管理与帧图（Frame Graph）调度。
 
 > 运行环境需支持 WebGPU（`navigator.gpu`）。
 > 本引擎尚处于早期阶段，请谨慎用于正式项目。
+
+> **变更说明**：本项目原名 `luli.js`（npm 包名 `@mrjordia/luli.js`），现已更名为 `@fubojiao/render`。
+> 旧包名、全局变量 `luli` 及 GitHub 仓库地址均已变更，请将导入路径更新为 `@fubojiao/render`
+> （CDN 全局变量为 `window.render`，仓库地址为 `https://github.com/mrjordia/render`）。
 
 ## 特性概览
 
@@ -37,32 +41,32 @@
 ## 安装
 
 ```bash
-npm i @mrjordia/luli.js
+npm i @fubojiao/render
 ```
 
 ### 导入方式
 
 ```ts
 // 根入口（支持 tree-shaking）
-import { Engine, Scene } from '@mrjordia/luli.js';
+import { Engine, Scene } from '@fubojiao/render';
 
 // 按需子路径导入
-import { Vector3, Matrix44 } from '@mrjordia/luli.js/modules/math';
-import { Component } from '@mrjordia/luli.js/modules/core';
+import { Vector3, Matrix44 } from '@fubojiao/render/modules/math';
+import { Component } from '@fubojiao/render/modules/core';
 
 // 单文件 bundle（ESM / CJS）
-import { Engine } from '@mrjordia/luli.js/bundle';
-const { Engine } = require('@mrjordia/luli.js/bundle');
+import { Engine } from '@fubojiao/render/bundle';
+const { Engine } = require('@fubojiao/render/bundle');
 ```
 
 ### CDN
 
-`dist/bundle/luli.global.js` 提供全局变量 `luli`：
+`dist/bundle/render.global.js` 提供全局变量 `render`：
 
 ```html
-<script src="https://unpkg.com/@mrjordia/luli.js"></script>
+<script src="https://unpkg.com/@fubojiao/render"></script>
 <script type="module">
-  const { Engine } = window.luli;
+  const { Engine } = window.render;
   // ...
 </script>
 ```
@@ -92,7 +96,7 @@ import {
   PerspectiveCameraComponent,
   BoxGeometry, MeshBasicMaterial, MeshComponent,
   Color3,
-} from '@mrjordia/luli.js';
+} from '@fubojiao/render';
 
 const canvas = document.querySelector('canvas')!;
 
@@ -152,7 +156,7 @@ engine.start();
 
 | 文档 | 内容 |
 |---|---|
-| [API 文档](https://github.com/mrjordia/luli.js/blob/main/doc/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
+| [API 文档](https://github.com/mrjordia/render/blob/main/doc/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
 
 
 ## 说明

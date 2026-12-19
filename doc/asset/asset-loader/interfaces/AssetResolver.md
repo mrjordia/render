@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [asset/asset-loader](../README.md) / AssetResolver
+[@fubojiao/render API文档](../../../modules.md) / [asset/asset-loader](../README.md) / AssetResolver
 
 # Interface: AssetResolver
 
-Defined in: [src/asset/asset-loader.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L42)
+Defined in: [src/asset/asset-loader.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L42)
 
 Loader 内部加载依赖资产（例如 glTF 贴图）。
 依赖会使用同一个 AssetStore，从而与统一入口共享缓存与引用计数。
@@ -17,7 +17,7 @@ Loader 内部加载依赖资产（例如 glTF 贴图）。
 
 > **load**\<`K`\>(`descriptor`, `options?`): `Promise`\<[`AssetValueMap`](../../assets/interfaces/AssetValueMap.md)\[`K`\]\>
 
-Defined in: [src/asset/asset-loader.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L43)
+Defined in: [src/asset/asset-loader.ts:43](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L43)
 
 #### Type Parameters
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/asset-loader.ts:43](https://github.com/mrjordia/luli.js/b
 
 > **release**(`asset`): `void`
 
-Defined in: [src/asset/asset-loader.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L48)
+Defined in: [src/asset/asset-loader.ts:48](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L48)
 
 #### Parameters
 
@@ -63,7 +63,7 @@ Defined in: [src/asset/asset-loader.ts:48](https://github.com/mrjordia/luli.js/b
 
 > **retain**\<`T`\>(`asset`): `T`
 
-Defined in: [src/asset/asset-loader.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-loader.ts#L47)
+Defined in: [src/asset/asset-loader.ts:47](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/asset-loader.ts#L47)
 
 #### Type Parameters
 

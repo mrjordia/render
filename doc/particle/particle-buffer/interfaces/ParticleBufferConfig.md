@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../README.md)
+[**@fubojiao/render API文档**](../../../README.md)
 
 ***
 
-[luli.js API文档](../../../modules.md) / [particle/particle-buffer](../README.md) / ParticleBufferConfig
+[@fubojiao/render API文档](../../../modules.md) / [particle/particle-buffer](../README.md) / ParticleBufferConfig
 
 # Interface: ParticleBufferConfig
 
-Defined in: [src/particle/particle-buffer.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-buffer.ts#L89)
+Defined in: [src/particle/particle-buffer.ts:89](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/particle/particle-buffer.ts#L89)
 
 粒子缓冲配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-buffer.ts:89](https://github.com/mrjordia/lul
 
 > `optional` **capacity?**: `number`
 
-Defined in: [src/particle/particle-buffer.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-buffer.ts#L91)
+Defined in: [src/particle/particle-buffer.ts:91](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/particle/particle-buffer.ts#L91)
 
 初始容量（粒子数），按 2 倍增长；默认 512，最小 1
 
@@ -26,6 +26,6 @@ Defined in: [src/particle/particle-buffer.ts:91](https://github.com/mrjordia/lul
 
 > `optional` **name?**: `string`
 
-Defined in: [src/particle/particle-buffer.ts:93](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-buffer.ts#L93)
+Defined in: [src/particle/particle-buffer.ts:93](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/particle/particle-buffer.ts#L93)
 
 调试标签

@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../../README.md)
+[**@fubojiao/render API文档**](../../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_PRIMITIVE\_MODE
+[@fubojiao/render API文档](../../../../../modules.md) / [asset/formats/gltf/gltf-types](../README.md) / GLTF\_PRIMITIVE\_MODE
 
 # Enumeration: GLTF\_PRIMITIVE\_MODE
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L32)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:32](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L32)
 
 glTF primitive.mode
 
@@ -16,7 +16,7 @@ glTF primitive.mode
 
 > **LINE\_LOOP**: `2`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L35)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L35)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:35](https://github.com/mrjordi
 
 > **LINE\_STRIP**: `3`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L36)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:36](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L36)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:36](https://github.com/mrjordi
 
 > **LINES**: `1`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L34)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:34](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L34)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:34](https://github.com/mrjordi
 
 > **POINTS**: `0`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L33)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L33)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:33](https://github.com/mrjordi
 
 > **TRIANGLE\_FAN**: `6`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L39)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L39)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:39](https://github.com/mrjordi
 
 > **TRIANGLE\_STRIP**: `5`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L38)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:38](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L38)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:38](https://github.com/mrjordi
 
 > **TRIANGLES**: `4`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L37)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:37](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/asset/formats/gltf/gltf-types.ts#L37)

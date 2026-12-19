@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/render/uniform-arena](../README.md) / UniformSlot
+[@fubojiao/render API文档](../../../../modules.md) / [core/render/uniform-arena](../README.md) / UniformSlot
 
 # Interface: UniformSlot
 
-Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L31)
+Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L31)
 
 分配到的 uniform 槽位。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/lu
 
 > **data**: `Float32Array`
 
-Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L35)
+Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L35)
 
 该槽的 CPU 视图，长度 = `structFloats`。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/lu
 
 > **fallback**: `boolean`
 
-Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L42)
+Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L42)
 
 是否为「溢出兜底」槽位。
 
@@ -39,6 +39,6 @@ Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/lu
 
 > **offset**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/uniform-arena.ts#L33)
+Defined in: [src/core/render/uniform-arena.ts:33](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/render/uniform-arena.ts#L33)
 
 本帧内的绝对字节偏移（可直接作为 dynamic offset）；溢出兜底时为 `-1`。

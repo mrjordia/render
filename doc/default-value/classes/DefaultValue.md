@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../README.md)
+[**@fubojiao/render API文档**](../../README.md)
 
 ***
 
-[luli.js API文档](../../modules.md) / [default-value](../README.md) / DefaultValue
+[@fubojiao/render API文档](../../modules.md) / [default-value](../README.md) / DefaultValue
 
 # Class: DefaultValue
 
-Defined in: [src/default-value.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L18)
+Defined in: [src/default-value.ts:18](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L18)
 
 全局默认资源提供者（静态单例）。
 
@@ -24,7 +24,7 @@ Defined in: [src/default-value.ts:18](https://github.com/mrjordia/luli.js/blob/5
 
 > **get** `static` **emptyCubeTexture**(): [`SolidCubeTexture`](../../texture/solid-cube-texture/classes/SolidCubeTexture.md)
 
-Defined in: [src/default-value.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L57)
+Defined in: [src/default-value.ts:57](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L57)
 
 纯色（空）cube 纹理，用于缺省环境 cube 绑定。
 
@@ -40,7 +40,7 @@ Defined in: [src/default-value.ts:57](https://github.com/mrjordia/luli.js/blob/5
 
 > **get** `static` **emptyTexture**(): [`AbstractTexture`](../../texture/abstract-texture/classes/AbstractTexture.md)
 
-Defined in: [src/default-value.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L52)
+Defined in: [src/default-value.ts:52](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L52)
 
 白色 1×1 纹理，用于缺省颜色/反照率贴图绑定。
 
@@ -56,7 +56,7 @@ Defined in: [src/default-value.ts:52](https://github.com/mrjordia/luli.js/blob/5
 
 > **get** `static` **emptyUniformBuffer**(): `GPUBuffer`
 
-Defined in: [src/default-value.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L39)
+Defined in: [src/default-value.ts:39](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L39)
 
 默认尺寸（[UNIFORM\_BUFFER\_SIZE](../../constant/variables/UNIFORM_BUFFER_SIZE.md)）的全零 Uniform 缓冲，用于缺省 UBO 绑定。
 
@@ -72,7 +72,7 @@ Defined in: [src/default-value.ts:39](https://github.com/mrjordia/luli.js/blob/5
 
 > **get** `static` **sampler**(): `GPUSampler`
 
-Defined in: [src/default-value.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L26)
+Defined in: [src/default-value.ts:26](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L26)
 
 默认线性采样器（LINEAR + CLAMP_TO_EDGE），用于缺省纹理绑定。
 
@@ -86,7 +86,7 @@ Defined in: [src/default-value.ts:26](https://github.com/mrjordia/luli.js/blob/5
 
 > `static` **destroy**(): `void`
 
-Defined in: [src/default-value.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/default-value.ts#L62)
+Defined in: [src/default-value.ts:62](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/default-value.ts#L62)
 
 释放内部持有的默认资源；通常在引擎销毁或 GPU 设备丢失时调用。
 

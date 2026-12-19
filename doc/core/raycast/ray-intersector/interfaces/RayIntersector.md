@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/raycast/ray-intersector](../README.md) / RayIntersector
+[@fubojiao/render API文档](../../../../modules.md) / [core/raycast/ray-intersector](../README.md) / RayIntersector
 
 # Interface: RayIntersector
 
-Defined in: [src/core/raycast/ray-intersector.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L77)
+Defined in: [src/core/raycast/ray-intersector.ts:77](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/ray-intersector.ts#L77)
 
 图形图元的相交器（策略对象）。
 
@@ -22,7 +22,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:77](https://github.com/mrjordia
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/raycast/ray-intersector.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L79)
+Defined in: [src/core/raycast/ray-intersector.ts:79](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/ray-intersector.ts#L79)
 
 相交器名称（用于调试与统计）
 
@@ -32,7 +32,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:79](https://github.com/mrjordia
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/ray-intersector.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L86)
+Defined in: [src/core/raycast/ray-intersector.ts:86](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/raycast/ray-intersector.ts#L86)
 
 执行窄相位判定。
 

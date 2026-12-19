@@ -1,12 +1,12 @@
-[**luli.js API文档**](../../../../README.md)
+[**@fubojiao/render API文档**](../../../../README.md)
 
 ***
 
-[luli.js API文档](../../../../modules.md) / [core/resource/abstract-resource](../README.md) / AbstractResource
+[@fubojiao/render API文档](../../../../modules.md) / [core/resource/abstract-resource](../README.md) / AbstractResource
 
 # Abstract Class: AbstractResource
 
-Defined in: [src/core/resource/abstract-resource.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L13)
+Defined in: [src/core/resource/abstract-resource.ts:13](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L13)
 
 资源抽象基类（实现 [DestroyableResource](../../../../util/destroyable/interfaces/DestroyableResource.md)）：统一 revision 管理与销毁接口。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/resource/abstract-resource.ts:13](https://github.com/mrjor
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L16)
+Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L16)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/core/resource/abstract-resource.ts:16](https://github.com/mrjor
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L15)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -76,7 +76,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `abstract` `readonly` **type**: [`RESOURCE_TYPE`](../../../../constant/enumerations/RESOURCE_TYPE.md)
 
-Defined in: [src/core/resource/abstract-resource.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L14)
+Defined in: [src/core/resource/abstract-resource.ts:14](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L14)
 
 ## Methods
 
@@ -84,7 +84,7 @@ Defined in: [src/core/resource/abstract-resource.ts:14](https://github.com/mrjor
 
 > `abstract` **destroy**(): `void`
 
-Defined in: [src/core/resource/abstract-resource.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L23)
+Defined in: [src/core/resource/abstract-resource.ts:23](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L23)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/core/resource/abstract-resource.ts:23](https://github.com/mrjor
 
 > `abstract` **recreate**(): `void` \| `Promise`\<`void`\>
 
-Defined in: [src/core/resource/abstract-resource.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L30)
+Defined in: [src/core/resource/abstract-resource.ts:30](https://github.com/mrjordia/render/blob/fec31852b850bac61df84d3981f2fbdf5421952c/src/core/resource/abstract-resource.ts#L30)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；
