@@ -1,6 +1,6 @@
 {
   "name": "@mrjordia/luli.js",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "a lightweight WebGPU rendering engine.",
   "type": "commonjs",
   "main": "dist/modules/index.cjs",
