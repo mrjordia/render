@@ -6,7 +6,7 @@
 
 # Interface: LODSelectable
 
-Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/lod-mesh-component.ts#L54)
+Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L54)
 
 `RenderSystem` 识别的 LOD 协议。
 
@@ -19,7 +19,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:54](https://github.com/mrjordia/l
 
 > **selectLOD**(`viewZ`): `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/lod-mesh-component.ts#L55)
+Defined in: [src/graphic/lod-mesh-component.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/lod-mesh-component.ts#L55)
 
 #### Parameters
 

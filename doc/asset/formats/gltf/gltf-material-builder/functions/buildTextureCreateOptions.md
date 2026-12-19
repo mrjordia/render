@@ -8,7 +8,7 @@
 
 > **buildTextureCreateOptions**(`sampler?`): `Partial`\<[`TextureCreateOptions`](../../../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:128](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-material-builder.ts#L128)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:128](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-material-builder.ts#L128)
 
 glTF sampler -> 现有 TextureCreateOptions
 

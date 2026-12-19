@@ -6,7 +6,7 @@
 
 # Enumeration: GPGPU\_STATS\_TYPE
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L7)
+Defined in: [src/gpgpu/gpgpu-stats.ts:7](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L7)
 
 GPGPU 统计键。
 
@@ -19,7 +19,7 @@ GPGPU 统计键。
 
 > **BUFFER\_BYTES**: `"gpgpu_buffer_bytes"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L15)
+Defined in: [src/gpgpu/gpgpu-stats.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L15)
 
 计算缓冲常驻字节数（当前已分配总量）
 
@@ -29,7 +29,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:15](https://github.com/mrjordia/luli.js/bl
 
 > **BUFFER\_UPLOAD\_BYTES**: `"gpgpu_buffer_upload_bytes"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L17)
+Defined in: [src/gpgpu/gpgpu-stats.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L17)
 
 每帧由 CPU 上传到计算缓冲的字节数
 
@@ -39,7 +39,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:17](https://github.com/mrjordia/luli.js/bl
 
 > **DISPATCH\_COUNT**: `"gpgpu_dispatch_count"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L9)
+Defined in: [src/gpgpu/gpgpu-stats.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L9)
 
 每帧 dispatch 次数
 
@@ -49,7 +49,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:9](https://github.com/mrjordia/luli.js/blo
 
 > **DISPATCH\_GROUPS**: `"gpgpu_dispatch_groups"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L11)
+Defined in: [src/gpgpu/gpgpu-stats.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L11)
 
 每帧 dispatch 的线程组总数（x * y * z 累加）
 
@@ -59,7 +59,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:11](https://github.com/mrjordia/luli.js/bl
 
 > **DISPATCH\_INVOCATIONS**: `"gpgpu_dispatch_invocations"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L13)
+Defined in: [src/gpgpu/gpgpu-stats.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L13)
 
 每帧 dispatch 的调用总数（线程组数 * workgroup 规模，估算值）
 
@@ -69,7 +69,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:13](https://github.com/mrjordia/luli.js/bl
 
 > **READBACK\_BYTES**: `"gpgpu_readback_bytes"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L21)
+Defined in: [src/gpgpu/gpgpu-stats.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L21)
 
 每帧回读的字节数
 
@@ -79,7 +79,7 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:21](https://github.com/mrjordia/luli.js/bl
 
 > **READBACK\_PENDING**: `"gpgpu_readback_pending"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L23)
+Defined in: [src/gpgpu/gpgpu-stats.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L23)
 
 当前在飞（已提交未 map 完成）的回读请求数
 
@@ -89,6 +89,6 @@ Defined in: [src/gpgpu/gpgpu-stats.ts:23](https://github.com/mrjordia/luli.js/bl
 
 > **READBACK\_REQUESTS**: `"gpgpu_readback_requests"`
 
-Defined in: [src/gpgpu/gpgpu-stats.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-stats.ts#L19)
+Defined in: [src/gpgpu/gpgpu-stats.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-stats.ts#L19)
 
 每帧发起的回读请求数

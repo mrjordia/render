@@ -8,7 +8,7 @@
 
 > **projectEquirectToSh9**(`width`, `height`, `data`, `stride?`): [`Sh9Result`](../interfaces/Sh9Result.md)
 
-Defined in: [src/environment/sh9.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/sh9.ts#L51)
+Defined in: [src/environment/sh9.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/sh9.ts#L51)
 
 由 equirect 的线性 RGBA float 数据投影出 SH9。
 

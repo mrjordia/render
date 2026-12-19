@@ -6,7 +6,7 @@
 
 # Class: Viewport
 
-Defined in: [src/core/viewport.ts:159](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L159)
+Defined in: [src/core/viewport.ts:159](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L159)
 
 视口：一个「场景 + 相机 + 渲染区域」的渲染单元。
 
@@ -21,7 +21,7 @@ Defined in: [src/core/viewport.ts:159](https://github.com/mrjordia/luli.js/blob/
 
 > **new Viewport**(`config`, `renderSystem`, `renderer?`): `Viewport`
 
-Defined in: [src/core/viewport.ts:238](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L238)
+Defined in: [src/core/viewport.ts:238](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L238)
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Defined in: [src/core/viewport.ts:238](https://github.com/mrjordia/luli.js/blob/
 
 > **camera**: [`Entity`](../../entity/classes/Entity.md)
 
-Defined in: [src/core/viewport.ts:168](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L168)
+Defined in: [src/core/viewport.ts:168](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L168)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/core/viewport.ts:168](https://github.com/mrjordia/luli.js/blob/
 
 > **clearOptions**: [`ViewportClearOptions`](../interfaces/ViewportClearOptions.md)
 
-Defined in: [src/core/viewport.ts:203](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L203)
+Defined in: [src/core/viewport.ts:203](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L203)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/core/viewport.ts:203](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **commandQueue**: [`RenderCommandQueue`](../../render/render-command-queue/classes/RenderCommandQueue.md)
 
-Defined in: [src/core/viewport.ts:231](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L231)
+Defined in: [src/core/viewport.ts:231](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L231)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [src/core/viewport.ts:231](https://github.com/mrjordia/luli.js/blob/
 
 > **depthOptions**: [`ViewportDepthOptions`](../interfaces/ViewportDepthOptions.md)
 
-Defined in: [src/core/viewport.ts:204](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L204)
+Defined in: [src/core/viewport.ts:204](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L204)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/core/viewport.ts:204](https://github.com/mrjordia/luli.js/blob/
 
 > **enabled**: `boolean`
 
-Defined in: [src/core/viewport.ts:166](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L166)
+Defined in: [src/core/viewport.ts:166](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L166)
 
 ***
 
@@ -93,7 +93,7 @@ Defined in: [src/core/viewport.ts:166](https://github.com/mrjordia/luli.js/blob/
 
 > **fog**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`FogConfig`](../../scene/interfaces/FogConfig.md)\>
 
-Defined in: [src/core/viewport.ts:171](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L171)
+Defined in: [src/core/viewport.ts:171](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L171)
 
 视口级雾覆盖；undefined 表示继承场景配置
 
@@ -103,7 +103,7 @@ Defined in: [src/core/viewport.ts:171](https://github.com/mrjordia/luli.js/blob/
 
 > **groupTransition**: `object`
 
-Defined in: [src/core/viewport.ts:206](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L206)
+Defined in: [src/core/viewport.ts:206](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L206)
 
 渲染组切换时的附件加载策略（可运行时修改，下一帧生效）
 
@@ -121,7 +121,7 @@ Defined in: [src/core/viewport.ts:206](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/viewport.ts:160](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L160)
+Defined in: [src/core/viewport.ts:160](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L160)
 
 ***
 
@@ -129,7 +129,7 @@ Defined in: [src/core/viewport.ts:160](https://github.com/mrjordia/luli.js/blob/
 
 > **index**: `number`
 
-Defined in: [src/core/viewport.ts:167](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L167)
+Defined in: [src/core/viewport.ts:167](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L167)
 
 ***
 
@@ -137,7 +137,7 @@ Defined in: [src/core/viewport.ts:167](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/viewport.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L165)
+Defined in: [src/core/viewport.ts:165](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L165)
 
 ***
 
@@ -145,7 +145,7 @@ Defined in: [src/core/viewport.ts:165](https://github.com/mrjordia/luli.js/blob/
 
 > **outputTarget**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/viewport.ts:164](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L164)
+Defined in: [src/core/viewport.ts:164](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L164)
 
 最终输出 RT；null = Canvas
 
@@ -155,7 +155,7 @@ Defined in: [src/core/viewport.ts:164](https://github.com/mrjordia/luli.js/blob/
 
 > **renderSystem**: [`RenderSystem`](../../system/render-system/classes/RenderSystem.md)
 
-Defined in: [src/core/viewport.ts:169](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L169)
+Defined in: [src/core/viewport.ts:169](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L169)
 
 ***
 
@@ -163,7 +163,7 @@ Defined in: [src/core/viewport.ts:169](https://github.com/mrjordia/luli.js/blob/
 
 > **renderTarget**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/viewport.ts:162](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L162)
+Defined in: [src/core/viewport.ts:162](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L162)
 
 ***
 
@@ -171,7 +171,7 @@ Defined in: [src/core/viewport.ts:162](https://github.com/mrjordia/luli.js/blob/
 
 > **scene**: [`Scene`](../../scene/classes/Scene.md)
 
-Defined in: [src/core/viewport.ts:161](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L161)
+Defined in: [src/core/viewport.ts:161](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L161)
 
 ## Accessors
 
@@ -181,7 +181,7 @@ Defined in: [src/core/viewport.ts:161](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **animationSystem**(): [`AnimationSystem`](../../system/animation-system/classes/AnimationSystem.md)
 
-Defined in: [src/core/viewport.ts:610](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L610)
+Defined in: [src/core/viewport.ts:610](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L610)
 
 ##### Returns
 
@@ -195,7 +195,7 @@ Defined in: [src/core/viewport.ts:610](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **attachmentSystem**(): [`AttachmentSystem`](../../system/attachment-system/classes/AttachmentSystem.md)
 
-Defined in: [src/core/viewport.ts:612](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L612)
+Defined in: [src/core/viewport.ts:612](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L612)
 
 ##### Returns
 
@@ -209,7 +209,7 @@ Defined in: [src/core/viewport.ts:612](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **cameraSystem**(): [`CameraSystem`](../../system/camera-system/classes/CameraSystem.md)
 
-Defined in: [src/core/viewport.ts:345](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L345)
+Defined in: [src/core/viewport.ts:345](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L345)
 
 ##### Returns
 
@@ -223,7 +223,7 @@ Defined in: [src/core/viewport.ts:345](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **canUseSharedHdrSceneTarget**(): `boolean`
 
-Defined in: [src/core/viewport.ts:468](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L468)
+Defined in: [src/core/viewport.ts:468](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L468)
 
 当前视口是否适合进入 Canvas 级共享 HDR 场景目标。
 
@@ -242,7 +242,7 @@ Defined in: [src/core/viewport.ts:468](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **canvasOutputMode**(): [`COLOR_PIPELINE_MODE`](../../../color/color-management/enumerations/COLOR_PIPELINE_MODE.md) \| `null`
 
-Defined in: [src/core/viewport.ts:580](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L580)
+Defined in: [src/core/viewport.ts:580](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L580)
 
 该视口是否输出到 Canvas；返回 null 表示输出到 RT。
 
@@ -258,7 +258,7 @@ Defined in: [src/core/viewport.ts:580](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **canvasPixelHeight**(): `number`
 
-Defined in: [src/core/viewport.ts:341](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L341)
+Defined in: [src/core/viewport.ts:341](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L341)
 
 ##### Returns
 
@@ -272,7 +272,7 @@ Defined in: [src/core/viewport.ts:341](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **canvasPixelWidth**(): `number`
 
-Defined in: [src/core/viewport.ts:340](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L340)
+Defined in: [src/core/viewport.ts:340](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L340)
 
 ##### Returns
 
@@ -286,7 +286,7 @@ Defined in: [src/core/viewport.ts:340](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **canvasPixelX**(): `number`
 
-Defined in: [src/core/viewport.ts:338](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L338)
+Defined in: [src/core/viewport.ts:338](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L338)
 
 Canvas 上的绝对像素矩形（最终输出使用）。
 与 pixelX/pixelY 分开：场景目标可能从 (0,0) 开始，但最终输出必须落在 Canvas 的视口区域。
@@ -303,7 +303,7 @@ Canvas 上的绝对像素矩形（最终输出使用）。
 
 > **get** **canvasPixelY**(): `number`
 
-Defined in: [src/core/viewport.ts:339](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L339)
+Defined in: [src/core/viewport.ts:339](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L339)
 
 ##### Returns
 
@@ -317,7 +317,7 @@ Defined in: [src/core/viewport.ts:339](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **colorManagement**(): `Partial`\<[`ColorManagementConfig`](../../../color/color-management/interfaces/ColorManagementConfig.md)\> \| `undefined`
 
-Defined in: [src/core/viewport.ts:357](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L357)
+Defined in: [src/core/viewport.ts:357](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L357)
 
 视口级颜色管理覆盖；undefined 表示继承 Engine 配置。
 运行时请整体替换对象（或调用 `invalidateColorManagement()`），
@@ -331,7 +331,7 @@ Defined in: [src/core/viewport.ts:357](https://github.com/mrjordia/luli.js/blob/
 
 > **set** **colorManagement**(`value`): `void`
 
-Defined in: [src/core/viewport.ts:361](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L361)
+Defined in: [src/core/viewport.ts:361](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L361)
 
 ##### Parameters
 
@@ -351,7 +351,7 @@ Defined in: [src/core/viewport.ts:361](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **colorOutputToCanvas**(): `boolean`
 
-Defined in: [src/core/viewport.ts:562](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L562)
+Defined in: [src/core/viewport.ts:562](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L562)
 
 兼容旧命名。
 
@@ -367,7 +367,7 @@ Defined in: [src/core/viewport.ts:562](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **colorTarget**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/viewport.ts:493](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L493)
+Defined in: [src/core/viewport.ts:493](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L493)
 
 本次渲染实际使用的颜色目标：共享 HDR 目标 > 私有 HDR 目标 > 用户 RenderTarget。
 
@@ -383,7 +383,7 @@ Defined in: [src/core/viewport.ts:493](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **dither**(): `boolean`
 
-Defined in: [src/core/viewport.ts:388](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L388)
+Defined in: [src/core/viewport.ts:388](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L388)
 
 运行时最终输出 dither 开关（仅 PresentPass/最终输出使用）。
 
@@ -395,7 +395,7 @@ Defined in: [src/core/viewport.ts:388](https://github.com/mrjordia/luli.js/blob/
 
 > **set** **dither**(`value`): `void`
 
-Defined in: [src/core/viewport.ts:392](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L392)
+Defined in: [src/core/viewport.ts:392](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L392)
 
 ##### Parameters
 
@@ -415,7 +415,7 @@ Defined in: [src/core/viewport.ts:392](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **effectiveColorManagement**(): [`ResolvedColorManagementConfig`](../../../color/color-management/type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/core/viewport.ts:402](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L402)
+Defined in: [src/core/viewport.ts:402](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L402)
 
 实际生效的颜色管理配置：Engine 默认 + 视口覆盖（按覆盖对象引用缓存）。
 
@@ -431,7 +431,7 @@ Defined in: [src/core/viewport.ts:402](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **effectiveFog**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`FogConfig`](../../scene/interfaces/FogConfig.md)\>
 
-Defined in: [src/core/viewport.ts:348](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L348)
+Defined in: [src/core/viewport.ts:348](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L348)
 
 实际生效的雾配置：视口覆盖优先，未覆盖（undefined）时回退场景配置
 
@@ -447,7 +447,7 @@ Defined in: [src/core/viewport.ts:348](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **exposure**(): `number`
 
-Defined in: [src/core/viewport.ts:373](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L373)
+Defined in: [src/core/viewport.ts:373](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L373)
 
 运行时曝光（EV）；等价于替换 colorManagement.exposure。
 
@@ -459,7 +459,7 @@ Defined in: [src/core/viewport.ts:373](https://github.com/mrjordia/luli.js/blob/
 
 > **set** **exposure**(`value`): `void`
 
-Defined in: [src/core/viewport.ts:377](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L377)
+Defined in: [src/core/viewport.ts:377](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L377)
 
 ##### Parameters
 
@@ -479,7 +479,7 @@ Defined in: [src/core/viewport.ts:377](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **hasPostProcess**(): `boolean`
 
-Defined in: [src/core/viewport.ts:575](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L575)
+Defined in: [src/core/viewport.ts:575](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L575)
 
 是否包含后处理 Pass（清屏/最终输出策略使用）。
 
@@ -495,7 +495,7 @@ Defined in: [src/core/viewport.ts:575](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **height**(): `number`
 
-Defined in: [src/core/viewport.ts:305](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L305)
+Defined in: [src/core/viewport.ts:305](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L305)
 
 ##### Returns
 
@@ -509,7 +509,7 @@ Defined in: [src/core/viewport.ts:305](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **hookStats**(): [`HookStatsSnapshot`](../../hook/hook-stats/interfaces/HookStatsSnapshot.md)
 
-Defined in: [src/core/viewport.ts:762](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L762)
+Defined in: [src/core/viewport.ts:762](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L762)
 
 视口级钩子运行统计快照。
 
@@ -531,7 +531,7 @@ Defined in: [src/core/viewport.ts:762](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **lightSystem**(): [`LightSystem`](../../system/light-system/classes/LightSystem.md)
 
-Defined in: [src/core/viewport.ts:343](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L343)
+Defined in: [src/core/viewport.ts:343](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L343)
 
 ##### Returns
 
@@ -545,7 +545,7 @@ Defined in: [src/core/viewport.ts:343](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **materialEncodesOutput**(): `boolean`
 
-Defined in: [src/core/viewport.ts:552](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L552)
+Defined in: [src/core/viewport.ts:552](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L552)
 
 是否由材质直接编码最终输出（LDR 且无后处理；RT 按其 colorSpace）。
 
@@ -561,7 +561,7 @@ Defined in: [src/core/viewport.ts:552](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **materialShaderContext**(): [`MaterialShaderContext`](../../../material/material-shader-context/interfaces/MaterialShaderContext.md)
 
-Defined in: [src/core/viewport.ts:587](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L587)
+Defined in: [src/core/viewport.ts:587](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L587)
 
 材质生成 shader 时使用的上下文（按颜色配置与输出目标缓存）。
 
@@ -577,7 +577,7 @@ Defined in: [src/core/viewport.ts:587](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **particleSystem**(): [`ParticleSystem`](../../system/particle-system/classes/ParticleSystem.md)
 
-Defined in: [src/core/viewport.ts:614](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L614)
+Defined in: [src/core/viewport.ts:614](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L614)
 
 ##### Returns
 
@@ -591,7 +591,7 @@ Defined in: [src/core/viewport.ts:614](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **passes**(): readonly [`RenderPass`](../../pass/render-pass/classes/RenderPass.md)[]
 
-Defined in: [src/core/viewport.ts:702](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L702)
+Defined in: [src/core/viewport.ts:702](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L702)
 
 ##### Returns
 
@@ -605,7 +605,7 @@ readonly [`RenderPass`](../../pass/render-pass/classes/RenderPass.md)[]
 
 > **get** **pixelHeight**(): `number`
 
-Defined in: [src/core/viewport.ts:329](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L329)
+Defined in: [src/core/viewport.ts:329](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L329)
 
 ##### Returns
 
@@ -619,7 +619,7 @@ Defined in: [src/core/viewport.ts:329](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelWidth**(): `number`
 
-Defined in: [src/core/viewport.ts:324](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L324)
+Defined in: [src/core/viewport.ts:324](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L324)
 
 ##### Returns
 
@@ -633,7 +633,7 @@ Defined in: [src/core/viewport.ts:324](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelX**(): `number`
 
-Defined in: [src/core/viewport.ts:314](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L314)
+Defined in: [src/core/viewport.ts:314](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L314)
 
 场景目标内的绘制矩形。
 
@@ -653,7 +653,7 @@ Defined in: [src/core/viewport.ts:314](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **pixelY**(): `number`
 
-Defined in: [src/core/viewport.ts:319](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L319)
+Defined in: [src/core/viewport.ts:319](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L319)
 
 ##### Returns
 
@@ -667,7 +667,7 @@ Defined in: [src/core/viewport.ts:319](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **presentedByGroup**(): `boolean`
 
-Defined in: [src/core/viewport.ts:453](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L453)
+Defined in: [src/core/viewport.ts:453](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L453)
 
 最终输出是否由组级 Presenter（`GroupPresenter`）统一执行。
 
@@ -685,7 +685,7 @@ Defined in: [src/core/viewport.ts:453](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **sceneColorSpace**(): [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/core/viewport.ts:567](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L567)
+Defined in: [src/core/viewport.ts:567](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L567)
 
 当前场景颜色目标的数据颜色空间。
 
@@ -701,7 +701,7 @@ Defined in: [src/core/viewport.ts:567](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **sceneTarget**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`RenderTarget`](../../render-target/classes/RenderTarget.md)\>
 
-Defined in: [src/core/viewport.ts:434](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L434)
+Defined in: [src/core/viewport.ts:434](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L434)
 
 HDR 场景目标；非 HDR 模式为 null。
 
@@ -717,7 +717,7 @@ HDR 场景目标；非 HDR 模式为 null。
 
 > **get** **sharedSceneOutputOwner**(): `boolean`
 
-Defined in: [src/core/viewport.ts:444](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L444)
+Defined in: [src/core/viewport.ts:444](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L444)
 
 是否为共享场景目标最终 OutputPass 的所有者。
 
@@ -733,7 +733,7 @@ Defined in: [src/core/viewport.ts:444](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **systems**(): [`AbstractSystem`](../../system/abstract-system/classes/AbstractSystem.md)[]
 
-Defined in: [src/core/viewport.ts:616](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L616)
+Defined in: [src/core/viewport.ts:616](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L616)
 
 ##### Returns
 
@@ -747,7 +747,7 @@ Defined in: [src/core/viewport.ts:616](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **transformSystem**(): [`TransformSystem`](../../system/transform-system/classes/TransformSystem.md)
 
-Defined in: [src/core/viewport.ts:608](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L608)
+Defined in: [src/core/viewport.ts:608](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L608)
 
 ##### Returns
 
@@ -761,7 +761,7 @@ Defined in: [src/core/viewport.ts:608](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **usesSharedSceneTarget**(): `boolean`
 
-Defined in: [src/core/viewport.ts:439](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L439)
+Defined in: [src/core/viewport.ts:439](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L439)
 
 是否使用 Canvas 级共享 HDR 场景目标（多视口共享颜色/深度）。
 
@@ -777,7 +777,7 @@ Defined in: [src/core/viewport.ts:439](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **width**(): `number`
 
-Defined in: [src/core/viewport.ts:304](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L304)
+Defined in: [src/core/viewport.ts:304](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L304)
 
 ##### Returns
 
@@ -791,7 +791,7 @@ Defined in: [src/core/viewport.ts:304](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **x**(): `number`
 
-Defined in: [src/core/viewport.ts:302](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L302)
+Defined in: [src/core/viewport.ts:302](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L302)
 
 ##### Returns
 
@@ -805,7 +805,7 @@ Defined in: [src/core/viewport.ts:302](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **y**(): `number`
 
-Defined in: [src/core/viewport.ts:303](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L303)
+Defined in: [src/core/viewport.ts:303](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L303)
 
 ##### Returns
 
@@ -817,7 +817,7 @@ Defined in: [src/core/viewport.ts:303](https://github.com/mrjordia/luli.js/blob/
 
 > **addHook**(`options`): [`HookHandle`](../../hook/hook-registry/interfaces/HookHandle.md)
 
-Defined in: [src/core/viewport.ts:719](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L719)
+Defined in: [src/core/viewport.ts:719](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L719)
 
 注册视口级生命周期钩子。
 
@@ -855,7 +855,7 @@ Defined in: [src/core/viewport.ts:719](https://github.com/mrjordia/luli.js/blob/
 
 > **addPass**(`pass`): `this`
 
-Defined in: [src/core/viewport.ts:674](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L674)
+Defined in: [src/core/viewport.ts:674](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L674)
 
 #### Parameters
 
@@ -873,7 +873,7 @@ Defined in: [src/core/viewport.ts:674](https://github.com/mrjordia/luli.js/blob/
 
 > **assignSharedSceneTarget**(`target`, `outputOwner?`): `void`
 
-Defined in: [src/core/viewport.ts:479](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L479)
+Defined in: [src/core/viewport.ts:479](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L479)
 
 由 Engine 分配共享场景目标；`target = null` 表示恢复私有目标。
 共享目标由 Engine 拥有，Viewport 不负责销毁。
@@ -898,7 +898,7 @@ Defined in: [src/core/viewport.ts:479](https://github.com/mrjordia/luli.js/blob/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/viewport.ts:918](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L918)
+Defined in: [src/core/viewport.ts:918](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L918)
 
 #### Returns
 
@@ -910,7 +910,7 @@ Defined in: [src/core/viewport.ts:918](https://github.com/mrjordia/luli.js/blob/
 
 > **dispatchHooks**(`phase`, `delta`, `frameId`): `void`
 
-Defined in: [src/core/viewport.ts:750](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L750)
+Defined in: [src/core/viewport.ts:750](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L750)
 
 派发指定相位的钩子。
 
@@ -950,7 +950,7 @@ Defined in: [src/core/viewport.ts:750](https://github.com/mrjordia/luli.js/blob/
 
 > **exportHooks**(): [`HookDefinition`](../../hook/hook-registry/interfaces/HookDefinition.md)[]
 
-Defined in: [src/core/viewport.ts:735](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L735)
+Defined in: [src/core/viewport.ts:735](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L735)
 
 导出当前视口仍有效的钩子定义。
 
@@ -970,7 +970,7 @@ Defined in: [src/core/viewport.ts:735](https://github.com/mrjordia/luli.js/blob/
 
 > **invalidateColorManagement**(): `void`
 
-Defined in: [src/core/viewport.ts:368](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L368)
+Defined in: [src/core/viewport.ts:368](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L368)
 
 原地修改覆盖字段后调用，使 effectiveColorManagement 重新解析。
 
@@ -984,7 +984,7 @@ Defined in: [src/core/viewport.ts:368](https://github.com/mrjordia/luli.js/blob/
 
 > **pick**(`ndcX`, `ndcY`, `options?`): [`RayHit`](../../raycast/ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: [src/core/viewport.ts:840](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L840)
+Defined in: [src/core/viewport.ts:840](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L840)
 
 射线拾取（NDC 输入）：返回最近命中。
 
@@ -1030,7 +1030,7 @@ NDC 约定见 `AbstractCameraComponent.createRay`（`x/y ∈ [-1, 1]`，**+y 向
 
 > **pickAll**(`ndcX`, `ndcY`, `options?`, `out?`): [`RayHit`](../../raycast/ray-hit/interfaces/RayHit.md)[]
 
-Defined in: [src/core/viewport.ts:859](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L859)
+Defined in: [src/core/viewport.ts:859](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L859)
 
 射线拾取（NDC 输入）：返回全部命中（默认按距离升序）。
 
@@ -1072,7 +1072,7 @@ NDC 纵坐标
 
 > **pickAtPixel**(`canvasX`, `canvasY`, `options?`): [`RayHit`](../../raycast/ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: [src/core/viewport.ts:881](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L881)
+Defined in: [src/core/viewport.ts:881](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L881)
 
 射线拾取（画布像素输入）。
 
@@ -1113,7 +1113,7 @@ Defined in: [src/core/viewport.ts:881](https://github.com/mrjordia/luli.js/blob/
 
 > **removePass**(`name`, `destroy?`): `this`
 
-Defined in: [src/core/viewport.ts:694](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L694)
+Defined in: [src/core/viewport.ts:694](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L694)
 
 移除指定名称的 Pass。
 
@@ -1140,7 +1140,7 @@ Defined in: [src/core/viewport.ts:694](https://github.com/mrjordia/luli.js/blob/
 
 > **setAllClearMode**(`mode`): `void`
 
-Defined in: [src/core/viewport.ts:668](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L668)
+Defined in: [src/core/viewport.ts:668](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L668)
 
 #### Parameters
 
@@ -1158,7 +1158,7 @@ Defined in: [src/core/viewport.ts:668](https://github.com/mrjordia/luli.js/blob/
 
 > **setDither**(`value`): `this`
 
-Defined in: [src/core/viewport.ts:396](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L396)
+Defined in: [src/core/viewport.ts:396](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L396)
 
 #### Parameters
 
@@ -1176,7 +1176,7 @@ Defined in: [src/core/viewport.ts:396](https://github.com/mrjordia/luli.js/blob/
 
 > **setExposure**(`value`): `this`
 
-Defined in: [src/core/viewport.ts:382](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L382)
+Defined in: [src/core/viewport.ts:382](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L382)
 
 #### Parameters
 
@@ -1194,7 +1194,7 @@ Defined in: [src/core/viewport.ts:382](https://github.com/mrjordia/luli.js/blob/
 
 > **setGroupPresented**(`value`): `void`
 
-Defined in: [src/core/viewport.ts:458](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L458)
+Defined in: [src/core/viewport.ts:458](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L458)
 
 由 `Engine` 设置：该视口是否需要让出最终输出给组级 Presenter。
 
@@ -1214,7 +1214,7 @@ Defined in: [src/core/viewport.ts:458](https://github.com/mrjordia/luli.js/blob/
 
 > **syncPixelRect**(`targetWidth`, `targetHeight`): `void`
 
-Defined in: [src/core/viewport.ts:663](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L663)
+Defined in: [src/core/viewport.ts:663](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L663)
 
 按渲染目标的设备像素尺寸刷新画布视口的像素矩形。
 由 Engine 在每帧收集命令前统一调用，避免 ClearPass(priority 0)
@@ -1241,7 +1241,7 @@ RenderTarget 视口使用自身尺寸，不参与该计算。
 
 > **syncSceneTarget**(`renderer`): `void`
 
-Defined in: [src/core/viewport.ts:501](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L501)
+Defined in: [src/core/viewport.ts:501](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L501)
 
 创建/调整 HDR 场景目标（由 Engine 每帧在像素矩形同步后调用）。
 非 HDR 或设备不支持时释放内部目标。
@@ -1262,7 +1262,7 @@ Defined in: [src/core/viewport.ts:501](https://github.com/mrjordia/luli.js/blob/
 
 > **update**(`delta`, `frameId?`): `void`
 
-Defined in: [src/core/viewport.ts:789](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L789)
+Defined in: [src/core/viewport.ts:789](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L789)
 
 每帧更新：按优先级派发系统。
 
@@ -1295,7 +1295,7 @@ Defined in: [src/core/viewport.ts:789](https://github.com/mrjordia/luli.js/blob/
 
 > **updatePixelRect**(`targetWidth`, `targetHeight`): `Viewport`
 
-Defined in: [src/core/viewport.ts:631](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L631)
+Defined in: [src/core/viewport.ts:631](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L631)
 
 #### Parameters
 

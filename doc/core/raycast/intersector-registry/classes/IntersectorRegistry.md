@@ -6,7 +6,7 @@
 
 # Class: IntersectorRegistry
 
-Defined in: [src/core/raycast/intersector-registry.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L33)
+Defined in: [src/core/raycast/intersector-registry.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L33)
 
 相交器注册表（射线体系的扩展点）。
 
@@ -41,7 +41,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:33](https://github.com/mrj
 
 > **get** **revision**(): `number`
 
-Defined in: [src/core/raycast/intersector-registry.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L42)
+Defined in: [src/core/raycast/intersector-registry.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L42)
 
 变更版本号；`Raycaster` 据此丢弃按组件缓存的解析结果
 
@@ -55,7 +55,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:42](https://github.com/mrj
 
 > **clear**(): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:113](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L113)
+Defined in: [src/core/raycast/intersector-registry.ts:113](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L113)
 
 清空全部注册（内置相交器也会被移除）
 
@@ -69,7 +69,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:113](https://github.com/mr
 
 > **registerByComponent**(`type`, `factory`, `priority?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L77)
+Defined in: [src/core/raycast/intersector-registry.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L77)
 
 按组件类型注册（最高优先层，用于覆盖特定组件的判定方式）。
 
@@ -105,7 +105,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:77](https://github.com/mrj
 
 > **registerByGeometry**(`ctor`, `factory`, `priority?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L65)
+Defined in: [src/core/raycast/intersector-registry.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L65)
 
 按几何构造函数注册（优先级高于拓扑；子类沿原型链匹配）。
 
@@ -141,7 +141,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:65](https://github.com/mrj
 
 > **registerByTopology**(`topology`, `factory`, `priority?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L53)
+Defined in: [src/core/raycast/intersector-registry.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L53)
 
 按图元拓扑注册（最低优先层，覆盖网格 / 线 / 原始点等通用情况）。
 
@@ -177,7 +177,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:53](https://github.com/mrj
 
 > **resolve**(`target`): [`RayIntersector`](../../ray-intersector/interfaces/RayIntersector.md) \| `null`
 
-Defined in: [src/core/raycast/intersector-registry.ts:126](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L126)
+Defined in: [src/core/raycast/intersector-registry.ts:126](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L126)
 
 解析目标应使用的相交器。
 
@@ -201,7 +201,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:126](https://github.com/mr
 
 > **unregisterByComponent**(`type`, `factory?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:108](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L108)
+Defined in: [src/core/raycast/intersector-registry.ts:108](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L108)
 
 注销按组件类型注册的相交器。
 
@@ -231,7 +231,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:108](https://github.com/mr
 
 > **unregisterByGeometry**(`ctor`, `factory?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L98)
+Defined in: [src/core/raycast/intersector-registry.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L98)
 
 注销按几何构造函数注册的相交器。
 
@@ -261,7 +261,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:98](https://github.com/mrj
 
 > **unregisterByTopology**(`topology`, `factory?`): `this`
 
-Defined in: [src/core/raycast/intersector-registry.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L88)
+Defined in: [src/core/raycast/intersector-registry.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L88)
 
 注销按拓扑注册的相交器。
 
@@ -291,7 +291,7 @@ Defined in: [src/core/raycast/intersector-registry.ts:88](https://github.com/mrj
 
 > `static` **createDefault**(): `IntersectorRegistry`
 
-Defined in: [src/core/raycast/intersector-registry.ts:150](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L150)
+Defined in: [src/core/raycast/intersector-registry.ts:150](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L150)
 
 创建带内置相交器的默认注册表。
 

@@ -6,7 +6,7 @@
 
 # Interface: ComponentConfig
 
-Defined in: [src/core/component.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L9)
+Defined in: [src/core/component.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L9)
 
 组件基础配置。
 
@@ -25,6 +25,6 @@ Defined in: [src/core/component.ts:9](https://github.com/mrjordia/luli.js/blob/a
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。

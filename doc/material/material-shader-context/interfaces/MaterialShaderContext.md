@@ -6,7 +6,7 @@
 
 # Interface: MaterialShaderContext
 
-Defined in: [src/material/material-shader-context.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shader-context.ts#L23)
+Defined in: [src/material/material-shader-context.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shader-context.ts#L23)
 
 只包含会影响 shader define 的颜色管理状态；不进入材质 UBO。
 
@@ -29,7 +29,7 @@ Defined in: [src/material/material-shader-context.ts:23](https://github.com/mrjo
 
 > **colorManagement**: [`ResolvedColorManagementConfig`](../../../color/color-management/type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/material/material-shader-context.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shader-context.ts#L25)
+Defined in: [src/material/material-shader-context.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shader-context.ts#L25)
 
 已解析的颜色管理配置。
 
@@ -39,6 +39,6 @@ Defined in: [src/material/material-shader-context.ts:25](https://github.com/mrjo
 
 > **encodeOutput**: `boolean`
 
-Defined in: [src/material/material-shader-context.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-shader-context.ts#L27)
+Defined in: [src/material/material-shader-context.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-shader-context.ts#L27)
 
 是否由材质直接编码到 Canvas（LDR_SRGB 且无 RenderTarget/后处理）。

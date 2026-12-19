@@ -8,6 +8,6 @@
 
 > `const` **SCREEN\_RADIUS\_PIXELS**: `1` = `1`
 
-Defined in: [src/core/raycast/raycast-options.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycast-options.ts#L85)
+Defined in: [src/core/raycast/raycast-options.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycast-options.ts#L85)
 
 有屏幕上下文时，线段/点的命中半径（像素，取 1px 图元的半宽再留 1 倍容差）

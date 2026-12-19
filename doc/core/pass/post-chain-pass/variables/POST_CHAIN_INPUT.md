@@ -8,6 +8,6 @@
 
 > `const` **POST\_CHAIN\_INPUT**: `"scene.color"` = `'scene.color'`
 
-Defined in: [src/core/pass/post-chain-pass.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/post-chain-pass.ts#L34)
+Defined in: [src/core/pass/post-chain-pass.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L34)
 
 链输入资源名（场景颜色）。

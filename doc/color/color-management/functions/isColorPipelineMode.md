@@ -8,7 +8,7 @@
 
 > **isColorPipelineMode**(`value`): `value is COLOR_PIPELINE_MODE`
 
-Defined in: [src/color/color-management.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L80)
+Defined in: [src/color/color-management.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L80)
 
 是否为当前支持的管线模式。
 

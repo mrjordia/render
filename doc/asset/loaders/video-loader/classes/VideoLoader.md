@@ -6,7 +6,7 @@
 
 # Class: VideoLoader
 
-Defined in: [src/asset/loaders/video-loader.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L18)
+Defined in: [src/asset/loaders/video-loader.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L18)
 
 视频 Loader；返回 VideoAsset，拥有元素、纹理与播放状态。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/loaders/video-loader.ts:18](https://github.com/mrjordia/l
 
 > **new VideoLoader**(`config?`): `VideoLoader`
 
-Defined in: [src/asset/loaders/video-loader.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L31)
+Defined in: [src/asset/loaders/video-loader.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L31)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/loaders/video-loader.ts:31](https://github.com/mrjordia/l
 
 > `readonly` **extensions**: readonly \[`".mp4"`, `".webm"`, `".ogv"`, `".ogg"`, `".mov"`, `".m4v"`\]
 
-Defined in: [src/asset/loaders/video-loader.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L20)
+Defined in: [src/asset/loaders/video-loader.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L20)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/loaders/video-loader.ts:20](https://github.com/mrjordia/l
 
 > `readonly` **mimeTypes**: readonly \[`"video/mp4"`, `"video/webm"`, `"video/ogg"`, `"video/quicktime"`\]
 
-Defined in: [src/asset/loaders/video-loader.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L21)
+Defined in: [src/asset/loaders/video-loader.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L21)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/loaders/video-loader.ts:21](https://github.com/mrjordia/l
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`VIDEO`](../../../asset-types/enumerations/ASSET_TYPE.md#video) = `ASSET_TYPE.VIDEO`
 
-Defined in: [src/asset/loaders/video-loader.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L19)
+Defined in: [src/asset/loaders/video-loader.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L19)
 
 #### Overrides
 
@@ -96,7 +96,7 @@ Defined in: [src/asset/loaders/video-loader.ts:19](https://github.com/mrjordia/l
 
 > **get** `static` **instance**(): `VideoLoader`
 
-Defined in: [src/asset/loaders/video-loader.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L36)
+Defined in: [src/asset/loaders/video-loader.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L36)
 
 ##### Returns
 
@@ -108,7 +108,7 @@ Defined in: [src/asset/loaders/video-loader.ts:36](https://github.com/mrjordia/l
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`VideoAssetImpl`](../../../assets/video-asset/classes/VideoAssetImpl.md)\>
 
-Defined in: [src/asset/loaders/video-loader.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L43)
+Defined in: [src/asset/loaders/video-loader.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L43)
 
 #### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/asset/loaders/video-loader.ts:43](https://github.com/mrjordia/l
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/video-loader.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L89)
+Defined in: [src/asset/loaders/video-loader.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L89)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -180,7 +180,7 @@ Defined in: [src/asset/loaders/video-loader.ts:89](https://github.com/mrjordia/l
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`VideoAssetImpl`](../../../assets/video-asset/classes/VideoAssetImpl.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -206,7 +206,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`VideoAssetImpl`](../../../assets/video-asset/classes/VideoAssetImpl.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -230,7 +230,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`asset`): `void`
 
-Defined in: [src/asset/loaders/video-loader.ts:93](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/video-loader.ts#L93)
+Defined in: [src/asset/loaders/video-loader.ts:93](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/video-loader.ts#L93)
 
 #### Parameters
 

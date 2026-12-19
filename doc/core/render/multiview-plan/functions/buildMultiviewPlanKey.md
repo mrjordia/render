@@ -8,7 +8,7 @@
 
 > **buildMultiviewPlanKey**(`input`): `string`
 
-Defined in: [src/core/render/multiview-plan.ts:366](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L366)
+Defined in: [src/core/render/multiview-plan.ts:366](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L366)
 
 用途：避免每帧重算 `computeMultiviewPlan()` 与重复同步共享目标。
 约定：**相同输入必然得到相同摘要**，但摘要相同不代表一定是同一批对象，

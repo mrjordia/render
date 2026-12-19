@@ -8,7 +8,7 @@
 
 > `const` **PARTICLE\_INSTANCE\_FLOATS**: `16` = `16`
 
-Defined in: [src/particle/particle-buffer.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-buffer.ts#L14)
+Defined in: [src/particle/particle-buffer.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-buffer.ts#L14)
 
 每颗粒子的交错浮点数：位置(3) + 颜色(4) + 尺寸(1) + 图集 UV rect(4) + 杂项(4)。
 杂项 = (旋转弧度, 生命进度 0..1, 保留, 保留)，供专用粒子着色器使用。

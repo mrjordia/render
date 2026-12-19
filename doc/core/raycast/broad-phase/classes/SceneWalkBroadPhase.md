@@ -6,7 +6,7 @@
 
 # Class: SceneWalkBroadPhase
 
-Defined in: [src/core/raycast/broad-phase.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L88)
+Defined in: [src/core/raycast/broad-phase.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L88)
 
 线性遍历场景树的粗相位（无空间索引时的兜底路径）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/raycast/broad-phase.ts:88](https://github.com/mrjordia/lul
 
 > **new SceneWalkBroadPhase**(`scene`): `SceneWalkBroadPhase`
 
-Defined in: [src/core/raycast/broad-phase.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L94)
+Defined in: [src/core/raycast/broad-phase.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L94)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/core/raycast/broad-phase.ts:94](https://github.com/mrjordia/lul
 
 > `readonly` **ordered**: `false` = `false`
 
-Defined in: [src/core/raycast/broad-phase.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L90)
+Defined in: [src/core/raycast/broad-phase.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L90)
 
 产出的候选是否已按 `distance` 升序排列。
 
@@ -60,7 +60,7 @@ Defined in: [src/core/raycast/broad-phase.ts:90](https://github.com/mrjordia/lul
 
 > **query**(`_ray`, `out`): `void`
 
-Defined in: [src/core/raycast/broad-phase.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L98)
+Defined in: [src/core/raycast/broad-phase.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L98)
 
 查询候选。
 

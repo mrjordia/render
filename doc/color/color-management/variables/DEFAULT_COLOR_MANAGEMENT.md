@@ -8,7 +8,7 @@
 
 > `const` **DEFAULT\_COLOR\_MANAGEMENT**: [`ResolvedColorManagementConfig`](../type-aliases/ResolvedColorManagementConfig.md)
 
-Defined in: [src/color/color-management.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/color-management.ts#L67)
+Defined in: [src/color/color-management.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/color-management.ts#L67)
 
 默认值：
 - 管线 AUTO（支持 HDR 时 HDR，否则 LDR_SRGB）；

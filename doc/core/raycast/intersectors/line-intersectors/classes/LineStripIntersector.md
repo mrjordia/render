@@ -6,7 +6,7 @@
 
 # Class: LineStripIntersector
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:93](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L93)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:93](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/line-intersectors.ts#L93)
 
 `LINE_STRIP` 相交器：相邻顶点 `(i, i+1)` 构成线段。
 
@@ -34,7 +34,7 @@ Defined in: [src/core/raycast/intersectors/line-intersectors.ts:93](https://gith
 
 > `readonly` **name**: `"line-strip"` = `'line-strip'`
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L94)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/line-intersectors.ts#L94)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [src/core/raycast/intersectors/line-intersectors.ts:94](https://gith
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/line-intersectors.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/line-intersectors.ts#L31)
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/line-intersectors.ts#L31)
 
 执行窄相位判定。
 

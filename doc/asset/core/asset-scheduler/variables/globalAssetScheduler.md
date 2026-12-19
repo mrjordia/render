@@ -8,6 +8,6 @@
 
 > `const` **globalAssetScheduler**: [`AssetSchedulerImpl`](../classes/AssetSchedulerImpl.md)
 
-Defined in: [src/asset/core/asset-scheduler.ts:141](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-scheduler.ts#L141)
+Defined in: [src/asset/core/asset-scheduler.ts:141](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-scheduler.ts#L141)
 
 双入口共享的全局调度器。

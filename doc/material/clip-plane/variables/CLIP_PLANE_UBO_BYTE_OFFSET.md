@@ -8,6 +8,6 @@
 
 > `const` **CLIP\_PLANE\_UBO\_BYTE\_OFFSET**: `32` = `32`
 
-Defined in: [src/material/clip-plane.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/clip-plane.ts#L20)
+Defined in: [src/material/clip-plane.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/clip-plane.ts#L20)
 
 clip 数据块在材质 UBO 中的起始字节偏移

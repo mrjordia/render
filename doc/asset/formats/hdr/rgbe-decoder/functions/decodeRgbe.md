@@ -8,7 +8,7 @@
 
 > **decodeRgbe**(`bytes`, `options?`): [`HdrImageData`](../interfaces/HdrImageData.md)
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/hdr/rgbe-decoder.ts#L61)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/hdr/rgbe-decoder.ts#L61)
 
 解码 `.hdr` 字节流。
 

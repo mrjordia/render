@@ -8,7 +8,7 @@
 
 > **Equals**\<`T`\>(`a`, `b`): `boolean`
 
-Defined in: [src/math/algebra.ts:360](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L360)
+Defined in: [src/math/algebra.ts:360](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L360)
 
 判断两个图元是否近似相等（各分量差均在 [EPSILON](../variables/EPSILON.md) 容差内）。
 

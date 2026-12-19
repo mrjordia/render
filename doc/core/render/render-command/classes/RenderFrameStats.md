@@ -6,7 +6,7 @@
 
 # Class: RenderFrameStats
 
-Defined in: [src/core/render/render-command.ts:291](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L291)
+Defined in: [src/core/render/render-command.ts:291](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L291)
 
 单帧渲染统计（draw call / 三角形数 / Pass 数 / 管线与 RT 切换 / 计算与拷贝次数）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/render-command.ts:291](https://github.com/mrjordia/
 
 > **bufferCopy**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:301](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L301)
+Defined in: [src/core/render/render-command.ts:301](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L301)
 
 每帧缓冲拷贝次数（回读暂存等）
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/render-command.ts:301](https://github.com/mrjordia/
 
 > **computeDispatch**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:299](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L299)
+Defined in: [src/core/render/render-command.ts:299](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L299)
 
 每帧 ComputePass 中的 dispatch 次数
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render/render-command.ts:299](https://github.com/mrjordia/
 
 > **drawCall**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:292](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L292)
+Defined in: [src/core/render/render-command.ts:292](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L292)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/core/render/render-command.ts:292](https://github.com/mrjordia/
 
 > **indexedDrawCall**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:293](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L293)
+Defined in: [src/core/render/render-command.ts:293](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L293)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/core/render/render-command.ts:293](https://github.com/mrjordia/
 
 > **passCount**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:295](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L295)
+Defined in: [src/core/render/render-command.ts:295](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L295)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/core/render/render-command.ts:295](https://github.com/mrjordia/
 
 > **pipelineSwitch**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:296](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L296)
+Defined in: [src/core/render/render-command.ts:296](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L296)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/core/render/render-command.ts:296](https://github.com/mrjordia/
 
 > **rtSwitch**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:297](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L297)
+Defined in: [src/core/render/render-command.ts:297](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L297)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/core/render/render-command.ts:297](https://github.com/mrjordia/
 
 > **totalTriangles**: `number` = `0`
 
-Defined in: [src/core/render/render-command.ts:294](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L294)
+Defined in: [src/core/render/render-command.ts:294](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L294)
 
 ## Methods
 
@@ -94,7 +94,7 @@ Defined in: [src/core/render/render-command.ts:294](https://github.com/mrjordia/
 
 > **reset**(): `void`
 
-Defined in: [src/core/render/render-command.ts:303](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L303)
+Defined in: [src/core/render/render-command.ts:303](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L303)
 
 #### Returns
 

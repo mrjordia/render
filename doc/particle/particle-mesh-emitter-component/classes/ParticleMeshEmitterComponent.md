@@ -6,7 +6,7 @@
 
 # Class: ParticleMeshEmitterComponent
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L31)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L31)
 
 CPU 网格粒子组件：实例化网格 + 粒子模拟。
 
@@ -26,7 +26,7 @@ CPU 网格粒子组件：实例化网格 + 粒子模拟。
 
 > **new ParticleMeshEmitterComponent**(`geometry`, `material`, `emitterConfig?`, `config?`): `ParticleMeshEmitterComponent`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L35)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L35)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:35](https://github.
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -72,7 +72,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -84,7 +84,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > **geometry**: [`AbstractGeometry`](../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L75)
+Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L75)
 
 #### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [src/graphic/graphic-component.ts:75](https://github.com/mrjordia/lu
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -108,7 +108,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **meshEmitter**: [`ParticleMeshEmitter`](../../particle-mesh-emitter/classes/ParticleMeshEmitter.md)
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L33)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L33)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:33](https://github.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -128,7 +128,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > **ownsGeometry**: `boolean` = `false`
 
-Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L89)
+Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L89)
 
 资源所有权标记。
 默认 false：glTF 实例会共享同一份 geometry/material，组件销毁时绝不能触碰；
@@ -144,7 +144,7 @@ Defined in: [src/graphic/graphic-component.ts:89](https://github.com/mrjordia/lu
 
 > **ownsMaterial**: `boolean` = `false`
 
-Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L90)
+Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L90)
 
 #### Inherited from
 
@@ -156,7 +156,7 @@ Defined in: [src/graphic/graphic-component.ts:90](https://github.com/mrjordia/lu
 
 > **renderingGroupId**: `number` = `0`
 
-Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L82)
+Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L82)
 
 #### Inherited from
 
@@ -168,7 +168,7 @@ Defined in: [src/graphic/graphic-component.ts:82](https://github.com/mrjordia/lu
 
 > **renderOrder**: `number` = `0`
 
-Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L81)
+Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L81)
 
 #### Inherited from
 
@@ -180,7 +180,7 @@ Defined in: [src/graphic/graphic-component.ts:81](https://github.com/mrjordia/lu
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -194,7 +194,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **aliveCount**(): `number`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L87)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L87)
 
 ##### Returns
 
@@ -208,7 +208,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:87](https://github.
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L80)
+Defined in: [src/graphic/instanced-mesh-component.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L80)
 
 实例容量
 
@@ -228,7 +228,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:80](https://github.com/mrjo
 
 > **get** **castShadow**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L259)
+Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L259)
 
 ##### Returns
 
@@ -238,7 +238,7 @@ Defined in: [src/graphic/graphic-component.ts:259](https://github.com/mrjordia/l
 
 > **set** **castShadow**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L263)
+Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L263)
 
 ##### Parameters
 
@@ -262,7 +262,7 @@ Defined in: [src/graphic/graphic-component.ts:263](https://github.com/mrjordia/l
 
 > **get** **count**(): `number`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L75)
+Defined in: [src/graphic/instanced-mesh-component.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L75)
 
 有效实例数
 
@@ -282,7 +282,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:75](https://github.com/mrjo
 
 > **get** **instanceBuffer**(): [`InstanceBuffer`](../../../geometry/instance-buffer/classes/InstanceBuffer.md)
 
-Defined in: [src/graphic/instanced-mesh-component.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L70)
+Defined in: [src/graphic/instanced-mesh-component.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L70)
 
 批独占的实例缓冲（矩阵/颜色/容量/脏区）
 
@@ -302,7 +302,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:70](https://github.com/mrjo
 
 > **get** **layerMask**(): `number`
 
-Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L299)
+Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L299)
 
 渲染层掩码（32 位）。
 
@@ -323,7 +323,7 @@ Defined in: [src/graphic/graphic-component.ts:299](https://github.com/mrjordia/l
 
 > **set** **layerMask**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L304)
+Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L304)
 
 ##### Parameters
 
@@ -347,7 +347,7 @@ Defined in: [src/graphic/graphic-component.ts:304](https://github.com/mrjordia/l
 
 > **get** **localAabb**(): [`Aabb`](../../../math/aabb/classes/Aabb.md)
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L95)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:95](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L95)
 
 阴影范围计算用 AABB（本地空间）。
 语义同 [localBoundingSphere](../../../graphic/graphic-component/classes/GraphicComponent.md#localboundingsphere)：默认取几何体，实例化组件覆盖为聚合包围盒。
@@ -368,7 +368,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:95](https://github.
 
 > **get** **localBoundingSphere**(): [`Sphere`](../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L91)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L91)
 
 剔除用包围球（本地空间）。
 默认取几何体的模型包围球；实例化组件覆盖为"全部实例聚合"的包围球，
@@ -390,7 +390,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:91](https://github.
 
 > **get** **material**(): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:133](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L133)
+Defined in: [src/graphic/graphic-component.ts:133](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L133)
 
 主材质访问器（`materials[0]`）。
 
@@ -407,7 +407,7 @@ getter 始终返回材质数组首项；setter 仅替换主材质槽位（不改
 
 > **set** **material**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L137)
+Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L137)
 
 ##### Parameters
 
@@ -431,7 +431,7 @@ Defined in: [src/graphic/graphic-component.ts:137](https://github.com/mrjordia/l
 
 > **get** **materials**(): readonly [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L144)
+Defined in: [src/graphic/graphic-component.ts:144](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L144)
 
 当前材质数组（只读视图；至少包含一个材质；顺序即子网格 `materialIndex` 槽位顺序）。
 
@@ -451,7 +451,7 @@ readonly [`AbstractMaterial`](../../../material/abstract-material/classes/Abstra
 
 > **get** **passMaterials**(): readonly [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:231](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L231)
+Defined in: [src/graphic/graphic-component.ts:231](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L231)
 
 额外绘制趟材质（只读视图）
 
@@ -471,7 +471,7 @@ readonly [`AbstractMaterial`](../../../material/abstract-material/classes/Abstra
 
 > **get** **pickable**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L280)
+Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L280)
 
 是否参与射线 / 交互查询（默认 `true`）。
 
@@ -494,7 +494,7 @@ Defined in: [src/graphic/graphic-component.ts:280](https://github.com/mrjordia/l
 
 > **set** **pickable**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L284)
+Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L284)
 
 ##### Parameters
 
@@ -518,7 +518,7 @@ Defined in: [src/graphic/graphic-component.ts:284](https://github.com/mrjordia/l
 
 > **get** **receiveShadow**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L251)
+Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L251)
 
 ##### Returns
 
@@ -528,7 +528,7 @@ Defined in: [src/graphic/graphic-component.ts:251](https://github.com/mrjordia/l
 
 > **set** **receiveShadow**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L255)
+Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L255)
 
 ##### Parameters
 
@@ -552,7 +552,7 @@ Defined in: [src/graphic/graphic-component.ts:255](https://github.com/mrjordia/l
 
 > **get** **renderable**(): [`RenderableGeometry`](../../../geometry/renderable-geometry/interfaces/RenderableGeometry.md)
 
-Defined in: [src/graphic/instanced-mesh-component.ts:110](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L110)
+Defined in: [src/graphic/instanced-mesh-component.ts:110](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L110)
 
 本次绘制的顶点输入源。
 默认直接使用几何体；实例化组件覆盖为"几何体 + 实例缓冲"的组合对象，
@@ -574,7 +574,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:110](https://github.com/mrj
 
 > **get** **visible**(): `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L327)
+Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L327)
 
 可见性开关（与 three.js `Object3D.visible` / Babylon `isVisible` 同名）。
 
@@ -591,7 +591,7 @@ Defined in: [src/graphic/graphic-component.ts:327](https://github.com/mrjordia/l
 
 > **set** **visible**(`value`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L331)
+Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L331)
 
 ##### Parameters
 
@@ -613,7 +613,7 @@ Defined in: [src/graphic/graphic-component.ts:331](https://github.com/mrjordia/l
 
 > **addPassMaterial**(`material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L236)
+Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L236)
 
 追加一个绘制趟（重复材质忽略）；变更在下一帧生效
 
@@ -637,7 +637,7 @@ Defined in: [src/graphic/graphic-component.ts:236](https://github.com/mrjordia/l
 
 > **burst**(`count?`): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L125)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:125](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L125)
 
 #### Parameters
 
@@ -655,7 +655,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:125](https://github
 
 > **clear**(): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:120](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L120)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:120](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L120)
 
 #### Returns
 
@@ -667,7 +667,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:120](https://github
 
 > **clearLayerMaskOverride**(): `void`
 
-Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L315)
+Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L315)
 
 清除组件级 layerMask 覆盖，恢复为跟随 [Entity.layerMask](../../../core/entity/classes/Entity.md#layermask)。
 
@@ -689,7 +689,7 @@ Defined in: [src/graphic/graphic-component.ts:315](https://github.com/mrjordia/l
 
 > **clearPassMaterials**(): `void`
 
-Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L247)
+Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L247)
 
 #### Returns
 
@@ -705,7 +705,7 @@ Defined in: [src/graphic/graphic-component.ts:247](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L135)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:135](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L135)
 
 按所有权标记释放独占的 geometry/material；共享资源不受影响
 
@@ -723,7 +723,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:135](https://github
 
 > **flush**(): `this`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L105)
+Defined in: [src/graphic/instanced-mesh-component.ts:105](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L105)
 
 #### Returns
 
@@ -739,7 +739,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:105](https://github.com/mrj
 
 > **getMaterialAt**(`index`): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L191)
+Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L191)
 
 按材质槽位取材质；越界（负数 / 非整数 / >= 数组长度）回退主材质 `materials[0]` 并告警一次。
 
@@ -763,7 +763,7 @@ Defined in: [src/graphic/graphic-component.ts:191](https://github.com/mrjordia/l
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -785,7 +785,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L38)
 
 #### Returns
 
@@ -801,7 +801,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **pause**(): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:104](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L104)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:104](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L104)
 
 #### Returns
 
@@ -813,7 +813,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:104](https://github
 
 > **play**(): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L99)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:99](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L99)
 
 #### Returns
 
@@ -825,7 +825,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:99](https://github.
 
 > **prewarm**(`seconds`): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:130](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L130)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:130](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L130)
 
 #### Parameters
 
@@ -843,7 +843,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:130](https://github
 
 > **removePassMaterial**(`material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L241)
+Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L241)
 
 #### Parameters
 
@@ -865,7 +865,7 @@ Defined in: [src/graphic/graphic-component.ts:241](https://github.com/mrjordia/l
 
 > **resolveMaterialForSubMesh**(`subMesh`): [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L200)
+Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L200)
 
 按子网格描述解析材质；等价于 `getMaterialAt(subMesh.materialIndex)`。
 越界时回退主材质并告警一次。
@@ -890,7 +890,7 @@ Defined in: [src/graphic/graphic-component.ts:200](https://github.com/mrjordia/l
 
 > **resolveMaterialIndex**(`index`): `number`
 
-Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L210)
+Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L210)
 
 解析材质槽位下标：合法时原样返回；越界时告警一次并回退 `0`（主材质）。
 
@@ -918,7 +918,7 @@ Defined in: [src/graphic/graphic-component.ts:210](https://github.com/mrjordia/l
 
 > **restart**(): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L115)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:115](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L115)
 
 #### Returns
 
@@ -930,7 +930,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:115](https://github
 
 > **setColorAt**(`index`, `color`): `this`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L100)
+Defined in: [src/graphic/instanced-mesh-component.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L100)
 
 #### Parameters
 
@@ -956,7 +956,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:100](https://github.com/mrj
 
 > **setCount**(`count`): `this`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L84)
+Defined in: [src/graphic/instanced-mesh-component.ts:84](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L84)
 
 #### Parameters
 
@@ -978,7 +978,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:84](https://github.com/mrjo
 
 > **setMaterialAt**(`index`, `material`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L177)
+Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L177)
 
 替换指定材质槽位（下标必须已存在）。
 
@@ -1010,7 +1010,7 @@ Defined in: [src/graphic/graphic-component.ts:177](https://github.com/mrjordia/l
 
 > **setMaterials**(`materials`): `void`
 
-Defined in: [src/graphic/graphic-component.ts:155](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L155)
+Defined in: [src/graphic/graphic-component.ts:155](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L155)
 
 替换组件材质数组。
 
@@ -1039,7 +1039,7 @@ readonly [`AbstractMaterial`](../../../material/abstract-material/classes/Abstra
 
 > **setMatrices**(`data`): `this`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L95)
+Defined in: [src/graphic/instanced-mesh-component.ts:95](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L95)
 
 批量写入（列主序平铺，长度必须是 16 的倍数）
 
@@ -1063,7 +1063,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:95](https://github.com/mrjo
 
 > **setMatrixAt**(`index`, `matrix`): `this`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L89)
+Defined in: [src/graphic/instanced-mesh-component.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L89)
 
 #### Parameters
 
@@ -1089,7 +1089,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:89](https://github.com/mrjo
 
 > **stop**(): `this`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L109)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L109)
 
 #### Returns
 
@@ -1101,7 +1101,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:109](https://github
 
 > **update**(`delta`): `void`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L77)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L77)
 
 由 ParticleSystem 每帧调用
 

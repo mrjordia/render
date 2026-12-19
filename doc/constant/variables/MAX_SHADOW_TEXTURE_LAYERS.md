@@ -8,6 +8,6 @@
 
 > `const` **MAX\_SHADOW\_TEXTURE\_LAYERS**: `number`
 
-Defined in: [src/constant.ts:310](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L310)
+Defined in: [src/constant.ts:310](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L310)
 
 阴影纹理层数上限（投射灯数 × 每灯面数）。

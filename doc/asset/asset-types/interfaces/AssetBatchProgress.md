@@ -6,7 +6,7 @@
 
 # Interface: AssetBatchProgress
 
-Defined in: [src/asset/asset-types.ts:222](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L222)
+Defined in: [src/asset/asset-types.ts:222](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L222)
 
 批量资产加载进度。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-types.ts:222](https://github.com/mrjordia/luli.js/b
 
 > **completed**: `number`
 
-Defined in: [src/asset/asset-types.ts:223](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L223)
+Defined in: [src/asset/asset-types.ts:223](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L223)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-types.ts:223](https://github.com/mrjordia/luli.js/b
 
 > `optional` **current?**: [`AssetProgress`](AssetProgress.md)
 
-Defined in: [src/asset/asset-types.ts:228](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L228)
+Defined in: [src/asset/asset-types.ts:228](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L228)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-types.ts:228](https://github.com/mrjordia/luli.js/b
 
 > **failed**: `number`
 
-Defined in: [src/asset/asset-types.ts:225](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L225)
+Defined in: [src/asset/asset-types.ts:225](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L225)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/asset-types.ts:225](https://github.com/mrjordia/luli.js/b
 
 > **ratio**: `number`
 
-Defined in: [src/asset/asset-types.ts:227](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L227)
+Defined in: [src/asset/asset-types.ts:227](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L227)
 
 0~1
 
@@ -50,4 +50,4 @@ Defined in: [src/asset/asset-types.ts:227](https://github.com/mrjordia/luli.js/b
 
 > **total**: `number`
 
-Defined in: [src/asset/asset-types.ts:224](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L224)
+Defined in: [src/asset/asset-types.ts:224](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L224)

@@ -328,6 +328,7 @@
 - [texture/hdr-texture](texture/hdr-texture/README.md)
 - [texture/image-source](texture/image-source/README.md)
 - [texture/image-texture](texture/image-texture/README.md)
+- [texture/mip-compute](texture/mip-compute/README.md)
 - [texture/solid-cube-texture](texture/solid-cube-texture/README.md)
 - [texture/solid-texture](texture/solid-texture/README.md)
 - [texture/texture-manager](texture/texture-manager/README.md)

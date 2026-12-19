@@ -8,7 +8,7 @@
 
 > **rayPlaneAt**(`ray`, `normalX`, `normalY`, `normalZ`, `d`): `number`
 
-Defined in: [src/math/ray-intersect.ts:377](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray-intersect.ts#L377)
+Defined in: [src/math/ray-intersect.ts:377](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/ray-intersect.ts#L377)
 
 射线 × 平面（`normal · x + d = 0`，与 `math/plane` 的 `Plane` 同号约定）。
 

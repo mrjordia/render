@@ -6,7 +6,7 @@
 
 # Class: CameraSystem
 
-Defined in: [src/core/system/camera-system.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L24)
+Defined in: [src/core/system/camera-system.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L24)
 
 相机系统：按需更新相机矩阵与视锥（在变换系统之后执行）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/system/camera-system.ts:24](https://github.com/mrjordia/lu
 
 > **new CameraSystem**(): `CameraSystem`
 
-Defined in: [src/core/system/camera-system.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L42)
+Defined in: [src/core/system/camera-system.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L42)
 
 #### Returns
 
@@ -36,7 +36,7 @@ Defined in: [src/core/system/camera-system.ts:42](https://github.com/mrjordia/lu
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: `number` = `SYSTEM_PRIORITY.CAMERA`
 
-Defined in: [src/core/system/camera-system.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L27)
+Defined in: [src/core/system/camera-system.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L27)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Defined in: [src/core/system/camera-system.ts:27](https://github.com/mrjordia/lu
 
 > `readonly` **type**: [`CAMERA`](../../../../constant/enumerations/SYSTEM_TYPE.md#camera) = `SYSTEM_TYPE.CAMERA`
 
-Defined in: [src/core/system/camera-system.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L26)
+Defined in: [src/core/system/camera-system.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L26)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [src/core/system/camera-system.ts:26](https://github.com/mrjordia/lu
 
 > **get** **bindGroup**(): `GPUBindGroup`
 
-Defined in: [src/core/system/camera-system.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L135)
+Defined in: [src/core/system/camera-system.ts:135](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L135)
 
 ##### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/core/system/camera-system.ts:135](https://github.com/mrjordia/l
 
 > **get** **bindGroupLayout**(): `GPUBindGroupLayout`
 
-Defined in: [src/core/system/camera-system.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L139)
+Defined in: [src/core/system/camera-system.ts:139](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L139)
 
 ##### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/core/system/camera-system.ts:139](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/camera-system.ts:143](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L143)
+Defined in: [src/core/system/camera-system.ts:143](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L143)
 
 #### Returns
 
@@ -116,7 +116,7 @@ Defined in: [src/core/system/camera-system.ts:143](https://github.com/mrjordia/l
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -142,7 +142,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`_delta`, `entities`): `void`
 
-Defined in: [src/core/system/camera-system.ts:120](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L120)
+Defined in: [src/core/system/camera-system.ts:120](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L120)
 
 #### Parameters
 
@@ -170,7 +170,7 @@ Defined in: [src/core/system/camera-system.ts:120](https://github.com/mrjordia/l
 
 > **updateData**(`camera`, `fog?`, `colorManagement?`): `void`
 
-Defined in: [src/core/system/camera-system.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/camera-system.ts#L99)
+Defined in: [src/core/system/camera-system.ts:99](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/camera-system.ts#L99)
 
 更新相机矩阵与雾参数。
 

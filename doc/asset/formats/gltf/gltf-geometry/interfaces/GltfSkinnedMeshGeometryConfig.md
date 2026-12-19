@@ -6,7 +6,7 @@
 
 # Interface: GltfSkinnedMeshGeometryConfig
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L20)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L20)
 
 glTF 蒙皮网格几何体配置。
 
@@ -20,7 +20,7 @@ glTF 蒙皮网格几何体配置。
 
 > **boneIndices**: `Uint8Array`\<`ArrayBufferLike`\> \| `Uint16Array`\<`ArrayBufferLike`\>
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L21)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L21)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:21](https://github.com/mrjo
 
 > **boneWeights**: `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L22)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L22)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:22](https://github.com/mrjo
 
 > `optional` **colors?**: [`Nullable`](../../../../../util/nullable/type-aliases/Nullable.md)\<`Float32Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L19)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-mesh-geometry.ts#L19)
 
 每顶点颜色（可选，长度必须为 顶点数 × 4，RGBA 线性空间）。
 仅作为初始数据来源；glTF 构建器会在 `generateMeshData()` 中直接写入 `_colors`，
@@ -52,7 +52,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:19](https://github.com/mrjor
 
 > `optional` **deferWebGPUInit?**: `boolean`
 
-Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L19)
+Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L19)
 
 是否延迟创建 GPU 顶点/索引缓冲。
 批量资源导入时可先完成全部 CPU 数据准备，再统一调用 initWebGPUBuffers()。
@@ -67,7 +67,7 @@ Defined in: [src/geometry/abstract-geometry.ts:19](https://github.com/mrjordia/l
 
 > **generateTangents**: `boolean`
 
-Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-mesh-geometry.ts#L13)
+Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-mesh-geometry.ts#L13)
 
 #### Inherited from
 
@@ -79,7 +79,7 @@ Defined in: [src/geometry/abstract-mesh-geometry.ts:13](https://github.com/mrjor
 
 > **indices**: `Uint16Array`\<`ArrayBufferLike`\> \| `Uint32Array`\<`ArrayBufferLike`\>
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L14)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L14)
 
 #### Inherited from
 
@@ -91,7 +91,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:14](https://github.com/mrjo
 
 > `optional` **morphTargets?**: [`MorphTargetData`](../../../../../geometry/abstract-mesh-geometry/interfaces/MorphTargetData.md)[]
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L16)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L16)
 
 #### Inherited from
 
@@ -103,7 +103,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:16](https://github.com/mrjo
 
 > **name**: `string`
 
-Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L14)
+Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L14)
 
 #### Inherited from
 
@@ -115,7 +115,7 @@ Defined in: [src/geometry/abstract-geometry.ts:14](https://github.com/mrjordia/l
 
 > **normals**: `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L12)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L12)
 
 #### Inherited from
 
@@ -127,7 +127,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:12](https://github.com/mrjo
 
 > **positions**: `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L11)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L11)
 
 #### Inherited from
 
@@ -139,7 +139,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:11](https://github.com/mrjo
 
 > `optional` **subMeshes?**: readonly [`GeometrySubMesh`](../../../../../geometry/geometry-sub-mesh/interfaces/GeometrySubMesh.md)[]
 
-Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/abstract-geometry.ts#L27)
+Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/abstract-geometry.ts#L27)
 
 可选：子网格 / 材质分段（仅索引几何体有效）。
 
@@ -158,7 +158,7 @@ Defined in: [src/geometry/abstract-geometry.ts:27](https://github.com/mrjordia/l
 
 > `optional` **tangents?**: `Float32Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L15)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L15)
 
 #### Inherited from
 
@@ -170,7 +170,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry.ts:15](https://github.com/mrjo
 
 > **uvs**: `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry.ts#L13)
+Defined in: [src/asset/formats/gltf/gltf-geometry.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry.ts#L13)
 
 #### Inherited from
 

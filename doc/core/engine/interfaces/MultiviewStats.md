@@ -6,7 +6,7 @@
 
 # Interface: MultiviewStats
 
-Defined in: [src/core/engine.ts:172](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L172)
+Defined in: [src/core/engine.ts:172](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L172)
 
 多视口诊断统计。
 
@@ -19,7 +19,7 @@ Defined in: [src/core/engine.ts:172](https://github.com/mrjordia/luli.js/blob/a4
 
 > **colorBytes**: `number`
 
-Defined in: [src/core/engine.ts:192](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L192)
+Defined in: [src/core/engine.ts:192](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L192)
 
 颜色附件显存估算（字节，含 MSAA）。
 
@@ -29,7 +29,7 @@ Defined in: [src/core/engine.ts:192](https://github.com/mrjordia/luli.js/blob/a4
 
 > **colorScope**: [`COLOR_SCOPE`](../../render/multiview-plan/enumerations/COLOR_SCOPE.md)
 
-Defined in: [src/core/engine.ts:180](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L180)
+Defined in: [src/core/engine.ts:180](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L180)
 
 实际生效的颜色作用域。
 
@@ -39,7 +39,7 @@ Defined in: [src/core/engine.ts:180](https://github.com/mrjordia/luli.js/blob/a4
 
 > **depthBytes**: `number`
 
-Defined in: [src/core/engine.ts:194](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L194)
+Defined in: [src/core/engine.ts:194](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L194)
 
 深度附件显存估算（字节，含 MSAA）。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/engine.ts:194](https://github.com/mrjordia/luli.js/blob/a4
 
 > **fallbackReason**: [`SHARE_FALLBACK_REASON`](../../render/multiview-plan/enumerations/SHARE_FALLBACK_REASON.md)
 
-Defined in: [src/core/engine.ts:178](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L178)
+Defined in: [src/core/engine.ts:178](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L178)
 
 未共享的原因；已共享为 `none`。
 
@@ -59,7 +59,7 @@ Defined in: [src/core/engine.ts:178](https://github.com/mrjordia/luli.js/blob/a4
 
 > **groupId**: `string`
 
-Defined in: [src/core/engine.ts:174](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L174)
+Defined in: [src/core/engine.ts:174](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L174)
 
 Canvas 组 id（`sharedGroupId`）。
 
@@ -69,7 +69,7 @@ Canvas 组 id（`sharedGroupId`）。
 
 > **participantCount**: `number`
 
-Defined in: [src/core/engine.ts:184](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L184)
+Defined in: [src/core/engine.ts:184](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L184)
 
 共享参与者数量。
 
@@ -79,7 +79,7 @@ Defined in: [src/core/engine.ts:184](https://github.com/mrjordia/luli.js/blob/a4
 
 > **plannerCacheHits**: `number`
 
-Defined in: [src/core/engine.ts:200](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L200)
+Defined in: [src/core/engine.ts:200](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L200)
 
 计划器累计命中缓存（跳过重算）的帧数。
 
@@ -89,7 +89,7 @@ Defined in: [src/core/engine.ts:200](https://github.com/mrjordia/luli.js/blob/a4
 
 > **plannerRuns**: `number`
 
-Defined in: [src/core/engine.ts:198](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L198)
+Defined in: [src/core/engine.ts:198](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L198)
 
 计划器累计执行次数。
 
@@ -99,7 +99,7 @@ Defined in: [src/core/engine.ts:198](https://github.com/mrjordia/luli.js/blob/a4
 
 > **presentAfterViewportId**: `string` \| `null`
 
-Defined in: [src/core/engine.ts:188](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L188)
+Defined in: [src/core/engine.ts:188](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L188)
 
 组级输出的执行时机。
 
@@ -109,7 +109,7 @@ Defined in: [src/core/engine.ts:188](https://github.com/mrjordia/luli.js/blob/a4
 
 > **presentedThisFrame**: `boolean`
 
-Defined in: [src/core/engine.ts:202](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L202)
+Defined in: [src/core/engine.ts:202](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L202)
 
 本帧是否执行了组级输出。
 
@@ -119,7 +119,7 @@ Defined in: [src/core/engine.ts:202](https://github.com/mrjordia/luli.js/blob/a4
 
 > **presentOwnerId**: `string` \| `null`
 
-Defined in: [src/core/engine.ts:186](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L186)
+Defined in: [src/core/engine.ts:186](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L186)
 
 提供输出参数的视口。
 
@@ -129,7 +129,7 @@ Defined in: [src/core/engine.ts:186](https://github.com/mrjordia/luli.js/blob/a4
 
 > **requestedColorScope**: [`COLOR_SCOPE`](../../render/multiview-plan/enumerations/COLOR_SCOPE.md)
 
-Defined in: [src/core/engine.ts:182](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L182)
+Defined in: [src/core/engine.ts:182](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L182)
 
 请求的颜色作用域。
 
@@ -139,7 +139,7 @@ Defined in: [src/core/engine.ts:182](https://github.com/mrjordia/luli.js/blob/a4
 
 > **revision**: `number`
 
-Defined in: [src/core/engine.ts:190](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L190)
+Defined in: [src/core/engine.ts:190](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L190)
 
 共享目标创建/重建次数。
 
@@ -149,7 +149,7 @@ Defined in: [src/core/engine.ts:190](https://github.com/mrjordia/luli.js/blob/a4
 
 > **shared**: `boolean`
 
-Defined in: [src/core/engine.ts:176](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L176)
+Defined in: [src/core/engine.ts:176](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L176)
 
 当前是否持有共享场景目标。
 
@@ -159,6 +159,6 @@ Defined in: [src/core/engine.ts:176](https://github.com/mrjordia/luli.js/blob/a4
 
 > **totalBytes**: `number`
 
-Defined in: [src/core/engine.ts:196](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/engine.ts#L196)
+Defined in: [src/core/engine.ts:196](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/engine.ts#L196)
 
 合计显存估算（字节）。

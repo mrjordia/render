@@ -8,7 +8,7 @@
 
 > **resolveGpgpuDispatchSize**(`size`): `Required`\<[`GpgpuDispatchSize`](../interfaces/GpgpuDispatchSize.md)\>
 
-Defined in: [src/gpgpu/gpgpu-config.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L69)
+Defined in: [src/gpgpu/gpgpu-config.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-config.ts#L69)
 
 归一化固定 dispatch 规模：缺省 y / z 视为 1（与 WebGPU 默认参数一致）
 

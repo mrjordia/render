@@ -6,7 +6,7 @@
 
 # Class: CCDIKSolver
 
-Defined in: [src/animation/animation-ik.ts:185](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L185)
+Defined in: [src/animation/animation-ik.ts:185](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L185)
 
 循环坐标下降 IK，适用于任意骨骼链
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-ik.ts:185](https://github.com/mrjordia/luli
 
 > **new CCDIKSolver**(`config`): `CCDIKSolver`
 
-Defined in: [src/animation/animation-ik.ts:194](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L194)
+Defined in: [src/animation/animation-ik.ts:194](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L194)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/animation/animation-ik.ts:194](https://github.com/mrjordia/luli
 
 > `readonly` **chain**: (`string` \| `number`)[]
 
-Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L188)
+Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L188)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/animation/animation-ik.ts:188](https://github.com/mrjordia/luli
 
 > **enabled**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L186)
+Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L186)
 
 #### Implementation of
 
@@ -62,7 +62,7 @@ Defined in: [src/animation/animation-ik.ts:186](https://github.com/mrjordia/luli
 
 > **influence**: `number`
 
-Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L192)
+Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L192)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/animation/animation-ik.ts:192](https://github.com/mrjordia/luli
 
 > **maxIterations**: `number`
 
-Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L190)
+Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L190)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/animation-ik.ts:190](https://github.com/mrjordia/luli
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L187)
+Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L187)
 
 #### Implementation of
 
@@ -90,7 +90,7 @@ Defined in: [src/animation/animation-ik.ts:187](https://github.com/mrjordia/luli
 
 > `readonly` **target**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L189)
+Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L189)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/animation/animation-ik.ts:189](https://github.com/mrjordia/luli
 
 > **tolerance**: `number`
 
-Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L191)
+Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L191)
 
 ## Methods
 
@@ -106,7 +106,7 @@ Defined in: [src/animation/animation-ik.ts:191](https://github.com/mrjordia/luli
 
 > **solve**(`context`): `void`
 
-Defined in: [src/animation/animation-ik.ts:215](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L215)
+Defined in: [src/animation/animation-ik.ts:215](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L215)
 
 #### Parameters
 

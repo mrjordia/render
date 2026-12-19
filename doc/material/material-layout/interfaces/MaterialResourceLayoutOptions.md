@@ -6,7 +6,7 @@
 
 # Interface: MaterialResourceLayoutOptions
 
-Defined in: [src/material/material-layout.ts:432](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L432)
+Defined in: [src/material/material-layout.ts:432](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L432)
 
 扩展 / 自定义资源布局的可见性选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/material/material-layout.ts:432](https://github.com/mrjordia/lu
 
 > `optional` **defaultSamplerVisibility?**: `number`
 
-Defined in: [src/material/material-layout.ts:442](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L442)
+Defined in: [src/material/material-layout.ts:442](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L442)
 
 binding 1 默认采样器可见阶段；省略时与 `samplerVisibility` 一致。
 
@@ -26,7 +26,7 @@ binding 1 默认采样器可见阶段；省略时与 `samplerVisibility` 一致�
 
 > `optional` **includeDefaultSampler?**: `boolean`
 
-Defined in: [src/material/material-layout.ts:440](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L440)
+Defined in: [src/material/material-layout.ts:440](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L440)
 
 是否声明 binding 1 默认共享采样器，默认 false。
 
@@ -36,7 +36,7 @@ Defined in: [src/material/material-layout.ts:440](https://github.com/mrjordia/lu
 
 > `optional` **label?**: `string`
 
-Defined in: [src/material/material-layout.ts:444](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L444)
+Defined in: [src/material/material-layout.ts:444](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L444)
 
 layout label（不参与签名）
 
@@ -46,7 +46,7 @@ layout label（不参与签名）
 
 > `optional` **samplerVisibility?**: `number`
 
-Defined in: [src/material/material-layout.ts:438](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L438)
+Defined in: [src/material/material-layout.ts:438](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L438)
 
 自定义采样器槽可见阶段，默认 FRAGMENT。
 
@@ -56,7 +56,7 @@ Defined in: [src/material/material-layout.ts:438](https://github.com/mrjordia/lu
 
 > `optional` **textureVisibility?**: `number`
 
-Defined in: [src/material/material-layout.ts:436](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L436)
+Defined in: [src/material/material-layout.ts:436](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L436)
 
 自定义贴图槽可见阶段，默认 FRAGMENT。
 
@@ -66,6 +66,6 @@ Defined in: [src/material/material-layout.ts:436](https://github.com/mrjordia/lu
 
 > `optional` **uniformVisibility?**: `number`
 
-Defined in: [src/material/material-layout.ts:434](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L434)
+Defined in: [src/material/material-layout.ts:434](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L434)
 
 binding 8 参数 UBO 可见阶段，默认 VERTEX | FRAGMENT。

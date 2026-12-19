@@ -6,7 +6,7 @@
 
 # Class: OctreeNode
 
-Defined in: [src/core/spatial/octree.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L61)
+Defined in: [src/core/spatial/octree.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L61)
 
 松散八叉树节点（立方体区域：`min + size`）。
 
@@ -23,7 +23,7 @@ Defined in: [src/core/spatial/octree.ts:61](https://github.com/mrjordia/luli.js/
 
 > **new OctreeNode**(`minX`, `minY`, `minZ`, `size`, `depth`): `OctreeNode`
 
-Defined in: [src/core/spatial/octree.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L85)
+Defined in: [src/core/spatial/octree.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L85)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/core/spatial/octree.ts:85](https://github.com/mrjordia/luli.js/
 
 > **children**: `OctreeNode`[] \| `null` = `null`
 
-Defined in: [src/core/spatial/octree.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L74)
+Defined in: [src/core/spatial/octree.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L74)
 
 子节点（8 个）；`null` 表示叶子。
 
@@ -77,7 +77,7 @@ Defined in: [src/core/spatial/octree.ts:74](https://github.com/mrjordia/luli.js/
 
 > `readonly` **depth**: `number`
 
-Defined in: [src/core/spatial/octree.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L71)
+Defined in: [src/core/spatial/octree.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L71)
 
 节点深度（根为 0）。
 
@@ -87,7 +87,7 @@ Defined in: [src/core/spatial/octree.ts:71](https://github.com/mrjordia/luli.js/
 
 > **entries**: [`SpatialEntry`](../interfaces/SpatialEntry.md)[] = `[]`
 
-Defined in: [src/core/spatial/octree.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L76)
+Defined in: [src/core/spatial/octree.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L76)
 
 本节点持有的条目（仅叶子存条目）。
 
@@ -97,7 +97,7 @@ Defined in: [src/core/spatial/octree.ts:76](https://github.com/mrjordia/luli.js/
 
 > `readonly` **minX**: `number`
 
-Defined in: [src/core/spatial/octree.ts:63](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L63)
+Defined in: [src/core/spatial/octree.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L63)
 
 立方体区域最小角 X。
 
@@ -107,7 +107,7 @@ Defined in: [src/core/spatial/octree.ts:63](https://github.com/mrjordia/luli.js/
 
 > `readonly` **minY**: `number`
 
-Defined in: [src/core/spatial/octree.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L65)
+Defined in: [src/core/spatial/octree.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L65)
 
 立方体区域最小角 Y。
 
@@ -117,7 +117,7 @@ Defined in: [src/core/spatial/octree.ts:65](https://github.com/mrjordia/luli.js/
 
 > `readonly` **minZ**: `number`
 
-Defined in: [src/core/spatial/octree.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L67)
+Defined in: [src/core/spatial/octree.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L67)
 
 立方体区域最小角 Z。
 
@@ -127,7 +127,7 @@ Defined in: [src/core/spatial/octree.ts:67](https://github.com/mrjordia/luli.js/
 
 > `readonly` **size**: `number`
 
-Defined in: [src/core/spatial/octree.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L69)
+Defined in: [src/core/spatial/octree.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L69)
 
 区域边长。
 
@@ -139,7 +139,7 @@ Defined in: [src/core/spatial/octree.ts:69](https://github.com/mrjordia/luli.js/
 
 > **get** **centerX**(): `number`
 
-Defined in: [src/core/spatial/octree.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L94)
+Defined in: [src/core/spatial/octree.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L94)
 
 区域中心 X。
 
@@ -155,7 +155,7 @@ Defined in: [src/core/spatial/octree.ts:94](https://github.com/mrjordia/luli.js/
 
 > **get** **centerY**(): `number`
 
-Defined in: [src/core/spatial/octree.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L96)
+Defined in: [src/core/spatial/octree.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L96)
 
 区域中心 Y。
 
@@ -171,7 +171,7 @@ Defined in: [src/core/spatial/octree.ts:96](https://github.com/mrjordia/luli.js/
 
 > **get** **centerZ**(): `number`
 
-Defined in: [src/core/spatial/octree.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L98)
+Defined in: [src/core/spatial/octree.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L98)
 
 区域中心 Z。
 
@@ -185,7 +185,7 @@ Defined in: [src/core/spatial/octree.ts:98](https://github.com/mrjordia/luli.js/
 
 > **countNodes**(): `number`
 
-Defined in: [src/core/spatial/octree.ts:296](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L296)
+Defined in: [src/core/spatial/octree.ts:296](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L296)
 
 节点总数（诊断用）
 
@@ -199,7 +199,7 @@ Defined in: [src/core/spatial/octree.ts:296](https://github.com/mrjordia/luli.js
 
 > **insert**(`entry`, `maxDepth`, `maxItems`, `minNodeSize`): `void`
 
-Defined in: [src/core/spatial/octree.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L107)
+Defined in: [src/core/spatial/octree.ts:107](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L107)
 
 插入条目：按包围球中心下沉到合适子节点；超容量且未达限制时分裂。
 
@@ -239,7 +239,7 @@ Defined in: [src/core/spatial/octree.ts:107](https://github.com/mrjordia/luli.js
 
 > **queryAabb**(`minX`, `minY`, `minZ`, `maxX`, `maxY`, `maxZ`, `out`): `void`
 
-Defined in: [src/core/spatial/octree.ts:235](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L235)
+Defined in: [src/core/spatial/octree.ts:235](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L235)
 
 AABB 范围查询：把与查询盒相交的条目追加到 `out`。
 
@@ -297,7 +297,7 @@ AABB 范围查询：把与查询盒相交的条目追加到 `out`。
 
 > **queryFrustum**(`frustum`, `out`): `void`
 
-Defined in: [src/core/spatial/octree.ts:180](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L180)
+Defined in: [src/core/spatial/octree.ts:180](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L180)
 
 视锥查询：把可能可见的条目追加到 `out`（保守，不会漏）。
 
@@ -325,7 +325,7 @@ Defined in: [src/core/spatial/octree.ts:180](https://github.com/mrjordia/luli.js
 
 > **querySphere**(`cx`, `cy`, `cz`, `radius`, `out`): `void`
 
-Defined in: [src/core/spatial/octree.ts:203](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L203)
+Defined in: [src/core/spatial/octree.ts:203](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L203)
 
 球范围查询：把与查询球相交的条目追加到 `out`。
 
@@ -371,7 +371,7 @@ Defined in: [src/core/spatial/octree.ts:203](https://github.com/mrjordia/luli.js
 
 > **raycast**(`ray`, `out`): `void`
 
-Defined in: [src/core/spatial/octree.ts:265](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L265)
+Defined in: [src/core/spatial/octree.ts:265](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L265)
 
 射线查询：把与 AABB 粗命中的条目（含距离）追加到 `out`。
 
@@ -399,7 +399,7 @@ Defined in: [src/core/spatial/octree.ts:265](https://github.com/mrjordia/luli.js
 
 > **remove**(`entry`): `boolean`
 
-Defined in: [src/core/spatial/octree.ts:129](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/octree.ts#L129)
+Defined in: [src/core/spatial/octree.ts:129](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/octree.ts#L129)
 
 移除条目（借助 `entry.node` O(1) 定位，不折叠空节点）。
 

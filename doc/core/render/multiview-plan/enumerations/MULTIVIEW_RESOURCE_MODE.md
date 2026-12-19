@@ -6,7 +6,7 @@
 
 # Enumeration: MULTIVIEW\_RESOURCE\_MODE
 
-Defined in: [src/core/render/multiview-plan.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L43)
+Defined in: [src/core/render/multiview-plan.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L43)
 
 多视口资源共享策略（自动推导 / 强制共享 / 强制私有）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:43](https://github.com/mrjordia/l
 
 > **AUTO**: `"auto"`
 
-Defined in: [src/core/render/multiview-plan.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L45)
+Defined in: [src/core/render/multiview-plan.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L45)
 
 按条件自动推导（当前行为）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/multiview-plan.ts:45](https://github.com/mrjordia/l
 
 > **PRIVATE**: `"private"`
 
-Defined in: [src/core/render/multiview-plan.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L49)
+Defined in: [src/core/render/multiview-plan.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L49)
 
 强制不共享。
 
@@ -36,6 +36,6 @@ Defined in: [src/core/render/multiview-plan.ts:49](https://github.com/mrjordia/l
 
 > **SHARED**: `"shared"`
 
-Defined in: [src/core/render/multiview-plan.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L47)
+Defined in: [src/core/render/multiview-plan.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L47)
 
 强制共享（条件不满足时仍回退，并记录原因）。

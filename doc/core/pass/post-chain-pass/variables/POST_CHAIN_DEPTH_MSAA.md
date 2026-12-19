@@ -8,7 +8,7 @@
 
 > `const` **POST\_CHAIN\_DEPTH\_MSAA**: `"scene.depth.msaa"` = `'scene.depth.msaa'`
 
-Defined in: [src/core/pass/post-chain-pass.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/post-chain-pass.ts#L45)
+Defined in: [src/core/pass/post-chain-pass.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/post-chain-pass.ts#L45)
 
 MSAA 深度的**原始**外部资源名（S4）。
 

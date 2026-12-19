@@ -8,7 +8,7 @@
 
 > **estimatePassBandwidth**(`pass`, `resources`): `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-stats.ts#L94)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-stats.ts#L94)
 
 估算单 Pass 的带宽（字节/帧）。
 

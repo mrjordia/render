@@ -6,7 +6,7 @@
 
 # Interface: GltfGeometryBuildResult
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L44)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L44)
 
 glTF 几何构建结果。
 
@@ -16,7 +16,7 @@ glTF 几何构建结果。
 
 > **geometry**: [`AbstractGeometry`](../../../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L45)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L45)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:45](https://github.
 
 > **indexCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L50)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L50)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:50](https://github.
 
 > **meshIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L46)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L46)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:46](https://github.
 
 > **morphTargetCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L51)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L51)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:51](https://github.
 
 > **primitiveIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L47)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L47)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:47](https://github.
 
 > **skinned**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L48)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L48)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:48](https://github.
 
 > **vertexCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-geometry-builder.ts#L49)
+Defined in: [src/asset/formats/gltf/gltf-geometry-builder.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-geometry-builder.ts#L49)

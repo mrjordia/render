@@ -6,7 +6,7 @@
 
 # Enumeration: TOPOLOGY
 
-Defined in: [src/constant.ts:639](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L639)
+Defined in: [src/constant.ts:639](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L639)
 
 图元拓扑（对应 WebGPU `GPUPrimitiveTopology`）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:639](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **LINE\_LIST**: `"line-list"`
 
-Defined in: [src/constant.ts:641](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L641)
+Defined in: [src/constant.ts:641](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L641)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:641](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **LINE\_STRIP**: `"line-strip"`
 
-Defined in: [src/constant.ts:642](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L642)
+Defined in: [src/constant.ts:642](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L642)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:642](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **POINT\_LIST**: `"point-list"`
 
-Defined in: [src/constant.ts:640](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L640)
+Defined in: [src/constant.ts:640](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L640)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:640](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TRIANGLE\_LIST**: `"triangle-list"`
 
-Defined in: [src/constant.ts:643](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L643)
+Defined in: [src/constant.ts:643](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L643)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/constant.ts:643](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TRIANGLE\_STRIP**: `"triangle-strip"`
 
-Defined in: [src/constant.ts:644](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L644)
+Defined in: [src/constant.ts:644](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L644)

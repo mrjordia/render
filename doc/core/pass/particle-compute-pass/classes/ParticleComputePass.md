@@ -6,7 +6,7 @@
 
 # Class: ParticleComputePass
 
-Defined in: [src/core/pass/particle-compute-pass.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/particle-compute-pass.ts#L18)
+Defined in: [src/core/pass/particle-compute-pass.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/particle-compute-pass.ts#L18)
 
 GPU 粒子计算 Pass。
 
@@ -41,7 +41,7 @@ RenderPass 编码，因此几何 Pass 读取到的是本帧最新实例数据。
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -53,7 +53,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -65,7 +65,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: [`COMPUTE`](../../../../constant/enumerations/PASS_NAME.md#compute) = `PASS_NAME.COMPUTE`
 
-Defined in: [src/core/pass/particle-compute-pass.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/particle-compute-pass.ts#L19)
+Defined in: [src/core/pass/particle-compute-pass.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/particle-compute-pass.ts#L19)
 
 #### Overrides
 
@@ -77,7 +77,7 @@ Defined in: [src/core/pass/particle-compute-pass.ts:19](https://github.com/mrjor
 
 > `readonly` **priority**: [`COMPUTE`](../../../../constant/enumerations/PASS_PRIORITY.md#compute) = `PASS_PRIORITY.COMPUTE`
 
-Defined in: [src/core/pass/particle-compute-pass.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/particle-compute-pass.ts#L20)
+Defined in: [src/core/pass/particle-compute-pass.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/particle-compute-pass.ts#L20)
 
 #### Overrides
 
@@ -89,7 +89,7 @@ Defined in: [src/core/pass/particle-compute-pass.ts:20](https://github.com/mrjor
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L25)
+Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L25)
 
 #### Returns
 
@@ -105,7 +105,7 @@ Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.j
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L21)
+Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L21)
 
 #### Parameters
 
@@ -131,7 +131,7 @@ Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.j
 
 > **render**(`_renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/particle-compute-pass.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/particle-compute-pass.ts#L22)
+Defined in: [src/core/pass/particle-compute-pass.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/particle-compute-pass.ts#L22)
 
 #### Parameters
 

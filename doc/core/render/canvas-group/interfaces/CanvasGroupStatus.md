@@ -6,7 +6,7 @@
 
 # Interface: CanvasGroupStatus
 
-Defined in: [src/core/render/canvas-group.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L28)
+Defined in: [src/core/render/canvas-group.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L28)
 
 Canvas 组状态快照（共享目标所有权 / 参与者数量 / 显存估算等，用于诊断）。
 
@@ -16,7 +16,7 @@ Canvas 组状态快照（共享目标所有权 / 参与者数量 / 显存估算�
 
 > **format**: `string` \| `null`
 
-Defined in: [src/core/render/canvas-group.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L34)
+Defined in: [src/core/render/canvas-group.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L34)
 
 共享目标格式；未共享为 null。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/canvas-group.ts:34](https://github.com/mrjordia/lul
 
 > **height**: `number`
 
-Defined in: [src/core/render/canvas-group.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L37)
+Defined in: [src/core/render/canvas-group.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L37)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/core/render/canvas-group.ts:37](https://github.com/mrjordia/lul
 
 > **id**: `string`
 
-Defined in: [src/core/render/canvas-group.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L30)
+Defined in: [src/core/render/canvas-group.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L30)
 
 组 id（诊断/日志用；未共享时仍存在）。
 
@@ -44,7 +44,7 @@ Defined in: [src/core/render/canvas-group.ts:30](https://github.com/mrjordia/lul
 
 > **memory**: [`SharedTargetMemory`](SharedTargetMemory.md)
 
-Defined in: [src/core/render/canvas-group.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L45)
+Defined in: [src/core/render/canvas-group.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L45)
 
 共享目标显存估算（字节）。
 
@@ -54,7 +54,7 @@ Defined in: [src/core/render/canvas-group.ts:45](https://github.com/mrjordia/lul
 
 > **participantCount**: `number`
 
-Defined in: [src/core/render/canvas-group.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L43)
+Defined in: [src/core/render/canvas-group.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L43)
 
 当前共享参与者数量。
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/canvas-group.ts:43](https://github.com/mrjordia/lul
 
 > **revision**: `number`
 
-Defined in: [src/core/render/canvas-group.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L41)
+Defined in: [src/core/render/canvas-group.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L41)
 
 共享目标创建/重建次数（每次 create 或尺寸变化 +1）。
 
@@ -74,7 +74,7 @@ Defined in: [src/core/render/canvas-group.ts:41](https://github.com/mrjordia/lul
 
 > **sampleCount**: `number`
 
-Defined in: [src/core/render/canvas-group.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L39)
+Defined in: [src/core/render/canvas-group.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L39)
 
 共享目标采样数；未共享为 0。
 
@@ -84,7 +84,7 @@ Defined in: [src/core/render/canvas-group.ts:39](https://github.com/mrjordia/lul
 
 > **shared**: `boolean`
 
-Defined in: [src/core/render/canvas-group.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L32)
+Defined in: [src/core/render/canvas-group.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L32)
 
 当前是否持有共享场景目标。
 
@@ -94,6 +94,6 @@ Defined in: [src/core/render/canvas-group.ts:32](https://github.com/mrjordia/lul
 
 > **width**: `number`
 
-Defined in: [src/core/render/canvas-group.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/canvas-group.ts#L36)
+Defined in: [src/core/render/canvas-group.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/canvas-group.ts#L36)
 
 共享目标宽度；未共享为 0。

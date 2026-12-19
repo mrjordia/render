@@ -6,7 +6,7 @@
 
 # Class: GroupPresenter
 
-Defined in: [src/core/render/group-presenter.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/group-presenter.ts#L20)
+Defined in: [src/core/render/group-presenter.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/group-presenter.ts#L20)
 
 把「共享 HDR 组的最终输出」从视口的 Pass 管线中拿出来，改由组统一执行：
 
@@ -35,7 +35,7 @@ Defined in: [src/core/render/group-presenter.ts:20](https://github.com/mrjordia/
 
 > **get** **presentedThisFrame**(): `boolean`
 
-Defined in: [src/core/render/group-presenter.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/group-presenter.ts#L36)
+Defined in: [src/core/render/group-presenter.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/group-presenter.ts#L36)
 
 本帧是否已执行组级输出（诊断 / 安全网用）。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/render/group-presenter.ts:36](https://github.com/mrjordia/
 
 > **beginFrame**(): `void`
 
-Defined in: [src/core/render/group-presenter.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/group-presenter.ts#L31)
+Defined in: [src/core/render/group-presenter.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/group-presenter.ts#L31)
 
 每帧开始：复位「本帧已输出」标记。
 
@@ -63,7 +63,7 @@ Defined in: [src/core/render/group-presenter.ts:31](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/group-presenter.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/group-presenter.ts#L92)
+Defined in: [src/core/render/group-presenter.ts:92](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/group-presenter.ts#L92)
 
 销毁组级输出 Pass 与队列。
 
@@ -77,7 +77,7 @@ Defined in: [src/core/render/group-presenter.ts:92](https://github.com/mrjordia/
 
 > **present**(`renderer`, `plan`, `viewports`): `boolean`
 
-Defined in: [src/core/render/group-presenter.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/group-presenter.ts#L48)
+Defined in: [src/core/render/group-presenter.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/group-presenter.ts#L48)
 
 执行组级最终输出。
 

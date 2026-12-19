@@ -6,7 +6,7 @@
 
 # Interface: AudioAssetOptions
 
-Defined in: [src/asset/asset-types.ts:122](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L122)
+Defined in: [src/asset/asset-types.ts:122](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L122)
 
 音频资产选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-types.ts:122](https://github.com/mrjordia/luli.js/b
 
 > `optional` **crossOrigin?**: `string`
 
-Defined in: [src/asset/asset-types.ts:128](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L128)
+Defined in: [src/asset/asset-types.ts:128](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L128)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-types.ts:128](https://github.com/mrjordia/luli.js/b
 
 > `optional` **fallback?**: `"reject"` \| `"silent"`
 
-Defined in: [src/asset/asset-types.ts:130](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L130)
+Defined in: [src/asset/asset-types.ts:130](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L130)
 
 加载失败策略，默认 'reject'
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/asset-types.ts:130](https://github.com/mrjordia/luli.js/b
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:126](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L126)
+Defined in: [src/asset/asset-types.ts:126](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L126)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/asset-types.ts:126](https://github.com/mrjordia/luli.js/b
 
 > `optional` **preload?**: `"none"` \| `"auto"` \| `"metadata"`
 
-Defined in: [src/asset/asset-types.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L125)
+Defined in: [src/asset/asset-types.ts:125](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L125)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/asset/asset-types.ts:125](https://github.com/mrjordia/luli.js/b
 
 > `optional` **streaming?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:124](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L124)
+Defined in: [src/asset/asset-types.ts:124](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L124)
 
 true 使用 HTMLAudioElement 流式播放；false 解码为 AudioBuffer，默认 false
 
@@ -60,4 +60,4 @@ true 使用 HTMLAudioElement 流式播放；false 解码为 AudioBuffer，默认
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/asset/asset-types.ts:127](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L127)
+Defined in: [src/asset/asset-types.ts:127](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L127)

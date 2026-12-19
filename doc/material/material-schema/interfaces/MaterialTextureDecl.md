@@ -6,7 +6,7 @@
 
 # Interface: MaterialTextureDecl
 
-Defined in: [src/material/material-schema.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L103)
+Defined in: [src/material/material-schema.ts:103](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L103)
 
 单个自定义贴图槽声明。
 
@@ -16,7 +16,7 @@ Defined in: [src/material/material-schema.ts:103](https://github.com/mrjordia/lu
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/material/material-schema.ts:123](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L123)
+Defined in: [src/material/material-schema.ts:123](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L123)
 
 输入颜色空间元数据（默认 undefined）。
 
@@ -31,7 +31,7 @@ Defined in: [src/material/material-schema.ts:123](https://github.com/mrjordia/lu
 
 > `optional` **kind?**: [`MaterialTextureKind`](../type-aliases/MaterialTextureKind.md)
 
-Defined in: [src/material/material-schema.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L105)
+Defined in: [src/material/material-schema.ts:105](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L105)
 
 贴图维度，默认 `'2d'`。
 
@@ -41,7 +41,7 @@ Defined in: [src/material/material-schema.ts:105](https://github.com/mrjordia/lu
 
 > `optional` **sampler?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUSamplerDescriptor`\>
 
-Defined in: [src/material/material-schema.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L115)
+Defined in: [src/material/material-schema.ts:115](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L115)
 
 可选自定义采样器描述；省略 / null 时使用 group 3 binding 1 的默认共享采样器。
 
@@ -56,6 +56,6 @@ Defined in: [src/material/material-schema.ts:115](https://github.com/mrjordia/lu
 
 > `optional` **texture?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractTexture`](../../../texture/abstract-texture/classes/AbstractTexture.md)\<[`TextureCreateOptions`](../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>\>
 
-Defined in: [src/material/material-schema.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L107)
+Defined in: [src/material/material-schema.ts:107](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L107)
 
 贴图资源；缺失时回退引擎默认空纹理。材质不拥有该贴图。

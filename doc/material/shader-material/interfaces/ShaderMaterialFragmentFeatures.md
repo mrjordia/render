@@ -6,7 +6,7 @@
 
 # Interface: ShaderMaterialFragmentFeatures
 
-Defined in: [src/material/shader-material.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L83)
+Defined in: [src/material/shader-material.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L83)
 
 `ShaderMaterial` 片元阶段可选引擎特性声明。
 
@@ -16,7 +16,7 @@ Defined in: [src/material/shader-material.ts:83](https://github.com/mrjordia/lul
 
 > `optional` **clipping?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L90)
+Defined in: [src/material/shader-material.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L90)
 
 是否启用裁剪平面（根据实际 `clipPlanes` / `localClipPlanes` 追加 `USE_CLIP_PLANES_*`）
 
@@ -26,7 +26,7 @@ Defined in: [src/material/shader-material.ts:90](https://github.com/mrjordia/lul
 
 > `optional` **colorOutput?**: `"engine"` \| `"raw"`
 
-Defined in: [src/material/shader-material.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L98)
+Defined in: [src/material/shader-material.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L98)
 
 最终输出颜色空间处理方式，默认 `'engine'`：
 - `'engine'`：引擎按 `MaterialShaderContext` 注入 `OUTPUT_HDR` / `OUTPUT_TONEMAP` / `OUTPUT_SRGB`，
@@ -40,7 +40,7 @@ Defined in: [src/material/shader-material.ts:98](https://github.com/mrjordia/lul
 
 > `optional` **fog?**: `boolean`
 
-Defined in: [src/material/shader-material.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L88)
+Defined in: [src/material/shader-material.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L88)
 
 是否启用雾效（`USE_FOG`；需用户 shader 通过公共 fog chunk 调用 `applyFog`）。
 受材质 `fogEnabled` 属性控制（默认 `true`，构造后通过 setter 修改）。

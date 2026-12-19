@@ -6,7 +6,7 @@
 
 # Class: Geometry
 
-Defined in: [src/math/geometry.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L36)
+Defined in: [src/math/geometry.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L36)
 
 几何计算工具集（静态方法）。
 
@@ -31,7 +31,7 @@ Defined in: [src/math/geometry.ts:36](https://github.com/mrjordia/luli.js/blob/a
 
 > `static` **aabbFrustumIntersect**(`worldMatrix`, `halfExt`, `frustum`): `boolean`
 
-Defined in: [src/math/geometry.ts:56](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L56)
+Defined in: [src/math/geometry.ts:56](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L56)
 
 判断带世界变换的 AABB 是否与视锥相交（保守测试）。
 
@@ -72,7 +72,7 @@ AABB 以「世界矩阵 + 半边长」隐式表达；对 6 个裁剪面逐一做
 
 > `static` **computeAabbFromPositions**(`positions`, `out`): [`Aabb`](../../aabb/classes/Aabb.md)
 
-Defined in: [src/math/geometry.ts:198](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L198)
+Defined in: [src/math/geometry.ts:198](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L198)
 
 由顶点位置数组计算轴对齐包围盒（AABB）。
 
@@ -102,7 +102,7 @@ Defined in: [src/math/geometry.ts:198](https://github.com/mrjordia/luli.js/blob/
 
 > `static` **computeBoundingSphereFromPositions**(`positions`, `out`): [`Sphere`](../../sphere/classes/Sphere.md)
 
-Defined in: [src/math/geometry.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L91)
+Defined in: [src/math/geometry.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L91)
 
 由顶点位置数组计算包围球。
 
@@ -136,7 +136,7 @@ Defined in: [src/math/geometry.ts:91](https://github.com/mrjordia/luli.js/blob/a
 
 > `static` **computeBoundingSphereFromVectors**(`points`, `out`): [`Sphere`](../../sphere/classes/Sphere.md)
 
-Defined in: [src/math/geometry.ts:142](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L142)
+Defined in: [src/math/geometry.ts:142](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L142)
 
 由一组点计算包围球。
 
@@ -170,7 +170,7 @@ Defined in: [src/math/geometry.ts:142](https://github.com/mrjordia/luli.js/blob/
 
 > `static` **frustumContainsSphere**(`frustum`, `sphere`): `boolean`
 
-Defined in: [src/math/geometry.ts:182](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/geometry.ts#L182)
+Defined in: [src/math/geometry.ts:182](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/geometry.ts#L182)
 
 判断球是否在视锥内（保守，用于剔除粗筛）。
 

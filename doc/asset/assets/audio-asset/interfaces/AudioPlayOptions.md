@@ -6,7 +6,7 @@
 
 # Interface: AudioPlayOptions
 
-Defined in: [src/asset/assets/audio-asset.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L8)
+Defined in: [src/asset/assets/audio-asset.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L8)
 
 音频播放选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/assets/audio-asset.ts:8](https://github.com/mrjordia/luli
 
 > `optional` **destination?**: `AudioNode`
 
-Defined in: [src/asset/assets/audio-asset.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L17)
+Defined in: [src/asset/assets/audio-asset.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L17)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/assets/audio-asset.ts:17](https://github.com/mrjordia/lul
 
 > `optional` **fadeIn?**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L16)
+Defined in: [src/asset/assets/audio-asset.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L16)
 
 淡入时长（秒）
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/assets/audio-asset.ts:16](https://github.com/mrjordia/lul
 
 > `optional` **loop?**: `boolean`
 
-Defined in: [src/asset/assets/audio-asset.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L9)
+Defined in: [src/asset/assets/audio-asset.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L9)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/assets/audio-asset.ts:9](https://github.com/mrjordia/luli
 
 > `optional` **offset?**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L14)
+Defined in: [src/asset/assets/audio-asset.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L14)
 
 起始时间（秒）
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/assets/audio-asset.ts:14](https://github.com/mrjordia/lul
 
 > `optional` **playbackRate?**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L12)
+Defined in: [src/asset/assets/audio-asset.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L12)
 
 ***
 
@@ -60,6 +60,6 @@ Defined in: [src/asset/assets/audio-asset.ts:12](https://github.com/mrjordia/lul
 
 > `optional` **volume?**: `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/audio-asset.ts#L11)
+Defined in: [src/asset/assets/audio-asset.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/audio-asset.ts#L11)
 
 0~1

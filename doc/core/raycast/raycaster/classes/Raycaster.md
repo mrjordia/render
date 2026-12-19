@@ -6,7 +6,7 @@
 
 # Class: Raycaster
 
-Defined in: [src/core/raycast/raycaster.ts:68](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L68)
+Defined in: [src/core/raycast/raycaster.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L68)
 
 射线查询器：把"世界射线"变成"最近命中 / 全部命中"。
 
@@ -39,7 +39,7 @@ Defined in: [src/core/raycast/raycaster.ts:68](https://github.com/mrjordia/luli.
 
 > **new Raycaster**(`scene`, `options?`, `registry?`): `Raycaster`
 
-Defined in: [src/core/raycast/raycaster.ts:103](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L103)
+Defined in: [src/core/raycast/raycaster.ts:103](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L103)
 
 #### Parameters
 
@@ -71,7 +71,7 @@ Defined in: [src/core/raycast/raycaster.ts:103](https://github.com/mrjordia/luli
 
 > `readonly` **intersectors**: [`IntersectorRegistry`](../../intersector-registry/classes/IntersectorRegistry.md)
 
-Defined in: [src/core/raycast/raycaster.ts:73](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L73)
+Defined in: [src/core/raycast/raycaster.ts:73](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L73)
 
 相交器注册表（实例级扩展点）
 
@@ -81,7 +81,7 @@ Defined in: [src/core/raycast/raycaster.ts:73](https://github.com/mrjordia/luli.
 
 > **destroy**(): `void`
 
-Defined in: [src/core/raycast/raycaster.ts:234](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L234)
+Defined in: [src/core/raycast/raycaster.ts:234](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L234)
 
 释放内部缓存（不会销毁场景或组件）
 
@@ -95,7 +95,7 @@ Defined in: [src/core/raycast/raycaster.ts:234](https://github.com/mrjordia/luli
 
 > **intersectComponent**(`component`, `ray`, `options?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: [src/core/raycast/raycaster.ts:204](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L204)
+Defined in: [src/core/raycast/raycaster.ts:204](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L204)
 
 对单个组件做窄相位判定（**不做** `pickable` / 可见性过滤）。
 
@@ -131,7 +131,7 @@ Defined in: [src/core/raycast/raycaster.ts:204](https://github.com/mrjordia/luli
 
 > **pick**(`ray`, `options?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: [src/core/raycast/raycaster.ts:131](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L131)
+Defined in: [src/core/raycast/raycaster.ts:131](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L131)
 
 查询最近的一次命中。
 
@@ -161,7 +161,7 @@ Defined in: [src/core/raycast/raycaster.ts:131](https://github.com/mrjordia/luli
 
 > **pickAll**(`ray`, `options?`, `out?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md)[]
 
-Defined in: [src/core/raycast/raycaster.ts:166](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L166)
+Defined in: [src/core/raycast/raycaster.ts:166](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L166)
 
 查询全部命中（默认按距离升序，可截断）。
 
@@ -197,7 +197,7 @@ Defined in: [src/core/raycast/raycaster.ts:166](https://github.com/mrjordia/luli
 
 > **setOptions**(`options`): `this`
 
-Defined in: [src/core/raycast/raycaster.ts:228](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycaster.ts#L228)
+Defined in: [src/core/raycast/raycaster.ts:228](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycaster.ts#L228)
 
 修改默认选项（影响后续所有调用）。
 

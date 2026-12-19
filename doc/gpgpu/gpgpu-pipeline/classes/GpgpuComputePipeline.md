@@ -6,7 +6,7 @@
 
 # Class: GpgpuComputePipeline
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L43)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L43)
 
 管线句柄：一次 `GpgpuPipelineCache.get()` 的结果。
 持有底层 `GPUComputePipelineResource`（设备恢复时自动重建）。
@@ -17,7 +17,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:43](https://github.com/mrjordia/luli.js
 
 > **new GpgpuComputePipeline**(`key`, `name`, `code`, `entryPoint`, `workgroupSize`, `resource`, `layout`): `GpgpuComputePipeline`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L53)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L53)
 
 #### Parameters
 
@@ -59,7 +59,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:53](https://github.com/mrjordia/luli.js
 
 > `readonly` **code**: `string`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L46)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L46)
 
 ***
 
@@ -67,7 +67,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:46](https://github.com/mrjordia/luli.js
 
 > `readonly` **entryPoint**: `string`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L47)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L47)
 
 ***
 
@@ -75,7 +75,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:47](https://github.com/mrjordia/luli.js
 
 > `readonly` **key**: `string`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L44)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L44)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:44](https://github.com/mrjordia/luli.js
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L45)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L45)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:45](https://github.com/mrjordia/luli.js
 
 > `readonly` **workgroupSize**: [`GpgpuWorkgroupSize`](../type-aliases/GpgpuWorkgroupSize.md)
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L48)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L48)
 
 ## Accessors
 
@@ -101,7 +101,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:48](https://github.com/mrjordia/luli.js
 
 > **get** **bindGroupCount**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:86](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L86)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L86)
 
 布局组数：显式布局按描述；auto 布局至少 1 组
 
@@ -117,7 +117,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:86](https://github.com/mrjordia/luli.js
 
 > **get** **hasExplicitLayout**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L81)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L81)
 
 是否使用显式布局（false 表示 `layout: 'auto'`）
 
@@ -133,7 +133,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:81](https://github.com/mrjordia/luli.js
 
 > **get** **pipeline**(): `GPUComputePipeline`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L71)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L71)
 
 ##### Returns
 
@@ -147,7 +147,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:71](https://github.com/mrjordia/luli.js
 
 > **get** **revision**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L76)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L76)
 
 资源版本号（设备恢复后自增）
 
@@ -161,7 +161,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:76](https://github.com/mrjordia/luli.js
 
 > **bindGroupLayout**(`group?`): `GPUBindGroupLayout`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L94)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L94)
 
 取得 `@group` 布局。
 显式布局走 `GpgpuBindingLayout`；auto 布局向管线查询。
@@ -182,7 +182,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:94](https://github.com/mrjordia/luli.js
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:104](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L104)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:104](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L104)
 
 释放底层管线资源（布局由缓存统一持有并释放）
 
@@ -196,7 +196,7 @@ Defined in: [src/gpgpu/gpgpu-pipeline.ts:104](https://github.com/mrjordia/luli.j
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-pipeline.ts:99](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-pipeline.ts#L99)
+Defined in: [src/gpgpu/gpgpu-pipeline.ts:99](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-pipeline.ts#L99)
 
 手动重建底层管线（设备恢复演练 / 布局变化后）
 

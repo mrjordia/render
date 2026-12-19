@@ -8,6 +8,6 @@
 
 > `const` **CLIP\_CAP\_FILL\_RENDER\_ORDER**: `1001` = `1001`
 
-Defined in: [src/constant.ts:520](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L520)
+Defined in: [src/constant.ts:520](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L520)
 
 裁剪封口填充（cap）趟的绘制顺序（模板相等填充，紧随 mask 趟）。

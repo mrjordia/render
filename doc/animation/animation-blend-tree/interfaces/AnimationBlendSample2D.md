@@ -6,7 +6,7 @@
 
 # Interface: AnimationBlendSample2D
 
-Defined in: [src/animation/animation-blend-tree.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L16)
+Defined in: [src/animation/animation-blend-tree.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L16)
 
 二维混合采样项（二维坐标 + 姿态）。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-blend-tree.ts:16](https://github.com/mrjord
 
 > **clip**: [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/animation/animation-blend-tree.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L19)
+Defined in: [src/animation/animation-blend-tree.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L19)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-blend-tree.ts:19](https://github.com/mrjord
 
 > **x**: `number`
 
-Defined in: [src/animation/animation-blend-tree.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L17)
+Defined in: [src/animation/animation-blend-tree.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L17)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/animation/animation-blend-tree.ts:17](https://github.com/mrjord
 
 > **y**: `number`
 
-Defined in: [src/animation/animation-blend-tree.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L18)
+Defined in: [src/animation/animation-blend-tree.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L18)

@@ -6,7 +6,7 @@
 
 # Enumeration: RG\_COMPILE\_ERROR
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:206](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L206)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:206](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L206)
 
 编译错误码。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:206](https://github.com/m
 
 > **CYCLE**: `"cycle"`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:216](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L216)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:216](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L216)
 
 Pass 依赖存在环。
 
@@ -26,7 +26,7 @@ Pass 依赖存在环。
 
 > **DUPLICATE\_PASS**: `"duplicate-pass"`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:210](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L210)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:210](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L210)
 
 Pass 重复声明。
 
@@ -36,7 +36,7 @@ Pass 重复声明。
 
 > **DUPLICATE\_RESOURCE**: `"duplicate-resource"`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:208](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L208)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:208](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L208)
 
 资源重复声明。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:208](https://github.com/m
 
 > **UNKNOWN\_PASS\_AFTER**: `"unknown-pass-after"`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:214](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L214)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:214](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L214)
 
 `after` 引用了不存在的 Pass。
 
@@ -56,6 +56,6 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:214](https://github.com/m
 
 > **UNKNOWN\_RESOURCE**: `"unknown-resource"`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:212](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L212)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:212](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L212)
 
 引用了未声明的资源。

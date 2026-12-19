@@ -8,6 +8,6 @@
 
 > `const` **DEFAULT\_POINT\_RADIUS**: `0.5` = `0.5`
 
-Defined in: [src/core/raycast/raycast-options.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/raycast-options.ts#L83)
+Defined in: [src/core/raycast/raycast-options.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/raycast-options.ts#L83)
 
 无屏幕上下文时点命中的默认半径（世界单位）

@@ -6,7 +6,7 @@
 
 # Class: ShaderManager
 
-Defined in: [src/shader/shader-manager.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-manager.ts#L15)
+Defined in: [src/shader/shader-manager.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-manager.ts#L15)
 
 着色器管理器：编译 / 缓存 GPU 着色器模块（含 WGSL 预处理与公共资源）。
 
@@ -33,7 +33,7 @@ Defined in: [src/shader/shader-manager.ts:15](https://github.com/mrjordia/luli.j
 
 > `static` **get**(`shaderNames`, `defines?`, `shaderPublic?`): `string`
 
-Defined in: [src/shader/shader-manager.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-manager.ts#L24)
+Defined in: [src/shader/shader-manager.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-manager.ts#L24)
 
 #### Parameters
 
@@ -59,7 +59,7 @@ Defined in: [src/shader/shader-manager.ts:24](https://github.com/mrjordia/luli.j
 
 > `static` **has**(`name`): `boolean`
 
-Defined in: [src/shader/shader-manager.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-manager.ts#L41)
+Defined in: [src/shader/shader-manager.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-manager.ts#L41)
 
 是否已注册指定着色器（用于外部着色器注册的前置校验）
 
@@ -79,7 +79,7 @@ Defined in: [src/shader/shader-manager.ts:41](https://github.com/mrjordia/luli.j
 
 > `static` **initialize**(): `void`
 
-Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-manager.ts#L18)
+Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-manager.ts#L18)
 
 #### Returns
 
@@ -91,7 +91,7 @@ Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.j
 
 > `static` **registerShader**(`name`, `shader`): `void`
 
-Defined in: [src/shader/shader-manager.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-manager.ts#L46)
+Defined in: [src/shader/shader-manager.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-manager.ts#L46)
 
 #### Parameters
 

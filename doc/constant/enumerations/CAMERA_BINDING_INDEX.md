@@ -6,7 +6,7 @@
 
 # Enumeration: CAMERA\_BINDING\_INDEX
 
-Defined in: [src/constant.ts:447](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L447)
+Defined in: [src/constant.ts:447](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L447)
 
 Camera BindGroup（`@group(0)`）内的 binding 索引。
 
@@ -16,7 +16,7 @@ Camera BindGroup（`@group(0)`）内的 binding 索引。
 
 > **FOG**: `1`
 
-Defined in: [src/constant.ts:454](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L454)
+Defined in: [src/constant.ts:454](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L454)
 
 雾参数 UBO。
 放在 camera 组内而不是新增 bind group：默认 `maxBindGroups = 4`
@@ -28,7 +28,7 @@ Defined in: [src/constant.ts:454](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **OUTPUT**: `2`
 
-Defined in: [src/constant.ts:456](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L456)
+Defined in: [src/constant.ts:456](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L456)
 
 输出变换 UBO：exposure / toneMapping / flags（16B）
 
@@ -38,4 +38,4 @@ Defined in: [src/constant.ts:456](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **VIEW\_PROJECTION\_MATRIX**: `0`
 
-Defined in: [src/constant.ts:448](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L448)
+Defined in: [src/constant.ts:448](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L448)

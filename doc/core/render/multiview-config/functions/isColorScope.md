@@ -8,7 +8,7 @@
 
 > **isColorScope**(`value`): `value is COLOR_SCOPE`
 
-Defined in: [src/core/render/multiview-config.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-config.ts#L67)
+Defined in: [src/core/render/multiview-config.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-config.ts#L67)
 
 判断值是否为合法的颜色作用域。
 

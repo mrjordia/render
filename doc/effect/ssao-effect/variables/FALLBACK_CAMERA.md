@@ -8,7 +8,7 @@
 
 > `const` **FALLBACK\_CAMERA**: `Readonly`\<[`RGPostCamera`](../../../core/frame-graph/frame-graph-types/interfaces/RGPostCamera.md)\>
 
-Defined in: [src/effect/ssao-effect.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/effect/ssao-effect.ts#L87)
+Defined in: [src/effect/ssao-effect.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/effect/ssao-effect.ts#L87)
 
 拿不到相机参数时的兜底值（near/far 与常见场景一致，fov 53°）。
 

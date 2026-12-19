@@ -8,6 +8,6 @@
 
 > `const` **PARTICLE\_GPU\_WORKGROUP\_SIZE**: `64` = `64`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L29)
+Defined in: [src/particle/particle-gpu-simulator.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L29)
 
 计算着色器 workgroup 大小（与 `compute.wgsl` 的 `@workgroup_size` 一致）。

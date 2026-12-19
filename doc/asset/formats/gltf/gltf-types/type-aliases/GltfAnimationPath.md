@@ -8,6 +8,6 @@
 
 > **GltfAnimationPath** = `"translation"` \| `"rotation"` \| `"scale"` \| `"weights"`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:204](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L204)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:204](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L204)
 
 glTF 动画目标路径（translation / rotation / scale / weights）。

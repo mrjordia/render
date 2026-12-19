@@ -6,7 +6,7 @@
 
 # Interface: Asset
 
-Defined in: [src/asset/asset-types.ts:78](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L78)
+Defined in: [src/asset/asset-types.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L78)
 
 可加载资产的最小契约。
 为避免与 AbstractResource.type 冲突，使用 assetType / assetKey。
@@ -26,7 +26,7 @@ Defined in: [src/asset/asset-types.ts:78](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **assetKey**: `string`
 
-Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L79)
+Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L79)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/asset-types.ts:79](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **assetType**: [`ASSET_TYPE`](../enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L80)
+Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L80)
 
 ## Methods
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/asset-types.ts:80](https://github.com/mrjordia/luli.js/bl
 
 > **release**(): `void`
 
-Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L82)
+Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L82)
 
 #### Returns
 
@@ -54,7 +54,7 @@ Defined in: [src/asset/asset-types.ts:82](https://github.com/mrjordia/luli.js/bl
 
 > **retain**(): `this`
 
-Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L81)
+Defined in: [src/asset/asset-types.ts:81](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L81)
 
 #### Returns
 

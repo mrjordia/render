@@ -6,7 +6,7 @@
 
 # Interface: OutputConfigMismatch
 
-Defined in: [src/core/render/multiview-plan.ts:243](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L243)
+Defined in: [src/core/render/multiview-plan.ts:243](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L243)
 
 输出参数不一致的结构化明细（契约 C6）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:243](https://github.com/mrjordia/
 
 > **actual**: `string` \| `number` \| `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:249](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L249)
+Defined in: [src/core/render/multiview-plan.ts:249](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L249)
 
 该视口的实际值。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/multiview-plan.ts:249](https://github.com/mrjordia/
 
 > **expected**: `string` \| `number` \| `boolean`
 
-Defined in: [src/core/render/multiview-plan.ts:247](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L247)
+Defined in: [src/core/render/multiview-plan.ts:247](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L247)
 
 参考视口（组内首个）的值。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/multiview-plan.ts:247](https://github.com/mrjordia/
 
 > **field**: `"mode"` \| `"workingColorSpace"` \| `"outputColorSpace"` \| `"hdrFormat"` \| `"toneMapping"` \| `"exposure"` \| `"dither"`
 
-Defined in: [src/core/render/multiview-plan.ts:245](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L245)
+Defined in: [src/core/render/multiview-plan.ts:245](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L245)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/core/render/multiview-plan.ts:245](https://github.com/mrjordia/
 
 > **viewId**: `string`
 
-Defined in: [src/core/render/multiview-plan.ts:244](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L244)
+Defined in: [src/core/render/multiview-plan.ts:244](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L244)

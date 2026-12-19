@@ -6,7 +6,7 @@
 
 # Interface: VertexBuffer
 
-Defined in: [src/geometry/vertex-input-bundle.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L55)
+Defined in: [src/geometry/vertex-input-bundle.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L55)
 
 顶点缓冲（`GPUBuffer` + 字节长度）。
 
@@ -16,7 +16,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:55](https://github.com/mrjordia
 
 > **byteLength**: `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L57)
+Defined in: [src/geometry/vertex-input-bundle.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L57)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/geometry/vertex-input-bundle.ts:57](https://github.com/mrjordia
 
 > **gpuBuffer**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUBuffer`\>
 
-Defined in: [src/geometry/vertex-input-bundle.ts:56](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L56)
+Defined in: [src/geometry/vertex-input-bundle.ts:56](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L56)

@@ -8,7 +8,7 @@
 
 > **packSh9ToVec4**(`sh`): `Float32Array`
 
-Defined in: [src/environment/sh9.ts:154](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/sh9.ts#L154)
+Defined in: [src/environment/sh9.ts:154](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/sh9.ts#L154)
 
 给 shader 用的 9 × vec4 打包（rgb + 1 个填充，便于直接 memcpy 到 UBO）。
 

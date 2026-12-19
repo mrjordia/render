@@ -6,7 +6,7 @@
 
 # Interface: GltfPbrMetallicRoughness
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:249](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L249)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:249](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L249)
 
 glTF PBR 金属度-粗糙度材质参数。
 
@@ -20,7 +20,7 @@ glTF PBR 金属度-粗糙度材质参数。
 
 > `optional` **baseColorFactor?**: `number`[]
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:250](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L250)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:250](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L250)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:250](https://github.com/mrjord
 
 > `optional` **baseColorTexture?**: [`GltfTextureInfo`](GltfTextureInfo.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:251](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L251)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:251](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L251)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:251](https://github.com/mrjord
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > `optional` **metallicFactor?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:252](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L252)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:252](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L252)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:252](https://github.com/mrjord
 
 > `optional` **metallicRoughnessTexture?**: [`GltfTextureInfo`](GltfTextureInfo.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:254](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L254)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:254](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L254)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:254](https://github.com/mrjord
 
 > `optional` **roughnessFactor?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:253](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L253)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:253](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L253)

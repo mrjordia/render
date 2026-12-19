@@ -6,7 +6,7 @@
 
 # Class: SkeletonComponent
 
-Defined in: [src/animation/skeleton-component.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L12)
+Defined in: [src/animation/skeleton-component.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L12)
 
 骨骼组件：为蒙皮网格提供骨骼层级与动画目标（骨骼世界矩阵 / 调色板）。
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/skeleton-component.ts:12](https://github.com/mrjordia
 
 > **new SkeletonComponent**(`skeleton`, `config?`): `SkeletonComponent`
 
-Defined in: [src/animation/skeleton-component.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L28)
+Defined in: [src/animation/skeleton-component.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L28)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/skeleton-component.ts:28](https://github.com/mrjordia
 
 > `readonly` **boneCount**: `number`
 
-Defined in: [src/animation/skeleton-component.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L15)
+Defined in: [src/animation/skeleton-component.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L15)
 
 实际骨骼数量（调色板有效区间）
 
@@ -56,7 +56,7 @@ Defined in: [src/animation/skeleton-component.ts:15](https://github.com/mrjordia
 
 > `readonly` **boneWorldMatrices**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)[]
 
-Defined in: [src/animation/skeleton-component.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L17)
+Defined in: [src/animation/skeleton-component.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L17)
 
 模型空间下的骨骼世界矩阵数组
 
@@ -66,7 +66,7 @@ Defined in: [src/animation/skeleton-component.ts:17](https://github.com/mrjordia
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > **needUpdate**: `boolean` = `true`
 
-Defined in: [src/animation/skeleton-component.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L26)
+Defined in: [src/animation/skeleton-component.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L26)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/animation/skeleton-component.ts:26](https://github.com/mrjordia
 
 > `readonly` **skeleton**: [`Skeleton`](../../skeleton/classes/Skeleton.md)
 
-Defined in: [src/animation/skeleton-component.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L13)
+Defined in: [src/animation/skeleton-component.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L13)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [src/animation/skeleton-component.ts:13](https://github.com/mrjordia
 
 > `readonly` **skinPalette**: `Float32Array`
 
-Defined in: [src/animation/skeleton-component.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L19)
+Defined in: [src/animation/skeleton-component.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L19)
 
 蒙皮矩阵调色板（列主序 mat4 数组），直接供 GPU 使用
 
@@ -140,7 +140,7 @@ Defined in: [src/animation/skeleton-component.ts:19](https://github.com/mrjordia
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -154,7 +154,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **bufferResource**(): [`GPUBufferResource`](../../../core/resource/gpu-buffer-resource/classes/GPUBufferResource.md)
 
-Defined in: [src/animation/skeleton-component.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L57)
+Defined in: [src/animation/skeleton-component.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L57)
 
 获取 GPU 缓冲区，懒加载创建
 
@@ -168,7 +168,7 @@ Defined in: [src/animation/skeleton-component.ts:57](https://github.com/mrjordia
 
 > **destroy**(): `void`
 
-Defined in: [src/animation/skeleton-component.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L95)
+Defined in: [src/animation/skeleton-component.ts:95](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L95)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -187,7 +187,7 @@ Defined in: [src/animation/skeleton-component.ts:95](https://github.com/mrjordia
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -209,7 +209,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L38)
 
 #### Returns
 
@@ -225,7 +225,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **uploadPalette**(`full?`): `void`
 
-Defined in: [src/animation/skeleton-component.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/skeleton-component.ts#L83)
+Defined in: [src/animation/skeleton-component.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/skeleton-component.ts#L83)
 
 将当前调色板数据写入 GPU。
 

@@ -40,6 +40,33 @@
 npm i @mrjordia/luli.js
 ```
 
+### 导入方式
+
+```ts
+// 根入口（支持 tree-shaking）
+import { Engine, Scene } from '@mrjordia/luli.js';
+
+// 按需子路径导入
+import { Vector3, Matrix44 } from '@mrjordia/luli.js/modules/math';
+import { Component } from '@mrjordia/luli.js/modules/core';
+
+// 单文件 bundle（ESM / CJS）
+import { Engine } from '@mrjordia/luli.js/bundle';
+const { Engine } = require('@mrjordia/luli.js/bundle');
+```
+
+### CDN
+
+`dist/bundle/luli.global.js` 提供全局变量 `luli`：
+
+```html
+<script src="https://unpkg.com/@mrjordia/luli.js"></script>
+<script type="module">
+  const { Engine } = window.luli;
+  // ...
+</script>
+```
+
 
 ## 架构概览
 
@@ -65,7 +92,7 @@ import {
   PerspectiveCameraComponent,
   BoxGeometry, MeshBasicMaterial, MeshComponent,
   Color3,
-} from 'luli.js';
+} from '@mrjordia/luli.js';
 
 const canvas = document.querySelector('canvas')!;
 

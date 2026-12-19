@@ -8,6 +8,6 @@
 
 > `const` **DEFAULT\_BYTES\_PER\_PIXEL**: `4` = `4`
 
-Defined in: [src/core/render/texture-bytes.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/texture-bytes.ts#L32)
+Defined in: [src/core/render/texture-bytes.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/texture-bytes.ts#L32)
 
 未知格式的兜底每像素字节数。

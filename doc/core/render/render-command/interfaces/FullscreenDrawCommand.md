@@ -6,7 +6,7 @@
 
 # Interface: FullscreenDrawCommand
 
-Defined in: [src/core/render/render-command.ts:137](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L137)
+Defined in: [src/core/render/render-command.ts:137](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L137)
 
 与 `BlitCommand`（POST_BLIT）的关键差异：**不接管 pass 生命周期**。
 `POST_BLIT` 会 `currentPass.end()` 后自开一个无深度的 pass，若插在
@@ -19,7 +19,7 @@ ClearPass 与 GeometryPass 之间，会让后续几何的 DRAW 落在 pass 之�
 
 > **bindGroup**: `GPUBindGroup`
 
-Defined in: [src/core/render/render-command.ts:141](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L141)
+Defined in: [src/core/render/render-command.ts:141](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L141)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/core/render/render-command.ts:141](https://github.com/mrjordia/
 
 > `optional` **bindGroupIndex?**: `number`
 
-Defined in: [src/core/render/render-command.ts:143](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L143)
+Defined in: [src/core/render/render-command.ts:143](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L143)
 
 默认 0
 
@@ -37,7 +37,7 @@ Defined in: [src/core/render/render-command.ts:143](https://github.com/mrjordia/
 
 > `optional` **dynamicOffsets?**: `number`[]
 
-Defined in: [src/core/render/render-command.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L144)
+Defined in: [src/core/render/render-command.ts:144](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L144)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [src/core/render/render-command.ts:144](https://github.com/mrjordia/
 
 > **passPriority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/render/render-command.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L139)
+Defined in: [src/core/render/render-command.ts:139](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L139)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [src/core/render/render-command.ts:139](https://github.com/mrjordia/
 
 > **pipeline**: `GPURenderPipeline`
 
-Defined in: [src/core/render/render-command.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L140)
+Defined in: [src/core/render/render-command.ts:140](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L140)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/core/render/render-command.ts:140](https://github.com/mrjordia/
 
 > **type**: [`FULLSCREEN_DRAW`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#fullscreen_draw)
 
-Defined in: [src/core/render/render-command.ts:138](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L138)
+Defined in: [src/core/render/render-command.ts:138](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L138)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/core/render/render-command.ts:138](https://github.com/mrjordia/
 
 > `optional` **viewportH?**: `number`
 
-Defined in: [src/core/render/render-command.ts:149](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L149)
+Defined in: [src/core/render/render-command.ts:149](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L149)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [src/core/render/render-command.ts:149](https://github.com/mrjordia/
 
 > `optional` **viewportW?**: `number`
 
-Defined in: [src/core/render/render-command.ts:148](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L148)
+Defined in: [src/core/render/render-command.ts:148](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L148)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/core/render/render-command.ts:148](https://github.com/mrjordia/
 
 > `optional` **viewportX?**: `number`
 
-Defined in: [src/core/render/render-command.ts:146](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L146)
+Defined in: [src/core/render/render-command.ts:146](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L146)
 
 目标矩形；省略 = 整个附件（由当前 pass 的 viewport 决定）
 
@@ -95,4 +95,4 @@ Defined in: [src/core/render/render-command.ts:146](https://github.com/mrjordia/
 
 > `optional` **viewportY?**: `number`
 
-Defined in: [src/core/render/render-command.ts:147](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L147)
+Defined in: [src/core/render/render-command.ts:147](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L147)

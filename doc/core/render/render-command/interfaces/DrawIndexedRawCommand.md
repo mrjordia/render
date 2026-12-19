@@ -6,7 +6,7 @@
 
 # Interface: DrawIndexedRawCommand
 
-Defined in: [src/core/render/render-command.ts:203](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L203)
+Defined in: [src/core/render/render-command.ts:203](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L203)
 
 底层索引 draw 命令。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-command.ts:203](https://github.com/mrjordia/
 
 > **baseVertex**: `number`
 
-Defined in: [src/core/render/render-command.ts:208](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L208)
+Defined in: [src/core/render/render-command.ts:208](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L208)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command.ts:208](https://github.com/mrjordia/
 
 > **firstIndex**: `number`
 
-Defined in: [src/core/render/render-command.ts:207](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L207)
+Defined in: [src/core/render/render-command.ts:207](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L207)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/render-command.ts:207](https://github.com/mrjordia/
 
 > **firstInstance**: `number`
 
-Defined in: [src/core/render/render-command.ts:209](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L209)
+Defined in: [src/core/render/render-command.ts:209](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L209)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/render-command.ts:209](https://github.com/mrjordia/
 
 > **indexCount**: `number`
 
-Defined in: [src/core/render/render-command.ts:205](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L205)
+Defined in: [src/core/render/render-command.ts:205](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L205)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/core/render/render-command.ts:205](https://github.com/mrjordia/
 
 > **instanceCount**: `number`
 
-Defined in: [src/core/render/render-command.ts:206](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L206)
+Defined in: [src/core/render/render-command.ts:206](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L206)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/core/render/render-command.ts:206](https://github.com/mrjordia/
 
 > **type**: [`DRAW_INDEXED_RAW`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#draw_indexed_raw)
 
-Defined in: [src/core/render/render-command.ts:204](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-command.ts#L204)
+Defined in: [src/core/render/render-command.ts:204](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-command.ts#L204)

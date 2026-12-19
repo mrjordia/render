@@ -6,7 +6,7 @@
 
 # Class: MaterialBindGroupLayoutBuilder
 
-Defined in: [src/material/material-layout.ts:300](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L300)
+Defined in: [src/material/material-layout.ts:300](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L300)
 
 材质绑定布局构造器：支持显式 binding 编号、冻结槽位校验与重复检测。
 
@@ -27,7 +27,7 @@ Defined in: [src/material/material-layout.ts:300](https://github.com/mrjordia/lu
 
 > **new MaterialBindGroupLayoutBuilder**(`label?`): `MaterialBindGroupLayoutBuilder`
 
-Defined in: [src/material/material-layout.ts:305](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L305)
+Defined in: [src/material/material-layout.ts:305](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L305)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/material/material-layout.ts:305](https://github.com/mrjordia/lu
 
 > **get** **items**(): readonly [`MaterialBindingLayoutItem`](../interfaces/MaterialBindingLayoutItem.md)[]
 
-Defined in: [src/material/material-layout.ts:310](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L310)
+Defined in: [src/material/material-layout.ts:310](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L310)
 
 当前已添加的绑定项（副本）
 
@@ -61,7 +61,7 @@ readonly [`MaterialBindingLayoutItem`](../interfaces/MaterialBindingLayoutItem.m
 
 > **add**(`item`): `this`
 
-Defined in: [src/material/material-layout.ts:315](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L315)
+Defined in: [src/material/material-layout.ts:315](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L315)
 
 添加一个绑定项。
 
@@ -81,7 +81,7 @@ Defined in: [src/material/material-layout.ts:315](https://github.com/mrjordia/lu
 
 > **addSampler**(`binding`, `visibility`, `samplerType?`): `this`
 
-Defined in: [src/material/material-layout.ts:335](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L335)
+Defined in: [src/material/material-layout.ts:335](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L335)
 
 添加采样器槽位。
 
@@ -109,7 +109,7 @@ Defined in: [src/material/material-layout.ts:335](https://github.com/mrjordia/lu
 
 > **addTexture**(`binding`, `visibility`, `options?`): `this`
 
-Defined in: [src/material/material-layout.ts:345](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L345)
+Defined in: [src/material/material-layout.ts:345](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L345)
 
 添加贴图槽位。
 
@@ -143,7 +143,7 @@ Defined in: [src/material/material-layout.ts:345](https://github.com/mrjordia/lu
 
 > **addUniformBuffer**(`binding`, `visibility`): `this`
 
-Defined in: [src/material/material-layout.ts:326](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L326)
+Defined in: [src/material/material-layout.ts:326](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L326)
 
 添加 uniform buffer 槽位。
 
@@ -167,7 +167,7 @@ Defined in: [src/material/material-layout.ts:326](https://github.com/mrjordia/lu
 
 > **build**(): [`MaterialBindGroupLayout`](MaterialBindGroupLayout.md)
 
-Defined in: [src/material/material-layout.ts:367](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L367)
+Defined in: [src/material/material-layout.ts:367](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L367)
 
 编译为不可变布局对象。
 

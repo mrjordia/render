@@ -8,7 +8,7 @@
 
 > **packOutputUniform**(`config?`, `out?`, `extraFlags?`): `Float32Array`
 
-Defined in: [src/color/output-uniform.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/color/output-uniform.ts#L20)
+Defined in: [src/color/output-uniform.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/color/output-uniform.ts#L20)
 
 打包输出变换 uniform（16B）。
 

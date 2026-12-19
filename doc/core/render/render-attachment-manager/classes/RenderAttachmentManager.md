@@ -6,7 +6,7 @@
 
 # Class: RenderAttachmentManager
 
-Defined in: [src/core/render/render-attachment-manager.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L10)
+Defined in: [src/core/render/render-attachment-manager.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L10)
 
 渲染附件管理器：按尺寸 / sampleCount 构建并在尺寸变化时重建颜色 / 深度附件。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:10](https://github.com
 
 > **new RenderAttachmentManager**(`renderer`): `RenderAttachmentManager`
 
-Defined in: [src/core/render/render-attachment-manager.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L16)
+Defined in: [src/core/render/render-attachment-manager.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L16)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:16](https://github.com
 
 > **get** **depthStencilTextureResource**(): [`GPUTextureResource`](../../../resource/gpu-texture-resource/classes/GPUTextureResource.md)
 
-Defined in: [src/core/render/render-attachment-manager.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L57)
+Defined in: [src/core/render/render-attachment-manager.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L57)
 
 ##### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:57](https://github.com
 
 > **get** **msaaTextureResource**(): [`GPUTextureResource`](../../../resource/gpu-texture-resource/classes/GPUTextureResource.md)
 
-Defined in: [src/core/render/render-attachment-manager.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L61)
+Defined in: [src/core/render/render-attachment-manager.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L61)
 
 ##### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:61](https://github.com
 
 > **get** **sampleCount**(): `number`
 
-Defined in: [src/core/render/render-attachment-manager.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L65)
+Defined in: [src/core/render/render-attachment-manager.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L65)
 
 ##### Returns
 
@@ -76,7 +76,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:65](https://github.com
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render/render-attachment-manager.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L69)
+Defined in: [src/core/render/render-attachment-manager.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L69)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/core/render/render-attachment-manager.ts:69](https://github.com
 
 > **rebuild**(`width`, `height`): `void`
 
-Defined in: [src/core/render/render-attachment-manager.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/render-attachment-manager.ts#L21)
+Defined in: [src/core/render/render-attachment-manager.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/render-attachment-manager.ts#L21)
 
 #### Parameters
 

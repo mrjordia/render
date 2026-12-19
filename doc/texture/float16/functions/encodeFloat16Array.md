@@ -8,7 +8,7 @@
 
 > **encodeFloat16Array**(`src`): `Uint16Array`
 
-Defined in: [src/texture/float16.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/texture/float16.ts#L62)
+Defined in: [src/texture/float16.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/texture/float16.ts#L62)
 
 批量把 float32 数组编码为 float16 位模式（不修改输入）。
 

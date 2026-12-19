@@ -6,7 +6,7 @@
 
 # Class: JsonAsset\<T\>
 
-Defined in: [src/asset/assets/json-asset.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/json-asset.ts#L12)
+Defined in: [src/asset/assets/json-asset.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/json-asset.ts#L12)
 
 JSON 资产：包装 `JSON.parse` 的结果（无 GPU / 媒体句柄）。
 
@@ -32,7 +32,7 @@ JSON 资产：包装 `JSON.parse` 的结果（无 GPU / 媒体句柄）。
 
 > **new JsonAsset**\<`T`\>(`data`): `JsonAsset`\<`T`\>
 
-Defined in: [src/asset/assets/json-asset.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/json-asset.ts#L20)
+Defined in: [src/asset/assets/json-asset.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/json-asset.ts#L20)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/assets/json-asset.ts:20](https://github.com/mrjordia/luli
 
 > **assetKey**: `string` = `''`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L14)
+Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L14)
 
 资产唯一键（由 AssetStore 或调用方设置）。
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrj
 
 > `readonly` **assetType**: [`JSON`](../../../asset-types/enumerations/ASSET_TYPE.md#json) = `ASSET_TYPE.JSON`
 
-Defined in: [src/asset/assets/json-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/json-asset.ts#L14)
+Defined in: [src/asset/assets/json-asset.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/json-asset.ts#L14)
 
 资产类型（固定为 `JSON`）。
 
@@ -86,7 +86,7 @@ Defined in: [src/asset/assets/json-asset.ts:14](https://github.com/mrjordia/luli
 
 > **get** **data**(): `T`
 
-Defined in: [src/asset/assets/json-asset.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/json-asset.ts#L29)
+Defined in: [src/asset/assets/json-asset.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/json-asset.ts#L29)
 
 解析后的 JSON 数据。
 
@@ -104,7 +104,7 @@ Defined in: [src/asset/assets/json-asset.ts:29](https://github.com/mrjordia/luli
 
 > **get** **refCount**(): `number`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L21)
+Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L21)
 
 当前引用计数。
 
@@ -122,7 +122,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrj
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/assets/json-asset.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/json-asset.ts#L32)
+Defined in: [src/asset/assets/json-asset.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/json-asset.ts#L32)
 
 释放对数据的引用（置为 `undefined`）。
 
@@ -140,7 +140,7 @@ Defined in: [src/asset/assets/json-asset.ts:32](https://github.com/mrjordia/luli
 
 > **release**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L35)
+Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L35)
 
 释放一次引用；计数归零时调用 [AbstractValueAsset.destroy](../../abstract-value-asset/classes/AbstractValueAsset.md#destroy)。
 
@@ -158,7 +158,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrj
 
 > **retain**(): `this`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L27)
+Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L27)
 
 增加一次引用。
 

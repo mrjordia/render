@@ -8,7 +8,7 @@
 
 > **LengthSq**\<`T`\>(`a`): `number`
 
-Defined in: [src/math/algebra.ts:606](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L606)
+Defined in: [src/math/algebra.ts:606](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L606)
 
 图元的长度平方（各分量平方和，避免开方）。
 

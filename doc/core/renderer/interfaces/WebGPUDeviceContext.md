@@ -6,7 +6,7 @@
 
 # Interface: WebGPUDeviceContext
 
-Defined in: [src/core/renderer.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/renderer.ts#L23)
+Defined in: [src/core/renderer.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L23)
 
 WebGPU 画布上下文快照（context + 交换链格式 + 尺寸）。
 
@@ -16,7 +16,7 @@ WebGPU 画布上下文快照（context + 交换链格式 + 尺寸）。
 
 > **context**: `GPUCanvasContext`
 
-Defined in: [src/core/renderer.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/renderer.ts#L25)
+Defined in: [src/core/renderer.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L25)
 
 Canvas 的 WebGPU 上下文。
 
@@ -26,7 +26,7 @@ Canvas 的 WebGPU 上下文。
 
 > **format**: `GPUTextureFormat`
 
-Defined in: [src/core/renderer.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/renderer.ts#L27)
+Defined in: [src/core/renderer.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L27)
 
 交换链纹理格式。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/renderer.ts:27](https://github.com/mrjordia/luli.js/blob/a
 
 > **size**: `object`
 
-Defined in: [src/core/renderer.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/renderer.ts#L29)
+Defined in: [src/core/renderer.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/renderer.ts#L29)
 
 逻辑尺寸（宽 / 高）。
 

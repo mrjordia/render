@@ -8,7 +8,7 @@
 
 > **computeBrdfLut**(`size?`, `samples?`): `Float32Array`
 
-Defined in: [src/environment/brdf-lut.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/brdf-lut.ts#L76)
+Defined in: [src/environment/brdf-lut.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/brdf-lut.ts#L76)
 
 生成整张 LUT（`size × size`，RGBA float）。
 

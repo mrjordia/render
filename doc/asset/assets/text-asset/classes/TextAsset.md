@@ -6,7 +6,7 @@
 
 # Class: TextAsset
 
-Defined in: [src/asset/assets/text-asset.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L8)
+Defined in: [src/asset/assets/text-asset.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L8)
 
 文本资产：包装一段字符串（无 GPU / 媒体句柄）。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/assets/text-asset.ts:8](https://github.com/mrjordia/luli.
 
 > **new TextAsset**(`text`): `TextAsset`
 
-Defined in: [src/asset/assets/text-asset.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L16)
+Defined in: [src/asset/assets/text-asset.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L16)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/assets/text-asset.ts:16](https://github.com/mrjordia/luli
 
 > **assetKey**: `string` = `''`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L14)
+Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L14)
 
 资产唯一键（由 AssetStore 或调用方设置）。
 
@@ -58,7 +58,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrj
 
 > `readonly` **assetType**: [`TEXT`](../../../asset-types/enumerations/ASSET_TYPE.md#text) = `ASSET_TYPE.TEXT`
 
-Defined in: [src/asset/assets/text-asset.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L10)
+Defined in: [src/asset/assets/text-asset.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L10)
 
 资产类型（固定为 `TEXT`）。
 
@@ -74,7 +74,7 @@ Defined in: [src/asset/assets/text-asset.ts:10](https://github.com/mrjordia/luli
 
 > **get** **refCount**(): `number`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L21)
+Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L21)
 
 当前引用计数。
 
@@ -94,7 +94,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrj
 
 > **get** **text**(): `string`
 
-Defined in: [src/asset/assets/text-asset.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L25)
+Defined in: [src/asset/assets/text-asset.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L25)
 
 文本内容。
 
@@ -110,7 +110,7 @@ Defined in: [src/asset/assets/text-asset.ts:25](https://github.com/mrjordia/luli
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/assets/text-asset.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L34)
+Defined in: [src/asset/assets/text-asset.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L34)
 
 释放对文本的引用（置为空串）。
 
@@ -128,7 +128,7 @@ Defined in: [src/asset/assets/text-asset.ts:34](https://github.com/mrjordia/luli
 
 > **release**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L35)
+Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L35)
 
 释放一次引用；计数归零时调用 [AbstractValueAsset.destroy](../../abstract-value-asset/classes/AbstractValueAsset.md#destroy)。
 
@@ -146,7 +146,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrj
 
 > **retain**(): `this`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L27)
+Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L27)
 
 增加一次引用。
 
@@ -166,7 +166,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrj
 
 > **toString**(): `string`
 
-Defined in: [src/asset/assets/text-asset.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/text-asset.ts#L31)
+Defined in: [src/asset/assets/text-asset.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/text-asset.ts#L31)
 
 返回文本内容（便于隐式字符串化）。
 

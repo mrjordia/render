@@ -8,7 +8,7 @@
 
 > **rayTriangle**(`ray`, `a`, `b`, `c`): `number`
 
-Defined in: [src/math/ray-intersect.ts:221](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/ray-intersect.ts#L221)
+Defined in: [src/math/ray-intersect.ts:221](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/ray-intersect.ts#L221)
 
 射线 × 三角形（`Vector3` 便利版）。
 

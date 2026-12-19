@@ -6,7 +6,7 @@
 
 # Class: VideoAssetImpl
 
-Defined in: [src/asset/assets/video-asset.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L39)
+Defined in: [src/asset/assets/video-asset.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L39)
 
 VideoAsset 默认实现。
 播放/暂停事件驱动 requestVideoFrameCallback；不支持时回退 requestAnimationFrame。
@@ -25,7 +25,7 @@ VideoAsset 默认实现。
 
 > **new VideoAssetImpl**(`element`, `texture`, `options?`): `VideoAssetImpl`
 
-Defined in: [src/asset/assets/video-asset.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L54)
+Defined in: [src/asset/assets/video-asset.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L54)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/asset/assets/video-asset.ts:54](https://github.com/mrjordia/lul
 
 > **assetKey**: `string` = `''`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L14)
+Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L14)
 
 资产唯一键（由 AssetStore 或调用方设置）。
 
@@ -73,7 +73,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrj
 
 > `readonly` **assetType**: [`VIDEO`](../../../asset-types/enumerations/ASSET_TYPE.md#video) = `ASSET_TYPE.VIDEO`
 
-Defined in: [src/asset/assets/video-asset.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L40)
+Defined in: [src/asset/assets/video-asset.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L40)
 
 资产类型（由子类固定）。
 
@@ -91,7 +91,7 @@ Defined in: [src/asset/assets/video-asset.ts:40](https://github.com/mrjordia/lul
 
 > `readonly` **autoUpdate**: `boolean`
 
-Defined in: [src/asset/assets/video-asset.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L43)
+Defined in: [src/asset/assets/video-asset.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L43)
 
 #### Implementation of
 
@@ -103,7 +103,7 @@ Defined in: [src/asset/assets/video-asset.ts:43](https://github.com/mrjordia/lul
 
 > `readonly` **element**: `HTMLVideoElement`
 
-Defined in: [src/asset/assets/video-asset.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L41)
+Defined in: [src/asset/assets/video-asset.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L41)
 
 #### Implementation of
 
@@ -115,7 +115,7 @@ Defined in: [src/asset/assets/video-asset.ts:41](https://github.com/mrjordia/lul
 
 > `readonly` **texture**: [`VideoTexture`](../../../../texture/video-texture/classes/VideoTexture.md)
 
-Defined in: [src/asset/assets/video-asset.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L42)
+Defined in: [src/asset/assets/video-asset.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L42)
 
 #### Implementation of
 
@@ -129,7 +129,7 @@ Defined in: [src/asset/assets/video-asset.ts:42](https://github.com/mrjordia/lul
 
 > **get** **playing**(): `boolean`
 
-Defined in: [src/asset/assets/video-asset.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L84)
+Defined in: [src/asset/assets/video-asset.ts:84](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L84)
 
 ##### Returns
 
@@ -147,7 +147,7 @@ Defined in: [src/asset/assets/video-asset.ts:84](https://github.com/mrjordia/lul
 
 > **get** **refCount**(): `number`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L21)
+Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L21)
 
 当前引用计数。
 
@@ -165,7 +165,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrj
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:164](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L164)
+Defined in: [src/asset/assets/video-asset.ts:164](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L164)
 
 释放资产内部资源（引用归零时调用）。
 
@@ -183,7 +183,7 @@ Defined in: [src/asset/assets/video-asset.ts:164](https://github.com/mrjordia/lu
 
 > **pause**(): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:95](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L95)
+Defined in: [src/asset/assets/video-asset.ts:95](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L95)
 
 #### Returns
 
@@ -199,7 +199,7 @@ Defined in: [src/asset/assets/video-asset.ts:95](https://github.com/mrjordia/lul
 
 > **play**(): `Promise`\<`void`\>
 
-Defined in: [src/asset/assets/video-asset.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L88)
+Defined in: [src/asset/assets/video-asset.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L88)
 
 #### Returns
 
@@ -215,7 +215,7 @@ Defined in: [src/asset/assets/video-asset.ts:88](https://github.com/mrjordia/lul
 
 > **recreate**(): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:116](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L116)
+Defined in: [src/asset/assets/video-asset.ts:116](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L116)
 
 设备丢失/来源变化后重建 VideoTexture 的 GPU 资源。
 
@@ -229,7 +229,7 @@ Defined in: [src/asset/assets/video-asset.ts:116](https://github.com/mrjordia/lu
 
 > **release**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L35)
+Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L35)
 
 释放一次引用；计数归零时调用 [AbstractValueAsset.destroy](../../abstract-value-asset/classes/AbstractValueAsset.md#destroy)。
 
@@ -251,7 +251,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrj
 
 > **retain**(): `this`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/abstract-value-asset.ts#L27)
+Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/abstract-value-asset.ts#L27)
 
 增加一次引用。
 
@@ -275,7 +275,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrj
 
 > **seek**(`time`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:102](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L102)
+Defined in: [src/asset/assets/video-asset.ts:102](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L102)
 
 #### Parameters
 
@@ -297,7 +297,7 @@ Defined in: [src/asset/assets/video-asset.ts:102](https://github.com/mrjordia/lu
 
 > **setLoop**(`loop`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L107)
+Defined in: [src/asset/assets/video-asset.ts:107](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L107)
 
 #### Parameters
 
@@ -319,7 +319,7 @@ Defined in: [src/asset/assets/video-asset.ts:107](https://github.com/mrjordia/lu
 
 > **setMuted**(`muted`): `void`
 
-Defined in: [src/asset/assets/video-asset.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/video-asset.ts#L111)
+Defined in: [src/asset/assets/video-asset.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/video-asset.ts#L111)
 
 #### Parameters
 

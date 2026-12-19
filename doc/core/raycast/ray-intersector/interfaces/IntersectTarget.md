@@ -6,7 +6,7 @@
 
 # Interface: IntersectTarget
 
-Defined in: [src/core/raycast/ray-intersector.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L17)
+Defined in: [src/core/raycast/ray-intersector.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L17)
 
 相交器解析所需的"目标描述"（组件 + 几何体 + 材质）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:17](https://github.com/mrjordia
 
 > `readonly` **component**: [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L19)
+Defined in: [src/core/raycast/ray-intersector.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L19)
 
 目标图形组件
 
@@ -30,7 +30,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:19](https://github.com/mrjordia
 
 > `readonly` **geometry**: [`AbstractGeometry`](../../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L21)
+Defined in: [src/core/raycast/ray-intersector.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L21)
 
 当前几何体（LOD 组件为当前级别；实例批为基础几何体）
 
@@ -40,6 +40,6 @@ Defined in: [src/core/raycast/ray-intersector.ts:21](https://github.com/mrjordia
 
 > `readonly` **material**: [`AbstractMaterial`](../../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L23)
+Defined in: [src/core/raycast/ray-intersector.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L23)
 
 当前材质（相交器据此判断拓扑与视觉尺寸，如点大小）

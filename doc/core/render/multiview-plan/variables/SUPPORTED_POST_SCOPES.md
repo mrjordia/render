@@ -8,6 +8,6 @@
 
 > `const` **SUPPORTED\_POST\_SCOPES**: readonly [`POST_SCOPE`](../enumerations/POST_SCOPE.md)[]
 
-Defined in: [src/core/render/multiview-plan.ts:120](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/multiview-plan.ts#L120)
+Defined in: [src/core/render/multiview-plan.ts:120](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/multiview-plan.ts#L120)
 
 当前实现支持的后处理作用域。

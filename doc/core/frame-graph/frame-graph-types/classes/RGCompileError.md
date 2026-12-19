@@ -6,7 +6,7 @@
 
 # Class: RGCompileError
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L223)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L223)
 
 编译错误（带结构化细节，便于测试与诊断）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:223](https://github.com/m
 
 > **new RGCompileError**(`code`, `message`, `details?`): `RGCompileError`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L234)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L234)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:234](https://github.com/m
 
 > `readonly` **code**: [`RG_COMPILE_ERROR`](../enumerations/RG_COMPILE_ERROR.md)
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L225)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L225)
 
 错误码。
 
@@ -66,7 +66,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:225](https://github.com/m
 
 > `readonly` **details**: `Record`\<`string`, `unknown`\>
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:227](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-types.ts#L227)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:227](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-types.ts#L227)
 
 结构化细节（如涉及的资源 / Pass 名）。
 

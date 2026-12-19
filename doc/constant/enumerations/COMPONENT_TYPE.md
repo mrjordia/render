@@ -6,7 +6,7 @@
 
 # Enumeration: COMPONENT\_TYPE
 
-Defined in: [src/constant.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L29)
+Defined in: [src/constant.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L29)
 
 组件类型标识（Ecs 中用于区分组件类别与检索）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **ANIMATION**: `6`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **BONE\_ATTACHMENT**: `8`
 
-Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L31)
+Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L31)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **CAMERA**: `3`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **CLIP\_CAP**: `14`
 
-Defined in: [src/constant.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L50)
+Defined in: [src/constant.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L50)
 
 裁剪封口（剖切截面填充）。
 组件会为目标网格自动生成 mask（背面写模板）与 cap（模板相等填充）两趟绘制。
@@ -51,7 +51,7 @@ Defined in: [src/constant.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **GPGPU**: `13`
 
-Defined in: [src/constant.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L45)
+Defined in: [src/constant.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L45)
 
 GPGPU 计算作业（携带一个 GpgpuRunner，由 GpgpuSystem/GpgpuPass 每帧驱动）
 
@@ -61,7 +61,7 @@ GPGPU 计算作业（携带一个 GpgpuRunner，由 GpgpuSystem/GpgpuPass 每帧
 
 > **INSTANCED\_MESH**: `9`
 
-Defined in: [src/constant.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L37)
+Defined in: [src/constant.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L37)
 
 实例化网格批次。
 几何体（模型资产）与材质共享，每个实例的矩阵/颜色由组件侧的实例缓冲持有；
@@ -73,7 +73,7 @@ Defined in: [src/constant.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **LIGHT**: `4`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -81,7 +81,7 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **LOD\_MESH**: `15`
 
-Defined in: [src/constant.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L57)
+Defined in: [src/constant.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L57)
 
 LOD 网格：同一实体持有多个（几何体 + 材质 + 距离上界）级别，
 渲染时按视图空间 Z 自动选级。
@@ -94,7 +94,7 @@ LOD 网格：同一实体持有多个（几何体 + 材质 + 距离上界）级�
 
 > **MESH**: `1`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **MORPH**: `7`
 
-Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L31)
+Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L31)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [src/constant.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **PARTICLE**: `10`
 
-Defined in: [src/constant.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L39)
+Defined in: [src/constant.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L39)
 
 粒子发射器（一个实体 = 一个发射器 = 一次 draw）
 
@@ -120,7 +120,7 @@ Defined in: [src/constant.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **PARTICLE\_GPU**: `11`
 
-Defined in: [src/constant.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L41)
+Defined in: [src/constant.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L41)
 
 GPU 粒子发射器（固定池连续发射，ComputePass 每帧更新实例缓冲）
 
@@ -130,7 +130,7 @@ GPU 粒子发射器（固定池连续发射，ComputePass 每帧更新实例缓�
 
 > **PARTICLE\_MESH**: `12`
 
-Defined in: [src/constant.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L43)
+Defined in: [src/constant.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L43)
 
 CPU 网格粒子（实例化网格 + 粒子模拟）
 
@@ -140,7 +140,7 @@ CPU 网格粒子（实例化网格 + 粒子模拟）
 
 > **POINTS**: `2`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -148,7 +148,7 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **SKELETON**: `5`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)
 
 ***
 
@@ -156,4 +156,4 @@ Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **TRANSFORM**: `0`
 
-Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L30)
+Defined in: [src/constant.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L30)

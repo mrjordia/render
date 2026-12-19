@@ -6,7 +6,7 @@
 
 # Enumeration: PARTICLE\_BOUNDS\_MODE
 
-Defined in: [src/particle/particle-config.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L44)
+Defined in: [src/particle/particle-config.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L44)
 
 包围体策略
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-config.ts:44](https://github.com/mrjordia/lul
 
 > **ADAPTIVE**: `"adaptive"`
 
-Defined in: [src/particle/particle-config.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L48)
+Defined in: [src/particle/particle-config.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L48)
 
 按存活粒子实时聚合，每帧 O(n)，更紧凑
 
@@ -26,6 +26,6 @@ Defined in: [src/particle/particle-config.ts:48](https://github.com/mrjordia/lul
 
 > **FIXED**: `"fixed"`
 
-Defined in: [src/particle/particle-config.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L46)
+Defined in: [src/particle/particle-config.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L46)
 
 保守固定包围体：形状范围 + 最大位移 + 最大尺寸，每帧 O(1)

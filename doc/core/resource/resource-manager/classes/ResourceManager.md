@@ -6,7 +6,7 @@
 
 # Class: ResourceManager
 
-Defined in: [src/core/resource/resource-manager.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L8)
+Defined in: [src/core/resource/resource-manager.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L8)
 
 资源管理器（单例）：登记 / 释放 / 重建所有 GPU 资源，支撑设备丢失后的恢复。
 
@@ -28,7 +28,7 @@ Defined in: [src/core/resource/resource-manager.ts:8](https://github.com/mrjordi
 
 > **get** `static` **instance**(): `ResourceManager`
 
-Defined in: [src/core/resource/resource-manager.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L11)
+Defined in: [src/core/resource/resource-manager.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L11)
 
 ##### Returns
 
@@ -40,7 +40,7 @@ Defined in: [src/core/resource/resource-manager.ts:11](https://github.com/mrjord
 
 > **debugPrintStats**(): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L88)
+Defined in: [src/core/resource/resource-manager.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L88)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [src/core/resource/resource-manager.ts:88](https://github.com/mrjord
 
 > **recreateAll**(): `Promise`\<`void`\>
 
-Defined in: [src/core/resource/resource-manager.ts:69](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L69)
+Defined in: [src/core/resource/resource-manager.ts:69](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L69)
 
 重建全部资源（设备丢失恢复时使用）。
 先对资源集合做快照，避免资源在 recreate() 内部释放/注册时修改 Set 导致迭代异常。
@@ -68,7 +68,7 @@ Defined in: [src/core/resource/resource-manager.ts:69](https://github.com/mrjord
 
 > **register**(`res`): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L20)
+Defined in: [src/core/resource/resource-manager.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L20)
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/core/resource/resource-manager.ts:20](https://github.com/mrjord
 
 > **release**(`res`): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L38)
+Defined in: [src/core/resource/resource-manager.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L38)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [src/core/resource/resource-manager.ts:38](https://github.com/mrjord
 
 > **releaseAll**(): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L53)
+Defined in: [src/core/resource/resource-manager.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L53)
 
 #### Returns
 
@@ -116,7 +116,7 @@ Defined in: [src/core/resource/resource-manager.ts:53](https://github.com/mrjord
 
 > **releaseByType**(`type`): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L44)
+Defined in: [src/core/resource/resource-manager.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L44)
 
 #### Parameters
 
@@ -134,7 +134,7 @@ Defined in: [src/core/resource/resource-manager.ts:44](https://github.com/mrjord
 
 > **unregister**(`res`): `void`
 
-Defined in: [src/core/resource/resource-manager.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/resource-manager.ts#L33)
+Defined in: [src/core/resource/resource-manager.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/resource-manager.ts#L33)
 
 #### Parameters
 

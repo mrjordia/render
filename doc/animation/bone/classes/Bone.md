@@ -6,7 +6,7 @@
 
 # Class: Bone
 
-Defined in: [src/animation/bone.ts:6](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L6)
+Defined in: [src/animation/bone.ts:6](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L6)
 
 骨骼数据，纯CPU数据，对应glTF Bone
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/bone.ts:6](https://github.com/mrjordia/luli.js/blob/a
 
 > **new Bone**(`index`, `name`, `parentIndex?`, `nodeIndex?`): `Bone`
 
-Defined in: [src/animation/bone.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L21)
+Defined in: [src/animation/bone.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L21)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/bone.ts:21](https://github.com/mrjordia/luli.js/blob/
 
 > **bindPosition**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/bone.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L14)
+Defined in: [src/animation/bone.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L14)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/animation/bone.ts:14](https://github.com/mrjordia/luli.js/blob/
 
 > **bindRotation**: [`Quaternion`](../../../math/quaternion/classes/Quaternion.md)
 
-Defined in: [src/animation/bone.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L15)
+Defined in: [src/animation/bone.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L15)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/animation/bone.ts:15](https://github.com/mrjordia/luli.js/blob/
 
 > **bindScale**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/bone.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L16)
+Defined in: [src/animation/bone.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L16)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/animation/bone.ts:16](https://github.com/mrjordia/luli.js/blob/
 
 > **index**: `number`
 
-Defined in: [src/animation/bone.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L7)
+Defined in: [src/animation/bone.ts:7](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L7)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/bone.ts:7](https://github.com/mrjordia/luli.js/blob/a
 
 > **inverseBindMatrix**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/animation/bone.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L19)
+Defined in: [src/animation/bone.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L19)
 
 逆绑定矩阵 inverse bind matrix
 
@@ -88,7 +88,7 @@ Defined in: [src/animation/bone.ts:19](https://github.com/mrjordia/luli.js/blob/
 
 > **name**: `string`
 
-Defined in: [src/animation/bone.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L8)
+Defined in: [src/animation/bone.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L8)
 
 ***
 
@@ -96,7 +96,7 @@ Defined in: [src/animation/bone.ts:8](https://github.com/mrjordia/luli.js/blob/a
 
 > **nodeIndex**: `number`
 
-Defined in: [src/animation/bone.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L11)
+Defined in: [src/animation/bone.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L11)
 
 glTF 中对应的 node 索引，非 glTF 骨架为 -1
 
@@ -106,4 +106,4 @@ glTF 中对应的 node 索引，非 glTF 骨架为 -1
 
 > **parentIndex**: `number`
 
-Defined in: [src/animation/bone.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/bone.ts#L9)
+Defined in: [src/animation/bone.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/bone.ts#L9)

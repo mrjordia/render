@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_MISSING\_CHANNEL\_MODE
 
-Defined in: [src/animation/animation-pose-buffer.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-pose-buffer.ts#L7)
+Defined in: [src/animation/animation-pose-buffer.ts:7](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-pose-buffer.ts#L7)
 
 缺失骨骼通道时的处理策略
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:7](https://github.com/mrjord
 
 > **BASE**: `"base"`
 
-Defined in: [src/animation/animation-pose-buffer.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-pose-buffer.ts#L13)
+Defined in: [src/animation/animation-pose-buffer.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-pose-buffer.ts#L13)
 
 缺失通道的权重回落到下层姿态
 
@@ -26,7 +26,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:13](https://github.com/mrjor
 
 > **BIND**: `"bind"`
 
-Defined in: [src/animation/animation-pose-buffer.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-pose-buffer.ts#L9)
+Defined in: [src/animation/animation-pose-buffer.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-pose-buffer.ts#L9)
 
 将缺失通道视为绑定姿态参与权重（旧行为）
 
@@ -36,6 +36,6 @@ Defined in: [src/animation/animation-pose-buffer.ts:9](https://github.com/mrjord
 
 > **SKIP**: `"skip"`
 
-Defined in: [src/animation/animation-pose-buffer.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-pose-buffer.ts#L11)
+Defined in: [src/animation/animation-pose-buffer.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-pose-buffer.ts#L11)
 
 缺失通道不参与该通道的权重归一化

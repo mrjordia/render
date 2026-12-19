@@ -6,7 +6,7 @@
 
 # Interface: MaterialUniformWgslOptions
 
-Defined in: [src/material/material-schema.ts:187](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L187)
+Defined in: [src/material/material-schema.ts:187](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L187)
 
 生成材质 uniform WGSL 声明的选项。
 
@@ -20,7 +20,7 @@ Defined in: [src/material/material-schema.ts:187](https://github.com/mrjordia/lu
 
 > `optional` **bindGroup?**: `number`
 
-Defined in: [src/material/material-schema.ts:193](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L193)
+Defined in: [src/material/material-schema.ts:193](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L193)
 
 绑定组索引，默认 `MATERIAL_BIND_GROUP_INDEX.MATERIAL`（3）。
 
@@ -30,7 +30,7 @@ Defined in: [src/material/material-schema.ts:193](https://github.com/mrjordia/lu
 
 > `optional` **binding?**: `number`
 
-Defined in: [src/material/material-schema.ts:195](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L195)
+Defined in: [src/material/material-schema.ts:195](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L195)
 
 参数 UBO 绑定槽位，默认 `MATERIAL_BINDING_SLOT.EXTENSION_UBO`（8）。
 
@@ -40,7 +40,7 @@ Defined in: [src/material/material-schema.ts:195](https://github.com/mrjordia/lu
 
 > `optional` **structName?**: `string`
 
-Defined in: [src/material/material-schema.ts:189](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L189)
+Defined in: [src/material/material-schema.ts:189](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L189)
 
 生成的 WGSL 结构体名，默认 `MaterialParams`。
 
@@ -50,6 +50,6 @@ Defined in: [src/material/material-schema.ts:189](https://github.com/mrjordia/lu
 
 > `optional` **variableName?**: `string`
 
-Defined in: [src/material/material-schema.ts:191](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L191)
+Defined in: [src/material/material-schema.ts:191](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L191)
 
 生成的 uniform 变量名，默认 `materialParams`。

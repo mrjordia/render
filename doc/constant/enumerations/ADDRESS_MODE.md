@@ -6,7 +6,7 @@
 
 # Enumeration: ADDRESS\_MODE
 
-Defined in: [src/constant.ts:711](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L711)
+Defined in: [src/constant.ts:711](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L711)
 
 寻址模式（当前仅 clamp-to-edge）。
 
@@ -16,4 +16,4 @@ Defined in: [src/constant.ts:711](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **CLAMP\_TO\_EDGE**: `"clamp-to-edge"`
 
-Defined in: [src/constant.ts:712](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L712)
+Defined in: [src/constant.ts:712](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L712)

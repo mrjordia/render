@@ -8,7 +8,7 @@
 
 > **DivideScalar**\<`T`\>(`a`, `b`, `out`): `T`
 
-Defined in: [src/math/algebra.ts:304](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L304)
+Defined in: [src/math/algebra.ts:304](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L304)
 
 标量除法：`out = a / b`（`|b|` 接近 0 时输出零向量）。
 

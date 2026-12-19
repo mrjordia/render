@@ -6,7 +6,7 @@
 
 # Interface: AssetStoreEntrySnapshot
 
-Defined in: [src/asset/core/asset-store.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L47)
+Defined in: [src/asset/core/asset-store.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L47)
 
 缓存条目只读快照，用于调试与统计。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/core/asset-store.ts:47](https://github.com/mrjordia/luli.
 
 > `readonly` **assetKey**: `string`
 
-Defined in: [src/asset/core/asset-store.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L49)
+Defined in: [src/asset/core/asset-store.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L49)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/core/asset-store.ts:49](https://github.com/mrjordia/luli.
 
 > `readonly` **assetType**: [`ASSET_TYPE`](../../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/core/asset-store.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L50)
+Defined in: [src/asset/core/asset-store.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L50)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/core/asset-store.ts:50](https://github.com/mrjordia/luli.
 
 > `readonly` **bytes**: `number`
 
-Defined in: [src/asset/core/asset-store.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L53)
+Defined in: [src/asset/core/asset-store.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L53)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/core/asset-store.ts:53](https://github.com/mrjordia/luli.
 
 > `readonly` **key**: `string`
 
-Defined in: [src/asset/core/asset-store.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L48)
+Defined in: [src/asset/core/asset-store.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L48)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/core/asset-store.ts:48](https://github.com/mrjordia/luli.
 
 > `readonly` **refCount**: `number`
 
-Defined in: [src/asset/core/asset-store.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L52)
+Defined in: [src/asset/core/asset-store.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L52)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/asset/core/asset-store.ts:52](https://github.com/mrjordia/luli.
 
 > `readonly` **state**: [`ASSET_STATE`](../../../asset-types/enumerations/ASSET_STATE.md)
 
-Defined in: [src/asset/core/asset-store.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L51)
+Defined in: [src/asset/core/asset-store.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L51)

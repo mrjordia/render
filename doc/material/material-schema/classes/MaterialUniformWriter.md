@@ -6,7 +6,7 @@
 
 # Class: MaterialUniformWriter
 
-Defined in: [src/material/material-schema.ts:436](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L436)
+Defined in: [src/material/material-schema.ts:436](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L436)
 
 材质 uniform CPU 写入器：按编译后的 WGSL 布局打包字段并生成可写入 `GPUBufferResource` 的字节数据。
 
@@ -26,7 +26,7 @@ Defined in: [src/material/material-schema.ts:436](https://github.com/mrjordia/lu
 
 > **new MaterialUniformWriter**(`layout`, `data?`): `MaterialUniformWriter`
 
-Defined in: [src/material/material-schema.ts:445](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L445)
+Defined in: [src/material/material-schema.ts:445](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L445)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [src/material/material-schema.ts:445](https://github.com/mrjordia/lu
 
 > `readonly` **layout**: [`MaterialUniformLayout`](../interfaces/MaterialUniformLayout.md)
 
-Defined in: [src/material/material-schema.ts:437](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L437)
+Defined in: [src/material/material-schema.ts:437](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L437)
 
 ## Accessors
 
@@ -62,7 +62,7 @@ Defined in: [src/material/material-schema.ts:437](https://github.com/mrjordia/lu
 
 > **get** **data**(): `Uint8Array`
 
-Defined in: [src/material/material-schema.ts:468](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L468)
+Defined in: [src/material/material-schema.ts:468](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L468)
 
 完整 CPU 字节数据（长度 = `layout.size`），可直接传给 `GPUBufferResource.write`。
 
@@ -78,7 +78,7 @@ Defined in: [src/material/material-schema.ts:468](https://github.com/mrjordia/lu
 
 > **get** **fieldCount**(): `number`
 
-Defined in: [src/material/material-schema.ts:473](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L473)
+Defined in: [src/material/material-schema.ts:473](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L473)
 
 字段数量
 
@@ -92,7 +92,7 @@ Defined in: [src/material/material-schema.ts:473](https://github.com/mrjordia/lu
 
 > **clear**(): `this`
 
-Defined in: [src/material/material-schema.ts:511](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L511)
+Defined in: [src/material/material-schema.ts:511](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L511)
 
 清零全部字节（不重新应用默认值）。
 
@@ -106,7 +106,7 @@ Defined in: [src/material/material-schema.ts:511](https://github.com/mrjordia/lu
 
 > **clone**(): `MaterialUniformWriter`
 
-Defined in: [src/material/material-schema.ts:517](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L517)
+Defined in: [src/material/material-schema.ts:517](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L517)
 
 复制一份独立写入器（含当前字节数据）。
 
@@ -120,7 +120,7 @@ Defined in: [src/material/material-schema.ts:517](https://github.com/mrjordia/lu
 
 > **get**(`name`): `number` \| `number`[]
 
-Defined in: [src/material/material-schema.ts:502](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L502)
+Defined in: [src/material/material-schema.ts:502](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L502)
 
 读取字段当前值。
 
@@ -142,7 +142,7 @@ Defined in: [src/material/material-schema.ts:502](https://github.com/mrjordia/lu
 
 > **set**(`name`, `value`): `this`
 
-Defined in: [src/material/material-schema.ts:481](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L481)
+Defined in: [src/material/material-schema.ts:481](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L481)
 
 设置字段值。
 
@@ -170,7 +170,7 @@ Defined in: [src/material/material-schema.ts:481](https://github.com/mrjordia/lu
 
 > **setMany**(`values`): `this`
 
-Defined in: [src/material/material-schema.ts:491](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L491)
+Defined in: [src/material/material-schema.ts:491](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L491)
 
 批量设置字段值（对每个字段调用 [set](#set)）。
 

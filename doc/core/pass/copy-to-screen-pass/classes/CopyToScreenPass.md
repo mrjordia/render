@@ -6,7 +6,7 @@
 
 # ~~Class: CopyToScreenPass~~
 
-Defined in: [src/core/pass/copy-to-screen-pass.ts:7](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/copy-to-screen-pass.ts#L7)
+Defined in: [src/core/pass/copy-to-screen-pass.ts:7](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/copy-to-screen-pass.ts#L7)
 
 ## Deprecated
 
@@ -36,7 +36,7 @@ Defined in: [src/core/pass/copy-to-screen-pass.ts:7](https://github.com/mrjordia
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: [`COPY_TO_SCREEN`](../../../../constant/enumerations/PASS_NAME.md#copy_to_screen) = `PASS_NAME.COPY_TO_SCREEN`
 
-Defined in: [src/core/pass/copy-to-screen-pass.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/copy-to-screen-pass.ts#L8)
+Defined in: [src/core/pass/copy-to-screen-pass.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/copy-to-screen-pass.ts#L8)
 
 Pass 名称。
 
@@ -74,7 +74,7 @@ Pass 名称。
 
 > `readonly` **priority**: [`COPY_SCREEN`](../../../../constant/enumerations/PASS_PRIORITY.md#copy_screen) = `PASS_PRIORITY.COPY_SCREEN`
 
-Defined in: [src/core/pass/copy-to-screen-pass.ts:9](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/copy-to-screen-pass.ts#L9)
+Defined in: [src/core/pass/copy-to-screen-pass.ts:9](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/copy-to-screen-pass.ts#L9)
 
 执行优先级（屏幕拷贝阶段）。
 
@@ -88,7 +88,7 @@ Defined in: [src/core/pass/copy-to-screen-pass.ts:9](https://github.com/mrjordia
 
 > `readonly` `static` **BIND\_GROUP\_DEFAULT**: `0` = `0`
 
-Defined in: [src/core/pass/output-pass.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L45)
+Defined in: [src/core/pass/output-pass.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L45)
 
 默认 BindGroup 索引。
 
@@ -102,7 +102,7 @@ Defined in: [src/core/pass/output-pass.ts:45](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **OUTPUT\_BINDING**: `3` = `3`
 
-Defined in: [src/core/pass/output-pass.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L53)
+Defined in: [src/core/pass/output-pass.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L53)
 
 输出变换 UBO binding。
 
@@ -116,7 +116,7 @@ Defined in: [src/core/pass/output-pass.ts:53](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **RESOLUTION\_BINDING**: `2` = `2`
 
-Defined in: [src/core/pass/output-pass.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L51)
+Defined in: [src/core/pass/output-pass.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L51)
 
 源分辨率 UBO binding。
 
@@ -130,7 +130,7 @@ Defined in: [src/core/pass/output-pass.ts:51](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **SAMPLER\_BINDING**: `1` = `1`
 
-Defined in: [src/core/pass/output-pass.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L49)
+Defined in: [src/core/pass/output-pass.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L49)
 
 采样器 binding。
 
@@ -144,7 +144,7 @@ Defined in: [src/core/pass/output-pass.ts:49](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **SRC\_TEXTURE\_BINDING**: `0` = `0`
 
-Defined in: [src/core/pass/output-pass.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L47)
+Defined in: [src/core/pass/output-pass.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L47)
 
 源纹理 binding。
 
@@ -158,7 +158,7 @@ Defined in: [src/core/pass/output-pass.ts:47](https://github.com/mrjordia/luli.j
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/output-pass.ts:242](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L242)
+Defined in: [src/core/pass/output-pass.ts:242](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L242)
 
 释放采样器、UBO、BindGroup 布局与全部管线。
 
@@ -176,7 +176,7 @@ Defined in: [src/core/pass/output-pass.ts:242](https://github.com/mrjordia/luli.
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/output-pass.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L67)
+Defined in: [src/core/pass/output-pass.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L67)
 
 准备资源与管线（按目标格式惰性创建）。
 
@@ -208,7 +208,7 @@ Defined in: [src/core/pass/output-pass.ts:67](https://github.com/mrjordia/luli.j
 
 > **render**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/output-pass.ts:83](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L83)
+Defined in: [src/core/pass/output-pass.ts:83](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L83)
 
 录制最终输出命令（视口级入口）。
 
@@ -244,7 +244,7 @@ Defined in: [src/core/pass/output-pass.ts:83](https://github.com/mrjordia/luli.j
 
 > **renderTo**(`renderer`, `viewport`, `queue`): `void`
 
-Defined in: [src/core/pass/output-pass.ts:104](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/pass/output-pass.ts#L104)
+Defined in: [src/core/pass/output-pass.ts:104](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/pass/output-pass.ts#L104)
 
 组级输出入口（由 `GroupPresenter` 调用）。
 

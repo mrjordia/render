@@ -8,7 +8,7 @@
 
 > **AnimationEventListener** = (`event`) => `void`
 
-Defined in: [src/animation/animation-event.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-event.ts#L24)
+Defined in: [src/animation/animation-event.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-event.ts#L24)
 
 动画事件监听函数。
 

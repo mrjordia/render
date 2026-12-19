@@ -6,7 +6,7 @@
 
 # Interface: RGChainBuildOptions
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:68](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L68)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L68)
 
 后处理链构建选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:68](https://github.com/mr
 
 > **effects**: readonly [`RGPostEffect`](RGPostEffect.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L77)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L77)
 
 效果列表（按数组顺序执行）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:77](https://github.com/mr
 
 > `optional` **externalResources?**: readonly [`RGTextureDesc`](../../frame-graph-types/interfaces/RGTextureDesc.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L85)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L85)
 
 额外的**外部**资源声明（例如 `scene.depth`）。
 
@@ -38,7 +38,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:85](https://github.com/mr
 
 > **height**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L75)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L75)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:75](https://github.com/mr
 
 > **input**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L70)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L70)
 
 链输入资源名（通常是 `scene.color`）。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:70](https://github.com/mr
 
 > `optional` **inputFormat?**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L72)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L72)
 
 链输入资源的格式（用于字节估算；默认 `POST_CHAIN_FORMAT`）。
 
@@ -66,7 +66,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:72](https://github.com/mr
 
 > `optional` **prefix?**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L79)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L79)
 
 输出资源名前缀，默认 `post`（最终资源为 `<prefix>.<i>.out`）。
 
@@ -76,7 +76,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:79](https://github.com/mr
 
 > `optional` **prepasses?**: readonly ([`RGPassDesc`](../../frame-graph-types/interfaces/RGPassDesc.md) & `object`)[]
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L94)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L94)
 
 链开始前的**前置 Pass**（S4：MSAA 深度解析）。
 
@@ -89,7 +89,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:94](https://github.com/mr
 
 > `optional` **preResources?**: readonly [`RGTextureDesc`](../../frame-graph-types/interfaces/RGTextureDesc.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:102](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L102)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:102](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L102)
 
 前置 Pass 产出的**瞬态资源声明**（S4）。
 
@@ -103,7 +103,7 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:102](https://github.com/m
 
 > `optional` **unavailableInputs?**: readonly `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:87](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L87)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:87](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L87)
 
 不可用的外部输入名（`hasInput()` 返回 false）。
 
@@ -113,6 +113,6 @@ Defined in: [src/core/frame-graph/frame-graph-chain.ts:87](https://github.com/mr
 
 > **width**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-chain.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-chain.ts#L74)
+Defined in: [src/core/frame-graph/frame-graph-chain.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-chain.ts#L74)
 
 「全分辨率」基准尺寸。

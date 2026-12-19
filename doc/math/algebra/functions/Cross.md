@@ -8,7 +8,7 @@
 
 > **Cross**(`a`, `b`, `out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/algebra.ts:220](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L220)
+Defined in: [src/math/algebra.ts:220](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L220)
 
 三维向量叉积：`out = a × b`。
 

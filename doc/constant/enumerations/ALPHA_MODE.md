@@ -6,7 +6,7 @@
 
 # Enumeration: ALPHA\_MODE
 
-Defined in: [src/constant.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L74)
+Defined in: [src/constant.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L74)
 
 alpha 处理模式（预乘 / 不透明）。
 
@@ -16,7 +16,7 @@ alpha 处理模式（预乘 / 不透明）。
 
 > **OPAQUE**: `"opaque"`
 
-Defined in: [src/constant.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L76)
+Defined in: [src/constant.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L76)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc
 
 > **PREMULTIPLIED**: `"premultiplied"`
 
-Defined in: [src/constant.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L75)
+Defined in: [src/constant.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L75)

@@ -6,7 +6,7 @@
 
 # Class: ParticleSystem
 
-Defined in: [src/core/system/particle-system.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/particle-system.ts#L23)
+Defined in: [src/core/system/particle-system.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/particle-system.ts#L23)
 
 粒子模拟系统。
 
@@ -38,7 +38,7 @@ Defined in: [src/core/system/particle-system.ts:23](https://github.com/mrjordia/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`PARTICLE`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#particle) = `SYSTEM_PRIORITY.PARTICLE`
 
-Defined in: [src/core/system/particle-system.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/particle-system.ts#L25)
+Defined in: [src/core/system/particle-system.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/particle-system.ts#L25)
 
 #### Overrides
 
@@ -62,7 +62,7 @@ Defined in: [src/core/system/particle-system.ts:25](https://github.com/mrjordia/
 
 > `readonly` **type**: [`PARTICLE`](../../../../constant/enumerations/SYSTEM_TYPE.md#particle) = `SYSTEM_TYPE.PARTICLE`
 
-Defined in: [src/core/system/particle-system.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/particle-system.ts#L24)
+Defined in: [src/core/system/particle-system.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/particle-system.ts#L24)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [src/core/system/particle-system.ts:24](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L31)
+Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L31)
 
 #### Returns
 
@@ -90,7 +90,7 @@ Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/particle-system.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/system/particle-system.ts#L27)
+Defined in: [src/core/system/particle-system.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/system/particle-system.ts#L27)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: JsonAssetOptions
 
-Defined in: [src/asset/asset-types.ts:146](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L146)
+Defined in: [src/asset/asset-types.ts:146](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L146)
 
 JSON 资产选项。
 
@@ -16,7 +16,7 @@ JSON 资产选项。
 
 > `optional` **reviver?**: (`key`, `value`) => `unknown`
 
-Defined in: [src/asset/asset-types.ts:147](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-types.ts#L147)
+Defined in: [src/asset/asset-types.ts:147](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-types.ts#L147)
 
 #### Parameters
 

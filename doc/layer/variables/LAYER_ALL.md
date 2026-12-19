@@ -8,6 +8,6 @@
 
 > `const` **LAYER\_ALL**: `4294967295` = `0xFFFFFFFF`
 
-Defined in: [src/layer.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/layer.ts#L27)
+Defined in: [src/layer.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/layer.ts#L27)
 
 全部层可见的掩码（32 位全 1）。

@@ -6,7 +6,7 @@
 
 # Interface: ParticleMeshGraphicConfig
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L14)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L14)
 
 网格粒子发射器组件的图形配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:14](https://github.
 
 > `optional` **autoFlush?**: `boolean`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L24)
+Defined in: [src/graphic/instanced-mesh-component.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L24)
 
 读取 renderable 时自动提交实例缓冲脏区，默认 true
 
@@ -34,7 +34,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:24](https://github.com/mrjo
 
 > `optional` **capacity?**: `number`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L18)
+Defined in: [src/graphic/instanced-mesh-component.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L18)
 
 初始实例容量（按 2 倍自动增长），默认 64
 
@@ -48,7 +48,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:18](https://github.com/mrjo
 
 > **castShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L18)
+Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L18)
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/lu
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/graphic/instanced-mesh-component.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L22)
+Defined in: [src/graphic/instanced-mesh-component.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L22)
 
 每实例颜色输入空间；默认 SRGB。
 
@@ -74,7 +74,7 @@ Defined in: [src/graphic/instanced-mesh-component.ts:22](https://github.com/mrjo
 
 > **instanceColorAlpha**: `boolean`
 
-Defined in: [src/particle/particle-mesh-emitter-component.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter-component.ts#L19)
+Defined in: [src/particle/particle-mesh-emitter-component.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter-component.ts#L19)
 
 是否把每实例颜色 alpha 乘进最终 alpha（默认 true）。
 仅对 `AbstractMeshMaterial` 生效；共享材质时会影响所有使用方。
@@ -85,7 +85,7 @@ Defined in: [src/particle/particle-mesh-emitter-component.ts:19](https://github.
 
 > `optional` **layerMask?**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L39)
+Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L39)
 
 渲染层掩码（32 位）。
 
@@ -106,7 +106,7 @@ Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/lu
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -120,7 +120,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **ownsGeometry?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L20)
+Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L20)
 
 是否由组件负责销毁 geometry（默认 false，共享资源由资产/调用方管理）
 
@@ -134,7 +134,7 @@ Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/lu
 
 > `optional` **ownsMaterial?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L22)
+Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L22)
 
 是否由组件负责销毁 material（默认 false）
 
@@ -148,7 +148,7 @@ Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/lu
 
 > `optional` **passMaterials?**: [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L48)
+Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L48)
 
 额外的绘制趟材质：同一几何体 / 同一世界变换再画 N 次。
 
@@ -167,7 +167,7 @@ Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/lu
 
 > `optional` **pickable?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L29)
+Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L29)
 
 是否参与射线 / 交互查询（默认 `true`）。
 
@@ -184,7 +184,7 @@ Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/lu
 
 > **receiveShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L17)
+Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L17)
 
 #### Inherited from
 
@@ -196,7 +196,7 @@ Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/lu
 
 > **renderingGroupId**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L16)
+Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L16)
 
 #### Inherited from
 
@@ -208,7 +208,7 @@ Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/lu
 
 > **renderOrder**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/graphic-component.ts#L15)
+Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/graphic-component.ts#L15)
 
 #### Inherited from
 
@@ -220,7 +220,7 @@ Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/lu
 
 > `optional` **withColor?**: `boolean`
 
-Defined in: [src/graphic/instanced-mesh-component.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/graphic/instanced-mesh-component.ts#L20)
+Defined in: [src/graphic/instanced-mesh-component.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/graphic/instanced-mesh-component.ts#L20)
 
 是否启用每实例颜色（决定实例布局 stride 与 USE_INSTANCE_COLOR），构造后不可更改
 

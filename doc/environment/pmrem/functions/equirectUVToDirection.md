@@ -8,7 +8,7 @@
 
 > **equirectUVToDirection**(`u`, `v`): [`Vec3`](../type-aliases/Vec3.md)
 
-Defined in: [src/environment/pmrem.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/pmrem.ts#L71)
+Defined in: [src/environment/pmrem.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/pmrem.ts#L71)
 
 equirect uv 转方向（`directionToEquirectUV` 的逆）。
 

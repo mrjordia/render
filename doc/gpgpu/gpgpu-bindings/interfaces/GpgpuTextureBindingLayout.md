@@ -6,7 +6,7 @@
 
 # Interface: GpgpuTextureBindingLayout
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L20)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L20)
 
 GPGPU 纹理绑定布局。
 
@@ -16,7 +16,7 @@ GPGPU 纹理绑定布局。
 
 > **binding**: `number`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L21)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L21)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:21](https://github.com/mrjordia/luli.js
 
 > **kind**: `"texture"`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L22)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L22)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:22](https://github.com/mrjordia/luli.js
 
 > `optional` **multisampled?**: `boolean`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L25)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L25)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:25](https://github.com/mrjordia/luli.js
 
 > `optional` **sampleType?**: `GPUTextureSampleType`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L23)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L23)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:23](https://github.com/mrjordia/luli.js
 
 > `optional` **viewDimension?**: `GPUTextureViewDimension`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L24)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L24)

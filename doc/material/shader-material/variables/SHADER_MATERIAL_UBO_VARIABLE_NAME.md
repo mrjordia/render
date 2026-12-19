@@ -8,6 +8,6 @@
 
 > `const` **SHADER\_MATERIAL\_UBO\_VARIABLE\_NAME**: `"materialParams"` = `'materialParams'`
 
-Defined in: [src/material/shader-material.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L47)
+Defined in: [src/material/shader-material.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L47)
 
 ShaderMaterial 自定义 uniform UBO 的 WGSL 变量名（shader 中使用 `materialParams.<field>`）。

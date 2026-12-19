@@ -6,7 +6,7 @@
 
 # Class: ParticleMeshEmitter
 
-Defined in: [src/particle/particle-mesh-emitter.ts:48](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L48)
+Defined in: [src/particle/particle-mesh-emitter.ts:48](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L48)
 
 CPU 网格粒子模拟器：粒子状态以 3D 姿态（四元数）推进，输出实例矩阵 + 颜色。
 
@@ -24,7 +24,7 @@ CPU 网格粒子模拟器：粒子状态以 3D 姿态（四元数）推进，输
 
 > **new ParticleMeshEmitter**(`instanceBuffer`, `config?`, `sizeRadiusFactor?`): `ParticleMeshEmitter`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:106](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L106)
+Defined in: [src/particle/particle-mesh-emitter.ts:106](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L106)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:106](https://github.com/mrjor
 
 > `readonly` **instanceBuffer**: [`InstanceBuffer`](../../../geometry/instance-buffer/classes/InstanceBuffer.md)
 
-Defined in: [src/particle/particle-mesh-emitter.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L50)
+Defined in: [src/particle/particle-mesh-emitter.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L50)
 
 输出实例数据缓冲（mat4 + rgba），由 `InstanceBinding` 使用。
 
@@ -66,7 +66,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:50](https://github.com/mrjord
 
 > **lastOverflow**: `number` = `0`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L57)
+Defined in: [src/particle/particle-mesh-emitter.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L57)
 
 最近一次 update/burst 因上限被拒绝的粒子数。
 
@@ -76,7 +76,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:57](https://github.com/mrjord
 
 > **lastRemoved**: `number` = `0`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L55)
+Defined in: [src/particle/particle-mesh-emitter.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L55)
 
 最近一次 update 因寿命结束移除的粒子数。
 
@@ -86,7 +86,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:55](https://github.com/mrjord
 
 > **lastSpawned**: `number` = `0`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L53)
+Defined in: [src/particle/particle-mesh-emitter.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L53)
 
 最近一次 update/burst 新生成的粒子数（供统计）。
 
@@ -98,7 +98,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:53](https://github.com/mrjord
 
 > **get** **aliveCount**(): `number`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L140)
+Defined in: [src/particle/particle-mesh-emitter.ts:140](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L140)
 
 存活粒子数。
 
@@ -114,7 +114,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:140](https://github.com/mrjor
 
 > **get** **config**(): `Readonly`\<[`ParticleEmitterConfig`](../../particle-config/interfaces/ParticleEmitterConfig.md)\>
 
-Defined in: [src/particle/particle-mesh-emitter.ts:135](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L135)
+Defined in: [src/particle/particle-mesh-emitter.ts:135](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L135)
 
 已解析的配置（只读）。
 
@@ -130,7 +130,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:135](https://github.com/mrjor
 
 > **get** **isPaused**(): `boolean`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:155](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L155)
+Defined in: [src/particle/particle-mesh-emitter.ts:155](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L155)
 
 是否已暂停。
 
@@ -146,7 +146,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:155](https://github.com/mrjor
 
 > **get** **isPlaying**(): `boolean`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:150](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L150)
+Defined in: [src/particle/particle-mesh-emitter.ts:150](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L150)
 
 是否正在播放（未暂停且处于发射状态）。
 
@@ -162,7 +162,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:150](https://github.com/mrjor
 
 > **get** **localAabb**(): [`Aabb`](../../../math/aabb/classes/Aabb.md)
 
-Defined in: [src/particle/particle-mesh-emitter.ts:165](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L165)
+Defined in: [src/particle/particle-mesh-emitter.ts:165](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L165)
 
 剔除用 AABB（本地空间 / 固定基准）。
 
@@ -178,7 +178,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:165](https://github.com/mrjor
 
 > **get** **localBoundingSphere**(): [`Sphere`](../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/particle/particle-mesh-emitter.ts:160](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L160)
+Defined in: [src/particle/particle-mesh-emitter.ts:160](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L160)
 
 剔除用包围球（本地空间 / 固定基准）。
 
@@ -194,7 +194,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:160](https://github.com/mrjor
 
 > **get** **time**(): `number`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:145](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L145)
+Defined in: [src/particle/particle-mesh-emitter.ts:145](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L145)
 
 模拟累计时间（秒）。
 
@@ -208,7 +208,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:145](https://github.com/mrjor
 
 > **burst**(`count?`): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:212](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L212)
+Defined in: [src/particle/particle-mesh-emitter.ts:212](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L212)
 
 立即爆发若干粒子（暂停时也可用）。
 
@@ -230,7 +230,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:212](https://github.com/mrjor
 
 > **clear**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:200](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L200)
+Defined in: [src/particle/particle-mesh-emitter.ts:200](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L200)
 
 清空所有存活粒子并重置包围体（不改变播放状态）。
 
@@ -244,7 +244,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:200](https://github.com/mrjor
 
 > **destroy**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:652](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L652)
+Defined in: [src/particle/particle-mesh-emitter.ts:652](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L652)
 
 销毁：清空并释放实例缓冲与 CPU 数组。
 
@@ -258,7 +258,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:652](https://github.com/mrjor
 
 > **pause**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:177](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L177)
+Defined in: [src/particle/particle-mesh-emitter.ts:177](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L177)
 
 暂停推进：保留现有粒子，恢复后继续。
 
@@ -272,7 +272,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:177](https://github.com/mrjor
 
 > **play**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:170](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L170)
+Defined in: [src/particle/particle-mesh-emitter.ts:170](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L170)
 
 开始 / 恢复发射（清除暂停状态）。
 
@@ -286,7 +286,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:170](https://github.com/mrjor
 
 > **prewarm**(`seconds`): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:226](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L226)
+Defined in: [src/particle/particle-mesh-emitter.ts:226](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L226)
 
 预模拟若干秒，让发射器在首帧就进入稳定状态。
 
@@ -308,7 +308,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:226](https://github.com/mrjor
 
 > **restart**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:189](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L189)
+Defined in: [src/particle/particle-mesh-emitter.ts:189](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L189)
 
 清空粒子并从 0 时间重新开始。
 
@@ -322,7 +322,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:189](https://github.com/mrjor
 
 > **stop**(): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:182](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L182)
+Defined in: [src/particle/particle-mesh-emitter.ts:182](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L182)
 
 停止发射并清空现有粒子。
 
@@ -336,7 +336,7 @@ Defined in: [src/particle/particle-mesh-emitter.ts:182](https://github.com/mrjor
 
 > **update**(`delta`): `void`
 
-Defined in: [src/particle/particle-mesh-emitter.ts:247](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-mesh-emitter.ts#L247)
+Defined in: [src/particle/particle-mesh-emitter.ts:247](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-mesh-emitter.ts#L247)
 
 推进模拟。
 

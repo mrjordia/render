@@ -6,7 +6,7 @@
 
 # Enumeration: GLTF\_COMPONENT\_TYPE
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L11)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L11)
 
 glTF accessor.componentType
 
@@ -16,7 +16,7 @@ glTF accessor.componentType
 
 > **BYTE**: `5120`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L12)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L12)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:12](https://github.com/mrjordi
 
 > **FLOAT**: `5126`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L17)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L17)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:17](https://github.com/mrjordi
 
 > **SHORT**: `5122`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L14)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L14)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:14](https://github.com/mrjordi
 
 > **UNSIGNED\_BYTE**: `5121`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L13)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L13)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:13](https://github.com/mrjordi
 
 > **UNSIGNED\_INT**: `5125`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L16)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L16)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:16](https://github.com/mrjordi
 
 > **UNSIGNED\_SHORT**: `5123`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L15)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L15)

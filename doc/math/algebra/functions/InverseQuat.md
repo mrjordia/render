@@ -8,7 +8,7 @@
 
 > **InverseQuat**(`target`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:458](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L458)
+Defined in: [src/math/algebra.ts:458](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L458)
 
 四元数求逆（共轭除以模长平方）。
 

@@ -8,7 +8,7 @@
 
 > **layerIndexOf**(`mask`): `number`
 
-Defined in: [src/layer.ts:112](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/layer.ts#L112)
+Defined in: [src/layer.ts:112](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/layer.ts#L112)
 
 提取单层掩码对应的层索引。
 

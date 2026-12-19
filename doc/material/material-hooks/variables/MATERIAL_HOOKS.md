@@ -8,7 +8,7 @@
 
 > `const` **MATERIAL\_HOOKS**: `Readonly`\<`Record`\<[`MaterialHookName`](../type-aliases/MaterialHookName.md), [`MaterialHookContract`](../interfaces/MaterialHookContract.md)\>\>
 
-Defined in: [src/material/material-hooks.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-hooks.ts#L77)
+Defined in: [src/material/material-hooks.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-hooks.ts#L77)
 
 材质扩展钩子契约表（冻结）。
 

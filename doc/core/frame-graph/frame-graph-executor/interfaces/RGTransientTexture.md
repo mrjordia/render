@@ -6,7 +6,7 @@
 
 # Interface: RGTransientTexture
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:138](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L138)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:138](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L138)
 
 每个槽位对应的物理纹理提供者。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:138](https://github.co
 
 > `readonly` **slot**: [`RGAliasSlot`](../../frame-graph-memory/interfaces/RGAliasSlot.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:139](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L139)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:139](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L139)
 
 ## Methods
 
@@ -24,7 +24,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:139](https://github.co
 
 > **destroy**(): `void`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:142](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L142)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:142](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L142)
 
 #### Returns
 
@@ -36,7 +36,7 @@ Defined in: [src/core/frame-graph/frame-graph-executor.ts:142](https://github.co
 
 > **view**(): `GPUTextureView`
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:141](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L141)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:141](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L141)
 
 纹理视图（作为渲染附件写入 / 作为纹理读取）。
 

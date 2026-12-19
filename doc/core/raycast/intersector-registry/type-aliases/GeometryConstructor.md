@@ -8,7 +8,7 @@
 
 > **GeometryConstructor** = abstract new (...`args`) => `unknown`
 
-Defined in: [src/core/raycast/intersector-registry.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersector-registry.ts#L15)
+Defined in: [src/core/raycast/intersector-registry.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersector-registry.ts#L15)
 
 几何体构造函数（用于按类型注册）
 

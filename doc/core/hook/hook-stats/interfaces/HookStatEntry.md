@@ -6,7 +6,7 @@
 
 # Interface: HookStatEntry
 
-Defined in: [src/core/hook/hook-stats.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L23)
+Defined in: [src/core/hook/hook-stats.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L23)
 
 单个钩子的运行统计。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/hook/hook-stats.ts:23](https://github.com/mrjordia/luli.js
 
 > `readonly` **disposed**: `boolean`
 
-Defined in: [src/core/hook/hook-stats.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L35)
+Defined in: [src/core/hook/hook-stats.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L35)
 
 是否已注销。
 
@@ -30,7 +30,7 @@ Defined in: [src/core/hook/hook-stats.ts:35](https://github.com/mrjordia/luli.js
 
 > `readonly` **enabled**: `boolean`
 
-Defined in: [src/core/hook/hook-stats.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L33)
+Defined in: [src/core/hook/hook-stats.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L33)
 
 是否启用。
 
@@ -40,7 +40,7 @@ Defined in: [src/core/hook/hook-stats.ts:33](https://github.com/mrjordia/luli.js
 
 > `readonly` **errors**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L39)
+Defined in: [src/core/hook/hook-stats.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L39)
 
 累计抛错次数。
 
@@ -50,7 +50,7 @@ Defined in: [src/core/hook/hook-stats.ts:39](https://github.com/mrjordia/luli.js
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/hook/hook-stats.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L25)
+Defined in: [src/core/hook/hook-stats.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L25)
 
 唯一标识。
 
@@ -60,7 +60,7 @@ Defined in: [src/core/hook/hook-stats.ts:25](https://github.com/mrjordia/luli.js
 
 > `readonly` **lastMs**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L43)
+Defined in: [src/core/hook/hook-stats.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L43)
 
 最近一次执行耗时（毫秒）。
 
@@ -70,7 +70,7 @@ Defined in: [src/core/hook/hook-stats.ts:43](https://github.com/mrjordia/luli.js
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/hook/hook-stats.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L27)
+Defined in: [src/core/hook/hook-stats.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L27)
 
 名称。
 
@@ -80,7 +80,7 @@ Defined in: [src/core/hook/hook-stats.ts:27](https://github.com/mrjordia/luli.js
 
 > `readonly` **order**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L31)
+Defined in: [src/core/hook/hook-stats.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L31)
 
 相位内执行顺序。
 
@@ -90,7 +90,7 @@ Defined in: [src/core/hook/hook-stats.ts:31](https://github.com/mrjordia/luli.js
 
 > `readonly` **phase**: [`HOOK_PHASE`](../../hook-phase/enumerations/HOOK_PHASE.md)
 
-Defined in: [src/core/hook/hook-stats.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L29)
+Defined in: [src/core/hook/hook-stats.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L29)
 
 派发相位。
 
@@ -100,7 +100,7 @@ Defined in: [src/core/hook/hook-stats.ts:29](https://github.com/mrjordia/luli.js
 
 > `readonly` **runs**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:37](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L37)
+Defined in: [src/core/hook/hook-stats.ts:37](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L37)
 
 累计成功执行次数。
 
@@ -110,7 +110,7 @@ Defined in: [src/core/hook/hook-stats.ts:37](https://github.com/mrjordia/luli.js
 
 > `readonly` **skipped**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L41)
+Defined in: [src/core/hook/hook-stats.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L41)
 
 累计跳过次数（未启用或本帧已被去重）。
 
@@ -120,6 +120,6 @@ Defined in: [src/core/hook/hook-stats.ts:41](https://github.com/mrjordia/luli.js
 
 > `readonly` **totalMs**: `number`
 
-Defined in: [src/core/hook/hook-stats.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-stats.ts#L45)
+Defined in: [src/core/hook/hook-stats.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-stats.ts#L45)
 
 累计执行耗时（毫秒）。

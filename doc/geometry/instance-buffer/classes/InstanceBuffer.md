@@ -6,7 +6,7 @@
 
 # Class: InstanceBuffer
 
-Defined in: [src/geometry/instance-buffer.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L94)
+Defined in: [src/geometry/instance-buffer.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L94)
 
 实例数据缓冲：持有"每实例矩阵（可选颜色）"的 CPU 后备数组及其 GPU 缓冲。
 
@@ -27,7 +27,7 @@ Defined in: [src/geometry/instance-buffer.ts:94](https://github.com/mrjordia/lul
 
 > **new InstanceBuffer**(`config?`): `InstanceBuffer`
 
-Defined in: [src/geometry/instance-buffer.ts:116](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L116)
+Defined in: [src/geometry/instance-buffer.ts:116](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L116)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Defined in: [src/geometry/instance-buffer.ts:116](https://github.com/mrjordia/lu
 
 > `readonly` **colorSpace**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/geometry/instance-buffer.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L98)
+Defined in: [src/geometry/instance-buffer.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L98)
 
 每实例颜色输入空间；默认 SRGB。
 
@@ -59,7 +59,7 @@ Defined in: [src/geometry/instance-buffer.ts:98](https://github.com/mrjordia/lul
 
 > `readonly` **name**: `string`
 
-Defined in: [src/geometry/instance-buffer.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L96)
+Defined in: [src/geometry/instance-buffer.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L96)
 
 ## Accessors
 
@@ -69,7 +69,7 @@ Defined in: [src/geometry/instance-buffer.ts:96](https://github.com/mrjordia/lul
 
 > **get** **byteLength**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:173](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L173)
+Defined in: [src/geometry/instance-buffer.ts:173](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L173)
 
 GPU 缓冲的分配字节数（= capacity × strideBytes）
 
@@ -85,7 +85,7 @@ GPU 缓冲的分配字节数（= capacity × strideBytes）
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:140](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L140)
+Defined in: [src/geometry/instance-buffer.ts:140](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L140)
 
 容量（最大实例数）
 
@@ -101,7 +101,7 @@ Defined in: [src/geometry/instance-buffer.ts:140](https://github.com/mrjordia/lu
 
 > **get** **contentRevision**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:153](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L153)
+Defined in: [src/geometry/instance-buffer.ts:153](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L153)
 
 实例矩阵/数量变更版本号。
 组件侧据此判断聚合包围体是否需要重算（颜色变更不计入）。
@@ -118,7 +118,7 @@ Defined in: [src/geometry/instance-buffer.ts:153](https://github.com/mrjordia/lu
 
 > **get** **count**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:145](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L145)
+Defined in: [src/geometry/instance-buffer.ts:145](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L145)
 
 有效实例数（参与绘制的数量，可小于容量）
 
@@ -140,7 +140,7 @@ Defined in: [src/geometry/instance-buffer.ts:145](https://github.com/mrjordia/lu
 
 > **get** **gpuBuffer**(): `GPUBuffer`
 
-Defined in: [src/geometry/instance-buffer.ts:178](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L178)
+Defined in: [src/geometry/instance-buffer.ts:178](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L178)
 
 当前 GPU 缓冲（设备恢复后自动指向新缓冲）
 
@@ -156,7 +156,7 @@ Defined in: [src/geometry/instance-buffer.ts:178](https://github.com/mrjordia/lu
 
 > **get** **strideBytes**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:168](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L168)
+Defined in: [src/geometry/instance-buffer.ts:168](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L168)
 
 每实例占用的字节数（64B / 80B）
 
@@ -178,7 +178,7 @@ Defined in: [src/geometry/instance-buffer.ts:168](https://github.com/mrjordia/lu
 
 > **get** **strideFloats**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:163](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L163)
+Defined in: [src/geometry/instance-buffer.ts:163](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L163)
 
 每实例占用的 float 数量
 
@@ -194,7 +194,7 @@ Defined in: [src/geometry/instance-buffer.ts:163](https://github.com/mrjordia/lu
 
 > **get** **withColor**(): `boolean`
 
-Defined in: [src/geometry/instance-buffer.ts:158](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L158)
+Defined in: [src/geometry/instance-buffer.ts:158](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L158)
 
 是否包含每实例颜色
 
@@ -214,7 +214,7 @@ Defined in: [src/geometry/instance-buffer.ts:158](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:414](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L414)
+Defined in: [src/geometry/instance-buffer.ts:414](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L414)
 
 #### Returns
 
@@ -226,7 +226,7 @@ Defined in: [src/geometry/instance-buffer.ts:414](https://github.com/mrjordia/lu
 
 > **flush**(): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:399](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L399)
+Defined in: [src/geometry/instance-buffer.ts:399](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L399)
 
 把累积的脏区间提交到 GPU。
 
@@ -242,7 +242,7 @@ Defined in: [src/geometry/instance-buffer.ts:399](https://github.com/mrjordia/lu
 
 > **getColorAt**(`index`, `out`): [`Color4`](../../../math/color4/classes/Color4.md)
 
-Defined in: [src/geometry/instance-buffer.ts:343](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L343)
+Defined in: [src/geometry/instance-buffer.ts:343](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L343)
 
 读取单个实例颜色（需构造时 withColor = true；用于调试/测试）
 
@@ -266,7 +266,7 @@ Defined in: [src/geometry/instance-buffer.ts:343](https://github.com/mrjordia/lu
 
 > **getLayout**(): `GPUVertexBufferLayout`
 
-Defined in: [src/geometry/instance-buffer.ts:183](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L183)
+Defined in: [src/geometry/instance-buffer.ts:183](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L183)
 
 实例顶点布局（每次返回副本，供管线描述使用）
 
@@ -284,7 +284,7 @@ Defined in: [src/geometry/instance-buffer.ts:183](https://github.com/mrjordia/lu
 
 > **getMatrixAt**(`index`, `out`): [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/geometry/instance-buffer.ts:316](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L316)
+Defined in: [src/geometry/instance-buffer.ts:316](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L316)
 
 读取单个实例矩阵到 out（用于聚合包围体、拾取等 CPU 侧计算）
 
@@ -308,7 +308,7 @@ Defined in: [src/geometry/instance-buffer.ts:316](https://github.com/mrjordia/lu
 
 > **getSource**(): [`DynamicVertexInputSource`](../../vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/geometry/instance-buffer.ts:193](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L193)
+Defined in: [src/geometry/instance-buffer.ts:193](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L193)
 
 供 VertexInputBundle 等外部持有方读取的只读数据源
 
@@ -326,7 +326,7 @@ Defined in: [src/geometry/instance-buffer.ts:193](https://github.com/mrjordia/lu
 
 > **pushMatrix**(`matrix`): `number`
 
-Defined in: [src/geometry/instance-buffer.ts:307](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L307)
+Defined in: [src/geometry/instance-buffer.ts:307](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L307)
 
 追加一个实例矩阵，返回其下标
 
@@ -346,7 +346,7 @@ Defined in: [src/geometry/instance-buffer.ts:307](https://github.com/mrjordia/lu
 
 > **recreate**(): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:425](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L425)
+Defined in: [src/geometry/instance-buffer.ts:425](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L425)
 
 手动重建 GPU 缓冲并整缓冲回放当前后备数据。
 
@@ -364,7 +364,7 @@ Defined in: [src/geometry/instance-buffer.ts:425](https://github.com/mrjordia/lu
 
 > **reserve**(`minCapacity`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:215](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L215)
+Defined in: [src/geometry/instance-buffer.ts:215](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L215)
 
 确保容量不小于 minCapacity；不足时按 2 倍增长并重建 GPU 缓冲（保留已有数据）。
 布局（stride/attributes）不变，因此不会导致渲染管线重建。
@@ -385,7 +385,7 @@ Defined in: [src/geometry/instance-buffer.ts:215](https://github.com/mrjordia/lu
 
 > **setColorAt**(`index`, `color`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:324](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L324)
+Defined in: [src/geometry/instance-buffer.ts:324](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L324)
 
 写入单个实例颜色（需构造时 withColor = true）
 
@@ -409,7 +409,7 @@ Defined in: [src/geometry/instance-buffer.ts:324](https://github.com/mrjordia/lu
 
 > **setColorRGBAAt**(`index`, `r`, `g`, `b`, `a`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:329](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L329)
+Defined in: [src/geometry/instance-buffer.ts:329](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L329)
 
 写入单个实例颜色分量（需构造时 withColor = true）
 
@@ -445,7 +445,7 @@ Defined in: [src/geometry/instance-buffer.ts:329](https://github.com/mrjordia/lu
 
 > **setCount**(`count`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:201](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L201)
+Defined in: [src/geometry/instance-buffer.ts:201](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L201)
 
 设置有效实例数。
 超过容量时自动扩容（新纳入的实例矩阵为未定义内容，需调用方自行写入）。
@@ -466,7 +466,7 @@ Defined in: [src/geometry/instance-buffer.ts:201](https://github.com/mrjordia/lu
 
 > **setMatrixAt**(`index`, `matrix`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:258](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L258)
+Defined in: [src/geometry/instance-buffer.ts:258](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L258)
 
 写入单个实例的世界矩阵
 
@@ -490,7 +490,7 @@ Defined in: [src/geometry/instance-buffer.ts:258](https://github.com/mrjordia/lu
 
 > **setMatrixElementsAt**(`index`, `elements`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:263](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L263)
+Defined in: [src/geometry/instance-buffer.ts:263](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L263)
 
 写入单个实例的世界矩阵（列主序 16 个元素）
 
@@ -514,7 +514,7 @@ Defined in: [src/geometry/instance-buffer.ts:263](https://github.com/mrjordia/lu
 
 > **updateColors**(`data`, `instanceOffset?`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:361](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L361)
+Defined in: [src/geometry/instance-buffer.ts:361](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L361)
 
 批量写入实例颜色（需构造时 withColor = true）。
 数据按实例顺序平铺，长度必须是 4 的倍数；超出容量时自动扩容。
@@ -541,7 +541,7 @@ Defined in: [src/geometry/instance-buffer.ts:361](https://github.com/mrjordia/lu
 
 > **updateMatrices**(`data`, `instanceOffset?`): `void`
 
-Defined in: [src/geometry/instance-buffer.ts:280](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/instance-buffer.ts#L280)
+Defined in: [src/geometry/instance-buffer.ts:280](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/instance-buffer.ts#L280)
 
 批量写入实例矩阵（列主序平铺，长度必须是 16 的倍数）。
 

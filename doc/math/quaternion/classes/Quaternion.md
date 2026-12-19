@@ -6,7 +6,7 @@
 
 # Class: Quaternion
 
-Defined in: [src/math/quaternion.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/quaternion.ts#L13)
+Defined in: [src/math/quaternion.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/quaternion.ts#L13)
 
 四元数（x, y, z, w），用于表示三维旋转。
 
@@ -26,7 +26,7 @@ Defined in: [src/math/quaternion.ts:13](https://github.com/mrjordia/luli.js/blob
 
 > **new Quaternion**(`x?`, `y?`, `z?`, `w?`): `Quaternion`
 
-Defined in: [src/math/quaternion.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/quaternion.ts#L21)
+Defined in: [src/math/quaternion.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/quaternion.ts#L21)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Z 分量，默认 0
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -84,7 +84,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/quaternion.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/quaternion.ts#L26)
+Defined in: [src/math/quaternion.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/quaternion.ts#L26)
 
 图元类型标识。
 
@@ -104,7 +104,7 @@ Defined in: [src/math/quaternion.ts:26](https://github.com/mrjordia/luli.js/blob
 
 > **get** **w**(): `number`
 
-Defined in: [src/math/quaternion.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/quaternion.ts#L35)
+Defined in: [src/math/quaternion.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/quaternion.ts#L35)
 
 标量（实部）分量
 
@@ -116,7 +116,7 @@ Defined in: [src/math/quaternion.ts:35](https://github.com/mrjordia/luli.js/blob
 
 > **set** **w**(`w`): `void`
 
-Defined in: [src/math/quaternion.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/quaternion.ts#L38)
+Defined in: [src/math/quaternion.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/quaternion.ts#L38)
 
 ##### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [src/math/quaternion.ts:38](https://github.com/mrjordia/luli.js/blob
 
 > **get** **x**(): `number`
 
-Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector2.ts#L32)
+Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L32)
 
 X 分量
 
@@ -148,7 +148,7 @@ X 分量
 
 > **set** **x**(`x`): `void`
 
-Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector2.ts#L35)
+Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L35)
 
 ##### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/a4
 
 > **get** **y**(): `number`
 
-Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector2.ts#L39)
+Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L39)
 
 Y 分量
 
@@ -184,7 +184,7 @@ Y 分量
 
 > **set** **y**(`y`): `void`
 
-Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector2.ts#L42)
+Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector2.ts#L42)
 
 ##### Parameters
 
@@ -208,7 +208,7 @@ Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/a4
 
 > **get** **z**(): `number`
 
-Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector3.ts#L33)
+Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L33)
 
 Z 分量
 
@@ -220,7 +220,7 @@ Z 分量
 
 > **set** **z**(`z`): `void`
 
-Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/vector3.ts#L36)
+Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/vector3.ts#L36)
 
 ##### Parameters
 
@@ -242,7 +242,7 @@ Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/a4
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 

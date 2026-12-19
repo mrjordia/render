@@ -6,7 +6,7 @@
 
 # Interface: GltfImageSource
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L40)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L40)
 
 图片源：外部 URL 或内嵌字节
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:40](https://github.com/mrj
 
 > **data**: `Uint8Array`\<`ArrayBufferLike`\> \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L49)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L49)
 
 内嵌图片字节（data URI 或 bufferView），外部图片为 null
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:49](https://github.com/mrj
 
 > **index**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L41)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L41)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:41](https://github.com/mrj
 
 > **mimeType**: `string` \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L47)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L47)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:47](https://github.com/mrj
 
 > **name**: `string`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L42)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L42)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:42](https://github.com/mrj
 
 > **resolvedUri**: `string` \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:46](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L46)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:46](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L46)
 
 解析后的绝对 URL，bufferView / data URI 图片为 null
 
@@ -60,6 +60,6 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:46](https://github.com/mrj
 
 > **uri**: `string` \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-container.ts#L44)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-container.ts#L44)
 
 原始 uri（外部 URL / data URI），bufferView 图片为 null

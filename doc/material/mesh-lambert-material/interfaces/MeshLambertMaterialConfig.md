@@ -6,7 +6,7 @@
 
 # Interface: MeshLambertMaterialConfig
 
-Defined in: [src/material/mesh-lambert-material.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/mesh-lambert-material.ts#L19)
+Defined in: [src/material/mesh-lambert-material.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/mesh-lambert-material.ts#L19)
 
 兰伯特材质配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/material/mesh-lambert-material.ts:19](https://github.com/mrjord
 
 > **albedoColor**: [`Color3`](../../../math/color3/classes/Color3.md)
 
-Defined in: [src/material/abstract-material.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L26)
+Defined in: [src/material/abstract-material.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L26)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/material/abstract-material.ts:26](https://github.com/mrjordia/l
 
 > `optional` **albedoColorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/material/abstract-material.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L28)
+Defined in: [src/material/abstract-material.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L28)
 
 albedoColor 的颜色空间；默认 SRGB（glTF baseColorFactor 请显式传 LINEAR_SRGB）。
 
@@ -46,7 +46,7 @@ albedoColor 的颜色空间；默认 SRGB（glTF baseColorFactor 请显式传 LI
 
 > **albedoTexture**: [`AbstractTexture`](../../../texture/abstract-texture/classes/AbstractTexture.md)
 
-Defined in: [src/material/mesh-lambert-material.ts:20](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/mesh-lambert-material.ts#L20)
+Defined in: [src/material/mesh-lambert-material.ts:20](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/mesh-lambert-material.ts#L20)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/material/mesh-lambert-material.ts:20](https://github.com/mrjord
 
 > `optional` **blendMode?**: [`BLEND_MODE`](../../../constant/enumerations/BLEND_MODE.md)
 
-Defined in: [src/material/abstract-material.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L34)
+Defined in: [src/material/abstract-material.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L34)
 
 混合模式（默认 ALPHA），仅在 transparent = true 时生效
 
@@ -68,7 +68,7 @@ Defined in: [src/material/abstract-material.ts:34](https://github.com/mrjordia/l
 
 > `optional` **clipEpsilon?**: `number`
 
-Defined in: [src/material/abstract-mesh-material.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L94)
+Defined in: [src/material/abstract-mesh-material.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L94)
 
 裁剪边缘 epsilon（默认 0）
 
@@ -82,7 +82,7 @@ Defined in: [src/material/abstract-mesh-material.ts:94](https://github.com/mrjor
 
 > `optional` **clipIntersection?**: `boolean`
 
-Defined in: [src/material/abstract-mesh-material.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L92)
+Defined in: [src/material/abstract-mesh-material.ts:92](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L92)
 
 多平面组合语义：false=并集（默认），true=交集
 
@@ -96,7 +96,7 @@ Defined in: [src/material/abstract-mesh-material.ts:92](https://github.com/mrjor
 
 > `optional` **clipPlanes?**: readonly [`Plane`](../../../math/plane/classes/Plane.md)[]
 
-Defined in: [src/material/abstract-mesh-material.ts:85](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L85)
+Defined in: [src/material/abstract-mesh-material.ts:85](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L85)
 
 世界空间裁剪平面（`dot(n, p) + d >= 0` 保留）。
 平面数量决定是否产生 `USE_CLIP_PLANES_WORLD` 着色器变体；
@@ -112,7 +112,7 @@ Defined in: [src/material/abstract-mesh-material.ts:85](https://github.com/mrjor
 
 > `optional` **colorWrite?**: `boolean`
 
-Defined in: [src/material/abstract-material.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L36)
+Defined in: [src/material/abstract-material.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L36)
 
 是否写入颜色（默认 true）；false 用于模板遮罩/封口 mask 趟
 
@@ -126,7 +126,7 @@ Defined in: [src/material/abstract-material.ts:36](https://github.com/mrjordia/l
 
 > `optional` **depthCompare?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`DEPTH_COMPARE_MODE`](../../../constant/enumerations/DEPTH_COMPARE_MODE.md)\>
 
-Defined in: [src/material/abstract-material.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L38)
+Defined in: [src/material/abstract-material.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L38)
 
 深度比较覆盖；null/省略表示沿用视口配置
 
@@ -140,7 +140,7 @@ Defined in: [src/material/abstract-material.ts:38](https://github.com/mrjordia/l
 
 > `optional` **depthWriteEnabled?**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`boolean`\>
 
-Defined in: [src/material/abstract-material.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L32)
+Defined in: [src/material/abstract-material.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L32)
 
 深度写覆盖；null/省略表示沿用视口配置
 
@@ -154,7 +154,7 @@ Defined in: [src/material/abstract-material.ts:32](https://github.com/mrjordia/l
 
 > `optional` **instanceColorAlpha?**: `boolean`
 
-Defined in: [src/material/abstract-mesh-material.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L72)
+Defined in: [src/material/abstract-mesh-material.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L72)
 
 是否把每实例颜色 alpha 乘进最终 alpha（默认 false，需配合 USE_INSTANCE_COLOR_ALPHA）
 
@@ -168,7 +168,7 @@ Defined in: [src/material/abstract-mesh-material.ts:72](https://github.com/mrjor
 
 > `optional` **localClipPlanes?**: readonly [`Plane`](../../../math/plane/classes/Plane.md)[]
 
-Defined in: [src/material/abstract-mesh-material.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L90)
+Defined in: [src/material/abstract-mesh-material.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L90)
 
 对象本地空间裁剪平面（普通网格=模型空间、蒙皮=骨架空间、实例批=批内本地空间）。
 是否非空决定 `USE_CLIP_PLANES_LOCAL` 变体（会额外输出 `positionObject` varying）。
@@ -183,7 +183,7 @@ Defined in: [src/material/abstract-mesh-material.ts:90](https://github.com/mrjor
 
 > **name**: `string`
 
-Defined in: [src/material/abstract-material.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L25)
+Defined in: [src/material/abstract-material.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L25)
 
 #### Inherited from
 
@@ -195,7 +195,7 @@ Defined in: [src/material/abstract-material.ts:25](https://github.com/mrjordia/l
 
 > **opacity**: `number`
 
-Defined in: [src/material/abstract-material.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L29)
+Defined in: [src/material/abstract-material.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L29)
 
 #### Inherited from
 
@@ -207,7 +207,7 @@ Defined in: [src/material/abstract-material.ts:29](https://github.com/mrjordia/l
 
 > **side**: [`MESH_MATERIAL_SIDE`](../../../constant/enumerations/MESH_MATERIAL_SIDE.md)
 
-Defined in: [src/material/abstract-mesh-material.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L70)
+Defined in: [src/material/abstract-mesh-material.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L70)
 
 #### Inherited from
 
@@ -219,7 +219,7 @@ Defined in: [src/material/abstract-mesh-material.ts:70](https://github.com/mrjor
 
 > `optional` **stencilMode?**: [`STENCIL_PASS_MODE`](../../../constant/enumerations/STENCIL_PASS_MODE.md)
 
-Defined in: [src/material/abstract-material.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L40)
+Defined in: [src/material/abstract-material.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L40)
 
 语义化模板模式（默认 NONE）
 
@@ -233,7 +233,7 @@ Defined in: [src/material/abstract-material.ts:40](https://github.com/mrjordia/l
 
 > `optional` **stencilReference?**: `number`
 
-Defined in: [src/material/abstract-material.ts:42](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L42)
+Defined in: [src/material/abstract-material.ts:42](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L42)
 
 动态模板参考值（0-255，默认 1），不改变管线
 
@@ -247,7 +247,7 @@ Defined in: [src/material/abstract-material.ts:42](https://github.com/mrjordia/l
 
 > **transparent**: `boolean`
 
-Defined in: [src/material/abstract-material.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-material.ts#L30)
+Defined in: [src/material/abstract-material.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-material.ts#L30)
 
 #### Inherited from
 
@@ -259,7 +259,7 @@ Defined in: [src/material/abstract-material.ts:30](https://github.com/mrjordia/l
 
 > `optional` **vertexColorAlpha?**: `boolean`
 
-Defined in: [src/material/abstract-mesh-material.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L79)
+Defined in: [src/material/abstract-mesh-material.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L79)
 
 是否把顶点色 alpha 乘进最终 alpha（默认 false，需配合 USE_VERTEX_COLOR_ALPHA）
 
@@ -273,7 +273,7 @@ Defined in: [src/material/abstract-mesh-material.ts:79](https://github.com/mrjor
 
 > `optional` **vertexColors?**: `boolean`
 
-Defined in: [src/material/abstract-mesh-material.ts:77](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/abstract-mesh-material.ts#L77)
+Defined in: [src/material/abstract-mesh-material.ts:77](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/abstract-mesh-material.ts#L77)
 
 是否启用几何体自带的每顶点颜色（默认 true）。
 仅在 `geometry.hasVertexColors` 成立时生效；关闭后可忽略导入资产里的 COLOR_0。

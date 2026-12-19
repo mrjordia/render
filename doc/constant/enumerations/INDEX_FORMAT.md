@@ -6,7 +6,7 @@
 
 # Enumeration: INDEX\_FORMAT
 
-Defined in: [src/constant.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L109)
+Defined in: [src/constant.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L109)
 
 索引缓冲的整数格式（16 位 / 32 位无符号）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:109](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **UINT16**: `"uint16"`
 
-Defined in: [src/constant.ts:110](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L110)
+Defined in: [src/constant.ts:110](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L110)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:110](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **UINT32**: `"uint32"`
 
-Defined in: [src/constant.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L111)
+Defined in: [src/constant.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L111)

@@ -6,7 +6,7 @@
 
 # Interface: UpdateDispatchUnit
 
-Defined in: [src/core/hook/update-dispatch.ts:8](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L8)
+Defined in: [src/core/hook/update-dispatch.ts:8](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L8)
 
 更新派发单元：一个系统或一个钩子。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/hook/update-dispatch.ts:8](https://github.com/mrjordia/lul
 
 > `readonly` `optional` **hook?**: [`HookEntryView`](../../hook-registry/interfaces/HookEntryView.md)
 
-Defined in: [src/core/hook/update-dispatch.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L18)
+Defined in: [src/core/hook/update-dispatch.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L18)
 
 钩子单元；系统单元为 `undefined`。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/hook/update-dispatch.ts:18](https://github.com/mrjordia/lu
 
 > `readonly` **kind**: `0` \| `1`
 
-Defined in: [src/core/hook/update-dispatch.ts:12](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L12)
+Defined in: [src/core/hook/update-dispatch.ts:12](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L12)
 
 单元类型：`0` 为系统，`1` 为钩子。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/hook/update-dispatch.ts:12](https://github.com/mrjordia/lu
 
 > `readonly` **priority**: `number`
 
-Defined in: [src/core/hook/update-dispatch.ts:10](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L10)
+Defined in: [src/core/hook/update-dispatch.ts:10](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L10)
 
 排序优先级；钩子取 `order`，系统取 `SYSTEM_PRIORITY`。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/hook/update-dispatch.ts:10](https://github.com/mrjordia/lu
 
 > `readonly` **seq**: `number`
 
-Defined in: [src/core/hook/update-dispatch.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L14)
+Defined in: [src/core/hook/update-dispatch.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L14)
 
 同类型同优先级下的注册序号。
 
@@ -56,6 +56,6 @@ Defined in: [src/core/hook/update-dispatch.ts:14](https://github.com/mrjordia/lu
 
 > `readonly` `optional` **system?**: [`AbstractSystem`](../../../system/abstract-system/classes/AbstractSystem.md)
 
-Defined in: [src/core/hook/update-dispatch.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/update-dispatch.ts#L16)
+Defined in: [src/core/hook/update-dispatch.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/update-dispatch.ts#L16)
 
 系统单元；钩子单元为 `undefined`。

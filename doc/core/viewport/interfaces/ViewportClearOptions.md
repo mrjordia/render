@@ -6,7 +6,7 @@
 
 # Interface: ViewportClearOptions
 
-Defined in: [src/core/viewport.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L47)
+Defined in: [src/core/viewport.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L47)
 
 视口清屏 / 附件加载存储选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/viewport.ts:47](https://github.com/mrjordia/luli.js/blob/a
 
 > `optional` **colorClearColorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/core/viewport.ts:63](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L63)
+Defined in: [src/core/viewport.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L63)
 
 清屏色输入空间；默认 SRGB。LDR_SRGB/HDR 按目标空间转换。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/viewport.ts:63](https://github.com/mrjordia/luli.js/blob/a
 
 > **colorClearValue**: [`Color4`](../../../math/color4/classes/Color4.md)
 
-Defined in: [src/core/viewport.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L61)
+Defined in: [src/core/viewport.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L61)
 
 清屏颜色
 
@@ -36,7 +36,7 @@ Defined in: [src/core/viewport.ts:61](https://github.com/mrjordia/luli.js/blob/a
 
 > **colorLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/viewport.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L49)
+Defined in: [src/core/viewport.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L49)
 
 颜色附件加载操作（load / clear）
 
@@ -46,7 +46,7 @@ Defined in: [src/core/viewport.ts:49](https://github.com/mrjordia/luli.js/blob/a
 
 > **colorStoreOp**: [`ATTACHMENT_STORE_OP`](../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/viewport.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L51)
+Defined in: [src/core/viewport.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L51)
 
 颜色附件存储操作（store / discard）
 
@@ -56,7 +56,7 @@ Defined in: [src/core/viewport.ts:51](https://github.com/mrjordia/luli.js/blob/a
 
 > **depthClearValue**: `number`
 
-Defined in: [src/core/viewport.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L65)
+Defined in: [src/core/viewport.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L65)
 
 深度清屏值
 
@@ -66,7 +66,7 @@ Defined in: [src/core/viewport.ts:65](https://github.com/mrjordia/luli.js/blob/a
 
 > **depthLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/viewport.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L53)
+Defined in: [src/core/viewport.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L53)
 
 深度附件加载操作
 
@@ -76,7 +76,7 @@ Defined in: [src/core/viewport.ts:53](https://github.com/mrjordia/luli.js/blob/a
 
 > **depthStoreOp**: [`ATTACHMENT_STORE_OP`](../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/viewport.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L55)
+Defined in: [src/core/viewport.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L55)
 
 深度附件存储操作
 
@@ -86,7 +86,7 @@ Defined in: [src/core/viewport.ts:55](https://github.com/mrjordia/luli.js/blob/a
 
 > **stencilClearValue**: `number`
 
-Defined in: [src/core/viewport.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L67)
+Defined in: [src/core/viewport.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L67)
 
 模板清屏值
 
@@ -96,7 +96,7 @@ Defined in: [src/core/viewport.ts:67](https://github.com/mrjordia/luli.js/blob/a
 
 > **stencilLoadOp**: [`ATTACHMENT_LOAD_OP`](../../../constant/enumerations/ATTACHMENT_LOAD_OP.md)
 
-Defined in: [src/core/viewport.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L57)
+Defined in: [src/core/viewport.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L57)
 
 模板附件加载操作
 
@@ -106,6 +106,6 @@ Defined in: [src/core/viewport.ts:57](https://github.com/mrjordia/luli.js/blob/a
 
 > **stencilStoreOp**: [`ATTACHMENT_STORE_OP`](../../../constant/enumerations/ATTACHMENT_STORE_OP.md)
 
-Defined in: [src/core/viewport.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/viewport.ts#L59)
+Defined in: [src/core/viewport.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/viewport.ts#L59)
 
 模板附件存储操作

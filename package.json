@@ -1,44 +1,61 @@
 {
   "name": "@mrjordia/luli.js",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "a lightweight WebGPU rendering engine.",
   "type": "commonjs",
-  "main": "dist/modules/index.cjs",
-  "module": "dist/modules/index.mjs",
-  "types": "dist/modules/index.d.ts",
-  "unpkg": "dist/bundle/luli.cjs",
-  "jsdelivr": "dist/bundle/luli.mjs",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.mjs",
+  "types": "./dist/types/cjs/index.d.cts",
+  "unpkg": "./dist/bundle/luli.global.js",
+  "jsdelivr": "./dist/bundle/luli.global.js",
   "exports": {
     ".": {
-      "types": "./dist/modules/index.d.ts",
-      "browser": "./dist/modules/index.mjs",
-      "import": "./dist/modules/index.mjs",
-      "require": "./dist/modules/index.cjs"
+      "import": {
+        "types": "./dist/types/esm/index.d.mts",
+        "default": "./dist/esm/index.mjs"
+      },
+      "require": {
+        "types": "./dist/types/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
     },
     "./modules/*": {
-      "types": "./dist/modules/*.d.ts",
-      "browser": "./dist/modules/*.mjs",
-      "import": "./dist/modules/*.mjs",
-      "require": "./dist/modules/*.cjs"
+      "import": {
+        "types": "./dist/types/esm/*.d.mts",
+        "default": "./dist/esm/*.mjs"
+      },
+      "require": {
+        "types": "./dist/types/cjs/*.d.cts",
+        "default": "./dist/cjs/*.cjs"
+      }
     },
     "./bundle": {
-      "types": "./dist/bundle/luli.d.ts",
-      "browser": "./dist/bundle/luli.mjs",
-      "import": "./dist/bundle/luli.mjs",
-      "require": "./dist/bundle/luli.cjs"
-    }
+      "import": {
+        "types": "./dist/bundle/luli.d.mts",
+        "default": "./dist/bundle/luli.mjs"
+      },
+      "require": {
+        "types": "./dist/bundle/luli.d.ts",
+        "default": "./dist/bundle/luli.cjs"
+      }
+    },
+    "./package.json": "./package.json"
   },
   "scripts": {
     "test": "jest",
     "test:watch": "jset --watch",
     "test:coverage": "jest --coverage",
-    "build": "rimraf dist && tsup",
-    "prepublishOnly": "npm run build",
+    "build": "rimraf dist && npm run build:modules && npm run build:bundle && npm run build:types",
+    "build:modules": "rollup -c rollup.config.mjs",
+    "build:bundle": "tsup",
+    "build:types": "tsc -p tsconfig.build.json && node scripts/build-types.mjs",
+    "verify:package": "node scripts/verify-package.mjs",
+    "prepublishOnly": "npm run build && npm run verify:package",
     "doc": "typedoc"
   },
   "files": [
-    "dist",
-    "src"
+    "dist"
   ],
   "keywords": [
     "WebGPU",
@@ -56,15 +73,20 @@
   },
   "homepage": "https://github.com/mrjordia/luli.js#readme",
   "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.2.3",
-    "@webgpu/types": "^0.1.74",
     "jest": "^30.2.0",
     "rimraf": "^6.1.2",
+    "rollup": "^4.71.1",
+    "rollup-plugin-esbuild": "^6.2.1",
     "ts-jest": "^29.4.6",
     "tsup": "^8.5.1",
     "typedoc": "^0.28.17",
     "typedoc-plugin-markdown": "^4.10.0",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@webgpu/types": "^0.1.74"
   }
 }

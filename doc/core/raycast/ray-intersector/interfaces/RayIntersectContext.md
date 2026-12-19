@@ -6,7 +6,7 @@
 
 # Interface: RayIntersectContext
 
-Defined in: [src/core/raycast/ray-intersector.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L43)
+Defined in: [src/core/raycast/ray-intersector.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L43)
 
 一次窄相位相交的上下文。
 
@@ -30,7 +30,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:43](https://github.com/mrjordia
 
 > **component**: [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L51)
+Defined in: [src/core/raycast/ray-intersector.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L51)
 
 命中的图形组件
 
@@ -40,7 +40,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:51](https://github.com/mrjordia
 
 > **entity**: [`Entity`](../../../entity/classes/Entity.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L49)
+Defined in: [src/core/raycast/ray-intersector.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L49)
 
 命中的实体
 
@@ -50,7 +50,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:49](https://github.com/mrjordia
 
 > **geometry**: [`AbstractGeometry`](../../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:53](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L53)
+Defined in: [src/core/raycast/ray-intersector.ts:53](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L53)
 
 当前几何体快照
 
@@ -60,7 +60,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:53](https://github.com/mrjordia
 
 > **instanceIndex**: `number`
 
-Defined in: [src/core/raycast/ray-intersector.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L61)
+Defined in: [src/core/raycast/ray-intersector.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L61)
 
 实例下标（非实例为 `-1`）
 
@@ -70,7 +70,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:61](https://github.com/mrjordia
 
 > **inverseMatrix**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L59)
+Defined in: [src/core/raycast/ray-intersector.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L59)
 
 `worldMatrix` 的逆（已由 `Raycaster` 校验可逆）
 
@@ -80,7 +80,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:59](https://github.com/mrjordia
 
 > **material**: [`AbstractMaterial`](../../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:55](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L55)
+Defined in: [src/core/raycast/ray-intersector.ts:55](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L55)
 
 当前材质
 
@@ -90,7 +90,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:55](https://github.com/mrjordia
 
 > **nearest**: `number`
 
-Defined in: [src/core/raycast/ray-intersector.ts:63](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L63)
+Defined in: [src/core/raycast/ray-intersector.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L63)
 
 当前已知最近命中距离，供相交器做提前退出
 
@@ -100,7 +100,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:63](https://github.com/mrjordia
 
 > **options**: `Readonly`\<[`RaycastOptions`](../../raycast-options/interfaces/RaycastOptions.md)\>
 
-Defined in: [src/core/raycast/ray-intersector.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L65)
+Defined in: [src/core/raycast/ray-intersector.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L65)
 
 本次查询生效的选项（只读）
 
@@ -110,7 +110,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:65](https://github.com/mrjordia
 
 > **ray**: [`Ray`](../../../../math/ray/classes/Ray.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:45](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L45)
+Defined in: [src/core/raycast/ray-intersector.ts:45](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L45)
 
 模型空间射线（`t` 与世界一致）
 
@@ -120,7 +120,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:45](https://github.com/mrjordia
 
 > **worldMatrix**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:57](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L57)
+Defined in: [src/core/raycast/ray-intersector.ts:57](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L57)
 
 该实例的世界矩阵（普通组件为实体世界矩阵；实例批为 `world × instanceMatrix`）
 
@@ -130,6 +130,6 @@ Defined in: [src/core/raycast/ray-intersector.ts:57](https://github.com/mrjordia
 
 > **worldRay**: [`Ray`](../../../../math/ray/classes/Ray.md)
 
-Defined in: [src/core/raycast/ray-intersector.ts:47](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L47)
+Defined in: [src/core/raycast/ray-intersector.ts:47](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L47)
 
 世界空间射线

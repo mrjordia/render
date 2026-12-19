@@ -6,7 +6,7 @@
 
 # Interface: MaterialExtension\<TState\>
 
-Defined in: [src/material/material-extension.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L62)
+Defined in: [src/material/material-extension.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L62)
 
 材质扩展定义（挂载到 `MeshBasicMaterial` / `MeshLambertMaterial` / `MeshStandardMaterial`）。
 
@@ -44,7 +44,7 @@ Defined in: [src/material/material-extension.ts:62](https://github.com/mrjordia/
 
 > `optional` **cloneState?**: (`state`) => `TState`
 
-Defined in: [src/material/material-extension.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L88)
+Defined in: [src/material/material-extension.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L88)
 
 克隆扩展状态（可选；省略时克隆材质与源材质共享同一 state 引用）
 
@@ -64,7 +64,7 @@ Defined in: [src/material/material-extension.ts:88](https://github.com/mrjordia/
 
 > `optional` **createState?**: () => `TState`
 
-Defined in: [src/material/material-extension.ts:86](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L86)
+Defined in: [src/material/material-extension.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L86)
 
 创建每材质独立状态（可选；省略时 state 为 undefined）
 
@@ -78,7 +78,7 @@ Defined in: [src/material/material-extension.ts:86](https://github.com/mrjordia/
 
 > `readonly` `optional` **defines?**: readonly `string`[]
 
-Defined in: [src/material/material-extension.ts:68](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L68)
+Defined in: [src/material/material-extension.ts:68](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L68)
 
 额外 shader define（存在性开关，必须是合法 WGSL/预处理器标识符）
 
@@ -88,7 +88,7 @@ Defined in: [src/material/material-extension.ts:68](https://github.com/mrjordia/
 
 > `readonly` `optional` **fragment?**: `Partial`\<`Record`\<[`MaterialFragmentHookName`](../../material-hooks/type-aliases/MaterialFragmentHookName.md), `string`\>\>
 
-Defined in: [src/material/material-extension.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L84)
+Defined in: [src/material/material-extension.ts:84](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L84)
 
 片元钩子实现（键为 [MaterialFragmentHookName](../../material-hooks/type-aliases/MaterialFragmentHookName.md)，值为函数体 WGSL）。
 当前材质不支持的钩子会告警并忽略。
@@ -99,7 +99,7 @@ Defined in: [src/material/material-extension.ts:84](https://github.com/mrjordia/
 
 > `readonly` `optional` **globals?**: `string`
 
-Defined in: [src/material/material-extension.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L74)
+Defined in: [src/material/material-extension.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L74)
 
 扩展辅助 WGSL 代码（辅助函数 / 常量 / 结构体；插入在钩子函数之前）
 
@@ -109,7 +109,7 @@ Defined in: [src/material/material-extension.ts:74](https://github.com/mrjordia/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/material/material-extension.ts:64](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L64)
+Defined in: [src/material/material-extension.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L64)
 
 扩展名称（单材质内唯一，用于 `getExtension` / `removeExtension`）
 
@@ -119,7 +119,7 @@ Defined in: [src/material/material-extension.ts:64](https://github.com/mrjordia/
 
 > `optional` **onAttach?**: (`state`, `context`) => `void`
 
-Defined in: [src/material/material-extension.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L90)
+Defined in: [src/material/material-extension.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L90)
 
 扩展成功挂载回调（克隆材质时对新材质同样触发）
 
@@ -143,7 +143,7 @@ Defined in: [src/material/material-extension.ts:90](https://github.com/mrjordia/
 
 > `optional` **onDetach?**: (`state`, `context`) => `void`
 
-Defined in: [src/material/material-extension.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L92)
+Defined in: [src/material/material-extension.ts:92](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L92)
 
 扩展移除 / 材质销毁前回调
 
@@ -167,7 +167,7 @@ Defined in: [src/material/material-extension.ts:92](https://github.com/mrjordia/
 
 > `readonly` `optional` **priority?**: `number`
 
-Defined in: [src/material/material-extension.ts:66](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L66)
+Defined in: [src/material/material-extension.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L66)
 
 执行优先级（默认 0；数值越小越先执行）
 
@@ -177,7 +177,7 @@ Defined in: [src/material/material-extension.ts:66](https://github.com/mrjordia/
 
 > `readonly` `optional` **textures?**: `Readonly`\<`Record`\<`string`, [`MaterialTextureDecl`](../../material-schema/interfaces/MaterialTextureDecl.md)\>\>
 
-Defined in: [src/material/material-extension.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L72)
+Defined in: [src/material/material-extension.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L72)
 
 扩展自定义贴图声明（最多 4 个，binding 9..12；自定义采样器 binding 13..16）
 
@@ -187,7 +187,7 @@ Defined in: [src/material/material-extension.ts:72](https://github.com/mrjordia/
 
 > `readonly` `optional` **uniforms?**: `Readonly`\<`Record`\<`string`, [`MaterialUniformFieldDecl`](../../material-schema/interfaces/MaterialUniformFieldDecl.md)\>\>
 
-Defined in: [src/material/material-extension.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L70)
+Defined in: [src/material/material-extension.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L70)
 
 扩展 uniform 声明（合并写入 group 3 binding 8 的独立 UBO）
 
@@ -197,7 +197,7 @@ Defined in: [src/material/material-extension.ts:70](https://github.com/mrjordia/
 
 > `readonly` `optional` **vertex?**: `Partial`\<`Record`\<[`MaterialVertexHookName`](../../material-hooks/type-aliases/MaterialVertexHookName.md), `string`\>\>
 
-Defined in: [src/material/material-extension.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L79)
+Defined in: [src/material/material-extension.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L79)
 
 顶点钩子实现（键为 [MaterialVertexHookName](../../material-hooks/type-aliases/MaterialVertexHookName.md)，值为函数体 WGSL）。
 当前材质不支持的钩子会告警并忽略。

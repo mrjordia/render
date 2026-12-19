@@ -8,7 +8,7 @@
 
 > **createRenderTargetTransients**(`renderer`, `plan`): [`RGTransientResources`](../classes/RGTransientResources.md)
 
-Defined in: [src/core/frame-graph/frame-graph-executor.ts:207](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/frame-graph/frame-graph-executor.ts#L207)
+Defined in: [src/core/frame-graph/frame-graph-executor.ts:207](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/frame-graph/frame-graph-executor.ts#L207)
 
 用 [RenderTarget](../../../render-target/classes/RenderTarget.md) 创建瞬态物理纹理（单采样、无深度）。
 

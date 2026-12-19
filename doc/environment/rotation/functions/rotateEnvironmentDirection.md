@@ -8,7 +8,7 @@
 
 > **rotateEnvironmentDirection**(`x`, `y`, `z`, `rotation`, `out?`): \[`number`, `number`, `number`\]
 
-Defined in: [src/environment/rotation.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/environment/rotation.ts#L21)
+Defined in: [src/environment/rotation.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/environment/rotation.ts#L21)
 
 语义：`rotation` 表示**环境绕 +Y 旋转的角度**（右手系，+Y 向上）。
 渲染时需要把「世界方向」转到「环境空间」再采样，即应用 `R_y(-rotation)`：

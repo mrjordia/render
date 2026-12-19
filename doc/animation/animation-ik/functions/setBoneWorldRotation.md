@@ -8,7 +8,7 @@
 
 > **setBoneWorldRotation**(`context`, `boneIndex`, `desiredWorldRotation`, `influence?`): `void`
 
-Defined in: [src/animation/animation-ik.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L88)
+Defined in: [src/animation/animation-ik.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L88)
 
 把骨骼期望的世界旋转写回局部姿态。
 influence 会与当前世界旋转做球面插值。

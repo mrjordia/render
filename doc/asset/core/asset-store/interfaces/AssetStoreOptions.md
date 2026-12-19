@@ -6,7 +6,7 @@
 
 # Interface: AssetStoreOptions\<T\>
 
-Defined in: [src/asset/core/asset-store.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L31)
+Defined in: [src/asset/core/asset-store.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L31)
 
 单次 acquire 的选项。
 destroy 由具体 Loader 提供；未提供时回退到资产的 destroy()（若存在）。
@@ -23,7 +23,7 @@ destroy 由具体 Loader 提供；未提供时回退到资产的 destroy()（若
 
 > `optional` **assetType?**: [`ASSET_TYPE`](../../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/core/asset-store.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L32)
+Defined in: [src/asset/core/asset-store.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L32)
 
 ***
 
@@ -31,7 +31,7 @@ Defined in: [src/asset/core/asset-store.ts:32](https://github.com/mrjordia/luli.
 
 > `optional` **bytes?**: `number`
 
-Defined in: [src/asset/core/asset-store.ts:43](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L43)
+Defined in: [src/asset/core/asset-store.ts:43](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L43)
 
 估算字节数，用于 stats；未知时保持 0
 
@@ -41,7 +41,7 @@ Defined in: [src/asset/core/asset-store.ts:43](https://github.com/mrjordia/luli.
 
 > `optional` **cache?**: [`ASSET_CACHE_MODE`](../../../asset-types/enumerations/ASSET_CACHE_MODE.md)
 
-Defined in: [src/asset/core/asset-store.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L33)
+Defined in: [src/asset/core/asset-store.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L33)
 
 ***
 
@@ -49,7 +49,7 @@ Defined in: [src/asset/core/asset-store.ts:33](https://github.com/mrjordia/luli.
 
 > `optional` **destroy?**: (`asset`) => `void`
 
-Defined in: [src/asset/core/asset-store.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L40)
+Defined in: [src/asset/core/asset-store.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L40)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/asset/core/asset-store.ts:40](https://github.com/mrjordia/luli.
 
 > `optional` **fetch?**: [`AssetFetch`](../../../asset-types/type-aliases/AssetFetch.md)
 
-Defined in: [src/asset/core/asset-store.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L36)
+Defined in: [src/asset/core/asset-store.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L36)
 
 ***
 
@@ -75,7 +75,7 @@ Defined in: [src/asset/core/asset-store.ts:36](https://github.com/mrjordia/luli.
 
 > `optional` **onProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/core/asset-store.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L35)
+Defined in: [src/asset/core/asset-store.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L35)
 
 #### Parameters
 
@@ -93,7 +93,7 @@ Defined in: [src/asset/core/asset-store.ts:35](https://github.com/mrjordia/luli.
 
 > `optional` **recreate?**: (`asset`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/asset/core/asset-store.ts:41](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L41)
+Defined in: [src/asset/core/asset-store.ts:41](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L41)
 
 #### Parameters
 
@@ -111,7 +111,7 @@ Defined in: [src/asset/core/asset-store.ts:41](https://github.com/mrjordia/luli.
 
 > `optional` **resolver?**: [`AssetResolver`](../../../asset-loader/interfaces/AssetResolver.md)
 
-Defined in: [src/asset/core/asset-store.ts:39](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L39)
+Defined in: [src/asset/core/asset-store.ts:39](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L39)
 
 ***
 
@@ -119,7 +119,7 @@ Defined in: [src/asset/core/asset-store.ts:39](https://github.com/mrjordia/luli.
 
 > `optional` **scheduler?**: [`AssetScheduler`](../../../asset-loader/interfaces/AssetScheduler.md) \| `null`
 
-Defined in: [src/asset/core/asset-store.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L38)
+Defined in: [src/asset/core/asset-store.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L38)
 
 传 null 表示使用默认调度器
 
@@ -129,4 +129,4 @@ Defined in: [src/asset/core/asset-store.ts:38](https://github.com/mrjordia/luli.
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [src/asset/core/asset-store.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/core/asset-store.ts#L34)
+Defined in: [src/asset/core/asset-store.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/core/asset-store.ts#L34)

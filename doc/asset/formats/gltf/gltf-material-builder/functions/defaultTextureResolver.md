@@ -8,7 +8,7 @@
 
 > **defaultTextureResolver**(`_textureIndex`, `image`, `options`, `cacheKey`, `name`): `Promise`\<[`AbstractTexture`](../../../../../texture/abstract-texture/classes/AbstractTexture.md)\<[`TextureCreateOptions`](../../../../../texture/texture-options/interfaces/TextureCreateOptions.md)\>\>
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:154](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-material-builder.ts#L154)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:154](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-material-builder.ts#L154)
 
 默认 glTF 纹理解析器：按图片数据创建/复用纹理，图片缺失时返回白色占位纹理。
 

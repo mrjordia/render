@@ -6,7 +6,7 @@
 
 # Class: GltfModelLoader
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L29)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L29)
 
 glTF/GLB 模型 Loader。
 
@@ -23,7 +23,7 @@ Parser 与 ImageLoader 按需动态加载，避免仅使用 GltfLoader 时拉起
 
 > **new GltfModelLoader**(`config?`): `GltfModelLoader`
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L38)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L38)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:38](https://github.com/mrjor
 
 > `readonly` **extensions**: readonly \[`".gltf"`, `".glb"`\]
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L31)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L31)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -59,7 +59,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:31](https://github.com/mrjor
 
 > `readonly` **mimeTypes**: readonly \[`"model/gltf+json"`, `"model/gltf-binary"`\]
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L32)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L32)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -73,7 +73,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:32](https://github.com/mrjor
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -85,7 +85,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`MODEL`](../../../asset-types/enumerations/ASSET_TYPE.md#model) = `ASSET_TYPE.MODEL`
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L30)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L30)
 
 #### Overrides
 
@@ -99,7 +99,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:30](https://github.com/mrjor
 
 > **get** `static` **instance**(): `GltfModelLoader`
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:44](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L44)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:44](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L44)
 
 ##### Returns
 
@@ -111,7 +111,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:44](https://github.com/mrjor
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -133,7 +133,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`GltfAssetResource`](../../../formats/gltf/gltf-asset/classes/GltfAssetResource.md)\>
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:51](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L51)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:51](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L51)
 
 #### Parameters
 
@@ -159,7 +159,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:51](https://github.com/mrjor
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L67)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L67)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -183,7 +183,7 @@ Defined in: [src/asset/loaders/gltf-model-loader.ts:67](https://github.com/mrjor
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`GltfAssetResource`](../../../formats/gltf/gltf-asset/classes/GltfAssetResource.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -209,7 +209,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`GltfAssetResource`](../../../formats/gltf/gltf-asset/classes/GltfAssetResource.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -233,7 +233,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`asset`): `Promise`\<`void`\>
 
-Defined in: [src/asset/loaders/gltf-model-loader.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/loaders/gltf-model-loader.ts#L71)
+Defined in: [src/asset/loaders/gltf-model-loader.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/loaders/gltf-model-loader.ts#L71)
 
 #### Parameters
 

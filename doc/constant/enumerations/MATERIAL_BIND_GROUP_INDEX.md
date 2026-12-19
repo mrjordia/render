@@ -6,7 +6,7 @@
 
 # Enumeration: MATERIAL\_BIND\_GROUP\_INDEX
 
-Defined in: [src/constant.ts:376](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L376)
+Defined in: [src/constant.ts:376](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L376)
 
 材质相关 BindGroup 的组索引（与 WGSL `@group` 一致）。
 
@@ -36,7 +36,7 @@ group 3 内的 binding 槽位契约（冻结；扩展 / 自定义材质须遵守
 
 > **CAMERA**: `0`
 
-Defined in: [src/constant.ts:377](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L377)
+Defined in: [src/constant.ts:377](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L377)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/constant.ts:377](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **LIGHT**: `1`
 
-Defined in: [src/constant.ts:378](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L378)
+Defined in: [src/constant.ts:378](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L378)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/constant.ts:378](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **MATERIAL**: `3`
 
-Defined in: [src/constant.ts:380](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L380)
+Defined in: [src/constant.ts:380](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L380)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/constant.ts:380](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TRANSFORM**: `2`
 
-Defined in: [src/constant.ts:379](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L379)
+Defined in: [src/constant.ts:379](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L379)

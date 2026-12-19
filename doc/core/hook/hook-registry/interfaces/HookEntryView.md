@@ -6,7 +6,7 @@
 
 # Interface: HookEntryView
 
-Defined in: [src/core/hook/hook-registry.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L111)
+Defined in: [src/core/hook/hook-registry.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L111)
 
 钩子注册项视图：在 [HookHandle](HookHandle.md) 基础上暴露注册序号、注销状态与回调。
 
@@ -25,7 +25,7 @@ Defined in: [src/core/hook/hook-registry.ts:111](https://github.com/mrjordia/lul
 
 > `readonly` **callback**: (`context`) => `void`
 
-Defined in: [src/core/hook/hook-registry.ts:117](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L117)
+Defined in: [src/core/hook/hook-registry.ts:117](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L117)
 
 回调。
 
@@ -45,7 +45,7 @@ Defined in: [src/core/hook/hook-registry.ts:117](https://github.com/mrjordia/lul
 
 > `readonly` **disposed**: `boolean`
 
-Defined in: [src/core/hook/hook-registry.ts:115](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L115)
+Defined in: [src/core/hook/hook-registry.ts:115](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L115)
 
 是否已注销；为 `true` 时不应再执行。
 
@@ -55,7 +55,7 @@ Defined in: [src/core/hook/hook-registry.ts:115](https://github.com/mrjordia/lul
 
 > **enabled**: `boolean`
 
-Defined in: [src/core/hook/hook-registry.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L98)
+Defined in: [src/core/hook/hook-registry.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L98)
 
 启用状态；置为 `false` 后跳过派发，但保留注册。
 
@@ -69,7 +69,7 @@ Defined in: [src/core/hook/hook-registry.ts:98](https://github.com/mrjordia/luli
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/hook/hook-registry.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L90)
+Defined in: [src/core/hook/hook-registry.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L90)
 
 唯一标识。
 
@@ -83,7 +83,7 @@ Defined in: [src/core/hook/hook-registry.ts:90](https://github.com/mrjordia/luli
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/hook/hook-registry.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L92)
+Defined in: [src/core/hook/hook-registry.ts:92](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L92)
 
 名称。
 
@@ -97,7 +97,7 @@ Defined in: [src/core/hook/hook-registry.ts:92](https://github.com/mrjordia/luli
 
 > `readonly` **order**: `number`
 
-Defined in: [src/core/hook/hook-registry.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L96)
+Defined in: [src/core/hook/hook-registry.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L96)
 
 相位内执行顺序。
 
@@ -111,7 +111,7 @@ Defined in: [src/core/hook/hook-registry.ts:96](https://github.com/mrjordia/luli
 
 > `readonly` **phase**: [`HOOK_PHASE`](../../hook-phase/enumerations/HOOK_PHASE.md)
 
-Defined in: [src/core/hook/hook-registry.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L94)
+Defined in: [src/core/hook/hook-registry.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L94)
 
 派发相位。
 
@@ -125,7 +125,7 @@ Defined in: [src/core/hook/hook-registry.ts:94](https://github.com/mrjordia/luli
 
 > `readonly` **seq**: `number`
 
-Defined in: [src/core/hook/hook-registry.ts:113](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L113)
+Defined in: [src/core/hook/hook-registry.ts:113](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L113)
 
 注册序号；`order` 相同时的相对次序。
 
@@ -135,7 +135,7 @@ Defined in: [src/core/hook/hook-registry.ts:113](https://github.com/mrjordia/lul
 
 > **dispose**(): `void`
 
-Defined in: [src/core/hook/hook-registry.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/hook/hook-registry.ts#L100)
+Defined in: [src/core/hook/hook-registry.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/hook/hook-registry.ts#L100)
 
 注销钩子；重复调用无副作用。
 

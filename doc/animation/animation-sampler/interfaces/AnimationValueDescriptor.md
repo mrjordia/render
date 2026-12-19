@@ -6,7 +6,7 @@
 
 # Interface: AnimationValueDescriptor
 
-Defined in: [src/animation/animation-sampler.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-sampler.ts#L13)
+Defined in: [src/animation/animation-sampler.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L13)
 
 动画值描述（目标属性 / 分量 / 长度等）。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-sampler.ts:13](https://github.com/mrjordia/
 
 > **components**: `number`
 
-Defined in: [src/animation/animation-sampler.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-sampler.ts#L14)
+Defined in: [src/animation/animation-sampler.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L14)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/animation/animation-sampler.ts:14](https://github.com/mrjordia/
 
 > **quaternion**: `boolean`
 
-Defined in: [src/animation/animation-sampler.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-sampler.ts#L15)
+Defined in: [src/animation/animation-sampler.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-sampler.ts#L15)

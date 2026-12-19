@@ -2,7 +2,7 @@ import { AbstractTexture } from "./abstract-texture";
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
 import { CUBE_FACE, CUBE_FACE_COUNT, VIEW_DIMENSION } from "../constant";
 import { TextureCreateOptions } from "./texture-options";
-import { TextureManager } from "./texture-manager";
+import { getMipComputePipelines, initMipComputePipelines } from "./mip-compute";
 import { getGPUDevice } from '../core/gpu-device-provider';
 
 /**
@@ -93,10 +93,10 @@ export abstract class AbstractCubeTexture<T extends AbstractCubeTextureOptions> 
     public abstract generateTextureResource(options: T): GPUTextureResource;
 
     public generateMipmap(): void {
-        const texMgr = TextureManager.instance;
         // 确保mip compute管线初始化完成
-        texMgr.initMipComputePipeline();
-        if (!texMgr.mipComputePipeline || !texMgr.mipBindGroupLayout) {
+        initMipComputePipelines();
+        const { linearPipeline, linearLayout } = getMipComputePipelines();
+        if (!linearPipeline || !linearLayout) {
             console.warn("mip compute pipeline not ready");
             return;
         }
@@ -133,7 +133,7 @@ export abstract class AbstractCubeTexture<T extends AbstractCubeTextureOptions> 
 
                 // 创建bindGroup，复用原有mipBindGroupLayout
                 const bg = device.createBindGroup({
-                    layout: texMgr.mipBindGroupLayout,
+                    layout: linearLayout,
                     entries: [
                         { binding: 0, resource: srcView },
                         { binding: 1, resource: dstView },
@@ -143,7 +143,7 @@ export abstract class AbstractCubeTexture<T extends AbstractCubeTextureOptions> 
                 // 编码compute pass
                 const cmdEncoder = device.createCommandEncoder();
                 const pass = cmdEncoder.beginComputePass();
-                pass.setPipeline(texMgr.mipComputePipeline);
+                pass.setPipeline(linearPipeline);
                 pass.setBindGroup(0, bg);
                 // workgroup 8x8
                 const workX = Math.ceil(dstSize / 8);

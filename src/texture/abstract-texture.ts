@@ -6,7 +6,7 @@ import { ResourceManager } from "../core/resource/resource-manager";
 import { RESOURCE_TYPE } from "../constant";
 import { TextureCreateOptions, isPowerOfTwo } from "./texture-options";
 import { COLOR_SPACE, resolveColorSpace } from '../color/color-space';
-import { TextureManager } from "./texture-manager";
+import { getMipComputePipelines, initMipComputePipelines } from "./mip-compute";
 
 /**
  * 纹理抽象基类：管理 `GPUTexture`、纹理视图、采样器与销毁（继承 {@link AbstractResource}）。
@@ -121,7 +121,6 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
     }
 
     public generateMipmap(): void {
-        const texMgr = TextureManager.instance;
         const device = getGPUDevice();
         const texDesc = this.texRes.descriptor;
         const [w, h] = texDesc.size as [number, number];
@@ -142,15 +141,16 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
             return;
         }
 
-        texMgr.initMipComputePipeline();
+        initMipComputePipelines();
 
+        const mipPipelines = getMipComputePipelines();
         const useSrgb = this.colorSpace === COLOR_SPACE.SRGB;
         const pipeline = useSrgb
-            ? texMgr.mipComputePipelineSrgb
-            : texMgr.mipComputePipeline;
+            ? mipPipelines.srgbPipeline
+            : mipPipelines.linearPipeline;
         const bindGroupLayout = useSrgb
-            ? texMgr.mipBindGroupLayoutSrgb
-            : texMgr.mipBindGroupLayout;
+            ? mipPipelines.srgbLayout
+            : mipPipelines.linearLayout;
         if (!pipeline || !bindGroupLayout) {
             console.warn(`[${this.name}] Mip 计算管线未创建`);
             return;

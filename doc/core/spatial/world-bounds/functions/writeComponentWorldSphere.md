@@ -8,7 +8,7 @@
 
 > **writeComponentWorldSphere**(`component`, `out`): [`Sphere`](../../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/core/spatial/world-bounds.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/spatial/world-bounds.ts#L21)
+Defined in: [src/core/spatial/world-bounds.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/spatial/world-bounds.ts#L21)
 
 把图形组件的**聚合包围球**变换到世界空间。
 

@@ -6,7 +6,7 @@
 
 # Class: GpgpuBindingLayout
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:200](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L200)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:200](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L200)
 
 计算绑定布局集合。
 
@@ -25,7 +25,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:200](https://github.com/mrjordia/luli.j
 
 > **new GpgpuBindingLayout**(`descs`, `limits?`): `GpgpuBindingLayout`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:208](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L208)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:208](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L208)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:208](https://github.com/mrjordia/luli.j
 
 > `readonly` **key**: `string`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:201](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L201)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:201](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L201)
 
 ## Accessors
 
@@ -57,7 +57,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:201](https://github.com/mrjordia/luli.j
 
 > **get** **descs**(): readonly [`GpgpuBindGroupLayoutDesc`](../interfaces/GpgpuBindGroupLayoutDesc.md)[]
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:214](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L214)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:214](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L214)
 
 布局描述（规范化后的副本，按 group 升序）
 
@@ -73,7 +73,7 @@ readonly [`GpgpuBindGroupLayoutDesc`](../interfaces/GpgpuBindGroupLayoutDesc.md)
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:222](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L222)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:222](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L222)
 
 ##### Returns
 
@@ -87,7 +87,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:222](https://github.com/mrjordia/luli.j
 
 > **get** **groupCount**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:218](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L218)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:218](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L218)
 
 ##### Returns
 
@@ -101,7 +101,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:218](https://github.com/mrjordia/luli.j
 
 > **get** **pipelineLayout**(): `GPUPipelineLayout`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:246](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L246)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:246](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L246)
 
 管线布局（惰性创建；重建时通过提供器读取当前 group 布局）
 
@@ -115,7 +115,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:246](https://github.com/mrjordia/luli.j
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:269](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L269)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:269](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L269)
 
 #### Returns
 
@@ -127,7 +127,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:269](https://github.com/mrjordia/luli.j
 
 > **getGroupLayout**(`group?`): `GPUBindGroupLayout`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:227](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L227)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:227](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L227)
 
 取得指定 `@group` 的布局（惰性创建；设备恢复后返回新对象）
 
@@ -147,7 +147,7 @@ Defined in: [src/gpgpu/gpgpu-bindings.ts:227](https://github.com/mrjordia/luli.j
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-bindings.ts:261](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-bindings.ts#L261)
+Defined in: [src/gpgpu/gpgpu-bindings.ts:261](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-bindings.ts#L261)
 
 手动重建布局资源（设备恢复演练 / 显式重建）。
 先重建 group 布局，再重建管线布局，保证提供器读到当前对象。

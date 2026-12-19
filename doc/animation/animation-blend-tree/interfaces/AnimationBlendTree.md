@@ -6,7 +6,7 @@
 
 # Interface: AnimationBlendTree
 
-Defined in: [src/animation/animation-blend-tree.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L29)
+Defined in: [src/animation/animation-blend-tree.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L29)
 
 动画混合树：按参数在多个姿态间做 1D / 2D 混合。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-blend-tree.ts:29](https://github.com/mrjord
 
 > `readonly` **parameterNames**: readonly `string`[]
 
-Defined in: [src/animation/animation-blend-tree.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L30)
+Defined in: [src/animation/animation-blend-tree.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L30)
 
 ## Methods
 
@@ -24,7 +24,7 @@ Defined in: [src/animation/animation-blend-tree.ts:30](https://github.com/mrjord
 
 > **evaluate**(`read`, `out`): `void`
 
-Defined in: [src/animation/animation-blend-tree.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L36)
+Defined in: [src/animation/animation-blend-tree.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L36)
 
 将当前参数映射为 clip -> 权重；out 会被清空。
 同一 clip 多次出现时权重累加。
@@ -49,7 +49,7 @@ Defined in: [src/animation/animation-blend-tree.ts:36](https://github.com/mrjord
 
 > **getClips**(): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)[]
 
-Defined in: [src/animation/animation-blend-tree.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L31)
+Defined in: [src/animation/animation-blend-tree.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L31)
 
 #### Returns
 

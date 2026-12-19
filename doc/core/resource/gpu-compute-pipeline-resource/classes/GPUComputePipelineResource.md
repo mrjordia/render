@@ -6,7 +6,7 @@
 
 # Class: GPUComputePipelineResource
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L24)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L24)
 
 `GPUComputePipeline` 资源封装。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:24](https://gith
 
 > **new GPUComputePipelineResource**(`desc`, `shader?`, `layoutProvider?`): `GPUComputePipelineResource`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:40](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L40)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:40](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L40)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:40](https://gith
 
 ##### layoutProvider?
 
-() => `"auto"` \| `GPUPipelineLayout`
+() => `GPUPipelineLayout` \| `"auto"`
 
 可选布局提供器：提供时优先于 `desc.layout`（首次创建与设备恢复重建都会求值）
 
@@ -56,7 +56,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:40](https://gith
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L26)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L26)
 
 #### Overrides
 
@@ -68,7 +68,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:26](https://gith
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -95,7 +95,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`COMPUTE_PIPELINE`](../../../../constant/enumerations/RESOURCE_TYPE.md#compute_pipeline) = `RESOURCE_TYPE.COMPUTE_PIPELINE`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:25](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L25)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:25](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L25)
 
 #### Overrides
 
@@ -109,7 +109,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:25](https://gith
 
 > **get** **pipeline**(): `GPUComputePipeline`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:58](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L58)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:58](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L58)
 
 ##### Returns
 
@@ -123,7 +123,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:58](https://gith
 
 > **get** **shaderSource**(): [`ComputePipelineShaderSource`](../interfaces/ComputePipelineShaderSource.md) \| `undefined`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:54](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L54)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:54](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L54)
 
 设备恢复用的着色器源码（未提供时为 undefined）
 
@@ -137,7 +137,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:54](https://gith
 
 > **destroy**(): `void`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L82)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L82)
 
 #### Returns
 
@@ -153,7 +153,7 @@ Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:82](https://gith
 
 > **recreate**(): `void`
 
-Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/resource/gpu-compute-pipeline-resource.ts#L88)
+Defined in: [src/core/resource/gpu-compute-pipeline-resource.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/resource/gpu-compute-pipeline-resource.ts#L88)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；

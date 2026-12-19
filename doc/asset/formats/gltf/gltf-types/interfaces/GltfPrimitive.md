@@ -6,7 +6,7 @@
 
 # Interface: GltfPrimitive
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:179](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L179)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:179](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L179)
 
 glTF 图元（属性 + 索引 + 材质 + 拓扑）。
 
@@ -20,7 +20,7 @@ glTF 图元（属性 + 索引 + 材质 + 拓扑）。
 
 > **attributes**: `Record`\<`string`, `number`\>
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:181](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L181)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:181](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L181)
 
 属性名 -> accessor 索引，例如 POSITION / NORMAL / TEXCOORD_0 / JOINTS_0 / WEIGHTS_0
 
@@ -30,7 +30,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:181](https://github.com/mrjord
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > `optional` **indices?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:182](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L182)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:182](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L182)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:182](https://github.com/mrjord
 
 > `optional` **material?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:183](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L183)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:183](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L183)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:183](https://github.com/mrjord
 
 > `optional` **mode?**: [`GLTF_PRIMITIVE_MODE`](../enumerations/GLTF_PRIMITIVE_MODE.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:184](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L184)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:184](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L184)
 
 ***
 
@@ -78,4 +78,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:184](https://github.com/mrjord
 
 > `optional` **targets?**: `Record`\<`string`, `number`\>[]
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:185](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-types.ts#L185)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:185](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-types.ts#L185)

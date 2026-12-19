@@ -8,7 +8,7 @@
 
 > **isDestroyable**(`resource`): `resource is DestroyableResource`
 
-Defined in: [src/util/destroyable.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/util/destroyable.ts#L18)
+Defined in: [src/util/destroyable.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/util/destroyable.ts#L18)
 
 判断对象是否实现 [DestroyableResource](../interfaces/DestroyableResource.md)（即拥有可调用的 `destroy()` 方法）。
 

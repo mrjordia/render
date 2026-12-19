@@ -6,7 +6,7 @@
 
 # Interface: PipelineCreationDiagnostic
 
-Defined in: [src/core/render/pipeline-manager.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L72)
+Defined in: [src/core/render/pipeline-manager.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L72)
 
 管线创建失败诊断信息。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/pipeline-manager.ts:72](https://github.com/mrjordia
 
 > **blend**: `boolean`
 
-Defined in: [src/core/render/pipeline-manager.ts:94](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L94)
+Defined in: [src/core/render/pipeline-manager.ts:94](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L94)
 
 是否启用混合
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/pipeline-manager.ts:94](https://github.com/mrjordia
 
 > **defines**: `string`[]
 
-Defined in: [src/core/render/pipeline-manager.ts:84](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L84)
+Defined in: [src/core/render/pipeline-manager.ts:84](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L84)
 
 `getShaderDefines` 返回的 define 列表
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/pipeline-manager.ts:84](https://github.com/mrjordia
 
 > **depthCompare**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:92](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L92)
+Defined in: [src/core/render/pipeline-manager.ts:92](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L92)
 
 生效的深度比较
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render/pipeline-manager.ts:92](https://github.com/mrjordia
 
 > **depthWriteEnabled**: `boolean`
 
-Defined in: [src/core/render/pipeline-manager.ts:90](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L90)
+Defined in: [src/core/render/pipeline-manager.ts:90](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L90)
 
 生效的深度写开关
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/pipeline-manager.ts:90](https://github.com/mrjordia
 
 > **error**: `unknown`
 
-Defined in: [src/core/render/pipeline-manager.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L100)
+Defined in: [src/core/render/pipeline-manager.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L100)
 
 捕获到的异常
 
@@ -66,7 +66,7 @@ Defined in: [src/core/render/pipeline-manager.ts:100](https://github.com/mrjordi
 
 > **featureKey**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:82](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L82)
+Defined in: [src/core/render/pipeline-manager.ts:82](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L82)
 
 材质特征签名
 
@@ -76,7 +76,7 @@ Defined in: [src/core/render/pipeline-manager.ts:82](https://github.com/mrjordia
 
 > **format**: `GPUTextureFormat`
 
-Defined in: [src/core/render/pipeline-manager.ts:86](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L86)
+Defined in: [src/core/render/pipeline-manager.ts:86](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L86)
 
 渲染目标格式
 
@@ -86,7 +86,7 @@ Defined in: [src/core/render/pipeline-manager.ts:86](https://github.com/mrjordia
 
 > **materialId**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L74)
+Defined in: [src/core/render/pipeline-manager.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L74)
 
 材质 id
 
@@ -96,7 +96,7 @@ Defined in: [src/core/render/pipeline-manager.ts:74](https://github.com/mrjordia
 
 > **materialName**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:76](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L76)
+Defined in: [src/core/render/pipeline-manager.ts:76](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L76)
 
 材质名称
 
@@ -106,7 +106,7 @@ Defined in: [src/core/render/pipeline-manager.ts:76](https://github.com/mrjordia
 
 > **materialType**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:78](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L78)
+Defined in: [src/core/render/pipeline-manager.ts:78](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L78)
 
 材质类名
 
@@ -116,7 +116,7 @@ Defined in: [src/core/render/pipeline-manager.ts:78](https://github.com/mrjordia
 
 > **materialVersion**: `number`
 
-Defined in: [src/core/render/pipeline-manager.ts:80](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L80)
+Defined in: [src/core/render/pipeline-manager.ts:80](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L80)
 
 材质版本号（对应 `AbstractMaterial.version`）
 
@@ -126,7 +126,7 @@ Defined in: [src/core/render/pipeline-manager.ts:80](https://github.com/mrjordia
 
 > **pipelineKey**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L96)
+Defined in: [src/core/render/pipeline-manager.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L96)
 
 管线缓存键
 
@@ -136,7 +136,7 @@ Defined in: [src/core/render/pipeline-manager.ts:96](https://github.com/mrjordia
 
 > **sampleCount**: `number`
 
-Defined in: [src/core/render/pipeline-manager.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L88)
+Defined in: [src/core/render/pipeline-manager.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L88)
 
 多重采样数
 
@@ -146,6 +146,6 @@ Defined in: [src/core/render/pipeline-manager.ts:88](https://github.com/mrjordia
 
 > **shaderCode**: `string`
 
-Defined in: [src/core/render/pipeline-manager.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render/pipeline-manager.ts#L98)
+Defined in: [src/core/render/pipeline-manager.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render/pipeline-manager.ts#L98)
 
 最终生成的 WGSL 源码（用于诊断；可能为空）

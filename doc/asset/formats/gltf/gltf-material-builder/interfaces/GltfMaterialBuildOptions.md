@@ -6,7 +6,7 @@
 
 # Interface: GltfMaterialBuildOptions
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-material-builder.ts#L30)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-material-builder.ts#L30)
 
 glTF 材质构建选项。
 
@@ -16,7 +16,7 @@ glTF 材质构建选项。
 
 > `optional` **alphaMaskFallback?**: `"opaque"` \| `"blend"`
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-material-builder.ts#L32)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-material-builder.ts#L32)
 
 alphaMode=MASK 的降级方式，默认 opaque
 
@@ -26,6 +26,6 @@ alphaMode=MASK 的降级方式，默认 opaque
 
 > `optional` **useUnlitBasicMaterial?**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-material-builder.ts#L34)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-material-builder.ts#L34)
 
 是否将 KHR_materials_unlit 映射为 MeshBasicMaterial，默认 true

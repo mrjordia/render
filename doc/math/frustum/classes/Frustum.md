@@ -6,7 +6,7 @@
 
 # Class: Frustum
 
-Defined in: [src/math/frustum.ts:24](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L24)
+Defined in: [src/math/frustum.ts:24](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/frustum.ts#L24)
 
 视锥体：由 6 个裁剪面（[FrustumPlane](../enumerations/FrustumPlane.md)）组成的平截头体，用于视锥剔除。
 
@@ -26,7 +26,7 @@ Defined in: [src/math/frustum.ts:24](https://github.com/mrjordia/luli.js/blob/a4
 
 > **new Frustum**(`elements?`): `Frustum`
 
-Defined in: [src/math/frustum.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L29)
+Defined in: [src/math/frustum.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/frustum.ts#L29)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/math/frustum.ts:29](https://github.com/mrjordia/luli.js/blob/a4
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -66,7 +66,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/frustum.ts:38](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L38)
+Defined in: [src/math/frustum.ts:38](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/frustum.ts#L38)
 
 图元类型标识。
 
@@ -84,7 +84,7 @@ Defined in: [src/math/frustum.ts:38](https://github.com/mrjordia/luli.js/blob/a4
 
 > **getPlane**(`plane`, `out`): [`Plane`](../../plane/classes/Plane.md)
 
-Defined in: [src/math/frustum.ts:52](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L52)
+Defined in: [src/math/frustum.ts:52](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/frustum.ts#L52)
 
 读取指定裁剪面。
 
@@ -114,7 +114,7 @@ Defined in: [src/math/frustum.ts:52](https://github.com/mrjordia/luli.js/blob/a4
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 
@@ -142,7 +142,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjor
 
 > **setPlane**(`plane`, `normalX`, `normalY`, `normalZ`, `d`): `void`
 
-Defined in: [src/math/frustum.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/frustum.ts#L67)
+Defined in: [src/math/frustum.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/frustum.ts#L67)
 
 设置指定裁剪面。
 

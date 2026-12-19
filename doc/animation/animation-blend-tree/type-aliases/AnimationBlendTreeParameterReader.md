@@ -8,7 +8,7 @@
 
 > **AnimationBlendTreeParameterReader** = (`name`) => `number`
 
-Defined in: [src/animation/animation-blend-tree.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-blend-tree.ts#L23)
+Defined in: [src/animation/animation-blend-tree.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-blend-tree.ts#L23)
 
 混合树参数读取函数：按参数名返回数值。
 

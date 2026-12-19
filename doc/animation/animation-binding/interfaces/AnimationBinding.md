@@ -6,7 +6,7 @@
 
 # Interface: AnimationBinding
 
-Defined in: [src/animation/animation-binding.ts:13](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L13)
+Defined in: [src/animation/animation-binding.ts:13](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L13)
 
 非骨骼目标的属性绑定。
 
@@ -19,7 +19,7 @@ Defined in: [src/animation/animation-binding.ts:13](https://github.com/mrjordia/
 
 > `readonly` **components**: `number`
 
-Defined in: [src/animation/animation-binding.ts:17](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L17)
+Defined in: [src/animation/animation-binding.ts:17](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L17)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/animation/animation-binding.ts:17](https://github.com/mrjordia/
 
 > `readonly` **key**: `string`
 
-Defined in: [src/animation/animation-binding.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L14)
+Defined in: [src/animation/animation-binding.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L14)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [src/animation/animation-binding.ts:14](https://github.com/mrjordia/
 
 > `readonly` **target**: [`AnimationTarget`](../../animation-target/interfaces/AnimationTarget.md)
 
-Defined in: [src/animation/animation-binding.ts:15](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L15)
+Defined in: [src/animation/animation-binding.ts:15](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L15)
 
 ***
 
@@ -43,7 +43,7 @@ Defined in: [src/animation/animation-binding.ts:15](https://github.com/mrjordia/
 
 > `readonly` **valueType**: [`ANIMATION_VALUE_TYPE`](../../animation-target/enumerations/ANIMATION_VALUE_TYPE.md)
 
-Defined in: [src/animation/animation-binding.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L16)
+Defined in: [src/animation/animation-binding.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L16)
 
 ## Methods
 
@@ -51,7 +51,7 @@ Defined in: [src/animation/animation-binding.ts:16](https://github.com/mrjordia/
 
 > `optional` **get**(`out`): `void`
 
-Defined in: [src/animation/animation-binding.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L18)
+Defined in: [src/animation/animation-binding.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L18)
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Defined in: [src/animation/animation-binding.ts:18](https://github.com/mrjordia/
 
 > **set**(`values`, `components`): `void`
 
-Defined in: [src/animation/animation-binding.ts:19](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-binding.ts#L19)
+Defined in: [src/animation/animation-binding.ts:19](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-binding.ts#L19)
 
 #### Parameters
 

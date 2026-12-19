@@ -8,7 +8,7 @@
 
 > **sanitizeMaterialExtensionName**(`name`): `string`
 
-Defined in: [src/material/material-extension.ts:125](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-extension.ts#L125)
+Defined in: [src/material/material-extension.ts:125](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-extension.ts#L125)
 
 扩展名称归一化为合法 WGSL 标识符片段：非标识符字符替换为 `_`，数字开头补 `_`。
 

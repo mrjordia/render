@@ -6,7 +6,7 @@
 
 # Interface: ParticleAtlasConfig
 
-Defined in: [src/particle/particle-config.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L59)
+Defined in: [src/particle/particle-config.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L59)
 
 图集配置：每颗粒子取一帧；`fps > 0` 时按寿命循环播放帧动画
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-config.ts:59](https://github.com/mrjordia/lul
 
 > **columns**: `number`
 
-Defined in: [src/particle/particle-config.ts:60](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L60)
+Defined in: [src/particle/particle-config.ts:60](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L60)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/particle/particle-config.ts:60](https://github.com/mrjordia/lul
 
 > **fps**: `number`
 
-Defined in: [src/particle/particle-config.ts:67](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L67)
+Defined in: [src/particle/particle-config.ts:67](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L67)
 
 帧动画速度；0 表示静态帧（不播放）
 
@@ -34,7 +34,7 @@ Defined in: [src/particle/particle-config.ts:67](https://github.com/mrjordia/lul
 
 > **frameEnd**: `number`
 
-Defined in: [src/particle/particle-config.ts:63](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L63)
+Defined in: [src/particle/particle-config.ts:63](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L63)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/particle/particle-config.ts:63](https://github.com/mrjordia/lul
 
 > **frameStart**: `number`
 
-Defined in: [src/particle/particle-config.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L62)
+Defined in: [src/particle/particle-config.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L62)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/particle/particle-config.ts:62](https://github.com/mrjordia/lul
 
 > **randomStartFrame**: `boolean`
 
-Defined in: [src/particle/particle-config.ts:65](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L65)
+Defined in: [src/particle/particle-config.ts:65](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L65)
 
 true：生成时随机取一帧作为静态贴图；false：从 frameStart 开始
 
@@ -60,4 +60,4 @@ true：生成时随机取一帧作为静态贴图；false：从 frameStart 开�
 
 > **rows**: `number`
 
-Defined in: [src/particle/particle-config.ts:61](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-config.ts#L61)
+Defined in: [src/particle/particle-config.ts:61](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-config.ts#L61)

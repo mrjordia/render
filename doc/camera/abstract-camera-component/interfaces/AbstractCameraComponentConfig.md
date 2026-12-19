@@ -6,7 +6,7 @@
 
 # Interface: AbstractCameraComponentConfig
 
-Defined in: [src/camera/abstract-camera-component.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L14)
+Defined in: [src/camera/abstract-camera-component.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/camera/abstract-camera-component.ts#L14)
 
 相机组件基础配置。
 
@@ -24,7 +24,7 @@ Defined in: [src/camera/abstract-camera-component.ts:14](https://github.com/mrjo
 
 > `optional` **layerMask?**: `number`
 
-Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/camera/abstract-camera-component.ts#L23)
+Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/camera/abstract-camera-component.ts#L23)
 
 相机可见层掩码（32 位）。
 
@@ -40,7 +40,7 @@ Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjo
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 

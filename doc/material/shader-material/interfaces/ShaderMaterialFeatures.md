@@ -6,7 +6,7 @@
 
 # Interface: ShaderMaterialFeatures
 
-Defined in: [src/material/shader-material.ts:105](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L105)
+Defined in: [src/material/shader-material.ts:105](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L105)
 
 `ShaderMaterial` 引擎特性声明。
 
@@ -16,7 +16,7 @@ Defined in: [src/material/shader-material.ts:105](https://github.com/mrjordia/lu
 
 > `optional` **fragment?**: [`ShaderMaterialFragmentFeatures`](ShaderMaterialFragmentFeatures.md)
 
-Defined in: [src/material/shader-material.ts:109](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L109)
+Defined in: [src/material/shader-material.ts:109](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L109)
 
 片元阶段特性（`colorOutput` 默认 `'engine'`）
 
@@ -26,6 +26,6 @@ Defined in: [src/material/shader-material.ts:109](https://github.com/mrjordia/lu
 
 > `optional` **vertex?**: [`ShaderMaterialVertexFeatures`](ShaderMaterialVertexFeatures.md)
 
-Defined in: [src/material/shader-material.ts:107](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/shader-material.ts#L107)
+Defined in: [src/material/shader-material.ts:107](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/shader-material.ts#L107)
 
 顶点阶段特性（全部默认 `false`）

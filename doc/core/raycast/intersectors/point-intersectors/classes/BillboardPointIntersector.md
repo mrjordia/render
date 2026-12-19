@@ -6,7 +6,7 @@
 
 # Class: BillboardPointIntersector
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:89](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L89)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:89](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/point-intersectors.ts#L89)
 
 billboard 点相交器（`PointsGeometry`：每实例一个面向相机的四边形）。
 
@@ -43,7 +43,7 @@ radius = size × 0.5 × √2      // 外接圆，覆盖四边形四个角
 
 > `readonly` **name**: `"billboard-point"` = `'billboard-point'`
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:91](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L91)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:91](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/point-intersectors.ts#L91)
 
 相交器名称（用于调试与统计）
 
@@ -57,7 +57,7 @@ Defined in: [src/core/raycast/intersectors/point-intersectors.ts:91](https://git
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: [src/core/raycast/intersectors/point-intersectors.ts:97](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/point-intersectors.ts#L97)
+Defined in: [src/core/raycast/intersectors/point-intersectors.ts:97](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/point-intersectors.ts#L97)
 
 执行窄相位判定。
 

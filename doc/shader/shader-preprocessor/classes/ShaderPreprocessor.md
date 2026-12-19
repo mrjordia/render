@@ -6,7 +6,7 @@
 
 # Class: ShaderPreprocessor
 
-Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-preprocessor.ts#L22)
+Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-preprocessor.ts#L22)
 
 着色器预处理器：轻量文本预处理并生成最终 WGSL 源码（不是完整 WGSL 宏系统）。
 
@@ -36,7 +36,7 @@ Defined in: [src/shader/shader-preprocessor.ts:22](https://github.com/mrjordia/l
 
 > `static` **process**(`source`, `defines?`, `shaderPublic?`): `string`
 
-Defined in: [src/shader/shader-preprocessor.ts:36](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/shader/shader-preprocessor.ts#L36)
+Defined in: [src/shader/shader-preprocessor.ts:36](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/shader/shader-preprocessor.ts#L36)
 
 #### Parameters
 

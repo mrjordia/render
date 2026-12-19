@@ -6,7 +6,7 @@
 
 # Class: GltfAccessorReader
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:159](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L159)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:159](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L159)
 
 glTF Accessor 读取器。
 负责把 accessor + bufferView + buffer 解码为 TypedArray，
@@ -18,7 +18,7 @@ glTF Accessor 读取器。
 
 > **new GltfAccessorReader**(`json`, `buffers`, `options?`): `GltfAccessorReader`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:167](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L167)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:167](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L167)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:167](https://github.com/mrj
 
 > **get** **accessorCount**(): `number`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:177](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L177)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:177](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L177)
 
 ##### Returns
 
@@ -58,7 +58,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:177](https://github.com/mrj
 
 > **clearCache**(): `void`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:286](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L286)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:286](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L286)
 
 清空全部缓存
 
@@ -72,7 +72,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:286](https://github.com/mrj
 
 > **getAccessor**(`index`): [`GltfAccessor`](../../gltf-types/interfaces/GltfAccessor.md)
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:181](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L181)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:181](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L181)
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:181](https://github.com/mrj
 
 > **read**(`index`): [`GltfRawArray`](../type-aliases/GltfRawArray.md)
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:188](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L188)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:188](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L188)
 
 读取原始 componentType 对应的 TypedArray（不做 normalized 转换）
 
@@ -110,7 +110,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:188](https://github.com/mrj
 
 > **readAsFloat32**(`index`): `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:193](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L193)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:193](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L193)
 
 读取并转换为 Float32Array；normalized 属性会按规范归一化
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:193](https://github.com/mrj
 
 > **readAsUint32**(`index`): `Uint32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:219](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L219)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:219](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L219)
 
 读取并转换为 Uint32Array，用于索引 / JOINTS_0 等整型数据
 
@@ -150,7 +150,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:219](https://github.com/mrj
 
 > **readIndices**(`index`): `Uint16Array`\<`ArrayBufferLike`\> \| `Uint32Array`\<`ArrayBufferLike`\>
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:263](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L263)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:263](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L263)
 
 读取索引，自动选择 Uint16Array 或 Uint32Array
 
@@ -170,7 +170,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:263](https://github.com/mrj
 
 > **readMat4**(`index`): `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:254](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L254)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:254](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L254)
 
 读取 MAT4 并转换为 Float32Array（列主序）
 
@@ -190,7 +190,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:254](https://github.com/mrj
 
 > **readVec3**(`index`): `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:236](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L236)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:236](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L236)
 
 读取 VEC3 并转换为 Float32Array
 
@@ -210,7 +210,7 @@ Defined in: [src/asset/formats/gltf/gltf-accessor.ts:236](https://github.com/mrj
 
 > **readVec4**(`index`): `Float32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-accessor.ts:245](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/formats/gltf/gltf-accessor.ts#L245)
+Defined in: [src/asset/formats/gltf/gltf-accessor.ts:245](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/formats/gltf/gltf-accessor.ts#L245)
 
 读取 VEC4 并转换为 Float32Array
 

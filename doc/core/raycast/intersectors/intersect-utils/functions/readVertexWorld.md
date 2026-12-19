@@ -8,7 +8,7 @@
 
 > **readVertexWorld**(`ctx`, `positions`, `vertexIndex`, `out`): [`Vector3`](../../../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/core/raycast/intersectors/intersect-utils.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/intersectors/intersect-utils.ts#L29)
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/intersectors/intersect-utils.ts#L29)
 
 从顶点缓冲读出一个顶点并变换到世界空间。
 

@@ -6,7 +6,7 @@
 
 # Interface: BroadPhaseCandidate
 
-Defined in: [src/core/raycast/broad-phase.ts:14](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L14)
+Defined in: [src/core/raycast/broad-phase.ts:14](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L14)
 
 粗相位候选。
 
@@ -22,7 +22,7 @@ Defined in: [src/core/raycast/broad-phase.ts:14](https://github.com/mrjordia/lul
 
 > **component**: [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)
 
-Defined in: [src/core/raycast/broad-phase.ts:16](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L16)
+Defined in: [src/core/raycast/broad-phase.ts:16](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L16)
 
 候选图形组件
 
@@ -32,6 +32,6 @@ Defined in: [src/core/raycast/broad-phase.ts:16](https://github.com/mrjordia/lul
 
 > **distance**: `number`
 
-Defined in: [src/core/raycast/broad-phase.ts:18](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/broad-phase.ts#L18)
+Defined in: [src/core/raycast/broad-phase.ts:18](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/broad-phase.ts#L18)
 
 命中距离下界（无信息时为 0）

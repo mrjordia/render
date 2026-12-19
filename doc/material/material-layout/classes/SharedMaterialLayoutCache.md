@@ -6,7 +6,7 @@
 
 # Class: SharedMaterialLayoutCache
 
-Defined in: [src/material/material-layout.ts:220](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L220)
+Defined in: [src/material/material-layout.ts:220](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L220)
 
 共享材质绑定布局缓存：按 [MaterialBindGroupLayout](MaterialBindGroupLayout.md).signature 复用
 `GPUBindGroupLayoutResource`，避免同 schema 多材质实例重复创建布局与管线。
@@ -27,7 +27,7 @@ Defined in: [src/material/material-layout.ts:220](https://github.com/mrjordia/lu
 
 > **get** **size**(): `number`
 
-Defined in: [src/material/material-layout.ts:234](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L234)
+Defined in: [src/material/material-layout.ts:234](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L234)
 
 当前缓存的共享布局数量（诊断用）。
 
@@ -43,7 +43,7 @@ Defined in: [src/material/material-layout.ts:234](https://github.com/mrjordia/lu
 
 > **get** `static` **instance**(): `SharedMaterialLayoutCache`
 
-Defined in: [src/material/material-layout.ts:224](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L224)
+Defined in: [src/material/material-layout.ts:224](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L224)
 
 全局单例（懒创建）。
 
@@ -57,7 +57,7 @@ Defined in: [src/material/material-layout.ts:224](https://github.com/mrjordia/lu
 
 > **acquire**(`layout`): [`GPUBindGroupLayoutResource`](../../../core/resource/gpu-bind-group-layout-resource/classes/GPUBindGroupLayoutResource.md)
 
-Defined in: [src/material/material-layout.ts:248](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L248)
+Defined in: [src/material/material-layout.ts:248](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L248)
 
 获取或创建共享布局资源并增加引用计数。
 
@@ -81,7 +81,7 @@ Defined in: [src/material/material-layout.ts:248](https://github.com/mrjordia/lu
 
 > **clear**(): `void`
 
-Defined in: [src/material/material-layout.ts:278](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L278)
+Defined in: [src/material/material-layout.ts:278](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L278)
 
 释放全部共享布局资源并清空缓存（引擎销毁时调用）。
 
@@ -95,7 +95,7 @@ Defined in: [src/material/material-layout.ts:278](https://github.com/mrjordia/lu
 
 > **getRefCount**(`signature`): `number`
 
-Defined in: [src/material/material-layout.ts:239](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L239)
+Defined in: [src/material/material-layout.ts:239](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L239)
 
 查询某布局签名当前的引用计数（不存在返回 0）。
 
@@ -115,7 +115,7 @@ Defined in: [src/material/material-layout.ts:239](https://github.com/mrjordia/lu
 
 > **release**(`signature`): `void`
 
-Defined in: [src/material/material-layout.ts:267](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L267)
+Defined in: [src/material/material-layout.ts:267](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L267)
 
 减少引用计数；归零时释放并移除共享布局资源。
 

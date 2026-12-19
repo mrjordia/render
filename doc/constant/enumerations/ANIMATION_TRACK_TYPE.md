@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_TRACK\_TYPE
 
-Defined in: [src/constant.ts:830](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L830)
+Defined in: [src/constant.ts:830](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L830)
 
 动画轨道类型（平移 / 旋转 / 缩放）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:830](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **ROTATION**: `1`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **SCALE**: `2`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TRANSLATION**: `0`
 
-Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L831)
+Defined in: [src/constant.ts:831](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L831)

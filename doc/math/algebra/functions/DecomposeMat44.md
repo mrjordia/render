@@ -8,7 +8,7 @@
 
 > **DecomposeMat44**(`mat44`, `outScale`, `outRotation`, `outTranslation`): `void`
 
-Defined in: [src/math/algebra.ts:254](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L254)
+Defined in: [src/math/algebra.ts:254](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L254)
 
 分解 4×4 变换矩阵为「缩放 / 旋转 / 平移」。
 

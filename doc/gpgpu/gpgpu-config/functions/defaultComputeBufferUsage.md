@@ -8,7 +8,7 @@
 
 > **defaultComputeBufferUsage**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:79](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-config.ts#L79)
+Defined in: [src/gpgpu/gpgpu-config.ts:79](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-config.ts#L79)
 
 计算缓冲的默认用途：`STORAGE | COPY_DST | COPY_SRC`。
 

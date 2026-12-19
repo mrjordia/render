@@ -6,7 +6,7 @@
 
 # Interface: ModelInstance
 
-Defined in: [src/asset/assets/model-asset.ts:26](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L26)
+Defined in: [src/asset/assets/model-asset.ts:26](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/model-asset.ts#L26)
 
 模型实例。
 instantiate 内部 retain 资产；destroy 从场景移除、销毁实体并 release。
@@ -17,7 +17,7 @@ instantiate 内部 retain 资产；destroy 从场景移除、销毁实体并 rel
 
 > `readonly` **asset**: [`ModelAsset`](../type-aliases/ModelAsset.md)
 
-Defined in: [src/asset/assets/model-asset.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L28)
+Defined in: [src/asset/assets/model-asset.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/model-asset.ts#L28)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/asset/assets/model-asset.ts:28](https://github.com/mrjordia/lul
 
 > `readonly` **root**: [`Entity`](../../../../core/entity/classes/Entity.md)
 
-Defined in: [src/asset/assets/model-asset.ts:27](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L27)
+Defined in: [src/asset/assets/model-asset.ts:27](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/model-asset.ts#L27)
 
 ## Methods
 
@@ -33,7 +33,7 @@ Defined in: [src/asset/assets/model-asset.ts:27](https://github.com/mrjordia/lul
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/assets/model-asset.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/assets/model-asset.ts#L29)
+Defined in: [src/asset/assets/model-asset.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/assets/model-asset.ts#L29)
 
 #### Returns
 

@@ -6,7 +6,7 @@
 
 # Class: ParticleGpuSimulator
 
-Defined in: [src/particle/particle-gpu-simulator.ts:62](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L62)
+Defined in: [src/particle/particle-gpu-simulator.ts:62](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L62)
 
 GPU 粒子模拟器（固定池连续发射）。
 
@@ -30,7 +30,7 @@ GPU 粒子模拟器（固定池连续发射）。
 
 > **new ParticleGpuSimulator**(`config`, `activeCount`): `ParticleGpuSimulator`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:88](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L88)
+Defined in: [src/particle/particle-gpu-simulator.ts:88](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L88)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:88](https://github.com/mrjor
 
 > `readonly` **name**: `string`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:64](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L64)
+Defined in: [src/particle/particle-gpu-simulator.ts:64](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L64)
 
 名称（`<config.name>-gpu`）。
 
@@ -66,7 +66,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:64](https://github.com/mrjor
 
 > **pendingDispatch**: `boolean` = `false`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:66](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L66)
+Defined in: [src/particle/particle-gpu-simulator.ts:66](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L66)
 
 是否等待 ComputePass 提交（由 ParticleSystem 每帧置位）
 
@@ -78,7 +78,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:66](https://github.com/mrjor
 
 > **get** **activeCount**(): `number`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:101](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L101)
+Defined in: [src/particle/particle-gpu-simulator.ts:101](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L101)
 
 活跃槽位数。
 
@@ -94,7 +94,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:101](https://github.com/mrjo
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:106](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L106)
+Defined in: [src/particle/particle-gpu-simulator.ts:106](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L106)
 
 固定池容量。
 
@@ -110,7 +110,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:106](https://github.com/mrjo
 
 > **get** **count**(): `number`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:96](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L96)
+Defined in: [src/particle/particle-gpu-simulator.ts:96](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L96)
 
 参与绘制的实例数（固定池活跃槽位）
 
@@ -132,7 +132,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:96](https://github.com/mrjor
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:116](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L116)
+Defined in: [src/particle/particle-gpu-simulator.ts:116](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L116)
 
 是否已销毁。
 
@@ -148,7 +148,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:116](https://github.com/mrjo
 
 > **get** **time**(): `number`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:111](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L111)
+Defined in: [src/particle/particle-gpu-simulator.ts:111](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L111)
 
 模拟累计时间（秒）。
 
@@ -162,7 +162,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:111](https://github.com/mrjo
 
 > **destroy**(): `void`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:285](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L285)
+Defined in: [src/particle/particle-gpu-simulator.ts:285](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L285)
 
 销毁：释放全部 GPU 资源并把活跃数清零。
 
@@ -176,7 +176,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:285](https://github.com/mrjo
 
 > **enqueueCompute**(`queue`): `boolean`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:150](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L150)
+Defined in: [src/particle/particle-gpu-simulator.ts:150](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L150)
 
 由 ParticleComputePass 调用；返回是否成功入队
 
@@ -196,7 +196,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:150](https://github.com/mrjo
 
 > **getSource**(): [`DynamicVertexInputSource`](../../../geometry/vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/particle/particle-gpu-simulator.ts:129](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L129)
+Defined in: [src/particle/particle-gpu-simulator.ts:129](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L129)
 
 顶点输入源：计算着色器写入的实例缓冲
 
@@ -214,7 +214,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:129](https://github.com/mrjo
 
 > **setActiveCount**(`count`): `void`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:124](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L124)
+Defined in: [src/particle/particle-gpu-simulator.ts:124](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L124)
 
 设置活跃槽位数（钳制到 `[0, capacity]`）。
 
@@ -236,7 +236,7 @@ Defined in: [src/particle/particle-gpu-simulator.ts:124](https://github.com/mrjo
 
 > **update**(`delta`): `void`
 
-Defined in: [src/particle/particle-gpu-simulator.ts:138](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/particle/particle-gpu-simulator.ts#L138)
+Defined in: [src/particle/particle-gpu-simulator.ts:138](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/particle/particle-gpu-simulator.ts#L138)
 
 每帧由组件调用：推进时间并上传 uniform；真正的 dispatch 由 ComputePass 入队
 

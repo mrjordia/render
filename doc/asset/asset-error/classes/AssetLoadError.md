@@ -6,7 +6,7 @@
 
 # Class: AssetLoadError
 
-Defined in: [src/asset/asset-error.ts:28](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L28)
+Defined in: [src/asset/asset-error.ts:28](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L28)
 
 资源加载统一错误。
 不直接使用 Error.cause，避免与不同 lib 版本的 cause 定义冲突。
@@ -21,7 +21,7 @@ Defined in: [src/asset/asset-error.ts:28](https://github.com/mrjordia/luli.js/bl
 
 > **new AssetLoadError**(`config`): `AssetLoadError`
 
-Defined in: [src/asset/asset-error.ts:35](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L35)
+Defined in: [src/asset/asset-error.ts:35](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L35)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/asset/asset-error.ts:35](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **assetType**: [`ASSET_TYPE`](../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-error.ts:30](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L30)
+Defined in: [src/asset/asset-error.ts:30](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L30)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/asset/asset-error.ts:30](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **key**: `string`
 
-Defined in: [src/asset/asset-error.ts:29](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L29)
+Defined in: [src/asset/asset-error.ts:29](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L29)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 > `readonly` **originalError**: `unknown`
 
-Defined in: [src/asset/asset-error.ts:33](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L33)
+Defined in: [src/asset/asset-error.ts:33](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L33)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [src/asset/asset-error.ts:33](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **phase**: [`ASSET_ERROR_PHASE`](../enumerations/ASSET_ERROR_PHASE.md)
 
-Defined in: [src/asset/asset-error.ts:31](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L31)
+Defined in: [src/asset/asset-error.ts:31](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L31)
 
 ***
 
@@ -99,7 +99,7 @@ Defined in: [src/asset/asset-error.ts:31](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **retryable**: `boolean`
 
-Defined in: [src/asset/asset-error.ts:32](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/asset/asset-error.ts#L32)
+Defined in: [src/asset/asset-error.ts:32](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/asset/asset-error.ts#L32)
 
 ***
 

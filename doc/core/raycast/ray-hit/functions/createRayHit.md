@@ -8,7 +8,7 @@
 
 > **createRayHit**(): [`RayHit`](../interfaces/RayHit.md)
 
-Defined in: [src/core/raycast/ray-hit.ts:59](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-hit.ts#L59)
+Defined in: [src/core/raycast/ray-hit.ts:59](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-hit.ts#L59)
 
 创建一个空命中记录（`entity` / `component` 由调用方在写入前补齐）。
 

@@ -8,7 +8,7 @@
 
 > **compileMaterialResourceSchema**(`schema?`): [`CompiledMaterialResourceSchema`](../interfaces/CompiledMaterialResourceSchema.md)
 
-Defined in: [src/material/material-schema.ts:683](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-schema.ts#L683)
+Defined in: [src/material/material-schema.ts:683](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-schema.ts#L683)
 
 编译材质扩展 / 自定义材质的资源 schema（uniform 布局 + 贴图 / 采样器槽位）。
 

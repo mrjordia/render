@@ -6,7 +6,7 @@
 
 # Interface: ComponentIntersectorProvider
 
-Defined in: [src/core/raycast/ray-intersector.ts:98](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L98)
+Defined in: [src/core/raycast/ray-intersector.ts:98](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L98)
 
 组件可通过该方法提供自己的相交器（结构类型探测，无需继承）
 
@@ -16,7 +16,7 @@ Defined in: [src/core/raycast/ray-intersector.ts:98](https://github.com/mrjordia
 
 > **getIntersector**(`raycaster`): [`RayIntersector`](RayIntersector.md) \| `null`
 
-Defined in: [src/core/raycast/ray-intersector.ts:100](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/raycast/ray-intersector.ts#L100)
+Defined in: [src/core/raycast/ray-intersector.ts:100](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/raycast/ray-intersector.ts#L100)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: FABRIKSolverConfig
 
-Defined in: [src/animation/animation-ik.ts:266](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L266)
+Defined in: [src/animation/animation-ik.ts:266](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L266)
 
 FABRIK IK 解算器配置（继承 CCD 基础配置）。
 
@@ -20,7 +20,7 @@ FABRIK IK 解算器配置（继承 CCD 基础配置）。
 
 > **chain**: (`string` \| `number`)[]
 
-Defined in: [src/animation/animation-ik.ts:174](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L174)
+Defined in: [src/animation/animation-ik.ts:174](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L174)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/animation/animation-ik.ts:174](https://github.com/mrjordia/luli
 
 > `optional` **enabled?**: `boolean`
 
-Defined in: [src/animation/animation-ik.ts:180](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L180)
+Defined in: [src/animation/animation-ik.ts:180](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L180)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/animation/animation-ik.ts:180](https://github.com/mrjordia/luli
 
 > `optional` **influence?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:179](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L179)
+Defined in: [src/animation/animation-ik.ts:179](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L179)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [src/animation/animation-ik.ts:179](https://github.com/mrjordia/luli
 
 > `optional` **maxIterations?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:267](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L267)
+Defined in: [src/animation/animation-ik.ts:267](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L267)
 
 #### Overrides
 
@@ -68,7 +68,7 @@ Defined in: [src/animation/animation-ik.ts:267](https://github.com/mrjordia/luli
 
 > `optional` **order?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:181](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L181)
+Defined in: [src/animation/animation-ik.ts:181](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L181)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [src/animation/animation-ik.ts:181](https://github.com/mrjordia/luli
 
 > **target**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-ik.ts:176](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L176)
+Defined in: [src/animation/animation-ik.ts:176](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L176)
 
 mesh 空间目标点
 
@@ -94,7 +94,7 @@ mesh 空间目标点
 
 > `optional` **tolerance?**: `number`
 
-Defined in: [src/animation/animation-ik.ts:178](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/animation/animation-ik.ts#L178)
+Defined in: [src/animation/animation-ik.ts:178](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/animation/animation-ik.ts#L178)
 
 #### Inherited from
 

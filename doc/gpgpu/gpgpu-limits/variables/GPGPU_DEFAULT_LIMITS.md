@@ -8,7 +8,7 @@
 
 > `const` **GPGPU\_DEFAULT\_LIMITS**: `Readonly`\<[`GpgpuLimitsSnapshot`](../interfaces/GpgpuLimitsSnapshot.md)\>
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/gpgpu/gpgpu-limits.ts#L50)
+Defined in: [src/gpgpu/gpgpu-limits.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/gpgpu/gpgpu-limits.ts#L50)
 
 W3C WebGPU 规范的默认限额。
 

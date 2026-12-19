@@ -8,7 +8,7 @@
 
 > **normalizeLayerMask**(`value`): `number`
 
-Defined in: [src/layer.ts:129](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/layer.ts#L129)
+Defined in: [src/layer.ts:129](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/layer.ts#L129)
 
 把任意数值归一化为 32 位无符号掩码。
 

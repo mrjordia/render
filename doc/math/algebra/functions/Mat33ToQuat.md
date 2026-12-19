@@ -8,7 +8,7 @@
 
 > **Mat33ToQuat**(`mat`, `out`): [`Quaternion`](../../quaternion/classes/Quaternion.md)
 
-Defined in: [src/math/algebra.ts:799](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/math/algebra.ts#L799)
+Defined in: [src/math/algebra.ts:799](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/math/algebra.ts#L799)
 
 3×3 旋转矩阵转四元数（内部会归一化结果）。
 

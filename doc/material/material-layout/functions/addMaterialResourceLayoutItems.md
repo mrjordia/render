@@ -8,7 +8,7 @@
 
 > **addMaterialResourceLayoutItems**(`builder`, `compiled`, `options?`): [`MaterialBindGroupLayoutBuilder`](../classes/MaterialBindGroupLayoutBuilder.md)
 
-Defined in: [src/material/material-layout.ts:381](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/material/material-layout.ts#L381)
+Defined in: [src/material/material-layout.ts:381](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/material/material-layout.ts#L381)
 
 将编译后的扩展 / 自定义资源 schema 追加到材质绑定布局构造器。
 

@@ -6,7 +6,7 @@
 
 # Class: RenderTarget
 
-Defined in: [src/core/render-target.ts:49](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L49)
+Defined in: [src/core/render-target.ts:49](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L49)
 
 渲染目标（离屏渲染目标）：持有颜色纹理、可选的深度/模板与多重采样纹理。
 
@@ -25,7 +25,7 @@ Defined in: [src/core/render-target.ts:49](https://github.com/mrjordia/luli.js/b
 
 > **new RenderTarget**(`config`): `RenderTarget`
 
-Defined in: [src/core/render-target.ts:75](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L75)
+Defined in: [src/core/render-target.ts:75](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L75)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/core/render-target.ts:75](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/render-target.ts:50](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L50)
+Defined in: [src/core/render-target.ts:50](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L50)
 
 ## Accessors
 
@@ -53,7 +53,7 @@ Defined in: [src/core/render-target.ts:50](https://github.com/mrjordia/luli.js/b
 
 > **get** **colorSpace**(): [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/core/render-target.ts:212](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L212)
+Defined in: [src/core/render-target.ts:212](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L212)
 
 ##### Returns
 
@@ -67,7 +67,7 @@ Defined in: [src/core/render-target.ts:212](https://github.com/mrjordia/luli.js/
 
 > **get** **depthEnabled**(): `boolean`
 
-Defined in: [src/core/render-target.ts:218](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L218)
+Defined in: [src/core/render-target.ts:218](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L218)
 
 ##### Returns
 
@@ -81,7 +81,7 @@ Defined in: [src/core/render-target.ts:218](https://github.com/mrjordia/luli.js/
 
 > **get** **depthMultisampledSampleable**(): `boolean`
 
-Defined in: [src/core/render-target.ts:283](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L283)
+Defined in: [src/core/render-target.ts:283](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L283)
 
 多采样深度视图是否可用（MSAA + 可采样）。
 
@@ -97,7 +97,7 @@ Defined in: [src/core/render-target.ts:283](https://github.com/mrjordia/luli.js/
 
 > **get** **depthMultisampledView**(): `GPUTextureView` \| `null`
 
-Defined in: [src/core/render-target.ts:272](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L272)
+Defined in: [src/core/render-target.ts:272](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L272)
 
 **多采样**深度的仅深度视图（S4：MSAA 深度解析的输入）。
 
@@ -120,7 +120,7 @@ Defined in: [src/core/render-target.ts:272](https://github.com/mrjordia/luli.js/
 
 > **get** **depthSampleable**(): `boolean`
 
-Defined in: [src/core/render-target.ts:221](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L221)
+Defined in: [src/core/render-target.ts:221](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L221)
 
 深度纹理是否带 `TEXTURE_BINDING`（可被采样）。
 
@@ -136,7 +136,7 @@ Defined in: [src/core/render-target.ts:221](https://github.com/mrjordia/luli.js/
 
 > **get** **depthStencilFormat**(): `GPUTextureFormat` \| `null`
 
-Defined in: [src/core/render-target.ts:289](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L289)
+Defined in: [src/core/render-target.ts:289](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L289)
 
 深度/模板格式；未启用深度时为 null。
 
@@ -152,7 +152,7 @@ Defined in: [src/core/render-target.ts:289](https://github.com/mrjordia/luli.js/
 
 > **get** **depthStencilView**(): `GPUTextureView` \| `null`
 
-Defined in: [src/core/render-target.ts:239](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L239)
+Defined in: [src/core/render-target.ts:239](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L239)
 
 深度/模板视图（**渲染附件**用，`aspect = 'all'`）。
 
@@ -171,7 +171,7 @@ Defined in: [src/core/render-target.ts:239](https://github.com/mrjordia/luli.js/
 
 > **get** **depthTextureView**(): `GPUTextureView` \| `null`
 
-Defined in: [src/core/render-target.ts:252](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L252)
+Defined in: [src/core/render-target.ts:252](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L252)
 
 仅深度 aspect 的纹理视图（**采样**用，`aspect = 'depth-only'`）。
 
@@ -193,7 +193,7 @@ WebGPU 会报：
 
 > **get** **format**(): `GPUTextureFormat`
 
-Defined in: [src/core/render-target.ts:210](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L210)
+Defined in: [src/core/render-target.ts:210](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L210)
 
 ##### Returns
 
@@ -207,7 +207,7 @@ Defined in: [src/core/render-target.ts:210](https://github.com/mrjordia/luli.js/
 
 > **get** **height**(): `number`
 
-Defined in: [src/core/render-target.ts:295](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L295)
+Defined in: [src/core/render-target.ts:295](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L295)
 
 ##### Returns
 
@@ -221,7 +221,7 @@ Defined in: [src/core/render-target.ts:295](https://github.com/mrjordia/luli.js/
 
 > **get** **isDestroyed**(): `boolean`
 
-Defined in: [src/core/render-target.ts:299](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L299)
+Defined in: [src/core/render-target.ts:299](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L299)
 
 ##### Returns
 
@@ -231,7 +231,7 @@ Defined in: [src/core/render-target.ts:299](https://github.com/mrjordia/luli.js/
 
 > **set** **isDestroyed**(`value`): `void`
 
-Defined in: [src/core/render-target.ts:301](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L301)
+Defined in: [src/core/render-target.ts:301](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L301)
 
 ##### Parameters
 
@@ -251,7 +251,7 @@ Defined in: [src/core/render-target.ts:301](https://github.com/mrjordia/luli.js/
 
 > **get** **isHdr**(): `boolean`
 
-Defined in: [src/core/render-target.ts:214](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L214)
+Defined in: [src/core/render-target.ts:214](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L214)
 
 ##### Returns
 
@@ -265,7 +265,7 @@ Defined in: [src/core/render-target.ts:214](https://github.com/mrjordia/luli.js/
 
 > **get** **sampleCount**(): `number`
 
-Defined in: [src/core/render-target.ts:216](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L216)
+Defined in: [src/core/render-target.ts:216](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L216)
 
 ##### Returns
 
@@ -279,7 +279,7 @@ Defined in: [src/core/render-target.ts:216](https://github.com/mrjordia/luli.js/
 
 > **get** **texture**(): [`BaseTexture`](../../../texture/base-texture/classes/BaseTexture.md)
 
-Defined in: [src/core/render-target.ts:297](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L297)
+Defined in: [src/core/render-target.ts:297](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L297)
 
 ##### Returns
 
@@ -293,7 +293,7 @@ Defined in: [src/core/render-target.ts:297](https://github.com/mrjordia/luli.js/
 
 > **get** **width**(): `number`
 
-Defined in: [src/core/render-target.ts:293](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L293)
+Defined in: [src/core/render-target.ts:293](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L293)
 
 ##### Returns
 
@@ -305,7 +305,7 @@ Defined in: [src/core/render-target.ts:293](https://github.com/mrjordia/luli.js/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/render-target.ts:203](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L203)
+Defined in: [src/core/render-target.ts:203](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L203)
 
 #### Returns
 
@@ -321,7 +321,7 @@ Defined in: [src/core/render-target.ts:203](https://github.com/mrjordia/luli.js/
 
 > **getColorAttachment**(`clearValue`, `loadOp`, `storeOp`): `GPURenderPassColorAttachment`
 
-Defined in: [src/core/render-target.ts:126](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L126)
+Defined in: [src/core/render-target.ts:126](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L126)
 
 #### Parameters
 
@@ -347,7 +347,7 @@ Defined in: [src/core/render-target.ts:126](https://github.com/mrjordia/luli.js/
 
 > **getDepthStencilAttachment**(`depthClearValue`, `stencilClearValue`, `depthLoadOp`, `depthStoreOp`, `stencilLoadOp`, `stencilStoreOp`): `GPURenderPassDepthStencilAttachment` \| `undefined`
 
-Defined in: [src/core/render-target.ts:144](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L144)
+Defined in: [src/core/render-target.ts:144](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L144)
 
 #### Parameters
 
@@ -385,7 +385,7 @@ Defined in: [src/core/render-target.ts:144](https://github.com/mrjordia/luli.js/
 
 > **resize**(`newWidth`, `newHeight`): `void`
 
-Defined in: [src/core/render-target.ts:157](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/core/render-target.ts#L157)
+Defined in: [src/core/render-target.ts:157](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/core/render-target.ts#L157)
 
 #### Parameters
 

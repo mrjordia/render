@@ -6,7 +6,7 @@
 
 # Enumeration: VIEW\_DIMENSION
 
-Defined in: [src/constant.ts:692](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L692)
+Defined in: [src/constant.ts:692](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L692)
 
 纹理视图维度（2D / 2D 数组 / cube）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:692](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **CUBE**: `"cube"`
 
-Defined in: [src/constant.ts:695](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L695)
+Defined in: [src/constant.ts:695](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L695)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:695](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TWO\_D**: `"2d"`
 
-Defined in: [src/constant.ts:693](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L693)
+Defined in: [src/constant.ts:693](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L693)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:693](https://github.com/mrjordia/luli.js/blob/a457d
 
 > **TWO\_D\_ARRAY**: `"2d-array"`
 
-Defined in: [src/constant.ts:694](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/constant.ts#L694)
+Defined in: [src/constant.ts:694](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/constant.ts#L694)

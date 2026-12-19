@@ -6,7 +6,7 @@
 
 # Interface: IndexInfo
 
-Defined in: [src/geometry/vertex-input-bundle.ts:70](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L70)
+Defined in: [src/geometry/vertex-input-bundle.ts:70](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L70)
 
 索引信息（缓冲 / 格式 / 数量）。
 
@@ -16,7 +16,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:70](https://github.com/mrjordia
 
 > **byteLength**: `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:72](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L72)
+Defined in: [src/geometry/vertex-input-bundle.ts:72](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L72)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:72](https://github.com/mrjordia
 
 > **count**: `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:74](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L74)
+Defined in: [src/geometry/vertex-input-bundle.ts:74](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L74)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:74](https://github.com/mrjordia
 
 > **format**: `GPUIndexFormat`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:73](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L73)
+Defined in: [src/geometry/vertex-input-bundle.ts:73](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L73)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/geometry/vertex-input-bundle.ts:73](https://github.com/mrjordia
 
 > **gpuBuffer**: [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUBuffer`\>
 
-Defined in: [src/geometry/vertex-input-bundle.ts:71](https://github.com/mrjordia/luli.js/blob/a457dc38e3836a308534ca7f6056eaa990ad6fe3/src/geometry/vertex-input-bundle.ts#L71)
+Defined in: [src/geometry/vertex-input-bundle.ts:71](https://github.com/mrjordia/luli.js/blob/581751f82c59a824583ed9a5b7c0890a989756fd/src/geometry/vertex-input-bundle.ts#L71)
