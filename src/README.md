@@ -1,3 +1,5 @@
+**luli.js API文档**
+
 # luli.js（WebGPU 渲染库）
 
 `luli.js` 是一个基于 **原生 WebGPU** 的实时渲染引擎，采用
@@ -38,6 +40,33 @@
 npm i @mrjordia/luli.js
 ```
 
+### 导入方式
+
+```ts
+// 根入口（支持 tree-shaking）
+import { Engine, Scene } from '@mrjordia/luli.js';
+
+// 按需子路径导入
+import { Vector3, Matrix44 } from '@mrjordia/luli.js/modules/math';
+import { Component } from '@mrjordia/luli.js/modules/core';
+
+// 单文件 bundle（ESM / CJS）
+import { Engine } from '@mrjordia/luli.js/bundle';
+const { Engine } = require('@mrjordia/luli.js/bundle');
+```
+
+### CDN
+
+`dist/bundle/luli.global.js` 提供全局变量 `luli`：
+
+```html
+<script src="https://unpkg.com/@mrjordia/luli.js"></script>
+<script type="module">
+  const { Engine } = window.luli;
+  // ...
+</script>
+```
+
 
 ## 架构概览
 
@@ -63,7 +92,7 @@ import {
   PerspectiveCameraComponent,
   BoxGeometry, MeshBasicMaterial, MeshComponent,
   Color3,
-} from 'luli.js';
+} from '@mrjordia/luli.js';
 
 const canvas = document.querySelector('canvas')!;
 
@@ -109,8 +138,7 @@ engine.start();
   射线拾取（门面转发到 `scene.raycaster`），并支持多视口共享 HDR 场景目标。
 - **相机层**：`GraphicComponent.layerMask` / `Entity.layerMask` 描述对象层，
   `AbstractCameraComponent.layerMask` 描述相机可见层；主几何、阴影与拾取共用同一套位掩码语义。
-- **生命周期钩子**：`Viewport.addHook` / `Engine.addHook` 在帧首、更新、渲染前后等相位插入逻辑；
-  详见 [生命周期钩子指南](./guides/hooks.md)。
+- **生命周期钩子**：`Viewport.addHook` / `Engine.addHook` 在帧首、更新、渲染前后等相位插入逻辑。
 - **材质 / 几何**：材质声明管线状态与贴图；几何提供顶点/索引与包围体，并可通过 `subMeshes` 划分材质区间；
   `MeshComponent` 组合两者，第二参数支持单材质或材质数组。
 - **资产**：通过 `AssetStore` 加载与缓存（引用计数 / 空闲回收 / 重试 / 取消），glTF/HDR/图片/视频/
@@ -124,7 +152,7 @@ engine.start();
 
 | 文档 | 内容 |
 |---|---|
-| [API 文档](https://github.com/mrjordia/luli.js/blob/main/doc/_media/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
+| [API 文档](https://github.com/mrjordia/luli.js/blob/main/doc/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
 
 
 ## 说明
@@ -132,3 +160,5 @@ engine.start();
 - 本库为框架内部渲染实现，通过根 `index.ts` 聚合导出；请优先使用高层入口（`Engine` / `Scene` /
   组件 / 材质 / 几何 / `AssetStore`），避免直接依赖底层私有模块。
 - WGSL 着色器源码位于 `shader/**`，不参与 TypeDoc 文档生成。
+
+***
