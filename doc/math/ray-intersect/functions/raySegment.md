@@ -8,7 +8,7 @@
 
 > **raySegment**(`ray`, `a`, `b`, `radius`): `number`
 
-Defined in: src/math/ray-intersect.ts:328
+Defined in: [src/math/ray-intersect.ts:328](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray-intersect.ts#L328)
 
 射线 × 线段（`Vector3` 便利版）。
 

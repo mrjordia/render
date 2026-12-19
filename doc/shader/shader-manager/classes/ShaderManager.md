@@ -6,9 +6,16 @@
 
 # Class: ShaderManager
 
-Defined in: [src/shader/shader-manager.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-manager.ts#L9)
+Defined in: [src/shader/shader-manager.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-manager.ts#L15)
 
 着色器管理器：编译 / 缓存 GPU 着色器模块（含 WGSL 预处理与公共资源）。
+
+## Remarks
+
+`ShaderManager.get` 按顺序拼接多个命名 chunk，再交给 [ShaderPreprocessor](../../shader-preprocessor/classes/ShaderPreprocessor.md) 处理；
+占位符由 [ShaderPublic](../../shader-public/classes/ShaderPublic.md) 与扩展 / `ShaderMaterial` schema 提供。
+稳定公共 chunk 列表见 [ShaderLibrary](../../shader-library/classes/ShaderLibrary.md)；`registerShader` 注册外部着色器
+应使用独立命名空间前缀，重复注册同名键会覆盖旧源。
 
 ## Constructors
 
@@ -26,7 +33,7 @@ Defined in: [src/shader/shader-manager.ts:9](https://github.com/mrjordia/luli.js
 
 > `static` **get**(`shaderNames`, `defines?`, `shaderPublic?`): `string`
 
-Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-manager.ts#L18)
+Defined in: [src/shader/shader-manager.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-manager.ts#L24)
 
 #### Parameters
 
@@ -52,7 +59,7 @@ Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.j
 
 > `static` **has**(`name`): `boolean`
 
-Defined in: [src/shader/shader-manager.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-manager.ts#L35)
+Defined in: [src/shader/shader-manager.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-manager.ts#L41)
 
 是否已注册指定着色器（用于外部着色器注册的前置校验）
 
@@ -72,7 +79,7 @@ Defined in: [src/shader/shader-manager.ts:35](https://github.com/mrjordia/luli.j
 
 > `static` **initialize**(): `void`
 
-Defined in: [src/shader/shader-manager.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-manager.ts#L12)
+Defined in: [src/shader/shader-manager.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-manager.ts#L18)
 
 #### Returns
 
@@ -84,7 +91,7 @@ Defined in: [src/shader/shader-manager.ts:12](https://github.com/mrjordia/luli.j
 
 > `static` **registerShader**(`name`, `shader`): `void`
 
-Defined in: [src/shader/shader-manager.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-manager.ts#L40)
+Defined in: [src/shader/shader-manager.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-manager.ts#L46)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: Sh9Result
 
-Defined in: [src/environment/sh9.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/sh9.ts#L23)
+Defined in: [src/environment/sh9.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L23)
 
 球谐（SH9）计算结果（系数 + 强度等）。
 
@@ -16,7 +16,7 @@ Defined in: [src/environment/sh9.ts:23](https://github.com/mrjordia/luli.js/blob
 
 > **averageColor**: \[`number`, `number`, `number`\]
 
-Defined in: [src/environment/sh9.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/sh9.ts#L27)
+Defined in: [src/environment/sh9.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L27)
 
 环境的平均辐亮度（用于 fog / 背景兜底）
 
@@ -26,7 +26,7 @@ Defined in: [src/environment/sh9.ts:27](https://github.com/mrjordia/luli.js/blob
 
 > **sampleCount**: `number`
 
-Defined in: [src/environment/sh9.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/sh9.ts#L29)
+Defined in: [src/environment/sh9.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L29)
 
 参与投影的样本数（诊断用）
 
@@ -36,6 +36,6 @@ Defined in: [src/environment/sh9.ts:29](https://github.com/mrjordia/luli.js/blob
 
 > **sh**: `Float32Array`
 
-Defined in: [src/environment/sh9.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/sh9.ts#L25)
+Defined in: [src/environment/sh9.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L25)
 
 27 个 float：`sh[i * 3 + channel]`

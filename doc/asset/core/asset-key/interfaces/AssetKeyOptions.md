@@ -6,7 +6,7 @@
 
 # Interface: AssetKeyOptions
 
-Defined in: [src/asset/core/asset-key.ts:4](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-key.ts#L4)
+Defined in: [src/asset/core/asset-key.ts:4](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-key.ts#L4)
 
 资产键生成选项。
 
@@ -16,6 +16,6 @@ Defined in: [src/asset/core/asset-key.ts:4](https://github.com/mrjordia/luli.js/
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/core/asset-key.ts:6](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-key.ts#L6)
+Defined in: [src/asset/core/asset-key.ts:6](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-key.ts#L6)
 
 相对 URL 的基准目录；默认使用 document.baseURI / location.href

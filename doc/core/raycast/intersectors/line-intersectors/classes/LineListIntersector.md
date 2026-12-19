@@ -6,7 +6,7 @@
 
 # Class: LineListIntersector
 
-Defined in: src/core/raycast/intersectors/line-intersectors.ts:84
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L84)
 
 `LINE_LIST` 相交器：每 2 个索引（或顶点）构成一条独立线段。
 
@@ -34,7 +34,7 @@ Defined in: src/core/raycast/intersectors/line-intersectors.ts:84
 
 > `readonly` **name**: `"line-list"` = `'line-list'`
 
-Defined in: src/core/raycast/intersectors/line-intersectors.ts:85
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L85)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: src/core/raycast/intersectors/line-intersectors.ts:85
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: src/core/raycast/intersectors/line-intersectors.ts:31
+Defined in: [src/core/raycast/intersectors/line-intersectors.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/line-intersectors.ts#L31)
 
 执行窄相位判定。
 
@@ -62,7 +62,7 @@ Defined in: src/core/raycast/intersectors/line-intersectors.ts:31
 
 [`RayHit`](../../../ray-hit/interfaces/RayHit.md)
 
-命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` 等
+命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` / `subMeshIndex` 等
 
 #### Returns
 

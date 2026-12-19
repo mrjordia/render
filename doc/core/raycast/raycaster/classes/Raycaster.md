@@ -6,7 +6,7 @@
 
 # Class: Raycaster
 
-Defined in: src/core/raycast/raycaster.ts:61
+Defined in: [src/core/raycast/raycaster.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L68)
 
 射线查询器：把"世界射线"变成"最近命中 / 全部命中"。
 
@@ -15,7 +15,7 @@ Defined in: src/core/raycast/raycaster.ts:61
 职责严格限定为**编排**，不含任何具体图元的判定知识：
 
 1. 粗相位（`BroadPhase`）：空间索引或场景树遍历产出候选；
-2. 候选过滤：`entity.enabled` / `component.enabled` / `pickable` / 类型白名单 / 谓词；
+2. 候选过滤：`entity.enabled` / `component.enabled` / `layerMask` / `pickable` / 类型白名单 / 谓词；
 3. 粗筛：组件级聚合包围球（实例批用批级聚合球）；
 4. 实例枚举：`instanceBuffer` 逐实例构造世界矩阵（非实例只跑一次）；
 5. 窄相位：按 `组件钩子 → 几何钩子 → 注册表（组件类型 → 几何类型 → 图元拓扑）`
@@ -27,13 +27,19 @@ Defined in: src/core/raycast/raycaster.ts:61
 本实例持有复用的 scratch 与解析缓存，**不可重入**：`RayIntersector.intersect` 内
 不得回调同一 `Raycaster`。返回的 `RayHit` 是新建对象，可安全长期持有。
 
+**多材质子网格**：三角相交器按 `geometry.subMeshes` 的范围
+（含 `firstIndex / indexCount / baseVertex`）遍历，命中后写入 `RayHit.subMeshIndex`；
+`Raycaster` 通过 `component.resolveMaterialIndex()` 解析 `RayHit.materialIndex`；
+自定义相交器或包围体近似命中未提供子网格时回退主材质（`materialIndex = 0`），
+`primitiveIndex` 保持几何体内全局图元序号语义。
+
 ## Constructors
 
 ### Constructor
 
 > **new Raycaster**(`scene`, `options?`, `registry?`): `Raycaster`
 
-Defined in: src/core/raycast/raycaster.ts:96
+Defined in: [src/core/raycast/raycaster.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L103)
 
 #### Parameters
 
@@ -65,7 +71,7 @@ Defined in: src/core/raycast/raycaster.ts:96
 
 > `readonly` **intersectors**: [`IntersectorRegistry`](../../intersector-registry/classes/IntersectorRegistry.md)
 
-Defined in: src/core/raycast/raycaster.ts:66
+Defined in: [src/core/raycast/raycaster.ts:73](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L73)
 
 相交器注册表（实例级扩展点）
 
@@ -75,7 +81,7 @@ Defined in: src/core/raycast/raycaster.ts:66
 
 > **destroy**(): `void`
 
-Defined in: src/core/raycast/raycaster.ts:227
+Defined in: [src/core/raycast/raycaster.ts:234](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L234)
 
 释放内部缓存（不会销毁场景或组件）
 
@@ -89,7 +95,7 @@ Defined in: src/core/raycast/raycaster.ts:227
 
 > **intersectComponent**(`component`, `ray`, `options?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: src/core/raycast/raycaster.ts:197
+Defined in: [src/core/raycast/raycaster.ts:204](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L204)
 
 对单个组件做窄相位判定（**不做** `pickable` / 可见性过滤）。
 
@@ -125,7 +131,7 @@ Defined in: src/core/raycast/raycaster.ts:197
 
 > **pick**(`ray`, `options?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md) \| `null`
 
-Defined in: src/core/raycast/raycaster.ts:124
+Defined in: [src/core/raycast/raycaster.ts:131](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L131)
 
 查询最近的一次命中。
 
@@ -155,7 +161,7 @@ Defined in: src/core/raycast/raycaster.ts:124
 
 > **pickAll**(`ray`, `options?`, `out?`): [`RayHit`](../../ray-hit/interfaces/RayHit.md)[]
 
-Defined in: src/core/raycast/raycaster.ts:159
+Defined in: [src/core/raycast/raycaster.ts:166](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L166)
 
 查询全部命中（默认按距离升序，可截断）。
 
@@ -191,7 +197,7 @@ Defined in: src/core/raycast/raycaster.ts:159
 
 > **setOptions**(`options`): `this`
 
-Defined in: src/core/raycast/raycaster.ts:221
+Defined in: [src/core/raycast/raycaster.ts:228](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycaster.ts#L228)
 
 修改默认选项（影响后续所有调用）。
 

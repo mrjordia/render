@@ -8,7 +8,7 @@
 
 > **Set4**\<`T`\>(`out`, `v0`, `v1`, `v2`, `v3`): `T`
 
-Defined in: [src/math/algebra.ts:1073](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L1073)
+Defined in: [src/math/algebra.ts:1073](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L1073)
 
 一次性设置四分量图元（Vector4 / Color4 / Quaternion / Sphere / Plane 等）。
 

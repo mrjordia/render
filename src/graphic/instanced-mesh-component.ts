@@ -28,7 +28,8 @@ export interface InstancedMeshComponentConfig extends GraphicComponentConfig {
  * 实例化网格组件：共享几何体与材质，批独占实例数据。
  *
  * 与 MeshComponent 的关系：
- *  - geometry / material 语义完全相同（可被多个批次共享，包围体仍表示模型本地范围）；
+ *  - geometry / materials 语义完全相同（可被多个批次共享，包围体仍表示模型本地范围）；
+ *  - 第二参数支持单材质或材质数组；多材质通过 `InstanceBinding` 转发的 `subMeshes` 与 `materialIndex` 映射；
  *  - 实例矩阵保存在 `InstanceBuffer` 中，渲染时作为额外的 instance 顶点槽并入顶点输入；
  *  - 剔除与阴影使用的聚合包围体由组件按需计算并缓存（几何体本身不被污染）。
  *
@@ -50,7 +51,7 @@ export class InstancedMeshComponent extends GraphicComponent {
 
     constructor(
         geometry: AbstractGeometry,
-        material: AbstractMaterial,
+        material: AbstractMaterial | ReadonlyArray<AbstractMaterial>,
         config: Partial<InstancedMeshComponentConfig> = {},
         type: COMPONENT_TYPE = COMPONENT_TYPE.INSTANCED_MESH
     ) {

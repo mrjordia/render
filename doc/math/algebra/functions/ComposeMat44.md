@@ -8,7 +8,7 @@
 
 > **ComposeMat44**(`scale`, `rotation`, `translation`, `out`): [`Matrix44`](../../matrix44/classes/Matrix44.md)
 
-Defined in: [src/math/algebra.ts:170](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L170)
+Defined in: [src/math/algebra.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L170)
 
 由「缩放 + 旋转四元数 + 平移」组合标准 TRS 4×4 变换矩阵。
 

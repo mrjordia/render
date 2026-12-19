@@ -13,6 +13,8 @@
 #include "common/method/fog"
 #endif
 
+#{materialExtensionWgsl}
+
 @fragment
 fn fragmentMain(
   input: VertexOutMeshLambert,
@@ -37,12 +39,29 @@ fn fragmentMain(
 #ifdef DECODE_ALBEDO_COLOR_SRGB
   albedoColor = srgbToLinear3(albedoColor);
 #endif
+  var albedo = texColor * albedoColor;
+#ifdef USE_INSTANCE_COLOR
+  var instanceColor = input.instanceColor.rgb;
+#ifdef DECODE_INSTANCE_COLOR_SRGB
+  instanceColor = srgbToLinear3(instanceColor);
+#endif
+  albedo *= instanceColor;
+#endif
+#ifdef USE_VERTEX_COLOR
+  albedo *= input.vertexColor.rgb;
+#endif
+#ifdef MATERIAL_HOOK_FRAGMENT_ALBEDO
+  albedo = materialHookFragmentAlbedo(albedo);
+#endif
 
   // 双面材质：背面片元翻转法线（cullMode=none 只关闭剔除，不改变法线方向）
   var normalWorld = input.normalWorld;
   if (!frontFacing) {
     normalWorld = -normalWorld;
   }
+#ifdef MATERIAL_HOOK_FRAGMENT_NORMAL
+  normalWorld = normalize(materialHookFragmentNormal(normalWorld));
+#endif
   let positionWorld = input.positionWorld;
   var diffuse = vec3f(0.0);
   for (var i = 0; i < MAX_LIGHTS; i++) {
@@ -107,16 +126,9 @@ fn fragmentMain(
     }
   }
 
-  var finalColor = texColor * albedoColor * diffuse;
-#ifdef USE_INSTANCE_COLOR
-  var instanceColor = input.instanceColor.rgb;
-#ifdef DECODE_INSTANCE_COLOR_SRGB
-  instanceColor = srgbToLinear3(instanceColor);
-#endif
-  finalColor *= instanceColor;
-#endif
-#ifdef USE_VERTEX_COLOR
-  finalColor *= input.vertexColor.rgb;
+  var finalColor = albedo * diffuse;
+#ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT
+  finalColor = materialHookFragmentAfterLit(finalColor);
 #endif
   var finalAlpha = ubo.opacity;
 #ifdef USE_INSTANCE_COLOR_ALPHA
@@ -137,5 +149,9 @@ fn fragmentMain(
   finalColor = applyFog(finalColor, input.positionWorld);
 #endif
   finalColor = finalizeColor(finalColor);
-  return vec4f(finalColor, finalAlpha);
+  var finalOutput = vec4f(finalColor, finalAlpha);
+#ifdef MATERIAL_HOOK_FRAGMENT_BEFORE_OUTPUT
+  finalOutput = materialHookFragmentBeforeOutput(finalOutput);
+#endif
+  return finalOutput;
 }

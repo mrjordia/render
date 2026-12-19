@@ -6,7 +6,7 @@
 
 # Class: AnimationClipOptimizer
 
-Defined in: [src/animation/animation-clip-optimizer.ts:107](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-clip-optimizer.ts#L107)
+Defined in: [src/animation/animation-clip-optimizer.ts:107](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-clip-optimizer.ts#L107)
 
 动画剪辑工具：关键帧精简与固定帧率烘焙。
 
@@ -28,7 +28,7 @@ Defined in: [src/animation/animation-clip-optimizer.ts:107](https://github.com/m
 
 > `static` **bakeClip**(`clip`, `options?`): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/animation/animation-clip-optimizer.ts:190](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-clip-optimizer.ts#L190)
+Defined in: [src/animation/animation-clip-optimizer.ts:190](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-clip-optimizer.ts#L190)
 
 以固定帧率采样全部通道，生成 LINEAR 烘焙剪辑
 
@@ -52,7 +52,7 @@ Defined in: [src/animation/animation-clip-optimizer.ts:190](https://github.com/m
 
 > `static` **reduceKeyframes**(`clip`, `options?`): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/animation/animation-clip-optimizer.ts:112](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-clip-optimizer.ts#L112)
+Defined in: [src/animation/animation-clip-optimizer.ts:112](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-clip-optimizer.ts#L112)
 
 用 Douglas-Peucker 风格的贪心误差判断移除冗余关键帧。
 返回新的 AnimationClip，不修改输入。

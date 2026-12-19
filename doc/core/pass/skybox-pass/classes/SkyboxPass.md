@@ -6,7 +6,7 @@
 
 # Class: SkyboxPass
 
-Defined in: [src/core/pass/skybox-pass.ts:43](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L43)
+Defined in: [src/core/pass/skybox-pass.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L43)
 
 - **位置**：清屏之后、几何之前（`PASS_PRIORITY.SKYBOX = 60`）；
 - **几何**：全屏三角形 + 逆 viewProjection 求方向（不建 cube mesh）；
@@ -39,7 +39,7 @@ Defined in: [src/core/pass/skybox-pass.ts:43](https://github.com/mrjordia/luli.j
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -51,7 +51,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -63,7 +63,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: [`SKYBOX`](../../../../constant/enumerations/PASS_NAME.md#skybox) = `PASS_NAME.SKYBOX`
 
-Defined in: [src/core/pass/skybox-pass.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L44)
+Defined in: [src/core/pass/skybox-pass.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L44)
 
 #### Overrides
 
@@ -75,7 +75,7 @@ Defined in: [src/core/pass/skybox-pass.ts:44](https://github.com/mrjordia/luli.j
 
 > `readonly` **priority**: [`SKYBOX`](../../../../constant/enumerations/PASS_PRIORITY.md#skybox) = `PASS_PRIORITY.SKYBOX`
 
-Defined in: [src/core/pass/skybox-pass.ts:45](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L45)
+Defined in: [src/core/pass/skybox-pass.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L45)
 
 #### Overrides
 
@@ -87,7 +87,7 @@ Defined in: [src/core/pass/skybox-pass.ts:45](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **BIND\_GROUP**: `0` = `0`
 
-Defined in: [src/core/pass/skybox-pass.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L47)
+Defined in: [src/core/pass/skybox-pass.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L47)
 
 ***
 
@@ -95,7 +95,7 @@ Defined in: [src/core/pass/skybox-pass.ts:47](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **CUBE\_BINDING**: `1` = `1`
 
-Defined in: [src/core/pass/skybox-pass.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L49)
+Defined in: [src/core/pass/skybox-pass.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L49)
 
 ***
 
@@ -103,7 +103,7 @@ Defined in: [src/core/pass/skybox-pass.ts:49](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **SAMPLER\_BINDING**: `2` = `2`
 
-Defined in: [src/core/pass/skybox-pass.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L50)
+Defined in: [src/core/pass/skybox-pass.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L50)
 
 ***
 
@@ -111,7 +111,7 @@ Defined in: [src/core/pass/skybox-pass.ts:50](https://github.com/mrjordia/luli.j
 
 > `readonly` `static` **UNIFORM\_BINDING**: `0` = `0`
 
-Defined in: [src/core/pass/skybox-pass.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L48)
+Defined in: [src/core/pass/skybox-pass.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L48)
 
 ## Methods
 
@@ -119,7 +119,7 @@ Defined in: [src/core/pass/skybox-pass.ts:48](https://github.com/mrjordia/luli.j
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/skybox-pass.ts:119](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L119)
+Defined in: [src/core/pass/skybox-pass.ts:119](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L119)
 
 #### Returns
 
@@ -135,7 +135,7 @@ Defined in: [src/core/pass/skybox-pass.ts:119](https://github.com/mrjordia/luli.
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/skybox-pass.ts:68](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L68)
+Defined in: [src/core/pass/skybox-pass.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L68)
 
 #### Parameters
 
@@ -161,7 +161,7 @@ Defined in: [src/core/pass/skybox-pass.ts:68](https://github.com/mrjordia/luli.j
 
 > **render**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/skybox-pass.ts:92](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/skybox-pass.ts#L92)
+Defined in: [src/core/pass/skybox-pass.ts:92](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/skybox-pass.ts#L92)
 
 #### Parameters
 

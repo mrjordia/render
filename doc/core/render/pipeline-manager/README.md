@@ -15,3 +15,4 @@
 ## 渲染管
 
 - [PipelineManager](classes/PipelineManager.md)
+- [PipelineCreationDiagnostic](interfaces/PipelineCreationDiagnostic.md)

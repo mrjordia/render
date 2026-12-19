@@ -8,6 +8,6 @@
 
 > `const` **GPGPU\_ERROR\_PREFIX**: `"[GpgpuLimits]"` = `'[GpgpuLimits]'`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:8](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L8)
+Defined in: [src/gpgpu/gpgpu-limits.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L8)
 
 统一错误前缀，便于在控制台检索由 GPGPU 能力校验抛出的错误。

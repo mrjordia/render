@@ -50,6 +50,7 @@ export class ParticleMeshEmitterComponent extends InstancedMeshComponent {
             name: config.name ?? emitterConfig.name ?? 'mesh-particles',
             renderOrder: config.renderOrder,
             renderingGroupId: config.renderingGroupId,
+            layerMask: config.layerMask,
             receiveShadow: config.receiveShadow,
             castShadow: config.castShadow,
             ownsGeometry: config.ownsGeometry,

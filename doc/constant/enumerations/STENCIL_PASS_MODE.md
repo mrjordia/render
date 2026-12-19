@@ -6,7 +6,7 @@
 
 # Enumeration: STENCIL\_PASS\_MODE
 
-Defined in: [src/constant.ts:254](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L254)
+Defined in: [src/constant.ts:254](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L254)
 
 语义化模板模式（会进入管线特征签名）。
 
@@ -22,7 +22,7 @@ Defined in: [src/constant.ts:254](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MASK\_WRITE**: `"mask-write"`
 
-Defined in: [src/constant.ts:258](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L258)
+Defined in: [src/constant.ts:258](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L258)
 
 写入遮罩：always + replace，写掩码 0xFF（封口 mask 趟 / 遮罩写入）
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:258](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **NONE**: `"none"`
 
-Defined in: [src/constant.ts:256](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L256)
+Defined in: [src/constant.ts:256](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L256)
 
 关闭（默认）：compare=always，所有操作 keep，写掩码 0（等价于未启用模板）
 
@@ -42,7 +42,7 @@ Defined in: [src/constant.ts:256](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TEST\_EQUAL**: `"test-equal"`
 
-Defined in: [src/constant.ts:260](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L260)
+Defined in: [src/constant.ts:260](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L260)
 
 引用值相等才通过：equal + keep，只读（封口填充 / 遮罩内绘制）
 
@@ -52,6 +52,6 @@ Defined in: [src/constant.ts:260](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TEST\_NOT\_EQUAL**: `"test-not-equal"`
 
-Defined in: [src/constant.ts:262](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L262)
+Defined in: [src/constant.ts:262](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L262)
 
 引用值不等才通过：not-equal + keep，只读（遮罩外绘制 / portal）

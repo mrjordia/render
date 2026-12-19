@@ -6,7 +6,7 @@
 
 # Class: TriangleStripIntersector
 
-Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:141
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:184](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L184)
 
 `TRIANGLE_STRIP` 相交器：索引 `(i, i+1, i+2)` 构成第 `i` 个三角形。
 
@@ -39,7 +39,7 @@ Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:141
 
 > `readonly` **name**: `"triangle-strip"` = `'triangle-strip'`
 
-Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:142
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:185](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L185)
 
 #### Overrides
 
@@ -51,7 +51,7 @@ Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:142
 
 > **intersect**(`ctx`, `out`): `number`
 
-Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:36
+Defined in: [src/core/raycast/intersectors/triangle-intersectors.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/triangle-intersectors.ts#L39)
 
 执行窄相位判定。
 
@@ -67,7 +67,7 @@ Defined in: src/core/raycast/intersectors/triangle-intersectors.ts:36
 
 [`RayHit`](../../../ray-hit/interfaces/RayHit.md)
 
-命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` 等
+命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` / `subMeshIndex` 等
 
 #### Returns
 

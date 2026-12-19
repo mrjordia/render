@@ -6,7 +6,7 @@
 
 # Interface: RetryPolicy
 
-Defined in: [src/asset/asset-types.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L44)
+Defined in: [src/asset/asset-types.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L44)
 
 重试策略。
 默认只对网络错误与 5xx 重试；解析/解码错误不重试。
@@ -17,7 +17,7 @@ Defined in: [src/asset/asset-types.ts:44](https://github.com/mrjordia/luli.js/bl
 
 > **attempts**: `number`
 
-Defined in: [src/asset/asset-types.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L46)
+Defined in: [src/asset/asset-types.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L46)
 
 总尝试次数（含首次），至少 1
 
@@ -27,7 +27,7 @@ Defined in: [src/asset/asset-types.ts:46](https://github.com/mrjordia/luli.js/bl
 
 > `optional` **backoff?**: `number`
 
-Defined in: [src/asset/asset-types.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L50)
+Defined in: [src/asset/asset-types.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L50)
 
 每次重试的延迟倍数，默认 1
 
@@ -37,7 +37,7 @@ Defined in: [src/asset/asset-types.ts:50](https://github.com/mrjordia/luli.js/bl
 
 > **delayMs**: `number`
 
-Defined in: [src/asset/asset-types.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L48)
+Defined in: [src/asset/asset-types.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L48)
 
 首次重试延迟，毫秒
 
@@ -47,7 +47,7 @@ Defined in: [src/asset/asset-types.ts:48](https://github.com/mrjordia/luli.js/bl
 
 > `optional` **shouldRetry?**: (`error`, `attempt`) => `boolean`
 
-Defined in: [src/asset/asset-types.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L52)
+Defined in: [src/asset/asset-types.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L52)
 
 自定义是否重试；返回 false 时立即抛出/返回
 

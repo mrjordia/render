@@ -6,7 +6,7 @@
 
 # Interface: SpotLightComponentConfig
 
-Defined in: [src/light/spot-light-component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/spot-light-component.ts#L11)
+Defined in: [src/light/spot-light-component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/spot-light-component.ts#L11)
 
 聚光灯配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/light/spot-light-component.ts:11](https://github.com/mrjordia/l
 
 > **castShadow**: `boolean`
 
-Defined in: [src/light/abstract-light-component.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L19)
+Defined in: [src/light/abstract-light-component.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L19)
 
 是否投射阴影，默认 false
 
@@ -34,7 +34,7 @@ Defined in: [src/light/abstract-light-component.ts:19](https://github.com/mrjord
 
 > **color**: [`Color3`](../../../math/color3/classes/Color3.md)
 
-Defined in: [src/light/abstract-light-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L13)
+Defined in: [src/light/abstract-light-component.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L13)
 
 灯光颜色，默认白色
 
@@ -48,7 +48,7 @@ Defined in: [src/light/abstract-light-component.ts:13](https://github.com/mrjord
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/light/abstract-light-component.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L15)
+Defined in: [src/light/abstract-light-component.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L15)
 
 灯光颜色输入空间；默认 SRGB（新管线转换为线性）。
 
@@ -62,7 +62,7 @@ Defined in: [src/light/abstract-light-component.ts:15](https://github.com/mrjord
 
 > **innerAngle**: `number`
 
-Defined in: [src/light/spot-light-component.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/spot-light-component.ts#L15)
+Defined in: [src/light/spot-light-component.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/spot-light-component.ts#L15)
 
 内锥半角（弧度，0 < inner < outer）
 
@@ -72,7 +72,7 @@ Defined in: [src/light/spot-light-component.ts:15](https://github.com/mrjordia/l
 
 > **intensity**: `number`
 
-Defined in: [src/light/abstract-light-component.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L17)
+Defined in: [src/light/abstract-light-component.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L17)
 
 光照强度，默认 1
 
@@ -86,7 +86,7 @@ Defined in: [src/light/abstract-light-component.ts:17](https://github.com/mrjord
 
 > **minimizeByOnlyCaster**: `boolean`
 
-Defined in: [src/light/abstract-light-component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L25)
+Defined in: [src/light/abstract-light-component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L25)
 
 是否仅在存在投射者时启用阴影（优化），默认 false
 
@@ -100,7 +100,7 @@ Defined in: [src/light/abstract-light-component.ts:25](https://github.com/mrjord
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -114,7 +114,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > **outerAngle**: `number`
 
-Defined in: [src/light/spot-light-component.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/spot-light-component.ts#L17)
+Defined in: [src/light/spot-light-component.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/spot-light-component.ts#L17)
 
 外锥半角（弧度，inner < outer ≤ π/2）
 
@@ -124,7 +124,7 @@ Defined in: [src/light/spot-light-component.ts:17](https://github.com/mrjordia/l
 
 > **range**: `number`
 
-Defined in: [src/light/spot-light-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/spot-light-component.ts#L13)
+Defined in: [src/light/spot-light-component.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/spot-light-component.ts#L13)
 
 光照范围（与点光一致，世界单位）
 
@@ -134,7 +134,7 @@ Defined in: [src/light/spot-light-component.ts:13](https://github.com/mrjordia/l
 
 > **shadowBias**: `number`
 
-Defined in: [src/light/abstract-light-component.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L21)
+Defined in: [src/light/abstract-light-component.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L21)
 
 阴影深度偏移（bias），默认 0.001
 
@@ -148,7 +148,7 @@ Defined in: [src/light/abstract-light-component.ts:21](https://github.com/mrjord
 
 > **shadowDepthOffset**: `number`
 
-Defined in: [src/light/abstract-light-component.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/light/abstract-light-component.ts#L23)
+Defined in: [src/light/abstract-light-component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/light/abstract-light-component.ts#L23)
 
 阴影深度偏移量，默认 5
 

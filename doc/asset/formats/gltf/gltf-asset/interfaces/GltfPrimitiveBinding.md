@@ -6,7 +6,7 @@
 
 # Interface: GltfPrimitiveBinding
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L29)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L29)
 
 primitive 与几何体/材质绑定
 
@@ -16,7 +16,7 @@ primitive 与几何体/材质绑定
 
 > **geometry**: [`AbstractGeometry`](../../../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L32)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L32)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:32](https://github.com/mrjordi
 
 > **material**: [`AbstractMaterial`](../../../../../material/abstract-material/classes/AbstractMaterial.md)
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L33)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L33)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:33](https://github.com/mrjordi
 
 > **materialIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L35)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L35)
 
 -1 表示 glTF 默认材质
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:35](https://github.com/mrjordi
 
 > **meshIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L30)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L30)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [src/asset/formats/gltf/gltf-asset.ts:30](https://github.com/mrjordi
 
 > **primitiveIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-asset.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-asset.ts#L31)
+Defined in: [src/asset/formats/gltf/gltf-asset.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-asset.ts#L31)

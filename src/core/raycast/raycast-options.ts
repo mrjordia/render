@@ -22,6 +22,8 @@ export interface RayScreenContext {
  *
  * @remarks
  * 全部字段可选，省略时按"精确 + 尊重 `pickable` + 使用空间索引"的默认行为执行。
+ * `Viewport.pick*` 会额外填入当前相机的 `layerMask`；直接调用 `scene.raycaster`
+ * 时 `layerMask` 保持未设置，即不按层过滤。
  * @group 空间
  */
 export interface RaycastOptions {
@@ -38,6 +40,18 @@ export interface RaycastOptions {
      * 默认 `true`；置 `false` 可做"只查被隐藏的辅助物体"这类反向查询。
      */
     pickableOnly?: boolean;
+    /**
+     * 相机层掩码过滤器（可选）。
+     *
+     * @remarks
+     * - 省略：不按层过滤（直接调用 `scene.raycaster` 的默认行为）；
+     * - 数字：仅命中 `(component.layerMask & layerMask) !== 0` 的对象；
+     * - `0`：过滤掉所有对象。
+     *
+     * `Viewport.pick*` 会默认填入当前相机的 {@link AbstractCameraComponent.layerMask}；
+     * 显式传入可覆盖（例如编辑器查询被相机排除的层时传 `LAYER_ALL`）。
+     */
+    layerMask?: number;
     /**
      * 组件类型白名单（可选快捷过滤）。
      *

@@ -6,7 +6,7 @@
 
 # Class: InstanceBinding
 
-Defined in: [src/geometry/instance-binding.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L31)
+Defined in: [src/geometry/instance-binding.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L34)
 
 实例化绑定：把"可共享的几何体"与"批独占的实例缓冲"组合成一次绘制的顶点输入。
 
@@ -17,6 +17,8 @@ Defined in: [src/geometry/instance-binding.ts:31](https://github.com/mrjordia/lu
    实例批的聚合包围体由组件侧计算；
  - **槽位顺序即绑定顺序**：`getVertexBufferLayouts()` 与 `gatherGPUBuffers()` 都是
    "基础几何体槽位（0..n-1）→ 实例槽（n）"，渲染层按返回顺序直接绑定；
+ - **`subMeshes` 原样转发**：基础几何体的材质分段在实例化批次中保持可用，
+   渲染 / 阴影 / 拾取可继续按子网格范围与材质槽处理；空数组表示整几何体单材质绘制；
  - 实例矩阵语义为"批内局部矩阵"：`world = transform.world * instanceMatrix`，
    与 three.js `InstancedMesh`、Babylon `InstancedMesh` 一致。
 
@@ -32,7 +34,7 @@ Defined in: [src/geometry/instance-binding.ts:31](https://github.com/mrjordia/lu
 
 > **new InstanceBinding**(`base`, `instances`): `InstanceBinding`
 
-Defined in: [src/geometry/instance-binding.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L40)
+Defined in: [src/geometry/instance-binding.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L43)
 
 #### Parameters
 
@@ -60,7 +62,7 @@ Defined in: [src/geometry/instance-binding.ts:40](https://github.com/mrjordia/lu
 
 > **get** **aabb**(): [`Aabb`](../../../math/aabb/classes/Aabb.md)
 
-Defined in: [src/geometry/instance-binding.ts:66](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L66)
+Defined in: [src/geometry/instance-binding.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L69)
 
 基础几何体的 AABB（本地模型空间，不随实例扩张）。
 
@@ -82,7 +84,7 @@ Defined in: [src/geometry/instance-binding.ts:66](https://github.com/mrjordia/lu
 
 > **get** **baseGeometry**(): [`AbstractGeometry`](../../abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/geometry/instance-binding.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L46)
+Defined in: [src/geometry/instance-binding.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L49)
 
 被封装的共享几何体
 
@@ -98,7 +100,7 @@ Defined in: [src/geometry/instance-binding.ts:46](https://github.com/mrjordia/lu
 
 > **get** **boundingSphere**(): [`Sphere`](../../../math/sphere/classes/Sphere.md)
 
-Defined in: [src/geometry/instance-binding.ts:61](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L61)
+Defined in: [src/geometry/instance-binding.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L64)
 
 基础几何体的世界前包围球（本地模型空间，不随实例扩张）。
 
@@ -120,7 +122,7 @@ Defined in: [src/geometry/instance-binding.ts:61](https://github.com/mrjordia/lu
 
 > **get** **hasInstanceColor**(): `boolean`
 
-Defined in: [src/geometry/instance-binding.ts:101](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L101)
+Defined in: [src/geometry/instance-binding.ts:104](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L104)
 
 实例数据是否含每实例颜色。
 
@@ -142,7 +144,7 @@ Defined in: [src/geometry/instance-binding.ts:101](https://github.com/mrjordia/l
 
 > **get** **hasTangents**(): `boolean`
 
-Defined in: [src/geometry/instance-binding.ts:91](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L91)
+Defined in: [src/geometry/instance-binding.ts:94](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L94)
 
 基础几何体是否含切线。
 
@@ -164,7 +166,7 @@ Defined in: [src/geometry/instance-binding.ts:91](https://github.com/mrjordia/lu
 
 > **get** **hasVertexColors**(): `boolean`
 
-Defined in: [src/geometry/instance-binding.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L96)
+Defined in: [src/geometry/instance-binding.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L99)
 
 基础几何体是否含每顶点颜色。
 
@@ -187,7 +189,7 @@ Defined in: [src/geometry/instance-binding.ts:96](https://github.com/mrjordia/lu
 
 > **get** **indexBuffer**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`IndexInfo`](../../vertex-input-bundle/interfaces/IndexInfo.md)\>
 
-Defined in: [src/geometry/instance-binding.ts:117](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L117)
+Defined in: [src/geometry/instance-binding.ts:120](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L120)
 
 索引信息（兼容非索引几何体，可能为 null）。
 
@@ -209,7 +211,7 @@ Defined in: [src/geometry/instance-binding.ts:117](https://github.com/mrjordia/l
 
 > **get** **indexCount**(): `number`
 
-Defined in: [src/geometry/instance-binding.ts:122](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L122)
+Defined in: [src/geometry/instance-binding.ts:125](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L125)
 
 索引数量。
 
@@ -231,7 +233,7 @@ Defined in: [src/geometry/instance-binding.ts:122](https://github.com/mrjordia/l
 
 > **get** **indexFormat**(): `GPUIndexFormat` \| `undefined`
 
-Defined in: [src/geometry/instance-binding.ts:127](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L127)
+Defined in: [src/geometry/instance-binding.ts:130](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L130)
 
 索引格式。
 
@@ -253,7 +255,7 @@ Defined in: [src/geometry/instance-binding.ts:127](https://github.com/mrjordia/l
 
 > **get** **instanceBuffer**(): [`InstanceSource`](../../instance-buffer/interfaces/InstanceSource.md)
 
-Defined in: [src/geometry/instance-binding.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L51)
+Defined in: [src/geometry/instance-binding.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L54)
 
 批独占的实例数据源（CPU InstanceBuffer 或 GPU 计算写入的实例缓冲）
 
@@ -269,7 +271,7 @@ Defined in: [src/geometry/instance-binding.ts:51](https://github.com/mrjordia/lu
 
 > **get** **instanceColorSpace**(): [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/geometry/instance-binding.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L106)
+Defined in: [src/geometry/instance-binding.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L109)
 
 每实例颜色的颜色空间（默认 sRGB）。
 
@@ -291,7 +293,7 @@ Defined in: [src/geometry/instance-binding.ts:106](https://github.com/mrjordia/l
 
 > **get** **instanceCount**(): `number`
 
-Defined in: [src/geometry/instance-binding.ts:76](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L76)
+Defined in: [src/geometry/instance-binding.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L79)
 
 实例数量。
 
@@ -313,7 +315,7 @@ Defined in: [src/geometry/instance-binding.ts:76](https://github.com/mrjordia/lu
 
 > **get** **instanceSlot**(): `number`
 
-Defined in: [src/geometry/instance-binding.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L56)
+Defined in: [src/geometry/instance-binding.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L59)
 
 实例槽位下标（= 基础几何体槽位数量）
 
@@ -329,7 +331,7 @@ Defined in: [src/geometry/instance-binding.ts:56](https://github.com/mrjordia/lu
 
 > **get** **isInstanced**(): `boolean`
 
-Defined in: [src/geometry/instance-binding.ts:86](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L86)
+Defined in: [src/geometry/instance-binding.ts:89](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L89)
 
 恒为 `true`（本类表示实例化几何）。
 
@@ -351,7 +353,7 @@ Defined in: [src/geometry/instance-binding.ts:86](https://github.com/mrjordia/lu
 
 > **get** **isSkinned**(): `boolean`
 
-Defined in: [src/geometry/instance-binding.ts:81](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L81)
+Defined in: [src/geometry/instance-binding.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L84)
 
 基础几何体是否为蒙皮。
 
@@ -367,13 +369,41 @@ Defined in: [src/geometry/instance-binding.ts:81](https://github.com/mrjordia/lu
 
 ***
 
+### subMeshes
+
+#### Get Signature
+
+> **get** **subMeshes**(): readonly [`GeometrySubMesh`](../../geometry-sub-mesh/interfaces/GeometrySubMesh.md)[]
+
+Defined in: [src/geometry/instance-binding.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L135)
+
+基础几何体的子网格 / 材质分段（原样转发；空数组表示整几何体单材质绘制）。
+
+##### Returns
+
+readonly [`GeometrySubMesh`](../../geometry-sub-mesh/interfaces/GeometrySubMesh.md)[]
+
+可选的子网格 / 材质分段描述。
+
+#### Remarks
+
+未提供或为空数组时：保持单材质、整几何体一次绘制；
+非空时：每个子网格提供索引绘制区间与 `materialIndex`（映射组件材质数组）。
+仅索引几何体有效；范围校验与字段语义见 [GeometrySubMesh](../../geometry-sub-mesh/interfaces/GeometrySubMesh.md)。
+
+#### Implementation of
+
+[`RenderableGeometry`](../../renderable-geometry/interfaces/RenderableGeometry.md).[`subMeshes`](../../renderable-geometry/interfaces/RenderableGeometry.md#submeshes)
+
+***
+
 ### vertexBuffers
 
 #### Get Signature
 
 > **get** **vertexBuffers**(): [`VertexBuffer`](../../vertex-input-bundle/interfaces/VertexBuffer.md)[]
 
-Defined in: [src/geometry/instance-binding.ts:111](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L111)
+Defined in: [src/geometry/instance-binding.ts:114](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L114)
 
 顶点缓冲：基础几何体各槽位 + 末尾实例缓冲。
 
@@ -395,7 +425,7 @@ Defined in: [src/geometry/instance-binding.ts:111](https://github.com/mrjordia/l
 
 > **get** **vertexCount**(): `number`
 
-Defined in: [src/geometry/instance-binding.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L71)
+Defined in: [src/geometry/instance-binding.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L74)
 
 顶点数（仅基础几何体）。
 
@@ -415,7 +445,7 @@ Defined in: [src/geometry/instance-binding.ts:71](https://github.com/mrjordia/lu
 
 > **gatherGPUBuffers**(`out`): `number`
 
-Defined in: [src/geometry/instance-binding.ts:152](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L152)
+Defined in: [src/geometry/instance-binding.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L160)
 
 收集本次绘制要绑定的 GPU 缓冲：基础几何体各槽位 + 末尾实例缓冲。
 
@@ -443,7 +473,7 @@ Defined in: [src/geometry/instance-binding.ts:152](https://github.com/mrjordia/l
 
 > **getPipelineSignature**(): `string`
 
-Defined in: [src/geometry/instance-binding.ts:135](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L135)
+Defined in: [src/geometry/instance-binding.ts:143](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L143)
 
 获取管线签名（基础几何体签名 + 实例 stride；带不带颜色会得到不同签名）。
 
@@ -463,7 +493,7 @@ Defined in: [src/geometry/instance-binding.ts:135](https://github.com/mrjordia/l
 
 > **getVertexBufferLayouts**(): `GPUVertexBufferLayout`[]
 
-Defined in: [src/geometry/instance-binding.ts:143](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/instance-binding.ts#L143)
+Defined in: [src/geometry/instance-binding.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/instance-binding.ts#L151)
 
 顶点缓冲布局：基础几何体各槽位 + 末尾实例槽。
 

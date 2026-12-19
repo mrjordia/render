@@ -6,7 +6,7 @@
 
 # Enumeration: SYSTEM\_TYPE
 
-Defined in: [src/constant.ts:148](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L148)
+Defined in: [src/constant.ts:148](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L148)
 
 系统类型标识（字符串，便于调试与序列化）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:148](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ANIMATION**: `"animation"`
 
-Defined in: [src/constant.ts:153](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L153)
+Defined in: [src/constant.ts:153](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L153)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:153](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ATTACHMENT**: `"attachment"`
 
-Defined in: [src/constant.ts:154](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L154)
+Defined in: [src/constant.ts:154](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L154)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:154](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CAMERA**: `"camera"`
 
-Defined in: [src/constant.ts:150](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L150)
+Defined in: [src/constant.ts:150](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L150)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:150](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CLIP\_CAP**: `"clip-cap"`
 
-Defined in: [src/constant.ts:157](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L157)
+Defined in: [src/constant.ts:157](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L157)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/constant.ts:157](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **GPGPU**: `"gpgpu"`
 
-Defined in: [src/constant.ts:156](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L156)
+Defined in: [src/constant.ts:156](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L156)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/constant.ts:156](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT**: `"light"`
 
-Defined in: [src/constant.ts:152](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L152)
+Defined in: [src/constant.ts:152](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L152)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/constant.ts:152](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **PARTICLE**: `"particle"`
 
-Defined in: [src/constant.ts:155](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L155)
+Defined in: [src/constant.ts:155](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L155)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/constant.ts:155](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **RENDER**: `"render"`
 
-Defined in: [src/constant.ts:149](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L149)
+Defined in: [src/constant.ts:149](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L149)
 
 ***
 
@@ -80,4 +80,4 @@ Defined in: [src/constant.ts:149](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TRANSFORM**: `"transform"`
 
-Defined in: [src/constant.ts:151](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L151)
+Defined in: [src/constant.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L151)

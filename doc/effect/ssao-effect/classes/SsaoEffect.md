@@ -6,7 +6,7 @@
 
 # Class: SsaoEffect
 
-Defined in: [src/effect/ssao-effect.ts:145](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L145)
+Defined in: [src/effect/ssao-effect.ts:145](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L145)
 
 SSAO（SAO 内核 / 双边去噪 / 双边上采样 / MSAA 深度解析）。
 
@@ -52,7 +52,7 @@ scene.color + aoBlur ──apply(全分辨率)──▶ out
 
 > **new SsaoEffect**(): `SsaoEffect`
 
-Defined in: [src/effect/ssao-effect.ts:196](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L196)
+Defined in: [src/effect/ssao-effect.ts:196](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L196)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/effect/ssao-effect.ts:196](https://github.com/mrjordia/luli.js/
 
 > **available**: `boolean` = `false`
 
-Defined in: [src/effect/ssao-effect.ts:187](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L187)
+Defined in: [src/effect/ssao-effect.ts:187](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L187)
 
 上次声明时是否可用（深度不可采样时为 false）。
 
@@ -74,7 +74,7 @@ Defined in: [src/effect/ssao-effect.ts:187](https://github.com/mrjordia/luli.js/
 
 > **bias**: `number` = `0.02`
 
-Defined in: [src/effect/ssao-effect.ts:152](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L152)
+Defined in: [src/effect/ssao-effect.ts:152](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L152)
 
 深度偏移，抑制自遮蔽。
 
@@ -84,7 +84,7 @@ Defined in: [src/effect/ssao-effect.ts:152](https://github.com/mrjordia/luli.js/
 
 > **blurRadius**: `number` = `4`
 
-Defined in: [src/effect/ssao-effect.ts:171](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L171)
+Defined in: [src/effect/ssao-effect.ts:171](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L171)
 
 去噪半径（以 AO 像素为单位，0 = 直通，上限 `MAX_BLUR_RADIUS` = 8）。
 
@@ -98,7 +98,7 @@ r=4（medium 预设）时每方向 9 tap，与 three.js 的 `kernelRadius=8`
 
 > **blurSigmaN**: `number` = `8`
 
-Defined in: [src/effect/ssao-effect.ts:180](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L180)
+Defined in: [src/effect/ssao-effect.ts:180](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L180)
 
 双边法线相似度指数（越大越严格，只平滑同向表面）。
 
@@ -108,7 +108,7 @@ Defined in: [src/effect/ssao-effect.ts:180](https://github.com/mrjordia/luli.js/
 
 > **blurSigmaZ**: `number` = `0.05`
 
-Defined in: [src/effect/ssao-effect.ts:178](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L178)
+Defined in: [src/effect/ssao-effect.ts:178](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L178)
 
 双边「垂直距离」容差（世界单位；越大越「不敏感」）。
 
@@ -121,7 +121,7 @@ Defined in: [src/effect/ssao-effect.ts:178](https://github.com/mrjordia/luli.js/
 
 > `optional` **camera?**: [`RGPostCamera`](../../../core/frame-graph/frame-graph-types/interfaces/RGPostCamera.md)
 
-Defined in: [src/effect/ssao-effect.ts:276](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L276)
+Defined in: [src/effect/ssao-effect.ts:276](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L276)
 
 相机参数 override（可选）。
 
@@ -134,7 +134,7 @@ Defined in: [src/effect/ssao-effect.ts:276](https://github.com/mrjordia/luli.js/
 
 > **debugView**: `"normal"` \| `"ao"` \| `"off"` \| [`SSAO_DEBUG_VIEW`](../enumerations/SSAO_DEBUG_VIEW.md) = `SSAO_DEBUG_VIEW.OFF`
 
-Defined in: [src/effect/ssao-effect.ts:184](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L184)
+Defined in: [src/effect/ssao-effect.ts:184](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L184)
 
 调试视图（`ao` 时 apply 直接输出 AO 灰度）。
 
@@ -144,7 +144,7 @@ Defined in: [src/effect/ssao-effect.ts:184](https://github.com/mrjordia/luli.js/
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/effect/ssao-effect.ts:147](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L147)
+Defined in: [src/effect/ssao-effect.ts:147](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L147)
 
 关闭时不产生任何资源与 Pass。
 
@@ -158,7 +158,7 @@ Defined in: [src/effect/ssao-effect.ts:147](https://github.com/mrjordia/luli.js/
 
 > **intensity**: `number` = `1.0`
 
-Defined in: [src/effect/ssao-effect.ts:154](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L154)
+Defined in: [src/effect/ssao-effect.ts:154](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L154)
 
 遮蔽强度。
 
@@ -168,7 +168,7 @@ Defined in: [src/effect/ssao-effect.ts:154](https://github.com/mrjordia/luli.js/
 
 > `readonly` **name**: `"SsaoEffect"` = `'SsaoEffect'`
 
-Defined in: [src/effect/ssao-effect.ts:146](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L146)
+Defined in: [src/effect/ssao-effect.ts:146](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L146)
 
 #### Implementation of
 
@@ -180,7 +180,7 @@ Defined in: [src/effect/ssao-effect.ts:146](https://github.com/mrjordia/luli.js/
 
 > **power**: `number` = `1.2`
 
-Defined in: [src/effect/ssao-effect.ts:161](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L161)
+Defined in: [src/effect/ssao-effect.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L161)
 
 AO 衰减指数。
 
@@ -193,7 +193,7 @@ AO 衰减指数。
 
 > **radius**: `number` = `0.5`
 
-Defined in: [src/effect/ssao-effect.ts:150](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L150)
+Defined in: [src/effect/ssao-effect.ts:150](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L150)
 
 采样半径（视空间单位）。
 
@@ -203,7 +203,7 @@ Defined in: [src/effect/ssao-effect.ts:150](https://github.com/mrjordia/luli.js/
 
 > **resolutionScale**: `number` = `0.5`
 
-Defined in: [src/effect/ssao-effect.ts:182](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L182)
+Defined in: [src/effect/ssao-effect.ts:182](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L182)
 
 AO 缓冲相对全屏的缩放；`resourceKey()` 参与，改动会重建链。
 
@@ -213,7 +213,7 @@ AO 缓冲相对全屏的缩放；`resourceKey()` 参与，改动会重建链。
 
 > **samples**: `number` = `16`
 
-Defined in: [src/effect/ssao-effect.ts:163](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L163)
+Defined in: [src/effect/ssao-effect.ts:163](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L163)
 
 每像素采样数（1..32，来自 `quality` 预设，S1 生效）。
 
@@ -225,7 +225,7 @@ Defined in: [src/effect/ssao-effect.ts:163](https://github.com/mrjordia/luli.js/
 
 > **get** **quality**(): `"low"` \| `"medium"` \| `"high"` \| [`SSAO_QUALITY`](../enumerations/SSAO_QUALITY.md)
 
-Defined in: [src/effect/ssao-effect.ts:201](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L201)
+Defined in: [src/effect/ssao-effect.ts:201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L201)
 
 质量档位；赋值时立即套用对应参数。
 
@@ -237,7 +237,7 @@ Defined in: [src/effect/ssao-effect.ts:201](https://github.com/mrjordia/luli.js/
 
 > **set** **quality**(`value`): `void`
 
-Defined in: [src/effect/ssao-effect.ts:205](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L205)
+Defined in: [src/effect/ssao-effect.ts:205](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L205)
 
 ##### Parameters
 
@@ -257,7 +257,7 @@ Defined in: [src/effect/ssao-effect.ts:205](https://github.com/mrjordia/luli.js/
 
 > **get** **qualityPreset**(): [`SsaoQualityPreset`](../interfaces/SsaoQualityPreset.md)
 
-Defined in: [src/effect/ssao-effect.ts:211](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L211)
+Defined in: [src/effect/ssao-effect.ts:211](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L211)
 
 当前档位对应的参数（便于诊断）。
 
@@ -271,7 +271,7 @@ Defined in: [src/effect/ssao-effect.ts:211](https://github.com/mrjordia/luli.js/
 
 > **declare**(`ctx`): `void`
 
-Defined in: [src/effect/ssao-effect.ts:228](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L228)
+Defined in: [src/effect/ssao-effect.ts:228](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L228)
 
 #### Parameters
 
@@ -293,7 +293,7 @@ Defined in: [src/effect/ssao-effect.ts:228](https://github.com/mrjordia/luli.js/
 
 > **destroy**(): `void`
 
-Defined in: [src/effect/ssao-effect.ts:399](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L399)
+Defined in: [src/effect/ssao-effect.ts:399](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L399)
 
 释放 effect 持有的 GPU 资源（可选）。
 
@@ -311,7 +311,7 @@ Defined in: [src/effect/ssao-effect.ts:399](https://github.com/mrjordia/luli.js/
 
 > **resourceKey**(): `string`
 
-Defined in: [src/effect/ssao-effect.ts:216](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L216)
+Defined in: [src/effect/ssao-effect.ts:216](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L216)
 
 影响资源结构的签名：分辨率改变需要重建链。
 

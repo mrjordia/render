@@ -6,7 +6,7 @@
 
 # Interface: ParsedDataUri
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-container.ts#L69)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L69)
 
 解析后的 data URI（mime + 二进制数据）。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:69](https://github.com/mrj
 
 > **data**: `Uint8Array`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-container.ts#L71)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L71)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/asset/formats/gltf/gltf-container.ts:71](https://github.com/mrj
 
 > **mimeType**: `string` \| `null`
 
-Defined in: [src/asset/formats/gltf/gltf-container.ts:70](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-container.ts#L70)
+Defined in: [src/asset/formats/gltf/gltf-container.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-container.ts#L70)

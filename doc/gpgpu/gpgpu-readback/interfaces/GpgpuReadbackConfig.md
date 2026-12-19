@@ -6,7 +6,7 @@
 
 # Interface: GpgpuReadbackConfig
 
-Defined in: [src/gpgpu/gpgpu-readback.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-readback.ts#L23)
+Defined in: [src/gpgpu/gpgpu-readback.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-readback.ts#L23)
 
 GPGPU 回读配置。
 
@@ -16,7 +16,7 @@ GPGPU 回读配置。
 
 > `optional` **mapper?**: [`GpgpuReadbackMapper`](../type-aliases/GpgpuReadbackMapper.md)
 
-Defined in: [src/gpgpu/gpgpu-readback.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-readback.ts#L28)
+Defined in: [src/gpgpu/gpgpu-readback.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-readback.ts#L28)
 
 映射实现覆盖（单测注入用）
 
@@ -26,7 +26,7 @@ Defined in: [src/gpgpu/gpgpu-readback.ts:28](https://github.com/mrjordia/luli.js
 
 > `optional` **maxInFlight?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-readback.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-readback.ts#L26)
+Defined in: [src/gpgpu/gpgpu-readback.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-readback.ts#L26)
 
 在飞请求上限（背压）；默认 3
 
@@ -36,4 +36,4 @@ Defined in: [src/gpgpu/gpgpu-readback.ts:26](https://github.com/mrjordia/luli.js
 
 > `optional` **name?**: `string`
 
-Defined in: [src/gpgpu/gpgpu-readback.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-readback.ts#L24)
+Defined in: [src/gpgpu/gpgpu-readback.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-readback.ts#L24)

@@ -6,7 +6,7 @@
 
 # Enumeration: TEXTURE\_FORMAT
 
-Defined in: [src/constant.ts:653](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L653)
+Defined in: [src/constant.ts:719](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L719)
 
 GPU 纹理格式。
 
@@ -16,7 +16,7 @@ GPU 纹理格式。
 
 > **DEPTH\_24\_PLUS\_STENCIL\_18**: `"depth24plus-stencil8"`
 
-Defined in: [src/constant.ts:654](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L654)
+Defined in: [src/constant.ts:720](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L720)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:654](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **R32\_FLOAT**: `"r32float"`
 
-Defined in: [src/constant.ts:659](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L659)
+Defined in: [src/constant.ts:725](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L725)
 
 32 位浮点单通道（S4：MSAA 深度解析目标，也用于需要「原样深度」的后处理）
 
@@ -34,7 +34,7 @@ Defined in: [src/constant.ts:659](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **RGBA\_16\_FLOAT**: `"rgba16float"`
 
-Defined in: [src/constant.ts:657](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L657)
+Defined in: [src/constant.ts:723](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L723)
 
 HDR 场景颜色目标
 
@@ -44,7 +44,7 @@ HDR 场景颜色目标
 
 > **RGBA\_32\_FLOAT**: `"rgba32float"`
 
-Defined in: [src/constant.ts:661](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L661)
+Defined in: [src/constant.ts:727](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L727)
 
 32 位浮点 RGBA（HDR 环境贴图的最高保真选项；默认仍用 rgba16float）
 
@@ -54,4 +54,4 @@ Defined in: [src/constant.ts:661](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **RGBA\_8\_UNORM**: `"rgba8unorm"`
 
-Defined in: [src/constant.ts:655](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L655)
+Defined in: [src/constant.ts:721](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L721)

@@ -8,7 +8,7 @@
 
 > **PipelineLayoutDescProvider** = () => `GPUPipelineLayoutDescriptor`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L12)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L12)
 
 管线布局描述提供器。
 

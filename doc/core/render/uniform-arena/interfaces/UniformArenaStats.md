@@ -6,7 +6,7 @@
 
 # Interface: UniformArenaStats
 
-Defined in: [src/core/render/uniform-arena.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L46)
+Defined in: [src/core/render/uniform-arena.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L46)
 
 统计快照。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/uniform-arena.ts:46](https://github.com/mrjordia/lu
 
 > **capacityBytes**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L62)
+Defined in: [src/core/render/uniform-arena.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L62)
 
 环形总容量字节。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/uniform-arena.ts:62](https://github.com/mrjordia/lu
 
 > **flushCount**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:68](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L68)
+Defined in: [src/core/render/uniform-arena.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L68)
 
 累计 flush 次数。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render/uniform-arena.ts:68](https://github.com/mrjordia/lu
 
 > **frameNumber**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L48)
+Defined in: [src/core/render/uniform-arena.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L48)
 
 累计帧数（每次 `beginFrame` +1）。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render/uniform-arena.ts:48](https://github.com/mrjordia/lu
 
 > **lastFlushBytes**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:70](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L70)
+Defined in: [src/core/render/uniform-arena.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L70)
 
 最近一次 flush 上传字节数。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/uniform-arena.ts:70](https://github.com/mrjordia/lu
 
 > **overflowSlots**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:66](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L66)
+Defined in: [src/core/render/uniform-arena.ts:66](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L66)
 
 累计溢出槽位数。
 
@@ -66,7 +66,7 @@ Defined in: [src/core/render/uniform-arena.ts:66](https://github.com/mrjordia/lu
 
 > **ringIndex**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L50)
+Defined in: [src/core/render/uniform-arena.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L50)
 
 当前环形索引（`0 .. frames-1`）。
 
@@ -76,7 +76,7 @@ Defined in: [src/core/render/uniform-arena.ts:50](https://github.com/mrjordia/lu
 
 > **slotsPerFrame**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L54)
+Defined in: [src/core/render/uniform-arena.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L54)
 
 每帧槽位上限。
 
@@ -86,7 +86,7 @@ Defined in: [src/core/render/uniform-arena.ts:54](https://github.com/mrjordia/lu
 
 > **slotsTotal**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L56)
+Defined in: [src/core/render/uniform-arena.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L56)
 
 环形总槽位数（`slotsPerFrame * frames`）。
 
@@ -96,7 +96,7 @@ Defined in: [src/core/render/uniform-arena.ts:56](https://github.com/mrjordia/lu
 
 > **slotsUsed**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L52)
+Defined in: [src/core/render/uniform-arena.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L52)
 
 本帧已分配槽位数。
 
@@ -106,7 +106,7 @@ Defined in: [src/core/render/uniform-arena.ts:52](https://github.com/mrjordia/lu
 
 > **strideBytes**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L58)
+Defined in: [src/core/render/uniform-arena.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L58)
 
 单槽字节数（stride）。
 
@@ -116,7 +116,7 @@ Defined in: [src/core/render/uniform-arena.ts:58](https://github.com/mrjordia/lu
 
 > **structFloats**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:60](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L60)
+Defined in: [src/core/render/uniform-arena.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L60)
 
 每个槽可写 float 数。
 
@@ -126,6 +126,6 @@ Defined in: [src/core/render/uniform-arena.ts:60](https://github.com/mrjordia/lu
 
 > **usedBytes**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L64)
+Defined in: [src/core/render/uniform-arena.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L64)
 
 本帧已用字节（含对齐填充）。

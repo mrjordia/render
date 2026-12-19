@@ -6,7 +6,7 @@
 
 # Interface: AnimationTransitionRuleConfig
 
-Defined in: [src/animation/animation-graph.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L31)
+Defined in: [src/animation/animation-graph.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L31)
 
 动画过渡规则配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/animation/animation-graph.ts:31](https://github.com/mrjordia/lu
 
 > `optional` **conditions?**: [`AnimationTransitionCondition`](AnimationTransitionCondition.md)[]
 
-Defined in: [src/animation/animation-graph.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L39)
+Defined in: [src/animation/animation-graph.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L39)
 
 全部条件满足才触发
 
@@ -26,7 +26,7 @@ Defined in: [src/animation/animation-graph.ts:39](https://github.com/mrjordia/lu
 
 > `optional` **duration?**: `number`
 
-Defined in: [src/animation/animation-graph.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L36)
+Defined in: [src/animation/animation-graph.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L36)
 
 过渡时长，默认 0.2s
 
@@ -36,7 +36,7 @@ Defined in: [src/animation/animation-graph.ts:36](https://github.com/mrjordia/lu
 
 > `optional` **easing?**: [`AnimationGraphEasing`](../type-aliases/AnimationGraphEasing.md)
 
-Defined in: [src/animation/animation-graph.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L37)
+Defined in: [src/animation/animation-graph.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L37)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/animation/animation-graph.ts:37](https://github.com/mrjordia/lu
 
 > `optional` **exitTime?**: `number`
 
-Defined in: [src/animation/animation-graph.ts:41](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L41)
+Defined in: [src/animation/animation-graph.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L41)
 
 归一化时间下限（0~1），默认 0
 
@@ -54,7 +54,7 @@ Defined in: [src/animation/animation-graph.ts:41](https://github.com/mrjordia/lu
 
 > **from**: `string`
 
-Defined in: [src/animation/animation-graph.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L33)
+Defined in: [src/animation/animation-graph.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L33)
 
 来源状态名称，'*' 表示任意状态
 
@@ -64,7 +64,7 @@ Defined in: [src/animation/animation-graph.ts:33](https://github.com/mrjordia/lu
 
 > `optional` **interrupt?**: `boolean`
 
-Defined in: [src/animation/animation-graph.ts:43](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L43)
+Defined in: [src/animation/animation-graph.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L43)
 
 过渡中是否允许被其它规则打断
 
@@ -74,4 +74,4 @@ Defined in: [src/animation/animation-graph.ts:43](https://github.com/mrjordia/lu
 
 > **to**: `string`
 
-Defined in: [src/animation/animation-graph.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L34)
+Defined in: [src/animation/animation-graph.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L34)

@@ -6,7 +6,7 @@
 
 # Class: ClipCapComponent
 
-Defined in: [src/graphic/clip-cap-component.ts:99](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L99)
+Defined in: [src/graphic/clip-cap-component.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L106)
 
 裁剪封口（capping）组件。
 
@@ -24,17 +24,24 @@ entity.addComponent(new ClipCapComponent({ plane: worldPlane, capMaterial: new M
    挂在目标的子实体上（局部变换为单位矩阵 → 世界变换一致）；
 2. **cap 趟**：平面上的一块四边形（`PlaneGeometry`），`TEST_EQUAL` 只填充模板区域，
    `depthCompare = LESS` 保证不覆盖更近的表面；
-3. 绘制顺序由 `sortOrder` 保证：不透明物体(0) → mask(1000) → cap(1001) → 透明物体。
+3. 绘制顺序由 `sortOrder` 保证：不透明物体(0) → mask(1000) → cap(1001) → 透明物体；
+4. mask / cap 内部实体的 `layerMask` 每帧同步为 target 的 `layerMask`，保证与目标同层可见。
 
 cap 材质：
 - `color/opacity` 是快捷路径（内置 `MeshBasicMaterial`，默认不受雾影响）；
 - `capMaterial` 传入模板时由 `createPassVariant()` 克隆，外观完全由模板决定；
   组件强制模板测试 / 参考值 / 颜色写 / 绘制顺序，并清空裁剪平面；
+- `target.material` 支持任意 `AbstractMeshMaterial` 子类；使用 `ShaderMaterial` 作为目标时需声明
+  `features.fragment.clipping` 并在 shader 中通过公共 clip-planes chunk 执行裁剪，封口才会生效；
+- `capMaterial` 模板同样支持 `ShaderMaterial`（`clone()` / `createPassVariant()` 保留 shader / features /
+  资源状态）；
 - 运行时可通过 `cap.capMaterial` 调整外观（`albedoColor` / 贴图等）。
 
 由 `ClipCapSystem` 每帧调用 [sync](#sync)（优先级 4800，位于 Transform 之后、Render 之前）。
 
 限制：
+- 多材质目标（`target.materials.length > 1`）不支持：挂载时告警并跳过封口；运行时目标变为多材质时
+  禁用 mask / cap 并告警一次，避免材质 / 裁剪平面语义不一致；
 - 仅支持**世界空间**裁剪平面（`material.clipPlanes`），本地裁剪暂不封口；
 - 目标为封闭网格时效果最好；多个封口请使用不同的 `stencilReference`；
 - 面片按目标世界包围盒放大生成，依赖包围体保守性（实例批暂不支持）；
@@ -50,7 +57,7 @@ cap 材质：
 
 > **new ClipCapComponent**(`config`): `ClipCapComponent`
 
-Defined in: [src/graphic/clip-cap-component.ts:142](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L142)
+Defined in: [src/graphic/clip-cap-component.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L151)
 
 #### Parameters
 
@@ -72,7 +79,7 @@ Defined in: [src/graphic/clip-cap-component.ts:142](https://github.com/mrjordia/
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -84,7 +91,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -96,7 +103,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -108,7 +115,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -120,7 +127,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -134,7 +141,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **capMaterial**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractMeshMaterial`](../../../material/abstract-mesh-material/classes/AbstractMeshMaterial.md)\>
 
-Defined in: [src/graphic/clip-cap-component.ts:167](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L167)
+Defined in: [src/graphic/clip-cap-component.ts:176](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L176)
 
 内部 cap 材质（克隆实例）。
 可在运行时调整外观（`albedoColor` / 贴图等），模板状态（模板测试、参考值、颜色写、绘制顺序）会被强制。
@@ -151,7 +158,7 @@ Defined in: [src/graphic/clip-cap-component.ts:167](https://github.com/mrjordia/
 
 > **get** **maskMaterial**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractMeshMaterial`](../../../material/abstract-mesh-material/classes/AbstractMeshMaterial.md)\>
 
-Defined in: [src/graphic/clip-cap-component.ts:172](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L172)
+Defined in: [src/graphic/clip-cap-component.ts:181](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L181)
 
 内部 mask 材质（目标材质的绘制趟变体），用于排查模板配置
 
@@ -167,7 +174,7 @@ Defined in: [src/graphic/clip-cap-component.ts:172](https://github.com/mrjordia/
 
 > **get** **plane**(): [`Plane`](../../../math/plane/classes/Plane.md)
 
-Defined in: [src/graphic/clip-cap-component.ts:182](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L182)
+Defined in: [src/graphic/clip-cap-component.ts:191](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L191)
 
 世界空间裁剪平面（引用语义：移动平面后由 `ClipCapSystem` 自动跟随）
 
@@ -179,7 +186,7 @@ Defined in: [src/graphic/clip-cap-component.ts:182](https://github.com/mrjordia/
 
 > **set** **plane**(`value`): `void`
 
-Defined in: [src/graphic/clip-cap-component.ts:184](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L184)
+Defined in: [src/graphic/clip-cap-component.ts:193](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L193)
 
 ##### Parameters
 
@@ -199,7 +206,7 @@ Defined in: [src/graphic/clip-cap-component.ts:184](https://github.com/mrjordia/
 
 > **get** **stencilReference**(): `number`
 
-Defined in: [src/graphic/clip-cap-component.ts:177](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L177)
+Defined in: [src/graphic/clip-cap-component.ts:186](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L186)
 
 实际使用的模板参考值（`stencilReference: 'auto'` 时由静态池分配）
 
@@ -213,7 +220,7 @@ Defined in: [src/graphic/clip-cap-component.ts:177](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/graphic/clip-cap-component.ts:480](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L480)
+Defined in: [src/graphic/clip-cap-component.ts:515](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L515)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -232,7 +239,7 @@ Defined in: [src/graphic/clip-cap-component.ts:480](https://github.com/mrjordia/
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/graphic/clip-cap-component.ts:186](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L186)
+Defined in: [src/graphic/clip-cap-component.ts:195](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L195)
 
 #### Parameters
 
@@ -254,7 +261,7 @@ Defined in: [src/graphic/clip-cap-component.ts:186](https://github.com/mrjordia/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -270,7 +277,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **sync**(): `void`
 
-Defined in: [src/graphic/clip-cap-component.ts:363](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/clip-cap-component.ts#L363)
+Defined in: [src/graphic/clip-cap-component.ts:381](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/clip-cap-component.ts#L381)
 
 每帧同步：刷新 mask 趟的裁剪平面、cap 面片的变换与启用状态。
 由 `ClipCapSystem` 自动调用；手动驱动渲染循环时也可直接调用。

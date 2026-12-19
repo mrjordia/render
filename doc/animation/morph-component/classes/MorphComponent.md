@@ -6,7 +6,7 @@
 
 # Class: MorphComponent
 
-Defined in: [src/animation/morph-component.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L20)
+Defined in: [src/animation/morph-component.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L20)
 
 变形（Morph）目标组件：管理多个 morph target 的权重与形变。
 
@@ -20,7 +20,7 @@ Defined in: [src/animation/morph-component.ts:20](https://github.com/mrjordia/lu
 
 > **new MorphComponent**(`geometry`, `config?`): `MorphComponent`
 
-Defined in: [src/animation/morph-component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L26)
+Defined in: [src/animation/morph-component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L26)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/animation/morph-component.ts:26](https://github.com/mrjordia/lu
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -58,7 +58,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **geometry**: [`AbstractGeometry`](../../../geometry/abstract-geometry/classes/AbstractGeometry.md)
 
-Defined in: [src/animation/morph-component.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L21)
+Defined in: [src/animation/morph-component.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L21)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/animation/morph-component.ts:21](https://github.com/mrjordia/lu
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **weights**: `Float32Array`
 
-Defined in: [src/animation/morph-component.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L22)
+Defined in: [src/animation/morph-component.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L22)
 
 ## Accessors
 
@@ -124,7 +124,7 @@ Defined in: [src/animation/morph-component.ts:22](https://github.com/mrjordia/lu
 
 > **get** **morphTargetCount**(): `number`
 
-Defined in: [src/animation/morph-component.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L33)
+Defined in: [src/animation/morph-component.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L33)
 
 ##### Returns
 
@@ -136,7 +136,7 @@ Defined in: [src/animation/morph-component.ts:33](https://github.com/mrjordia/lu
 
 > **apply**(): `void`
 
-Defined in: [src/animation/morph-component.ts:68](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L68)
+Defined in: [src/animation/morph-component.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L68)
 
 将当前权重应用到 geometry；无变化时跳过
 
@@ -150,7 +150,7 @@ Defined in: [src/animation/morph-component.ts:68](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/animation/morph-component.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L74)
+Defined in: [src/animation/morph-component.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L74)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -169,7 +169,7 @@ Defined in: [src/animation/morph-component.ts:74](https://github.com/mrjordia/lu
 
 > **getWeight**(`index`): `number`
 
-Defined in: [src/animation/morph-component.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L37)
+Defined in: [src/animation/morph-component.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L37)
 
 #### Parameters
 
@@ -187,7 +187,7 @@ Defined in: [src/animation/morph-component.ts:37](https://github.com/mrjordia/lu
 
 > **markDirty**(): `void`
 
-Defined in: [src/animation/morph-component.ts:63](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L63)
+Defined in: [src/animation/morph-component.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L63)
 
 标记权重需要应用（直接修改 weights 数组后调用）
 
@@ -201,7 +201,7 @@ Defined in: [src/animation/morph-component.ts:63](https://github.com/mrjordia/lu
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -223,7 +223,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -239,7 +239,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **setWeight**(`index`, `value`): `void`
 
-Defined in: [src/animation/morph-component.ts:41](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L41)
+Defined in: [src/animation/morph-component.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L41)
 
 #### Parameters
 
@@ -261,7 +261,7 @@ Defined in: [src/animation/morph-component.ts:41](https://github.com/mrjordia/lu
 
 > **setWeights**(`values`): `void`
 
-Defined in: [src/animation/morph-component.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L49)
+Defined in: [src/animation/morph-component.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L49)
 
 #### Parameters
 

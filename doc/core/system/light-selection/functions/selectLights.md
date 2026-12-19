@@ -8,7 +8,7 @@
 
 > **selectLights**(`options`, `out`): `number`
 
-Defined in: [src/core/system/light-selection.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-selection.ts#L62)
+Defined in: [src/core/system/light-selection.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-selection.ts#L62)
 
 把选中的灯写入 `out`（复用数组，不返回新数组）。
 

@@ -6,7 +6,7 @@
 
 # Interface: EngineLimits
 
-Defined in: [src/core/engine.ts:67](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L67)
+Defined in: [src/core/engine.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L68)
 
 运行时限额（可选）。
 说明：`MAX_LIGHTS` / `MAX_BONES` 已编入 WGSL 常量与 UBO 布局，
@@ -18,7 +18,7 @@ Defined in: [src/core/engine.ts:67](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **shadowMapSize?**: `number`
 
-Defined in: [src/core/engine.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L69)
+Defined in: [src/core/engine.ts:70](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L70)
 
 阴影图分辨率（像素），默认 1024，会被钳制到 [64, 4096]
 
@@ -28,6 +28,6 @@ Defined in: [src/core/engine.ts:69](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **texturePoolSizeInMB?**: `number`
 
-Defined in: [src/core/engine.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L71)
+Defined in: [src/core/engine.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L72)
 
 GPU 纹理池预算（MB），默认 128

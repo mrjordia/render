@@ -6,7 +6,7 @@
 
 # Interface: BufferCopyCommand
 
-Defined in: [src/core/render/render-command.ts:245](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L245)
+Defined in: [src/core/render/render-command.ts:270](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L270)
 
 缓冲拷贝命令（回读暂存）。
 与 compute 一同先于渲染编码，保证读到本帧计算结果。
@@ -17,7 +17,7 @@ Defined in: [src/core/render/render-command.ts:245](https://github.com/mrjordia/
 
 > **destination**: `GPUBuffer`
 
-Defined in: [src/core/render/render-command.ts:249](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L249)
+Defined in: [src/core/render/render-command.ts:274](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L274)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/core/render/render-command.ts:249](https://github.com/mrjordia/
 
 > **destinationOffset**: `number`
 
-Defined in: [src/core/render/render-command.ts:251](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L251)
+Defined in: [src/core/render/render-command.ts:276](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L276)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/core/render/render-command.ts:251](https://github.com/mrjordia/
 
 > `optional` **label?**: `string`
 
-Defined in: [src/core/render/render-command.ts:253](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L253)
+Defined in: [src/core/render/render-command.ts:278](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L278)
 
 ***
 
@@ -41,7 +41,7 @@ Defined in: [src/core/render/render-command.ts:253](https://github.com/mrjordia/
 
 > **passPriority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/render/render-command.ts:247](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L247)
+Defined in: [src/core/render/render-command.ts:272](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L272)
 
 ***
 
@@ -49,7 +49,7 @@ Defined in: [src/core/render/render-command.ts:247](https://github.com/mrjordia/
 
 > **size**: `number`
 
-Defined in: [src/core/render/render-command.ts:252](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L252)
+Defined in: [src/core/render/render-command.ts:277](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L277)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/core/render/render-command.ts:252](https://github.com/mrjordia/
 
 > **source**: `GPUBuffer`
 
-Defined in: [src/core/render/render-command.ts:248](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L248)
+Defined in: [src/core/render/render-command.ts:273](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L273)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [src/core/render/render-command.ts:248](https://github.com/mrjordia/
 
 > **sourceOffset**: `number`
 
-Defined in: [src/core/render/render-command.ts:250](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L250)
+Defined in: [src/core/render/render-command.ts:275](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L275)
 
 ***
 
@@ -73,7 +73,7 @@ Defined in: [src/core/render/render-command.ts:250](https://github.com/mrjordia/
 
 > **type**: [`BUFFER_COPY`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#buffer_copy)
 
-Defined in: [src/core/render/render-command.ts:246](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L246)
+Defined in: [src/core/render/render-command.ts:271](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L271)
 
 ***
 
@@ -81,4 +81,4 @@ Defined in: [src/core/render/render-command.ts:246](https://github.com/mrjordia/
 
 > **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/render/render-command.ts:254](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L254)
+Defined in: [src/core/render/render-command.ts:279](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L279)

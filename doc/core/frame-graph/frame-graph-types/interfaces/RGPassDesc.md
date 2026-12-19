@@ -6,7 +6,7 @@
 
 # Interface: RGPassDesc
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L49)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L49)
 
 Pass 声明（编译期）。
 
@@ -16,7 +16,7 @@ Pass 声明（编译期）。
 
 > `optional` **after?**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L57)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L57)
 
 显式顺序依赖（无资源依赖时使用）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:57](https://github.com/mr
 
 > `optional` **enabled?**: `boolean`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L62)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L62)
 
 裁剪钩子：`false` 表示整体跳过（effect 关闭等）。
 省略视为启用。
@@ -37,7 +37,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:62](https://github.com/mr
 
 > **name**: `string`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L51)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L51)
 
 Pass 唯一名（`after` 也用它引用）。
 
@@ -47,7 +47,7 @@ Pass 唯一名（`after` 也用它引用）。
 
 > `optional` **reads?**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L53)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L53)
 
 读取的资源键。
 
@@ -57,6 +57,6 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:53](https://github.com/mr
 
 > `optional` **writes?**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L55)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L55)
 
 写入的资源键。

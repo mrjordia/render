@@ -6,7 +6,7 @@
 
 # Class: AudioSystem
 
-Defined in: [src/audio/audio-system.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L16)
+Defined in: [src/audio/audio-system.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L16)
 
 音频系统单例。
 负责 AudioContext 生命周期、主音量、unlock/resume/suspend 与音频解码。
@@ -17,7 +17,7 @@ Defined in: [src/audio/audio-system.ts:16](https://github.com/mrjordia/luli.js/b
 
 > **new AudioSystem**(`config?`): `AudioSystem`
 
-Defined in: [src/audio/audio-system.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L31)
+Defined in: [src/audio/audio-system.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L31)
 
 #### Parameters
 
@@ -37,7 +37,7 @@ Defined in: [src/audio/audio-system.ts:31](https://github.com/mrjordia/luli.js/b
 
 > **get** **context**(): `AudioContext`
 
-Defined in: [src/audio/audio-system.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L40)
+Defined in: [src/audio/audio-system.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L40)
 
 ##### Returns
 
@@ -51,7 +51,7 @@ Defined in: [src/audio/audio-system.ts:40](https://github.com/mrjordia/luli.js/b
 
 > **get** **destination**(): `AudioNode`
 
-Defined in: [src/audio/audio-system.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L47)
+Defined in: [src/audio/audio-system.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L47)
 
 ##### Returns
 
@@ -65,7 +65,7 @@ Defined in: [src/audio/audio-system.ts:47](https://github.com/mrjordia/luli.js/b
 
 > **get** **hasContext**(): `boolean`
 
-Defined in: [src/audio/audio-system.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L36)
+Defined in: [src/audio/audio-system.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L36)
 
 ##### Returns
 
@@ -79,7 +79,7 @@ Defined in: [src/audio/audio-system.ts:36](https://github.com/mrjordia/luli.js/b
 
 > **get** **masterVolume**(): `number`
 
-Defined in: [src/audio/audio-system.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L58)
+Defined in: [src/audio/audio-system.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L58)
 
 ##### Returns
 
@@ -89,7 +89,7 @@ Defined in: [src/audio/audio-system.ts:58](https://github.com/mrjordia/luli.js/b
 
 > **set** **masterVolume**(`value`): `void`
 
-Defined in: [src/audio/audio-system.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L62)
+Defined in: [src/audio/audio-system.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L62)
 
 ##### Parameters
 
@@ -109,7 +109,7 @@ Defined in: [src/audio/audio-system.ts:62](https://github.com/mrjordia/luli.js/b
 
 > **get** **state**(): `AudioContextState`
 
-Defined in: [src/audio/audio-system.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L54)
+Defined in: [src/audio/audio-system.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L54)
 
 ##### Returns
 
@@ -123,7 +123,7 @@ Defined in: [src/audio/audio-system.ts:54](https://github.com/mrjordia/luli.js/b
 
 > **get** `static` **instance**(): `AudioSystem`
 
-Defined in: [src/audio/audio-system.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L19)
+Defined in: [src/audio/audio-system.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L19)
 
 ##### Returns
 
@@ -135,7 +135,7 @@ Defined in: [src/audio/audio-system.ts:19](https://github.com/mrjordia/luli.js/b
 
 > **createBuffer**(`channels`, `length`, `sampleRate`): `AudioBuffer`
 
-Defined in: [src/audio/audio-system.ts:98](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L98)
+Defined in: [src/audio/audio-system.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L98)
 
 #### Parameters
 
@@ -161,7 +161,7 @@ Defined in: [src/audio/audio-system.ts:98](https://github.com/mrjordia/luli.js/b
 
 > **decode**(`data`): `Promise`\<`AudioBuffer`\>
 
-Defined in: [src/audio/audio-system.ts:91](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L91)
+Defined in: [src/audio/audio-system.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L91)
 
 #### Parameters
 
@@ -179,7 +179,7 @@ Defined in: [src/audio/audio-system.ts:91](https://github.com/mrjordia/luli.js/b
 
 > **destroy**(): `void`
 
-Defined in: [src/audio/audio-system.ts:102](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L102)
+Defined in: [src/audio/audio-system.ts:102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L102)
 
 #### Returns
 
@@ -191,7 +191,7 @@ Defined in: [src/audio/audio-system.ts:102](https://github.com/mrjordia/luli.js/
 
 > **resume**(): `Promise`\<`void`\>
 
-Defined in: [src/audio/audio-system.ts:81](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L81)
+Defined in: [src/audio/audio-system.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L81)
 
 #### Returns
 
@@ -203,7 +203,7 @@ Defined in: [src/audio/audio-system.ts:81](https://github.com/mrjordia/luli.js/b
 
 > **setMasterVolume**(`value`): `void`
 
-Defined in: [src/audio/audio-system.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L69)
+Defined in: [src/audio/audio-system.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L69)
 
 #### Parameters
 
@@ -221,7 +221,7 @@ Defined in: [src/audio/audio-system.ts:69](https://github.com/mrjordia/luli.js/b
 
 > **suspend**(): `Promise`\<`void`\>
 
-Defined in: [src/audio/audio-system.ts:85](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L85)
+Defined in: [src/audio/audio-system.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L85)
 
 #### Returns
 
@@ -233,7 +233,7 @@ Defined in: [src/audio/audio-system.ts:85](https://github.com/mrjordia/luli.js/b
 
 > **unlock**(): `Promise`\<`void`\>
 
-Defined in: [src/audio/audio-system.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L74)
+Defined in: [src/audio/audio-system.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L74)
 
 必须在用户手势中调用，解除浏览器自动播放限制。
 

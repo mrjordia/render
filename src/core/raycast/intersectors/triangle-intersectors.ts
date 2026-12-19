@@ -18,6 +18,9 @@ import type { IndexedSource } from './intersect-utils';
  * 世界法线只在**命中后**计算一次（把中选三角形的 3 个顶点变换到世界空间后叉乘），
  * 因此对非均匀缩放同样正确；法线朝向射线起点（`dot(n, dir) > 0` 时取反），
  * 便于贴花 / 高亮统一使用"面向观察者"的法线。
+ *
+ * 多材质网格：几何体存在 `subMeshes` 时仅遍历各子网格索引区间（含 `baseVertex`），
+ * 命中写入 `out.subMeshIndex`；`primitiveIndex` 仍为几何体索引数组内的全局图元序号。
  */
 abstract class TriangleIntersectorBase implements RayIntersector {
 
@@ -41,40 +44,80 @@ abstract class TriangleIntersectorBase implements RayIntersector {
         if (vertexCount < 3) return -1;
 
         const indices = (ctx.geometry as unknown as IndexedSource).indices;
-        const indexCount = indices ? indices.length : vertexCount;
         const step = this.step();
         const ray = ctx.ray;
 
         let bestT = -1;
         let bestIndex = -1;
+        let bestBaseVertex = 0;
+        let bestSubMeshIndex: number | undefined;
 
-        for (let i = 0; i + 2 < indexCount; i += step) {
-            const ia = (indices ? indices[i] : i) * 3;
-            const ib = (indices ? indices[i + 1] : i + 1) * 3;
-            const ic = (indices ? indices[i + 2] : i + 2) * 3;
+        const subMeshes = ctx.geometry.subMeshes;
+        if (indices && subMeshes && subMeshes.length > 0) {
+            for (let s = 0; s < subMeshes.length; s++) {
+                const subMesh = subMeshes[s];
+                const baseVertex = subMesh.baseVertex ?? 0;
+                const end = subMesh.firstIndex + subMesh.indexCount;
+                for (let i = subMesh.firstIndex; i + 2 < end; i += step) {
+                    const a = indices[i] + baseVertex;
+                    const b = indices[i + 1] + baseVertex;
+                    const c = indices[i + 2] + baseVertex;
+                    if (!(a >= 0 && a < vertexCount) ||
+                        !(b >= 0 && b < vertexCount) ||
+                        !(c >= 0 && c < vertexCount)) {
+                        continue;
+                    }
+                    const ia = a * 3;
+                    const ib = b * 3;
+                    const ic = c * 3;
 
-            Stats.frameAccumulate(RENDER_STATS_TYPE.RAYCAST_PRIMITIVE_TESTS);
-            const t = rayTriangleAt(
-                ray,
-                positions[ia], positions[ia + 1], positions[ia + 2],
-                positions[ib], positions[ib + 1], positions[ib + 2],
-                positions[ic], positions[ic + 1], positions[ic + 2]
-            );
+                    Stats.frameAccumulate(RENDER_STATS_TYPE.RAYCAST_PRIMITIVE_TESTS);
+                    const t = rayTriangleAt(
+                        ray,
+                        positions[ia], positions[ia + 1], positions[ia + 2],
+                        positions[ib], positions[ib + 1], positions[ib + 2],
+                        positions[ic], positions[ic + 1], positions[ic + 2]
+                    );
 
-            if (t >= 0 && (bestT < 0 || t < bestT)) {
-                bestT = t;
-                bestIndex = i;
+                    if (t >= 0 && (bestT < 0 || t < bestT)) {
+                        bestT = t;
+                        bestIndex = i;
+                        bestBaseVertex = baseVertex;
+                        bestSubMeshIndex = s;
+                    }
+                }
+            }
+        } else {
+            const indexCount = indices ? indices.length : vertexCount;
+            for (let i = 0; i + 2 < indexCount; i += step) {
+                const ia = (indices ? indices[i] : i) * 3;
+                const ib = (indices ? indices[i + 1] : i + 1) * 3;
+                const ic = (indices ? indices[i + 2] : i + 2) * 3;
+
+                Stats.frameAccumulate(RENDER_STATS_TYPE.RAYCAST_PRIMITIVE_TESTS);
+                const t = rayTriangleAt(
+                    ray,
+                    positions[ia], positions[ia + 1], positions[ia + 2],
+                    positions[ib], positions[ib + 1], positions[ib + 2],
+                    positions[ic], positions[ic + 1], positions[ic + 2]
+                );
+
+                if (t >= 0 && (bestT < 0 || t < bestT)) {
+                    bestT = t;
+                    bestIndex = i;
+                }
             }
         }
 
         if (bestT < 0) return -1;
 
-        const va = (indices ? indices[bestIndex] : bestIndex) * 3;
-        const vb = (indices ? indices[bestIndex + 1] : bestIndex + 1) * 3;
-        const vc = (indices ? indices[bestIndex + 2] : bestIndex + 2) * 3;
+        const va = (indices ? indices[bestIndex] + bestBaseVertex : bestIndex) * 3;
+        const vb = (indices ? indices[bestIndex + 1] + bestBaseVertex : bestIndex + 1) * 3;
+        const vc = (indices ? indices[bestIndex + 2] + bestBaseVertex : bestIndex + 2) * 3;
 
         out.distance = bestT;
         out.primitiveIndex = Math.floor(bestIndex / step);
+        out.subMeshIndex = bestSubMeshIndex;
         ctx.worldRay.getPointAt(bestT, out.point);
         this._writeWorldNormal(ctx, positions, va, vb, vc, out);
 

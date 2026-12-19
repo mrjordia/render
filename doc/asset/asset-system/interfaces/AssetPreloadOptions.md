@@ -6,7 +6,7 @@
 
 # Interface: AssetPreloadOptions
 
-Defined in: [src/asset/asset-system.ts:79](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L79)
+Defined in: [src/asset/asset-system.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L79)
 
 资产预加载选项。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/asset-system.ts:79](https://github.com/mrjordia/luli.js/b
 
 > `optional` **failFast?**: `boolean`
 
-Defined in: [src/asset/asset-system.ts:87](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L87)
+Defined in: [src/asset/asset-system.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L87)
 
 遇到第一个失败是否立即结束；默认 false（继续加载其余条目）
 
@@ -30,7 +30,7 @@ Defined in: [src/asset/asset-system.ts:87](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onAssetProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/asset-system.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L83)
+Defined in: [src/asset/asset-system.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L83)
 
 单条资产进度
 
@@ -50,7 +50,7 @@ Defined in: [src/asset/asset-system.ts:83](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onError?**: (`error`, `descriptor`) => `void`
 
-Defined in: [src/asset/asset-system.ts:85](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L85)
+Defined in: [src/asset/asset-system.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L85)
 
 单条失败回调；failFast=false 时用于收集错误
 
@@ -74,7 +74,7 @@ Defined in: [src/asset/asset-system.ts:85](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/asset-system.ts:81](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L81)
+Defined in: [src/asset/asset-system.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L81)
 
 批次进度；与全局 onProgress 可同时存在
 
@@ -94,7 +94,7 @@ Defined in: [src/asset/asset-system.ts:81](https://github.com/mrjordia/luli.js/b
 
 > `optional` **retain?**: `boolean`
 
-Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L73)
+Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L73)
 
 默认 true
 
@@ -108,7 +108,7 @@ Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/b
 
 > `optional` **scope?**: [`AssetScope`](../../asset-scope/interfaces/AssetScope.md)
 
-Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L69)
+Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L69)
 
 #### Inherited from
 
@@ -120,7 +120,7 @@ Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/b
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [src/asset/asset-system.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L71)
+Defined in: [src/asset/asset-system.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L71)
 
 覆盖全局 signal；多个 waiter 全部取消后才真正中断底层请求
 

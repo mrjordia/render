@@ -8,7 +8,7 @@
 
 > **resourceShapeKey**(`resource`): `string`
 
-Defined in: [src/core/frame-graph/frame-graph-memory.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-memory.ts#L57)
+Defined in: [src/core/frame-graph/frame-graph-memory.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-memory.ts#L57)
 
 生成资源形状键（`format|宽x高|采样数`）：只有形状完全一致的资源才能共用物理纹理。
 

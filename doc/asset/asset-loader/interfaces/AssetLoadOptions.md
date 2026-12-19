@@ -6,7 +6,7 @@
 
 # Interface: AssetLoadOptions
 
-Defined in: [src/asset/asset-loader.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L14)
+Defined in: [src/asset/asset-loader.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L14)
 
 分散入口与统一入口共用的加载选项。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-loader.ts:14](https://github.com/mrjordia/luli.js/b
 
 > `optional` **onProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/asset-loader.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L16)
+Defined in: [src/asset/asset-loader.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L16)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/asset-loader.ts:16](https://github.com/mrjordia/luli.js/b
 
 > `optional` **retry?**: [`RetryPolicy`](../../asset-types/interfaces/RetryPolicy.md)
 
-Defined in: [src/asset/asset-loader.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L17)
+Defined in: [src/asset/asset-loader.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L17)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/asset-loader.ts:17](https://github.com/mrjordia/luli.js/b
 
 > `optional` **scheduler?**: [`AssetScheduler`](AssetScheduler.md) \| `null`
 
-Defined in: [src/asset/asset-loader.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L20)
+Defined in: [src/asset/asset-loader.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L20)
 
 传 null 可绕开全局并发队列
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/asset-loader.ts:20](https://github.com/mrjordia/luli.js/b
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [src/asset/asset-loader.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L15)
+Defined in: [src/asset/asset-loader.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L15)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/asset/asset-loader.ts:15](https://github.com/mrjordia/luli.js/b
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/asset-loader.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-loader.ts#L18)
+Defined in: [src/asset/asset-loader.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-loader.ts#L18)

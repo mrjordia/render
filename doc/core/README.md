@@ -410,6 +410,12 @@ Re-exports [FogConfig](scene/interfaces/FogConfig.md)
 
 ***
 
+### FrameDriver
+
+Re-exports [FrameDriver](frame-driver/interfaces/FrameDriver.md)
+
+***
+
 ### FrameGraphPassStats
 
 Re-exports [FrameGraphPassStats](frame-graph/frame-graph-stats/interfaces/FrameGraphPassStats.md)
@@ -794,6 +800,12 @@ Re-exports [PassMeta](render/render-command-queue/interfaces/PassMeta.md)
 
 ***
 
+### PipelineCreationDiagnostic
+
+Re-exports [PipelineCreationDiagnostic](render/pipeline-manager/interfaces/PipelineCreationDiagnostic.md)
+
+***
+
 ### PipelineLayoutDescProvider
 
 Re-exports [PipelineLayoutDescProvider](resource/gpu-pipeline-layout-resource/type-aliases/PipelineLayoutDescProvider.md)
@@ -875,6 +887,12 @@ Re-exports [PRESENT_TARGET_KIND](render/multiview-plan/enumerations/PRESENT_TARG
 ### PresentPass
 
 Re-exports [PresentPass](pass/present-pass/classes/PresentPass.md)
+
+***
+
+### RafFrameDriver
+
+Re-exports [RafFrameDriver](frame-driver/classes/RafFrameDriver.md)
 
 ***
 

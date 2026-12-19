@@ -6,7 +6,7 @@
 
 # Class: AnimationBlendTree2D
 
-Defined in: [src/animation/animation-blend-tree.ts:103](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L103)
+Defined in: [src/animation/animation-blend-tree.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L103)
 
 2D 混合树：使用反距离权重（IDW）混合样本。
 相比 Delaunay 三角化实现简单，参数点落在样本外时仍然连续。
@@ -21,7 +21,7 @@ Defined in: [src/animation/animation-blend-tree.ts:103](https://github.com/mrjor
 
 > **new AnimationBlendTree2D**(`parameterX`, `parameterY`, `samples`): `AnimationBlendTree2D`
 
-Defined in: [src/animation/animation-blend-tree.ts:109](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L109)
+Defined in: [src/animation/animation-blend-tree.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L109)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/animation/animation-blend-tree.ts:109](https://github.com/mrjor
 
 > `readonly` **parameterNames**: readonly `string`[]
 
-Defined in: [src/animation/animation-blend-tree.ts:104](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L104)
+Defined in: [src/animation/animation-blend-tree.ts:104](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L104)
 
 #### Implementation of
 
@@ -59,7 +59,7 @@ Defined in: [src/animation/animation-blend-tree.ts:104](https://github.com/mrjor
 
 > `readonly` **samples**: readonly [`AnimationBlendSample2D`](../interfaces/AnimationBlendSample2D.md)[]
 
-Defined in: [src/animation/animation-blend-tree.ts:105](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L105)
+Defined in: [src/animation/animation-blend-tree.ts:105](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L105)
 
 ## Methods
 
@@ -67,7 +67,7 @@ Defined in: [src/animation/animation-blend-tree.ts:105](https://github.com/mrjor
 
 > **evaluate**(`read`, `out`): `void`
 
-Defined in: [src/animation/animation-blend-tree.ts:126](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L126)
+Defined in: [src/animation/animation-blend-tree.ts:126](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L126)
 
 将当前参数映射为 clip -> 权重；out 会被清空。
 同一 clip 多次出现时权重累加。
@@ -96,7 +96,7 @@ Defined in: [src/animation/animation-blend-tree.ts:126](https://github.com/mrjor
 
 > **getClips**(): [`AnimationClip`](../../animation-clip/classes/AnimationClip.md)[]
 
-Defined in: [src/animation/animation-blend-tree.ts:120](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-blend-tree.ts#L120)
+Defined in: [src/animation/animation-blend-tree.ts:120](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-blend-tree.ts#L120)
 
 #### Returns
 

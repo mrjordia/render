@@ -6,7 +6,7 @@
 
 # Enumeration: SHADER\_PUBLIC\_RESERVE\_KEY
 
-Defined in: [src/constant.ts:525](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L525)
+Defined in: [src/constant.ts:587](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L587)
 
 着色器公共保留键（用于模板替换的宏 / 绑定占位符）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:525](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP\_CAMERA**: `"bindGroupCamera"`
 
-Defined in: [src/constant.ts:526](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L526)
+Defined in: [src/constant.ts:588](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L588)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:526](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP\_LIGHT**: `"bindGroupLight"`
 
-Defined in: [src/constant.ts:527](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L527)
+Defined in: [src/constant.ts:589](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L589)
 
 ***
 
@@ -32,7 +32,17 @@ Defined in: [src/constant.ts:527](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP\_MATERIAL**: `"bindGroupMaterial"`
 
-Defined in: [src/constant.ts:529](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L529)
+Defined in: [src/constant.ts:591](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L591)
+
+***
+
+### BIND\_GROUP\_SHADOW\_MATRIX
+
+> **BIND\_GROUP\_SHADOW\_MATRIX**: `"bindGroupShadowMatrix"`
+
+Defined in: [src/constant.ts:621](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L621)
+
+阴影 Pass 的矩阵 BindGroup 索引（group 0）
 
 ***
 
@@ -40,7 +50,7 @@ Defined in: [src/constant.ts:529](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP\_SHADOW\_SKELETON**: `"bindGroupShadowSkeleton"`
 
-Defined in: [src/constant.ts:540](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L540)
+Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L602)
 
 ***
 
@@ -48,7 +58,7 @@ Defined in: [src/constant.ts:540](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP\_TRANSFORM**: `"bindGroupTransform"`
 
-Defined in: [src/constant.ts:528](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L528)
+Defined in: [src/constant.ts:590](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L590)
 
 ***
 
@@ -56,7 +66,7 @@ Defined in: [src/constant.ts:528](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_CAMERA\_FOG**: `"bindingCameraFog"`
 
-Defined in: [src/constant.ts:542](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L542)
+Defined in: [src/constant.ts:604](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L604)
 
 ***
 
@@ -64,7 +74,7 @@ Defined in: [src/constant.ts:542](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_CAMERA\_OUTPUT**: `"bindingCameraOutput"`
 
-Defined in: [src/constant.ts:543](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L543)
+Defined in: [src/constant.ts:605](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L605)
 
 ***
 
@@ -72,7 +82,7 @@ Defined in: [src/constant.ts:543](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_CAMERA\_VIEW\_PROJECTION**: `"bindingCameraViewProjection"`
 
-Defined in: [src/constant.ts:541](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L541)
+Defined in: [src/constant.ts:603](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L603)
 
 ***
 
@@ -80,7 +90,7 @@ Defined in: [src/constant.ts:541](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_ENV\_BRDF\_LUT**: `"bindingLightEnvBrdfLut"`
 
-Defined in: [src/constant.ts:551](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L551)
+Defined in: [src/constant.ts:613](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L613)
 
 ***
 
@@ -88,7 +98,7 @@ Defined in: [src/constant.ts:551](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_ENV\_SAMPLER**: `"bindingLightEnvSampler"`
 
-Defined in: [src/constant.ts:552](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L552)
+Defined in: [src/constant.ts:614](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L614)
 
 ***
 
@@ -96,7 +106,7 @@ Defined in: [src/constant.ts:552](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_ENV\_SPECULAR**: `"bindingLightEnvSpecular"`
 
-Defined in: [src/constant.ts:550](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L550)
+Defined in: [src/constant.ts:612](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L612)
 
 ***
 
@@ -104,7 +114,7 @@ Defined in: [src/constant.ts:550](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_ENVIRONMENT**: `"bindingLightEnvironment"`
 
-Defined in: [src/constant.ts:549](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L549)
+Defined in: [src/constant.ts:611](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L611)
 
 环境（IBL）绑定，与灯光同组（group 1 = scene）
 
@@ -114,7 +124,7 @@ Defined in: [src/constant.ts:549](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_LIGHT\_PARAMS**: `"bindingLightParams"`
 
-Defined in: [src/constant.ts:554](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L554)
+Defined in: [src/constant.ts:616](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L616)
 
 本帧灯数 UBO（binding 8）
 
@@ -124,7 +134,7 @@ Defined in: [src/constant.ts:554](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_LIGHTS\_IN**: `"bindingLightLightsIn"`
 
-Defined in: [src/constant.ts:544](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L544)
+Defined in: [src/constant.ts:606](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L606)
 
 ***
 
@@ -132,7 +142,7 @@ Defined in: [src/constant.ts:544](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_LIGHTS\_SHADOW**: `"bindingLightLightsShadow"`
 
-Defined in: [src/constant.ts:545](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L545)
+Defined in: [src/constant.ts:607](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L607)
 
 ***
 
@@ -140,7 +150,7 @@ Defined in: [src/constant.ts:545](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_SHADOW\_SAMPLER**: `"bindingLightShadowSampler"`
 
-Defined in: [src/constant.ts:546](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L546)
+Defined in: [src/constant.ts:608](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L608)
 
 ***
 
@@ -148,7 +158,17 @@ Defined in: [src/constant.ts:546](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_LIGHT\_SHADOW\_TEXTURE**: `"bindingLightShadowTexture"`
 
-Defined in: [src/constant.ts:547](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L547)
+Defined in: [src/constant.ts:609](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L609)
+
+***
+
+### BINDING\_SHADOW\_MATRIX
+
+> **BINDING\_SHADOW\_MATRIX**: `"bindingShadowMatrix"`
+
+Defined in: [src/constant.ts:623](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L623)
+
+阴影 Pass 的矩阵 binding 索引（binding 0）
 
 ***
 
@@ -156,7 +176,7 @@ Defined in: [src/constant.ts:547](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_SKELETON\_BONES**: `"bindingSkeletonBones"`
 
-Defined in: [src/constant.ts:538](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L538)
+Defined in: [src/constant.ts:600](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L600)
 
 ***
 
@@ -164,7 +184,7 @@ Defined in: [src/constant.ts:538](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_TRANSFORM\_MATRIX**: `"bindingTransformMatrix"`
 
-Defined in: [src/constant.ts:536](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L536)
+Defined in: [src/constant.ts:598](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L598)
 
 ***
 
@@ -172,7 +192,7 @@ Defined in: [src/constant.ts:536](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BINDING\_TRANSFORM\_SKELETON**: `"bindingTransformSkeleton"`
 
-Defined in: [src/constant.ts:537](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L537)
+Defined in: [src/constant.ts:599](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L599)
 
 ***
 
@@ -180,7 +200,7 @@ Defined in: [src/constant.ts:537](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT\_TYPE\_AMBIENT**: `"lightTypeAmbient"`
 
-Defined in: [src/constant.ts:532](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L532)
+Defined in: [src/constant.ts:594](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L594)
 
 ***
 
@@ -188,7 +208,7 @@ Defined in: [src/constant.ts:532](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT\_TYPE\_DIRECTIONAL**: `"lightTypeDirectional"`
 
-Defined in: [src/constant.ts:533](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L533)
+Defined in: [src/constant.ts:595](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L595)
 
 ***
 
@@ -196,7 +216,7 @@ Defined in: [src/constant.ts:533](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT\_TYPE\_POINT**: `"lightTypePoint"`
 
-Defined in: [src/constant.ts:534](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L534)
+Defined in: [src/constant.ts:596](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L596)
 
 ***
 
@@ -204,7 +224,7 @@ Defined in: [src/constant.ts:534](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT\_TYPE\_SPOT**: `"lightTypeSpot"`
 
-Defined in: [src/constant.ts:535](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L535)
+Defined in: [src/constant.ts:597](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L597)
 
 ***
 
@@ -212,7 +232,7 @@ Defined in: [src/constant.ts:535](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAX\_BONE\_COUNT**: `"maxBoneCount"`
 
-Defined in: [src/constant.ts:539](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L539)
+Defined in: [src/constant.ts:601](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L601)
 
 ***
 
@@ -220,7 +240,7 @@ Defined in: [src/constant.ts:539](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAX\_LIGHT\_COUNT**: `"maxLightCount"`
 
-Defined in: [src/constant.ts:530](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L530)
+Defined in: [src/constant.ts:592](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L592)
 
 ***
 
@@ -228,7 +248,7 @@ Defined in: [src/constant.ts:530](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAX\_LOCAL\_CLIP\_PLANE\_COUNT**: `"maxLocalClipPlaneCount"`
 
-Defined in: [src/constant.ts:557](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L557)
+Defined in: [src/constant.ts:619](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L619)
 
 ***
 
@@ -236,7 +256,7 @@ Defined in: [src/constant.ts:557](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAX\_SHADOW\_LIGHT\_COUNT**: `"maxShadowLightCount"`
 
-Defined in: [src/constant.ts:531](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L531)
+Defined in: [src/constant.ts:593](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L593)
 
 ***
 
@@ -244,6 +264,6 @@ Defined in: [src/constant.ts:531](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAX\_WORLD\_CLIP\_PLANE\_COUNT**: `"maxWorldClipPlaneCount"`
 
-Defined in: [src/constant.ts:556](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L556)
+Defined in: [src/constant.ts:618](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L618)
 
 裁剪平面数组长度占位符（世界空间 / 对象本地空间）

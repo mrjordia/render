@@ -6,7 +6,7 @@
 
 # Class: AnimationLayer
 
-Defined in: [src/animation/animation-layer.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L32)
+Defined in: [src/animation/animation-layer.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L32)
 
 AnimationLayer：动画分层，例如基础动作层 + 上半身叠加层
 NORMAL 层会按权重把层内动画姿态混合到当前姿态；
@@ -18,7 +18,7 @@ ADDITIVE 层会把层内动画相对绑定姿态的差值叠加到当前姿态�
 
 > **new AnimationLayer**(`config`): `AnimationLayer`
 
-Defined in: [src/animation/animation-layer.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L39)
+Defined in: [src/animation/animation-layer.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L39)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/animation/animation-layer.ts:39](https://github.com/mrjordia/lu
 
 > **blendMode**: [`ANIMATION_BLEND_MODE`](../../../constant/enumerations/ANIMATION_BLEND_MODE.md)
 
-Defined in: [src/animation/animation-layer.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L35)
+Defined in: [src/animation/animation-layer.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L35)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/animation/animation-layer.ts:35](https://github.com/mrjordia/lu
 
 > `readonly` **name**: `string`
 
-Defined in: [src/animation/animation-layer.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L33)
+Defined in: [src/animation/animation-layer.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L33)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/animation/animation-layer.ts:33](https://github.com/mrjordia/lu
 
 > **order**: `number`
 
-Defined in: [src/animation/animation-layer.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L36)
+Defined in: [src/animation/animation-layer.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L36)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/animation/animation-layer.ts:36](https://github.com/mrjordia/lu
 
 > **weight**: `number`
 
-Defined in: [src/animation/animation-layer.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L34)
+Defined in: [src/animation/animation-layer.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L34)
 
 ## Accessors
 
@@ -70,7 +70,7 @@ Defined in: [src/animation/animation-layer.ts:34](https://github.com/mrjordia/lu
 
 > **get** **boneMask**(): [`AnimationBoneMask`](../type-aliases/AnimationBoneMask.md) \| `null`
 
-Defined in: [src/animation/animation-layer.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L47)
+Defined in: [src/animation/animation-layer.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L47)
 
 ##### Returns
 
@@ -82,7 +82,7 @@ Defined in: [src/animation/animation-layer.ts:47](https://github.com/mrjordia/lu
 
 > **affectsBone**(`boneIndex`, `boneName`): `boolean`
 
-Defined in: [src/animation/animation-layer.ts:101](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L101)
+Defined in: [src/animation/animation-layer.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L101)
 
 判断指定骨骼是否受本层影响
 
@@ -106,7 +106,7 @@ Defined in: [src/animation/animation-layer.ts:101](https://github.com/mrjordia/l
 
 > **clearBoneMask**(): `this`
 
-Defined in: [src/animation/animation-layer.ts:95](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L95)
+Defined in: [src/animation/animation-layer.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L95)
 
 清空骨骼遮罩，恢复为影响全部骨骼
 
@@ -120,7 +120,7 @@ Defined in: [src/animation/animation-layer.ts:95](https://github.com/mrjordia/lu
 
 > **maskBone**(...`boneIndices`): `this`
 
-Defined in: [src/animation/animation-layer.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L58)
+Defined in: [src/animation/animation-layer.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L58)
 
 追加需要遮罩的骨骼索引（会覆盖函数形式的遮罩）
 
@@ -140,7 +140,7 @@ Defined in: [src/animation/animation-layer.ts:58](https://github.com/mrjordia/lu
 
 > **maskBoneAndDescendants**(`bones`, `rootBoneIndex`): `this`
 
-Defined in: [src/animation/animation-layer.ts:77](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L77)
+Defined in: [src/animation/animation-layer.ts:77](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L77)
 
 遮罩某根骨骼及其全部子骨骼，适合“上半身挥手”这类需求
 
@@ -168,7 +168,7 @@ readonly `object`[]
 
 > **setBoneMask**(`mask`): `this`
 
-Defined in: [src/animation/animation-layer.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L52)
+Defined in: [src/animation/animation-layer.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L52)
 
 设置骨骼遮罩，传 null 表示影响全部骨骼
 
@@ -188,7 +188,7 @@ Defined in: [src/animation/animation-layer.ts:52](https://github.com/mrjordia/lu
 
 > **unmaskBone**(`boneIndex`): `this`
 
-Defined in: [src/animation/animation-layer.ts:65](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-layer.ts#L65)
+Defined in: [src/animation/animation-layer.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-layer.ts#L65)
 
 取消单个骨骼的遮罩
 

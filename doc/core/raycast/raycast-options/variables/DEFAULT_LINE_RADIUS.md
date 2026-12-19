@@ -8,6 +8,6 @@
 
 > `const` **DEFAULT\_LINE\_RADIUS**: `0.5` = `0.5`
 
-Defined in: src/core/raycast/raycast-options.ts:67
+Defined in: [src/core/raycast/raycast-options.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L81)
 
 无屏幕上下文时线段命中的默认半径（世界单位）

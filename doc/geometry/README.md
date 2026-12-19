@@ -146,6 +146,12 @@ Re-exports [DynamicVertexInputSource](vertex-input-bundle/interfaces/DynamicVert
 
 ***
 
+### GeometrySubMesh
+
+Re-exports [GeometrySubMesh](geometry-sub-mesh/interfaces/GeometrySubMesh.md)
+
+***
+
 ### IndexInfo
 
 Re-exports [IndexInfo](vertex-input-bundle/interfaces/IndexInfo.md)

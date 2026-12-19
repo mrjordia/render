@@ -6,7 +6,7 @@
 
 # Class: AudioAssetImpl
 
-Defined in: [src/asset/assets/audio-asset.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L58)
+Defined in: [src/asset/assets/audio-asset.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L58)
 
 AudioAsset 默认实现。
 
@@ -28,7 +28,7 @@ AudioAsset 默认实现。
 
 > **assetKey**: `string` = `''`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/abstract-value-asset.ts#L14)
+Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L14)
 
 资产唯一键（由 AssetStore 或调用方设置）。
 
@@ -46,7 +46,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:14](https://github.com/mrj
 
 > `readonly` **assetType**: [`AUDIO`](../../../asset-types/enumerations/ASSET_TYPE.md#audio) = `ASSET_TYPE.AUDIO`
 
-Defined in: [src/asset/assets/audio-asset.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L59)
+Defined in: [src/asset/assets/audio-asset.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L59)
 
 资产类型（由子类固定）。
 
@@ -66,7 +66,7 @@ Defined in: [src/asset/assets/audio-asset.ts:59](https://github.com/mrjordia/lul
 
 > **get** **buffer**(): `AudioBuffer` \| `null`
 
-Defined in: [src/asset/assets/audio-asset.ts:110](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L110)
+Defined in: [src/asset/assets/audio-asset.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L110)
 
 解码模式下的 PCM 数据；流式模式为 null
 
@@ -88,7 +88,7 @@ Defined in: [src/asset/assets/audio-asset.ts:110](https://github.com/mrjordia/lu
 
 > **get** **channels**(): `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L106)
+Defined in: [src/asset/assets/audio-asset.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L106)
 
 ##### Returns
 
@@ -106,7 +106,7 @@ Defined in: [src/asset/assets/audio-asset.ts:106](https://github.com/mrjordia/lu
 
 > **get** **duration**(): `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:94](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L94)
+Defined in: [src/asset/assets/audio-asset.ts:94](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L94)
 
 ##### Returns
 
@@ -124,7 +124,7 @@ Defined in: [src/asset/assets/audio-asset.ts:94](https://github.com/mrjordia/lul
 
 > **get** **element**(): `HTMLAudioElement` \| `null`
 
-Defined in: [src/asset/assets/audio-asset.ts:114](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L114)
+Defined in: [src/asset/assets/audio-asset.ts:114](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L114)
 
 流式模式下的媒体元素；解码模式为 null
 
@@ -146,7 +146,7 @@ Defined in: [src/asset/assets/audio-asset.ts:114](https://github.com/mrjordia/lu
 
 > **get** **refCount**(): `number`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/abstract-value-asset.ts#L21)
+Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L21)
 
 当前引用计数。
 
@@ -166,7 +166,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:21](https://github.com/mrj
 
 > **get** **sampleRate**(): `number`
 
-Defined in: [src/asset/assets/audio-asset.ts:102](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L102)
+Defined in: [src/asset/assets/audio-asset.ts:102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L102)
 
 ##### Returns
 
@@ -182,7 +182,7 @@ Defined in: [src/asset/assets/audio-asset.ts:102](https://github.com/mrjordia/lu
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:172](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L172)
+Defined in: [src/asset/assets/audio-asset.ts:172](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L172)
 
 释放资产内部资源（引用归零时调用）。
 
@@ -200,7 +200,7 @@ Defined in: [src/asset/assets/audio-asset.ts:172](https://github.com/mrjordia/lu
 
 > **play**(`options?`): [`AudioPlayback`](../interfaces/AudioPlayback.md)
 
-Defined in: [src/asset/assets/audio-asset.ts:118](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L118)
+Defined in: [src/asset/assets/audio-asset.ts:118](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L118)
 
 #### Parameters
 
@@ -222,7 +222,7 @@ Defined in: [src/asset/assets/audio-asset.ts:118](https://github.com/mrjordia/lu
 
 > **recreate**(): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:168](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L168)
+Defined in: [src/asset/assets/audio-asset.ts:168](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L168)
 
 音频是 CPU/媒体资源，设备丢失无需重建。
 
@@ -236,7 +236,7 @@ Defined in: [src/asset/assets/audio-asset.ts:168](https://github.com/mrjordia/lu
 
 > **release**(): `void`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/abstract-value-asset.ts#L35)
+Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L35)
 
 释放一次引用；计数归零时调用 [AbstractValueAsset.destroy](../../abstract-value-asset/classes/AbstractValueAsset.md#destroy)。
 
@@ -258,7 +258,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:35](https://github.com/mrj
 
 > **retain**(): `this`
 
-Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/abstract-value-asset.ts#L27)
+Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/abstract-value-asset.ts#L27)
 
 增加一次引用。
 
@@ -282,7 +282,7 @@ Defined in: [src/asset/assets/abstract-value-asset.ts:27](https://github.com/mrj
 
 > `static` **fromBuffer**(`buffer`, `options?`): `AudioAssetImpl`
 
-Defined in: [src/asset/assets/audio-asset.ts:80](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L80)
+Defined in: [src/asset/assets/audio-asset.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L80)
 
 #### Parameters
 
@@ -304,7 +304,7 @@ Defined in: [src/asset/assets/audio-asset.ts:80](https://github.com/mrjordia/lul
 
 > `static` **fromElement**(`element`, `options?`): `AudioAssetImpl`
 
-Defined in: [src/asset/assets/audio-asset.ts:87](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L87)
+Defined in: [src/asset/assets/audio-asset.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L87)
 
 #### Parameters
 

@@ -8,7 +8,7 @@
 
 > **updateWorldMatrices**(`entities`, `delta?`): `void`
 
-Defined in: [src/core/system/transform-system.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L33)
+Defined in: [src/core/system/transform-system.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L33)
 
 递归刷新实体树的世界矩阵，并驱动 `Entity.update`。
 

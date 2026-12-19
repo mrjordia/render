@@ -6,7 +6,7 @@
 
 # Interface: BindGroupCommand
 
-Defined in: [src/core/render/render-command.ts:140](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L140)
+Defined in: [src/core/render/render-command.ts:156](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L156)
 
 绑定 BindGroup 命令（原始命令，支持动态偏移）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-command.ts:140](https://github.com/mrjordia/
 
 > **bindGroup**: `GPUBindGroup`
 
-Defined in: [src/core/render/render-command.ts:142](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L142)
+Defined in: [src/core/render/render-command.ts:158](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L158)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command.ts:142](https://github.com/mrjordia/
 
 > **dynamicOffsets**: `number`[]
 
-Defined in: [src/core/render/render-command.ts:144](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L144)
+Defined in: [src/core/render/render-command.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L160)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/render-command.ts:144](https://github.com/mrjordia/
 
 > **index**: `number`
 
-Defined in: [src/core/render/render-command.ts:143](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L143)
+Defined in: [src/core/render/render-command.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L159)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/core/render/render-command.ts:143](https://github.com/mrjordia/
 
 > **type**: [`BIND_GROUP`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#bind_group)
 
-Defined in: [src/core/render/render-command.ts:141](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L141)
+Defined in: [src/core/render/render-command.ts:157](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L157)

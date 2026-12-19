@@ -6,7 +6,7 @@
 
 # Class: GpgpuBindGroupCache
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:132](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L132)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L132)
 
 BindGroup 缓存。
 
@@ -23,7 +23,7 @@ BindGroup 缓存。
 
 > **new GpgpuBindGroupCache**(`name?`): `GpgpuBindGroupCache`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:138](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L138)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:138](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L138)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:138](https://github.com/mrjordia/luli
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:133](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L133)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:133](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L133)
 
 ## Accessors
 
@@ -51,7 +51,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:133](https://github.com/mrjordia/luli
 
 > **get** **size**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:142](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L142)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:142](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L142)
 
 ##### Returns
 
@@ -63,7 +63,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:142](https://github.com/mrjordia/luli
 
 > **clear**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:162](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L162)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:162](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L162)
 
 #### Returns
 
@@ -75,7 +75,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:162](https://github.com/mrjordia/luli
 
 > **get**(`desc`): `GPUBindGroup`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:147](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L147)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:147](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L147)
 
 取得（或创建）BindGroup
 

@@ -6,7 +6,7 @@
 
 # Interface: GltfOcclusionTextureInfo
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:244](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L244)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:244](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L244)
 
 glTF 遮蔽纹理引用（带 strength）。
 
@@ -20,7 +20,7 @@ glTF 遮蔽纹理引用（带 strength）。
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > **index**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L234)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L234)
 
 #### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:234](https://github.com/mrjord
 
 > `optional` **strength?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:245](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L245)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L245)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:245](https://github.com/mrjord
 
 > `optional` **texCoord?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:235](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L235)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:235](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L235)
 
 #### Inherited from
 

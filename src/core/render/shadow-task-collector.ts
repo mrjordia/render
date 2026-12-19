@@ -8,6 +8,11 @@ import {
 
 /**
  * 阴影投射项（一个投射体及其几何 / 变换）。
+ *
+ * @remarks
+ * **多材质子网格**：可选 `firstIndex?`、`baseVertex?` 与子网格 `indexCount` 描述索引绘制范围
+ * （缺省为 0 / 完整几何体）。同一组件的多个子网格共享同一 `dynamicOffset`（矩阵相同）。
+ * 无 `subMeshes` 或全部子网格为标准阴影时保留完整单次绘制；存在自定义阴影材质时按子网格拆分。
  * @group 渲染管
  */
 export interface ShadowCasterItem {
@@ -16,6 +21,10 @@ export interface ShadowCasterItem {
     indexFormat: GPUIndexFormat;
     indexCount: number;
     dynamicOffset: number;
+    /** 子网格索引起始下标（元素下标，缺省 0） */
+    firstIndex?: number;
+    /** 子网格 `drawIndexed` 的 `baseVertex`（缺省 0） */
+    baseVertex?: number;
     /** 蒙皮网格专用管线；为空时使用 ShadowTask.pipeline */
     pipeline?: GPURenderPipeline;
     /** 蒙皮网格骨骼 BindGroup（group 1） */
@@ -114,6 +123,8 @@ export class ShadowTaskCollector {
                     indexBuffer: c.indexBuffer,
                     indexFormat: c.indexFormat,
                     indexCount: c.indexCount,
+                    firstIndex: c.firstIndex,
+                    baseVertex: c.baseVertex,
                     skeletonBindGroup: c.skeletonBindGroup,
                     vertexBuffers: c.vertexBuffers,
                     instanceCount: c.instanceCount,

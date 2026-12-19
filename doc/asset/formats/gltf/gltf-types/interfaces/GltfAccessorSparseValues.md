@@ -6,7 +6,7 @@
 
 # Interface: GltfAccessorSparseValues
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:152](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L152)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:152](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L152)
 
 稀疏访问器的替换值。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:152](https://github.com/mrjord
 
 > **bufferView**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:153](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L153)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:153](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L153)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:153](https://github.com/mrjord
 
 > `optional` **byteOffset?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:154](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L154)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:154](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L154)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:154](https://github.com/mrjord
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 

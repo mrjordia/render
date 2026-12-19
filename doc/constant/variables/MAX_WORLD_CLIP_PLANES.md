@@ -8,6 +8,6 @@
 
 > `const` **MAX\_WORLD\_CLIP\_PLANES**: `8` = `8`
 
-Defined in: [src/constant.ts:446](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L446)
+Defined in: [src/constant.ts:508](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L508)
 
 世界空间裁剪平面配额（材质级）

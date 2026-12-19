@@ -6,7 +6,7 @@
 
 # Interface: EnvironmentBinding
 
-Defined in: [src/core/system/light-system.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L44)
+Defined in: [src/core/system/light-system.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L44)
 
 用结构化接口而不是直接依赖 `Environment` 类，避免 core → environment 的强耦合；
 `Environment` 天然满足该结构。
@@ -17,7 +17,7 @@ Defined in: [src/core/system/light-system.ts:44](https://github.com/mrjordia/lul
 
 > **mipCount**: `number`
 
-Defined in: [src/core/system/light-system.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L50)
+Defined in: [src/core/system/light-system.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L50)
 
 预过滤 mip 数
 
@@ -27,7 +27,7 @@ Defined in: [src/core/system/light-system.ts:50](https://github.com/mrjordia/lul
 
 > **sh9**: `Float32Array`
 
-Defined in: [src/core/system/light-system.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L48)
+Defined in: [src/core/system/light-system.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L48)
 
 SH9 系数（27 floats，rgb 交错）
 
@@ -37,6 +37,6 @@ SH9 系数（27 floats，rgb 交错）
 
 > **specularCube**: [`AbstractTexture`](../../../../texture/abstract-texture/classes/AbstractTexture.md)
 
-Defined in: [src/core/system/light-system.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L46)
+Defined in: [src/core/system/light-system.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L46)
 
 预过滤镜面 cube（mip 链 = roughness）

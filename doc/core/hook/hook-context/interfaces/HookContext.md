@@ -6,7 +6,7 @@
 
 # Interface: HookContext
 
-Defined in: src/core/hook/hook-context.ts:26
+Defined in: [src/core/hook/hook-context.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L26)
 
 钩子执行上下文。
 
@@ -31,7 +31,7 @@ Defined in: src/core/hook/hook-context.ts:26
 
 > `readonly` **camera**: [`AbstractCameraComponent`](../../../../camera/abstract-camera-component/classes/AbstractCameraComponent.md) \| `null`
 
-Defined in: src/core/hook/hook-context.ts:40
+Defined in: [src/core/hook/hook-context.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L40)
 
 视口相机的相机组件；引擎级相位或相机实体缺少该组件时为 `null`。
 
@@ -41,7 +41,7 @@ Defined in: src/core/hook/hook-context.ts:40
 
 > `readonly` **delta**: `number`
 
-Defined in: src/core/hook/hook-context.ts:30
+Defined in: [src/core/hook/hook-context.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L30)
 
 帧间隔（秒），为引擎原始值，未经过动画调度器的时间缩放。
 
@@ -51,7 +51,7 @@ Defined in: src/core/hook/hook-context.ts:30
 
 > `readonly` **engine**: [`Engine`](../../../engine/classes/Engine.md)
 
-Defined in: src/core/hook/hook-context.ts:32
+Defined in: [src/core/hook/hook-context.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L32)
 
 当前引擎实例。
 
@@ -61,7 +61,7 @@ Defined in: src/core/hook/hook-context.ts:32
 
 > `readonly` **frameId**: `number`
 
-Defined in: src/core/hook/hook-context.ts:28
+Defined in: [src/core/hook/hook-context.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L28)
 
 引擎帧号；同一帧内所有视口一致，可用于跨视口去重。
 
@@ -71,7 +71,7 @@ Defined in: src/core/hook/hook-context.ts:28
 
 > `readonly` **queue**: [`RenderCommandQueue`](../../../render/render-command-queue/classes/RenderCommandQueue.md) \| `null`
 
-Defined in: src/core/hook/hook-context.ts:42
+Defined in: [src/core/hook/hook-context.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L42)
 
 视口命令队列；引擎级相位为 `null`。
 
@@ -81,7 +81,7 @@ Defined in: src/core/hook/hook-context.ts:42
 
 > `readonly` **renderer**: [`Renderer`](../../../renderer/classes/Renderer.md)
 
-Defined in: src/core/hook/hook-context.ts:38
+Defined in: [src/core/hook/hook-context.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L38)
 
 渲染器。
 
@@ -91,7 +91,7 @@ Defined in: src/core/hook/hook-context.ts:38
 
 > `readonly` **scene**: [`Scene`](../../../scene/classes/Scene.md) \| `null`
 
-Defined in: src/core/hook/hook-context.ts:36
+Defined in: [src/core/hook/hook-context.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L36)
 
 视口当前渲染的场景；引擎级相位为 `null`。
 
@@ -101,6 +101,6 @@ Defined in: src/core/hook/hook-context.ts:36
 
 > `readonly` **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md) \| `null`
 
-Defined in: src/core/hook/hook-context.ts:34
+Defined in: [src/core/hook/hook-context.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-context.ts#L34)
 
 派发该相位的视口；引擎级相位为 `null`。

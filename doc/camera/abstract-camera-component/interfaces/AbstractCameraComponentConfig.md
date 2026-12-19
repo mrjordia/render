@@ -6,7 +6,7 @@
 
 # Interface: AbstractCameraComponentConfig
 
-Defined in: [src/camera/abstract-camera-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/abstract-camera-component.ts#L13)
+Defined in: [src/camera/abstract-camera-component.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L14)
 
 相机组件基础配置。
 
@@ -20,11 +20,27 @@ Defined in: [src/camera/abstract-camera-component.ts:13](https://github.com/mrjo
 
 ## Properties
 
+### layerMask?
+
+> `optional` **layerMask?**: `number`
+
+Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L23)
+
+相机可见层掩码（32 位）。
+
+#### Remarks
+
+省略时默认 [LAYER\_ALL](../../../layer/variables/LAYER_ALL.md)（全部层可见）。
+渲染系统、阴影 Pass 与 `Viewport.pick*` 读取该值过滤对象；
+判定条件为 `(object.layerMask & camera.layerMask) !== 0`。
+
+***
+
 ### name?
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 

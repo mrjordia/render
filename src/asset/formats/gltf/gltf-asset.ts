@@ -62,6 +62,14 @@ export interface GltfInstantiateOptions {
     rootName?: string;
     /** 是否为骨骼节点自动挂载 AnimationComponent，默认 true */
     attachAnimationComponent?: boolean;
+    /**
+     * 所有 primitive 实体的渲染层掩码（32 位）。
+     *
+     * @remarks
+     * 写入每个 primitive 实体（其 `MeshComponent` 未显式覆盖 `layerMask`，因此自动继承）；
+     * 省略时保持默认第 0 层。适合把整个模型一次性放到 UI / 预览 / 编辑器专用层。
+     */
+    layerMask?: number;
 }
 
 interface GltfInstanceMaterialBinding {
@@ -90,6 +98,11 @@ function fail(message: string): never {
  * glTF/GLB 解析后的可复用模型资源。
  * 几何体、材质、Skeleton、AnimationClip 在多个实例之间共享；
  * 每次 instantiate() 生成独立的 Entity 层级和组件状态。
+ *
+ * @remarks
+ * **多材质边界**：保持“一个 glTF primitive → 独立子实体 + 单材质 `MeshComponent`”的拆分方式，
+ * 不自动合并不同顶点布局的 primitive；`recreate()` 通过 `meshComponent.material` 主材质 setter
+ * 更新单材质组件。如需合并布局兼容的 primitive，可在构建阶段生成单几何 + `subMeshes`。
  */
 export class GltfAssetResource extends AbstractResource {
     public readonly type = RESOURCE_TYPE.MODEL;
@@ -279,6 +292,9 @@ export class GltfAssetResource extends AbstractResource {
             const primitiveEntity = new Entity(
                 `${entity.name}_primitive_${binding.primitiveIndex}`
             );
+            if (options.layerMask !== undefined) {
+                primitiveEntity.layerMask = options.layerMask;
+            }
 
             // morph 会修改顶点数据，几何体必须在实例级独立
             let geometry = binding.geometry;

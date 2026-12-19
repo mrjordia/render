@@ -6,7 +6,7 @@
 
 # Class: ShadowTaskCollector
 
-Defined in: [src/core/render/shadow-task-collector.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L55)
+Defined in: [src/core/render/shadow-task-collector.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L64)
 
 阴影任务收集器：跨视口收集、编译与去重阴影任务（按视口隔离，避免重复渲染）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:55](https://github.com/mrj
 
 > `static` **add**(`task`): `void`
 
-Defined in: [src/core/render/shadow-task-collector.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L62)
+Defined in: [src/core/render/shadow-task-collector.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L71)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:62](https://github.com/mrj
 
 > `static` **beginFrame**(): `void`
 
-Defined in: [src/core/render/shadow-task-collector.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L58)
+Defined in: [src/core/render/shadow-task-collector.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L67)
 
 #### Returns
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:58](https://github.com/mrj
 
 > `static` **compileAll**(`queue`, `viewportId?`): `void`
 
-Defined in: [src/core/render/shadow-task-collector.ts:82](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L82)
+Defined in: [src/core/render/shadow-task-collector.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L91)
 
 把阴影任务编译进命令队列。
 
@@ -82,7 +82,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:82](https://github.com/mrj
 
 > `static` **endFrame**(): `void`
 
-Defined in: [src/core/render/shadow-task-collector.ts:126](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L126)
+Defined in: [src/core/render/shadow-task-collector.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L137)
 
 #### Returns
 
@@ -94,7 +94,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:126](https://github.com/mr
 
 > `static` **hasTasks**(`viewportId?`): `boolean`
 
-Defined in: [src/core/render/shadow-task-collector.ts:73](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L73)
+Defined in: [src/core/render/shadow-task-collector.ts:82](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L82)
 
 是否收集到任务；传入 viewportId 时只统计该视口的任务
 

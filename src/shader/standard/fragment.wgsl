@@ -23,6 +23,8 @@
 #include "common/method/fog"
 #endif
 
+#{materialExtensionWgsl}
+
 @fragment
 fn fragmentMain(
     input: VertexOutMeshStandard,
@@ -57,6 +59,9 @@ fn fragmentMain(
 #ifdef USE_VERTEX_COLOR
     albedo *= input.vertexColor.rgb;
 #endif
+#ifdef MATERIAL_HOOK_FRAGMENT_ALBEDO
+    albedo = materialHookFragmentAlbedo(albedo);
+#endif
     var metallic = ubo.metallic;
     var roughness = ubo.roughness;
     var ao = 1.0;
@@ -69,6 +74,12 @@ fn fragmentMain(
 
 #ifdef HAS_AO_MAP
     ao = textureSample(textureAO, textureSampler, input.uv).r;
+#endif
+#ifdef MATERIAL_HOOK_FRAGMENT_SURFACE
+    let surface = materialHookFragmentSurface(vec3f(metallic, roughness, ao));
+    metallic = surface.x;
+    roughness = surface.y;
+    ao = surface.z;
 #endif
 
     var lightmapTerm = vec3f(0.0);
@@ -101,6 +112,9 @@ fn fragmentMain(
     if (!frontFacing) {
         N = -N;
     }
+#ifdef MATERIAL_HOOK_FRAGMENT_NORMAL
+    N = normalize(materialHookFragmentNormal(N));
+#endif
 
     let camPos = camera.inverseView[3].xyz;
     let V = normalize(camPos - input.positionWorld);
@@ -234,6 +248,9 @@ fn fragmentMain(
 #else
     var color = (Lo + ambientTerm + lightmapTerm) * ao;
 #endif
+#ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT
+    color = materialHookFragmentAfterLit(color);
+#endif
 #ifdef USE_FOG
     color = applyFog(color, input.positionWorld);
 #endif
@@ -253,5 +270,9 @@ fn fragmentMain(
     }
 #endif
 #endif
-    return vec4f(color, finalAlpha);
+    var finalOutput = vec4f(color, finalAlpha);
+#ifdef MATERIAL_HOOK_FRAGMENT_BEFORE_OUTPUT
+    finalOutput = materialHookFragmentBeforeOutput(finalOutput);
+#endif
+    return finalOutput;
 }

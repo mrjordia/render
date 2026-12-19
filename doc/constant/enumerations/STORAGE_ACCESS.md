@@ -6,7 +6,7 @@
 
 # Enumeration: STORAGE\_ACCESS
 
-Defined in: [src/constant.ts:721](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L721)
+Defined in: [src/constant.ts:787](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L787)
 
 存储缓冲的访问模式（当前仅 write-only）。
 
@@ -16,4 +16,4 @@ Defined in: [src/constant.ts:721](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **WRITE\_ONLY**: `"write-only"`
 
-Defined in: [src/constant.ts:722](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L722)
+Defined in: [src/constant.ts:788](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L788)

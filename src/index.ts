@@ -1,4 +1,5 @@
 export * from './constant';
+export * from './layer';
 export * from './color';
 export * from './math';
 export * from './texture';

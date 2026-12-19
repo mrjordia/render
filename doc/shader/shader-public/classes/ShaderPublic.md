@@ -6,9 +6,15 @@
 
 # Class: ShaderPublic
 
-Defined in: [src/shader/shader-public.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-public.ts#L22)
+Defined in: [src/shader/shader-public.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-public.ts#L28)
 
 着色器公共资源：提供模板替换所需的公共绑定 / 键（实现 [DestroyableResource](../../../util/destroyable/interfaces/DestroyableResource.md)）。
+
+## Remarks
+
+内置保留占位符键定义于 [SHADER\_PUBLIC\_RESERVE\_KEY](../../../constant/enumerations/SHADER_PUBLIC_RESERVE_KEY.md)（bind group / binding 索引、常量上限、
+顶点属性 location 等），不允许材质或扩展覆盖。自定义占位符键应使用自身命名空间前缀，
+避免与其他扩展或引擎内置键冲突。
 
 ## Implements
 
@@ -20,7 +26,7 @@ Defined in: [src/shader/shader-public.ts:22](https://github.com/mrjordia/luli.js
 
 > **new ShaderPublic**(...`items`): `ShaderPublic`
 
-Defined in: [src/shader/shader-public.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-public.ts#L26)
+Defined in: [src/shader/shader-public.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-public.ts#L32)
 
 #### Parameters
 
@@ -38,7 +44,7 @@ Defined in: [src/shader/shader-public.ts:26](https://github.com/mrjordia/luli.js
 
 > **destroy**(): `void`
 
-Defined in: [src/shader/shader-public.ts:79](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-public.ts#L79)
+Defined in: [src/shader/shader-public.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-public.ts#L87)
 
 #### Returns
 
@@ -54,7 +60,7 @@ Defined in: [src/shader/shader-public.ts:79](https://github.com/mrjordia/luli.js
 
 > **get**(`key`): `string` \| `number`
 
-Defined in: [src/shader/shader-public.ts:67](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-public.ts#L67)
+Defined in: [src/shader/shader-public.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-public.ts#L75)
 
 #### Parameters
 
@@ -72,7 +78,7 @@ Defined in: [src/shader/shader-public.ts:67](https://github.com/mrjordia/luli.js
 
 > **set**(`key`, `value`): `void`
 
-Defined in: [src/shader/shader-public.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/shader/shader-public.ts#L71)
+Defined in: [src/shader/shader-public.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/shader/shader-public.ts#L79)
 
 #### Parameters
 

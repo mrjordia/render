@@ -6,7 +6,7 @@
 
 # Class: TransformSystem
 
-Defined in: [src/core/system/transform-system.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L59)
+Defined in: [src/core/system/transform-system.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L59)
 
 变换系统：每帧自根到叶更新实体世界矩阵（并向上传播"本地未变则跳过"的优化）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/system/transform-system.ts:59](https://github.com/mrjordia
 
 > **new TransformSystem**(): `TransformSystem`
 
-Defined in: [src/core/system/transform-system.ts:77](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L77)
+Defined in: [src/core/system/transform-system.ts:77](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L77)
 
 #### Returns
 
@@ -36,7 +36,7 @@ Defined in: [src/core/system/transform-system.ts:77](https://github.com/mrjordia
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: `number` = `SYSTEM_PRIORITY.TRANSFORM`
 
-Defined in: [src/core/system/transform-system.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L62)
+Defined in: [src/core/system/transform-system.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L62)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Defined in: [src/core/system/transform-system.ts:62](https://github.com/mrjordia
 
 > `readonly` **type**: [`TRANSFORM`](../../../../constant/enumerations/SYSTEM_TYPE.md#transform) = `SYSTEM_TYPE.TRANSFORM`
 
-Defined in: [src/core/system/transform-system.ts:61](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L61)
+Defined in: [src/core/system/transform-system.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L61)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [src/core/system/transform-system.ts:61](https://github.com/mrjordia
 
 > **get** **bindGroupLayout**(): `GPUBindGroupLayout`
 
-Defined in: [src/core/system/transform-system.ts:153](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L153)
+Defined in: [src/core/system/transform-system.ts:153](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L153)
 
 ##### Returns
 
@@ -86,7 +86,7 @@ Defined in: [src/core/system/transform-system.ts:153](https://github.com/mrjordi
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/transform-system.ts:157](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L157)
+Defined in: [src/core/system/transform-system.ts:157](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L157)
 
 #### Returns
 
@@ -102,7 +102,7 @@ Defined in: [src/core/system/transform-system.ts:157](https://github.com/mrjordi
 
 > **getObjectData**(`objectId`, `boneBuffer?`): [`ObjectData`](../../object-data/classes/ObjectData.md)
 
-Defined in: [src/core/system/transform-system.ts:110](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L110)
+Defined in: [src/core/system/transform-system.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L110)
 
 #### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [src/core/system/transform-system.ts:110](https://github.com/mrjordi
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -150,7 +150,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/transform-system.ts:124](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/transform-system.ts#L124)
+Defined in: [src/core/system/transform-system.ts:124](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/transform-system.ts#L124)
 
 #### Parameters
 

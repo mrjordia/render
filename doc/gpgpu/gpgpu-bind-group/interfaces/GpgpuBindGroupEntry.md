@@ -6,7 +6,7 @@
 
 # Interface: GpgpuBindGroupEntry
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L47)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L47)
 
 GPGPU 绑定组条目（binding + 资源值）。
 
@@ -16,7 +16,7 @@ GPGPU 绑定组条目（binding + 资源值）。
 
 > **binding**: `number`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L48)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L48)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:48](https://github.com/mrjordia/luli.
 
 > **value**: [`GpgpuBindingValue`](../type-aliases/GpgpuBindingValue.md)
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L49)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L49)

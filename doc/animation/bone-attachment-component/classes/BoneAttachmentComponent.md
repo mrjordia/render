@@ -6,7 +6,7 @@
 
 # Class: BoneAttachmentComponent
 
-Defined in: [src/animation/bone-attachment-component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L25)
+Defined in: [src/animation/bone-attachment-component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L25)
 
 把实体附加到骨架的指定骨骼上（武器、饰品、挂点特效）。
 由 AttachmentSystem 在 TransformSystem 之后同步。
@@ -21,7 +21,7 @@ Defined in: [src/animation/bone-attachment-component.ts:25](https://github.com/m
 
 > **new BoneAttachmentComponent**(`config?`): `BoneAttachmentComponent`
 
-Defined in: [src/animation/bone-attachment-component.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L31)
+Defined in: [src/animation/bone-attachment-component.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L31)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/animation/bone-attachment-component.ts:31](https://github.com/m
 
 > **boneIndex**: `number`
 
-Defined in: [src/animation/bone-attachment-component.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L27)
+Defined in: [src/animation/bone-attachment-component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L27)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/animation/bone-attachment-component.ts:27](https://github.com/m
 
 > **boneName**: `string` \| `null`
 
-Defined in: [src/animation/bone-attachment-component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L26)
+Defined in: [src/animation/bone-attachment-component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L26)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [src/animation/bone-attachment-component.ts:26](https://github.com/m
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -71,7 +71,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -83,7 +83,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -95,7 +95,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -107,7 +107,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **offset**: [`Matrix44`](../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/animation/bone-attachment-component.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L29)
+Defined in: [src/animation/bone-attachment-component.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L29)
 
 ***
 
@@ -115,7 +115,7 @@ Defined in: [src/animation/bone-attachment-component.ts:29](https://github.com/m
 
 > **skeletonEntity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null`
 
-Defined in: [src/animation/bone-attachment-component.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L28)
+Defined in: [src/animation/bone-attachment-component.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L28)
 
 ***
 
@@ -123,7 +123,7 @@ Defined in: [src/animation/bone-attachment-component.ts:28](https://github.com/m
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -135,7 +135,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L46)
+Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L46)
 
 释放组件资源；由 Entity.destroy() 级联调用。
 共享资源（geometry/material）默认不由组件销毁，由资产所有者负责。
@@ -154,7 +154,7 @@ Defined in: [src/core/component.ts:46](https://github.com/mrjordia/luli.js/blob/
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -192,7 +192,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **resolveBoneIndex**(`skeleton`): `number`
 
-Defined in: [src/animation/bone-attachment-component.ts:60](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L60)
+Defined in: [src/animation/bone-attachment-component.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L60)
 
 解析骨骼索引；名称不存在时返回 -1
 
@@ -212,7 +212,7 @@ Defined in: [src/animation/bone-attachment-component.ts:60](https://github.com/m
 
 > **setBone**(`bone`): `void`
 
-Defined in: [src/animation/bone-attachment-component.ts:45](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L45)
+Defined in: [src/animation/bone-attachment-component.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L45)
 
 #### Parameters
 
@@ -230,7 +230,7 @@ Defined in: [src/animation/bone-attachment-component.ts:45](https://github.com/m
 
 > **setOffset**(`offset`): `void`
 
-Defined in: [src/animation/bone-attachment-component.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/bone-attachment-component.ts#L55)
+Defined in: [src/animation/bone-attachment-component.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/bone-attachment-component.ts#L55)
 
 #### Parameters
 

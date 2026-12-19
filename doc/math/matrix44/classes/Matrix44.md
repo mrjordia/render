@@ -6,7 +6,7 @@
 
 # Class: Matrix44
 
-Defined in: [src/math/matrix44.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix44.ts#L12)
+Defined in: [src/math/matrix44.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix44.ts#L12)
 
 4×4 矩阵（列主序存储）。
 
@@ -25,7 +25,7 @@ Defined in: [src/math/matrix44.ts:12](https://github.com/mrjordia/luli.js/blob/2
 
 > **new Matrix44**(): `Matrix44`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L19)
+Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L19)
 
 #### Returns
 
@@ -41,7 +41,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjor
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -57,7 +57,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/matrix44.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix44.ts#L14)
+Defined in: [src/math/matrix44.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix44.ts#L14)
 
 图元类型标识。
 
@@ -75,7 +75,7 @@ Defined in: [src/math/matrix44.ts:14](https://github.com/mrjordia/luli.js/blob/2
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 
@@ -103,7 +103,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjor
 
 > **setColumn**(`index`, `e1`, `e2`, `e3`, `e4`): `Matrix44`
 
-Defined in: [src/math/matrix44.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix44.ts#L53)
+Defined in: [src/math/matrix44.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix44.ts#L53)
 
 按「列」设置矩阵元素（列主序下对应连续 4 个分量）。
 
@@ -151,7 +151,7 @@ Defined in: [src/math/matrix44.ts:53](https://github.com/mrjordia/luli.js/blob/2
 
 > **setRow**(`rowIndex`, `e1`, `e2`, `e3`, `e4`): `Matrix44`
 
-Defined in: [src/math/matrix44.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix44.ts#L36)
+Defined in: [src/math/matrix44.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix44.ts#L36)
 
 按「行」设置矩阵元素（内部按列主序换算到正确的存储位置）。
 

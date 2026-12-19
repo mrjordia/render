@@ -8,6 +8,6 @@
 
 > `const` **SH\_COEFF\_COUNT**: `9` = `9`
 
-Defined in: [src/environment/sh9.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/sh9.ts#L12)
+Defined in: [src/environment/sh9.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/sh9.ts#L12)
 
 系数个数（9）与 float 数量（9 × rgb = 27）。

@@ -8,7 +8,7 @@
 
 > **toWorld**(`ctx`, `local`, `out`): [`Vector3`](../../../../../math/vector3/classes/Vector3.md)
 
-Defined in: src/core/raycast/intersectors/intersect-utils.ts:17
+Defined in: [src/core/raycast/intersectors/intersect-utils.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/intersectors/intersect-utils.ts#L17)
 
 把模型空间顶点变换到世界空间。
 

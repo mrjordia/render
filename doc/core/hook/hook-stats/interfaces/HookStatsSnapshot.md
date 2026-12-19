@@ -6,7 +6,7 @@
 
 # Interface: HookStatsSnapshot
 
-Defined in: src/core/hook/hook-stats.ts:52
+Defined in: [src/core/hook/hook-stats.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L52)
 
 钩子注册表的统计快照；由 `Viewport.hookStats` / `Engine.frameHookStats` 返回。
 
@@ -16,7 +16,7 @@ Defined in: src/core/hook/hook-stats.ts:52
 
 > `readonly` **enabled**: `number`
 
-Defined in: src/core/hook/hook-stats.ts:56
+Defined in: [src/core/hook/hook-stats.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L56)
 
 启用中的注册项数量。
 
@@ -26,7 +26,7 @@ Defined in: src/core/hook/hook-stats.ts:56
 
 > `readonly` **errors**: `number`
 
-Defined in: src/core/hook/hook-stats.ts:60
+Defined in: [src/core/hook/hook-stats.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L60)
 
 全部注册项累计抛错次数。
 
@@ -36,7 +36,7 @@ Defined in: src/core/hook/hook-stats.ts:60
 
 > `readonly` **hooks**: readonly [`HookStatEntry`](HookStatEntry.md)[]
 
-Defined in: src/core/hook/hook-stats.ts:64
+Defined in: [src/core/hook/hook-stats.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L64)
 
 各注册项明细（按相位分桶顺序）。
 
@@ -46,7 +46,7 @@ Defined in: src/core/hook/hook-stats.ts:64
 
 > `readonly` **runs**: `number`
 
-Defined in: src/core/hook/hook-stats.ts:58
+Defined in: [src/core/hook/hook-stats.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L58)
 
 全部注册项累计成功执行次数。
 
@@ -56,7 +56,7 @@ Defined in: src/core/hook/hook-stats.ts:58
 
 > `readonly` **skipped**: `number`
 
-Defined in: src/core/hook/hook-stats.ts:62
+Defined in: [src/core/hook/hook-stats.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L62)
 
 全部注册项累计跳过次数。
 
@@ -66,6 +66,6 @@ Defined in: src/core/hook/hook-stats.ts:62
 
 > `readonly` **total**: `number`
 
-Defined in: src/core/hook/hook-stats.ts:54
+Defined in: [src/core/hook/hook-stats.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-stats.ts#L54)
 
 注册项总数（含未启用与待注销项）。

@@ -6,7 +6,7 @@
 
 # Interface: AudioSystemConfig
 
-Defined in: [src/audio/audio-system.ts:5](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L5)
+Defined in: [src/audio/audio-system.ts:5](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L5)
 
 音频系统配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/audio/audio-system.ts:5](https://github.com/mrjordia/luli.js/bl
 
 > `optional` **latencyHint?**: `AudioContextLatencyCategory`
 
-Defined in: [src/audio/audio-system.ts:7](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L7)
+Defined in: [src/audio/audio-system.ts:7](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L7)
 
 AudioContext latencyHint，默认 interactive
 
@@ -26,6 +26,6 @@ AudioContext latencyHint，默认 interactive
 
 > `optional` **masterVolume?**: `number`
 
-Defined in: [src/audio/audio-system.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-system.ts#L9)
+Defined in: [src/audio/audio-system.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-system.ts#L9)
 
 主音量 0~1，默认 1

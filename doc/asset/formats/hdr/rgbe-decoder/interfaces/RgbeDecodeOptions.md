@@ -6,7 +6,7 @@
 
 # Interface: RgbeDecodeOptions
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/hdr/rgbe-decoder.ts#L28)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L28)
 
 RGBE（`.hdr`）解码选项。
 
@@ -16,6 +16,6 @@ RGBE（`.hdr`）解码选项。
 
 > `optional` **flipY?**: `boolean`
 
-Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/hdr/rgbe-decoder.ts#L30)
+Defined in: [src/asset/formats/hdr/rgbe-decoder.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/hdr/rgbe-decoder.ts#L30)
 
 额外上下翻转（`+Y` 头部已自动翻转，这里再翻一次可回到文件顺序）

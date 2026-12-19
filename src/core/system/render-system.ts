@@ -19,6 +19,7 @@ import { PointsComponent } from "../../graphic/points-component";
 import { GraphicComponent } from "../../graphic/graphic-component";
 import { Geometry } from "../../math/geometry";
 import { SkeletonComponent } from "../../animation/skeleton-component";
+import { isLayerVisible } from "../../layer";
 
 interface Renderable {
     graphicComponent: GraphicComponent;
@@ -27,7 +28,14 @@ interface Renderable {
 }
 
 /**
- * 渲染系统：遍历场景、按材质 / 排序键收集绘制命令（供 `GeometryPass` 提交）。
+ * 渲染系统：遍历场景、按相机层与视锥剔除可渲染对象，并按材质 / 排序键收集绘制命令（供 `GeometryPass` 提交）。
+ *
+ * @remarks
+ * **多材质子网格契约**：
+ * - 有 `renderable.subMeshes` 时按子网格为每个 `GeometrySubMesh` 产出一个主 `RenderItem`，
+ *   使用 `graphicComponent.getMaterialAt(subMesh.materialIndex)` 解析材质并附带子网格 `drawRange`；
+ * - 无 `subMeshes` 时保持单绘制项；`materials.length > 1` 但无 `subMeshes` 时告警一次并仅使用主材质；
+ * - `passMaterials` 仍按整几何体额外绘制，不按子网格拆分。
  * @group 系统
  */
 export class RenderSystem extends AbstractSystem {
@@ -37,6 +45,7 @@ export class RenderSystem extends AbstractSystem {
     private readonly _renderer: Renderer;
     private _renderItems: RenderItem[] = [];
     private _sphere = new Sphere(0, 0, 0, 1);
+    private _warnedMissingSubMeshes = new WeakSet<GraphicComponent>();
 
     constructor(renderer: Renderer) {
         super();
@@ -56,14 +65,14 @@ export class RenderSystem extends AbstractSystem {
         const targetHeight = viewport.renderTarget ? viewport.renderTarget.height : this._renderer.pixelHeight;
         viewport.updatePixelRect(targetWidth, targetHeight);
 
-        const renderables = this.collectRenderables(entities);
+        const renderables = this.collectRenderables(entities, cameraComponent.layerMask);
         if (renderables.length === 0) return;
 
         this.buildRenderItems(renderables, cameraComponent, viewport);
         this.enqueueAllItems(renderer, viewport);
     }
 
-    private collectRenderables(entities: Entity[]): Renderable[] {
+    private collectRenderables(entities: Entity[], cameraLayerMask: number): Renderable[] {
         const result: Renderable[] = [];
         const traverse = (entity: Entity) => {
             if (!entity.enabled) return;
@@ -75,7 +84,6 @@ export class RenderSystem extends AbstractSystem {
             const particleComponent = entity.getComponent<GraphicComponent>(COMPONENT_TYPE.PARTICLE);
             const particleGpuComponent = entity.getComponent<GraphicComponent>(COMPONENT_TYPE.PARTICLE_GPU);
             const particleMeshComponent = entity.getComponent<GraphicComponent>(COMPONENT_TYPE.PARTICLE_MESH);
-            const skeletonComponent = entity.getComponentInHierarchy<SkeletonComponent>(COMPONENT_TYPE.SKELETON);
 
             const transformComponent = entity.transformComponent;
             let comp: GraphicComponent | null = null;
@@ -88,7 +96,13 @@ export class RenderSystem extends AbstractSystem {
             if (particleMeshComponent) comp = particleMeshComponent;
 
             if (comp && comp.enabled && transformComponent) {
-                result.push({ graphicComponent: comp, transformComponent, skeletonComponent });
+                // 层过滤必须早于 LOD 选级与视锥剔除：被相机排除的对象不应改变 LOD 派生状态。
+                if (!isLayerVisible(comp.layerMask, cameraLayerMask)) {
+                    Stats.frameAccumulate(RENDER_STATS_TYPE.CULLED_BY_LAYER);
+                } else {
+                    const skeletonComponent = entity.getComponentInHierarchy<SkeletonComponent>(COMPONENT_TYPE.SKELETON);
+                    result.push({ graphicComponent: comp, transformComponent, skeletonComponent });
+                }
             }
             entity.children.forEach(traverse);
         };
@@ -118,7 +132,6 @@ export class RenderSystem extends AbstractSystem {
                 lod.selectLOD(viewZ);
             }
 
-            const material = graphicComponent.material;
             const renderable = graphicComponent.renderable;
 
             // 空批（实例化 / 粒子）不产生 draw，避免统计噪声与无意义提交
@@ -145,19 +158,46 @@ export class RenderSystem extends AbstractSystem {
 
             objectData.receiveShadow = graphicComponent.receiveShadow ? 1 : 0;
 
-            // 主材质
-            const finalRenderOrder = baseRenderOrder + material.renderOrder;
-            this._renderItems.push({
-                geometry: renderable,
-                material,
-                worldMatrix,
-                viewZ,
-                sortOrder: finalRenderOrder,
-                renderingGroupId: graphicComponent.renderingGroupId,
-                objectData,
-            });
+            const subMeshes = renderable.subMeshes;
+            if (subMeshes && subMeshes.length > 0 && (renderable.indexCount ?? 0) > 0) {
+                for (let i = 0; i < subMeshes.length; i++) {
+                    const subMesh = subMeshes[i];
+                    const subMaterial = graphicComponent.getMaterialAt(subMesh.materialIndex);
+                    this._renderItems.push({
+                        geometry: renderable,
+                        material: subMaterial,
+                        worldMatrix,
+                        viewZ,
+                        sortOrder: baseRenderOrder + subMaterial.renderOrder,
+                        renderingGroupId: graphicComponent.renderingGroupId,
+                        objectData,
+                        subMeshIndex: i,
+                        drawRange: {
+                            firstIndex: subMesh.firstIndex,
+                            indexCount: subMesh.indexCount,
+                            baseVertex: subMesh.baseVertex ?? 0,
+                        },
+                    });
+                }
+            } else {
+                if (graphicComponent.materials.length > 1) {
+                    this._warnMissingSubMeshes(graphicComponent);
+                }
+                // 主材质：整几何体绘制
+                const material = graphicComponent.material;
+                this._renderItems.push({
+                    geometry: renderable,
+                    material,
+                    worldMatrix,
+                    viewZ,
+                    sortOrder: baseRenderOrder + material.renderOrder,
+                    renderingGroupId: graphicComponent.renderingGroupId,
+                    objectData,
+                });
+            }
 
-            // 额外绘制趟：同一几何体 / 同一 ObjectData（变换与骨骼绑定复用），只换材质
+            // 额外绘制趟：同一几何体 / 同一 ObjectData（变换与骨骼绑定复用），只换材质；
+            // 始终覆盖整几何体，不随 subMeshes 拆分。
             const passMaterials = graphicComponent.passMaterials;
             for (let i = 0; i < passMaterials.length; i++) {
                 const passMaterial = passMaterials[i];
@@ -178,7 +218,7 @@ export class RenderSystem extends AbstractSystem {
     private enqueueAllItems(renderer: Renderer, viewport: Viewport): void {
         const queue: RenderCommandQueue = viewport.commandQueue;
         for (const item of this._renderItems) {
-            const isIndexed = (item.geometry.indexCount ?? 0) > 0;
+            const isIndexed = item.drawRange !== undefined || (item.geometry.indexCount ?? 0) > 0;
             if (item.geometry.isInstanced) {
                 Stats.frameAccumulate(INSTANCING_STATS_TYPE.INSTANCED_DRAW_CALLS);
                 Stats.frameAccumulate(INSTANCING_STATS_TYPE.INSTANCE_COUNT, item.geometry.instanceCount);
@@ -195,7 +235,9 @@ export class RenderSystem extends AbstractSystem {
                 cameraSystem: viewport.cameraSystem,
                 lightSystem: viewport.lightSystem,
                 viewport,
-                isIndexed
+                isIndexed,
+                subMeshIndex: item.subMeshIndex,
+                drawRange: item.drawRange,
             } as Omit<DrawCommand, 'type'> & { isIndexed: boolean });
         }
     }
@@ -211,7 +253,18 @@ export class RenderSystem extends AbstractSystem {
         console.warn('[RenderSystem] 实例化网格暂不支持骨骼动画：已忽略该实体的 SkeletonComponent 绑定');
     }
 
+    /** 多材质但几何体未声明 subMeshes：每个组件告警一次并回退主材质 */
+    private _warnMissingSubMeshes(component: GraphicComponent): void {
+        if (this._warnedMissingSubMeshes.has(component)) return;
+        this._warnedMissingSubMeshes.add(component);
+        console.warn(
+            `[RenderSystem] 组件 "${component.name}" 设置了 ${component.materials.length} 个材质，` +
+            '但几何体没有 subMeshes，已仅使用主材质 materials[0]'
+        );
+    }
+
     public destroy(): void {
         this._renderItems.length = 0;
+        this._warnedMissingSubMeshes = new WeakSet<GraphicComponent>();
     }
 }

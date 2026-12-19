@@ -6,6 +6,18 @@ import {
 
 /**
  * 只包含会影响 shader define 的颜色管理状态；不进入材质 UBO。
+ *
+ * @remarks
+ * 材质按该上下文决定输出变换 define：`HDR` 输出线性 HDR（由 `OutputPass` 处理）；
+ * `LDR_SRGB` / `AUTO` 产生 `OUTPUT_TONEMAP`，并在 `encodeOutput = true`（直接写 Canvas 且无后处理）时
+ * 追加 `OUTPUT_SRGB`。
+ *
+ * 自定义材质 / `ShaderMaterial` 必须遵守该契约：使用引擎 helper 时按引擎注入的 define 调用
+ * `finalizeColor`；显式 raw 输出则自行完成色调映射与 sRGB 编码，否则在 HDR / 后处理视口下颜色会不一致。
+ *
+ * `ShaderMaterial` 在 `features.fragment.colorOutput: 'engine'`（默认）时自动
+ * `#include "common/method/tonemap"` 注入这些 define 并提供 `finalizeColor`；选择 `'raw'` 时引擎不注入
+ * 输出 define 与 helper，需要用户自行处理（`common/method/color` 提供 sRGB / 线性转换函数）。
  * @group 材质
  */
 export interface MaterialShaderContext {

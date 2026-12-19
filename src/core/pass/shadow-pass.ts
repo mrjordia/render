@@ -32,6 +32,11 @@ import { GPUBindGroupLayoutResource } from "../resource/gpu-bind-group-layout-re
 import { ResourceManager } from "../resource/resource-manager";
 import { ShaderManager } from "../../shader/shader-manager";
 import { ShaderPublic } from "../../shader/shader-public";
+import { ShaderLibrary } from "../../shader/shader-library";
+import { ShaderPreprocessor } from "../../shader/shader-preprocessor";
+import { AbstractMeshGeometry } from "../../geometry/abstract-mesh-geometry";
+import type { MaterialShadowShaderSource } from "../../material/material-shadow";
+import type { AbstractMaterial } from "../../material/abstract-material";
 import { Entity } from "../entity";
 import { Vector3 } from "../../math/vector3";
 import { RenderableGeometry } from "../../geometry/renderable-geometry";
@@ -39,6 +44,7 @@ import { AbstractGeometry } from "../../geometry/abstract-geometry";
 import { SkinnedMeshGeometry } from "../../geometry/skinned-mesh-geometry";
 import { INSTANCE_SHADER_KEYS } from "../../geometry/instance-buffer";
 import { SkeletonComponent } from "../../animation/skeleton-component";
+import { isLayerVisible } from "../../layer";
 import { TransformComponent } from "../transform-component";
 import { ShadowTaskCollector, ShadowCasterItem, ShadowTask } from '../render/shadow-task-collector';
 import { LightSystem } from '../system/light-system';
@@ -55,6 +61,12 @@ interface ShadowUniformRingItem {
     buffer: GPUBuffer;
     bindGroup: GPUBindGroup;
     capacity: number;
+}
+
+interface ShadowCasterBinding {
+    pipeline?: GPURenderPipeline;
+    skeletonBindGroup?: GPUBindGroup;
+    vertexBuffers?: GPUBuffer[];
 }
 
 /**
@@ -90,6 +102,16 @@ function resolveShadowLights(lightSystem: LightSystem): AbstractLightComponent[]
  *
  * @remarks
  * 早于几何 Pass 执行；阴影任务按视口隔离，避免多视口重复编译 / 覆盖阴影图。
+ *
+ * 支持材质自定义阴影覆盖（`AbstractMaterial.getShadowShaderSource` / `ShaderMaterial.shadow`）：
+ * 自定义阴影管线按材质阴影签名 + 几何顶点布局签名 + define 组合缓存，复用既有阴影绑定组
+ * （group 0 动态阴影矩阵、group 1 骨骼）与完整几何顶点布局；未提供或创建失败时回退标准阴影管线。
+ *
+ * **多材质子网格**：
+ * - 无 `subMeshes` 或全部子网格材质均为标准阴影时：仍只提交一次完整索引范围的阴影绘制；
+ * - 任一子网格材质提供自定义阴影时：按子网格拆分 `ShadowCasterItem`，使用对应材质阴影管线与
+ *   `firstIndex / indexCount / baseVertex` 范围；同组件子网格共享同一动态 uniform 槽位；
+ * - 阴影 AABB / 级联范围继续使用组件 `localAabb`。
  * @group 渲染管
  */
 export class ShadowPass extends RenderPass {
@@ -101,6 +123,10 @@ export class ShadowPass extends RenderPass {
     private _skinnedPipelineCache = new Map<string, GPURenderPipelineResource>();
     /** 实例化阴影管线缓存：按顶点布局签名区分（基础槽位 + 实例槽位） */
     private _instancedPipelineCache = new Map<string, GPURenderPipelineResource>();
+    /** 自定义阴影管线缓存：按材质阴影签名 + 几何布局签名 + define 组合区分 */
+    private _customShadowPipelineCache = new Map<string, GPURenderPipelineResource>();
+    /** 自定义阴影管线创建失败的缓存键（避免每帧重复创建与刷屏） */
+    private _failedCustomShadowKeys = new Set<string>();
     private _skinnedBindLayoutRes: GPUBindGroupLayoutResource | null = null;
     private _skinnedBindGroups = new Map<GPUBuffer, GPUBindGroup>();
     private _shaderPublic = new ShaderPublic();
@@ -123,12 +149,19 @@ export class ShadowPass extends RenderPass {
     private ensurePipeline(renderer: Renderer): void {
         if (this._shadowPipelineRes) return;
 
+        this._shaderPublic.set(AbstractGeometry.POSITION_LOCATION_KEY, AbstractGeometry.POSITION_LOCATION);
+        this._shaderPublic.set(AbstractMeshGeometry.UV_LOCATION_KEY, AbstractMeshGeometry.UV_LOCATION);
+        this._shaderPublic.set(AbstractMeshGeometry.NORMAL_LOCATION_KEY, AbstractMeshGeometry.NORMAL_LOCATION);
+        this._shaderPublic.set(AbstractMeshGeometry.TANGENT_LOCATION_KEY, AbstractMeshGeometry.TANGENT_LOCATION);
+        this._shaderPublic.set(AbstractMeshGeometry.COLOR_LOCATION_KEY, AbstractMeshGeometry.COLOR_LOCATION);
+        this._shaderPublic.set(AbstractMeshGeometry.UV2_LOCATION_KEY, AbstractMeshGeometry.UV2_LOCATION);
         this._shaderPublic.set(SkinnedMeshGeometry.JOINTS_LOCATION_KEY, SkinnedMeshGeometry.JOINTS_LOCATION);
         this._shaderPublic.set(SkinnedMeshGeometry.WEIGHTS_LOCATION_KEY, SkinnedMeshGeometry.WEIGHTS_LOCATION);
         this._shaderPublic.set(INSTANCE_SHADER_KEYS.MATRIX_0, VERTEX_ATTRIBUTE_LOCATION.INSTANCE_MATRIX_0);
         this._shaderPublic.set(INSTANCE_SHADER_KEYS.MATRIX_1, VERTEX_ATTRIBUTE_LOCATION.INSTANCE_MATRIX_1);
         this._shaderPublic.set(INSTANCE_SHADER_KEYS.MATRIX_2, VERTEX_ATTRIBUTE_LOCATION.INSTANCE_MATRIX_2);
         this._shaderPublic.set(INSTANCE_SHADER_KEYS.MATRIX_3, VERTEX_ATTRIBUTE_LOCATION.INSTANCE_MATRIX_3);
+        this._shaderPublic.set(INSTANCE_SHADER_KEYS.COLOR, VERTEX_ATTRIBUTE_LOCATION.INSTANCE_COLOR);
 
         this._bindLayoutRes = new GPUBindGroupLayoutResource({
             entries: [
@@ -306,6 +339,154 @@ export class ShadowPass extends RenderPass {
         return pipelineRes.pipeline;
     }
 
+    private _collectShadowGeometryDefines(renderable: RenderableGeometry, useSkinning: boolean): string[] {
+        const defines: string[] = [];
+        if (renderable.isInstanced) {
+            defines.push('USE_INSTANCING');
+            if (renderable.hasInstanceColor) defines.push('USE_INSTANCE_COLOR');
+        } else if (useSkinning) {
+            defines.push('USE_SKINNING');
+        }
+        if (renderable.hasVertexColors) defines.push('USE_VERTEX_COLOR');
+        if (renderable.hasTangents) defines.push('USE_TANGENT');
+        if (renderable.hasUv2 === true) defines.push('USE_UV2');
+        return defines;
+    }
+
+    private _formatGpuError(error: unknown): string {
+        if (error && typeof error === 'object' && 'message' in error) {
+            const message = (error as { message?: unknown }).message;
+            if (typeof message === 'string' && message.length > 0) return message;
+        }
+        return String(error);
+    }
+
+    private _reportCustomShadowFailure(
+        material: AbstractMaterial,
+        source: MaterialShadowShaderSource,
+        defines: readonly string[],
+        message: string
+    ): void {
+        console.error(
+            `[ShadowPass] 自定义阴影管线创建失败\n` +
+            `材质: ${material.constructor.name} name="${material.name}" id=${material.id}\n` +
+            `阴影签名: ${source.signature}\n` +
+            `defines: [${defines.join(', ')}]\n` +
+            `错误: ${message}`
+        );
+    }
+
+    /**
+     * 获取（或创建）自定义阴影管线。
+     *
+     * 复用阴影 Pass 既有绑定组（group 0 阴影矩阵动态 UBO / group 1 骨骼）与完整几何顶点布局；
+     * 管线缓存键包含材质阴影签名、几何布局签名、蒙皮状态与合并后 define 列表。
+     * 创建失败（同步异常或异步 GPU 校验错误）时记录可读诊断、缓存失败键并返回 `null`，
+     * 调用方回退到标准阴影管线。
+     */
+    private getCustomShadowPipeline(
+        renderable: RenderableGeometry,
+        source: MaterialShadowShaderSource,
+        useSkinning: boolean,
+        material: AbstractMaterial
+    ): GPURenderPipeline | null {
+        if (!this._bindLayoutRes) return null;
+        if (useSkinning && !this._skinnedBindLayoutRes) return null;
+
+        const sourceLayouts = renderable.getVertexBufferLayouts();
+        const layoutSignature = sourceLayouts.map(layout => {
+            const attrs = Array.from(layout.attributes).map(attr => `${attr.shaderLocation}-${attr.offset}-${attr.format}`).join(',');
+            return `${layout.stepMode ?? 'vertex'}:${layout.arrayStride}:${attrs}`;
+        }).join('|');
+
+        const combinedDefines: string[] = [];
+        const pushDefine = (define: string): void => {
+            if (combinedDefines.indexOf(define) === -1) combinedDefines.push(define);
+        };
+        for (const define of this._collectShadowGeometryDefines(renderable, useSkinning)) pushDefine(define);
+        for (const define of source.defines) pushDefine(define);
+        const defineKey = combinedDefines.slice().sort().join(',');
+        const cacheKey = `${source.signature}_${useSkinning ? 'sk' : 'ns'}_${layoutSignature}_${defineKey}`;
+
+        if (this._failedCustomShadowKeys.has(cacheKey)) return null;
+        const cached = this._customShadowPipelineCache.get(cacheKey);
+        if (cached) return cached.pipeline;
+
+        ShaderManager.initialize();
+        let vertexRaw = source.vertexShader;
+        if (vertexRaw === undefined) {
+            vertexRaw = ShaderLibrary.getShaderSource('shadow/vertex');
+            if (vertexRaw === undefined) {
+                this._failedCustomShadowKeys.add(cacheKey);
+                this._reportCustomShadowFailure(material, source, combinedDefines, '缺少引擎标准阴影顶点着色器 shadow/vertex');
+                return null;
+            }
+        }
+        const rawSource = source.fragmentShader !== undefined
+            ? `${vertexRaw}\n${source.fragmentShader}`
+            : vertexRaw;
+        const code = ShaderPreprocessor.process(rawSource, new Set(combinedDefines), this._shaderPublic);
+
+        const device = getGPUDevice();
+        const canScopeErrors = typeof device.pushErrorScope === 'function' && typeof device.popErrorScope === 'function';
+        if (canScopeErrors) device.pushErrorScope('validation');
+        let pipelineRes: GPURenderPipelineResource | null = null;
+        try {
+            const module = device.createShaderModule({
+                label: `MaterialShadow:${material.name}`,
+                code,
+            });
+            const pipeLayout = device.createPipelineLayout({
+                bindGroupLayouts: useSkinning
+                    ? [this._bindLayoutRes.layout, this._skinnedBindLayoutRes!.layout]
+                    : [this._bindLayoutRes.layout],
+            });
+            const desc: GPURenderPipelineDescriptor = {
+                label: `MaterialShadow:${material.name}`,
+                layout: pipeLayout,
+                vertex: {
+                    module,
+                    entryPoint: ENTRY_POINT.VERTEX,
+                    buffers: sourceLayouts,
+                },
+                fragment: source.fragmentShader !== undefined
+                    ? { module, entryPoint: ENTRY_POINT.FRAGMENT, targets: [] }
+                    : undefined,
+                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.FRONT },
+                depthStencil: {
+                    depthWriteEnabled: true,
+                    depthCompare: DEPTH_COMPARE_MODE.LESS,
+                    format: FORMAT.DEPTH_32_FLOAT,
+                    depthBias: 2,
+                    depthBiasSlopeScale: 1.2,
+                },
+                multisample: { count: 1 },
+            };
+            pipelineRes = new GPURenderPipelineResource(desc);
+            this._customShadowPipelineCache.set(cacheKey, pipelineRes);
+        } catch (error) {
+            if (canScopeErrors) {
+                void device.popErrorScope().catch(() => { });
+            }
+            this._failedCustomShadowKeys.add(cacheKey);
+            this._reportCustomShadowFailure(material, source, combinedDefines, this._formatGpuError(error));
+            return null;
+        }
+        const created = pipelineRes;
+        if (canScopeErrors) {
+            void device.popErrorScope().then(error => {
+                if (!error) return;
+                this._failedCustomShadowKeys.add(cacheKey);
+                if (this._customShadowPipelineCache.get(cacheKey) === created) {
+                    this._customShadowPipelineCache.delete(cacheKey);
+                }
+                ResourceManager.instance.release(created);
+                this._reportCustomShadowFailure(material, source, combinedDefines, this._formatGpuError(error));
+            }).catch(() => { });
+        }
+        return created.pipeline;
+    }
+
     private getSkeletonShadowBindGroup(skeleton: SkeletonComponent): GPUBindGroup | null {
         if (!this._skinnedBindLayoutRes) return null;
         const buffer = skeleton.bufferResource.buffer;
@@ -346,7 +527,7 @@ export class ShadowPass extends RenderPass {
         cameraComp.updateMatrices();
         const cameraFrustum = cameraComp.frustum;
 
-        const shadowEntities = this.collectShadowEntities(scene.rootEntities);
+        const shadowEntities = this.collectShadowEntities(scene.rootEntities, cameraComp.layerMask);
         const visibleReceivers = this.filterEntitiesByCameraFrustum(shadowEntities.receivers, cameraFrustum);
         if (visibleReceivers.length === 0) {
             lightSystem.clearShadowEntries();
@@ -567,6 +748,63 @@ export class ShadowPass extends RenderPass {
             snappedCenterX + halfX, snappedCenterY + halfY, far);
     }
 
+    private _resolveShadowBinding(
+        renderable: RenderableGeometry,
+        material: AbstractMaterial,
+        entity: Entity,
+        shadowSource: MaterialShadowShaderSource | null
+    ): ShadowCasterBinding | null {
+        let pipeline: GPURenderPipeline | undefined;
+        let skeletonBindGroup: GPUBindGroup | undefined;
+        let vertexBuffers: GPUBuffer[] | undefined;
+
+        if (renderable.isInstanced) {
+            if (shadowSource) {
+                const customPipeline = this.getCustomShadowPipeline(renderable, shadowSource, false, material);
+                if (customPipeline) {
+                    pipeline = customPipeline;
+                    vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+                }
+            }
+            if (!pipeline) {
+                // 实例批：按布局签名复用实例阴影管线，并绑定"基础槽位 + 实例槽位"
+                pipeline = this.getInstancedShadowPipeline(renderable) ?? undefined;
+                if (!pipeline) return null;
+                vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+            }
+            return { pipeline, skeletonBindGroup, vertexBuffers };
+        }
+
+        const skeletonComp = entity.getComponentInHierarchy<SkeletonComponent>(COMPONENT_TYPE.SKELETON);
+        const useSkinning = renderable.isSkinned && !!skeletonComp?.enabled;
+        if (shadowSource) {
+            const customPipeline = this.getCustomShadowPipeline(renderable, shadowSource, useSkinning, material);
+            if (customPipeline) {
+                if (!useSkinning) {
+                    pipeline = customPipeline;
+                    vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+                } else {
+                    const skelBind = this.getSkeletonShadowBindGroup(skeletonComp!);
+                    if (skelBind) {
+                        pipeline = customPipeline;
+                        skeletonBindGroup = skelBind;
+                        vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+                    }
+                }
+            }
+        }
+        if (!pipeline && useSkinning) {
+            const skinnedPipeline = this.getSkinnedShadowPipeline(renderable as SkinnedMeshGeometry);
+            const skinnedBindGroup = this.getSkeletonShadowBindGroup(skeletonComp!);
+            if (skinnedPipeline && skinnedBindGroup) {
+                pipeline = skinnedPipeline;
+                skeletonBindGroup = skinnedBindGroup;
+                vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+            }
+        }
+        return { pipeline, skeletonBindGroup, vertexBuffers };
+    }
+
     private compileShadowCasterTask(lightSystem: LightSystem, light: AbstractLightComponent, layerIndex: number, shadowViewProj: Matrix44, casters: GraphicComponent[], viewportId: string): ShadowTask {
         const depthView = lightSystem.getShadowArrayLayerView(layerIndex);
         const ringItem = this.getRingResource(casters.length);
@@ -590,40 +828,65 @@ export class ShadowPass extends RenderPass {
             const transform = entity.getComponent<TransformComponent>(COMPONENT_TYPE.TRANSFORM)!;
             Algebra.MultiplyMat44(shadowViewProj, transform.worldMatrix, mvpMat);
             const offset = i * this.UNIFORM_ALIGNMENT;
-            mvpData.set(mvpMat.elements, offset / 4);
+            const floatOffset = offset / 4;
+            // 槽位布局（256B）：0..15 mvp / 16..31 entity world / 32..47 lightViewProjection；
+            // 标准阴影 shader 只读取前 64B，自定义阴影 shader 可使用完整矩阵。
+            mvpData.set(mvpMat.elements, floatOffset);
+            mvpData.set(transform.worldMatrix.elements, floatOffset + 16);
+            mvpData.set(shadowViewProj.elements, floatOffset + 32);
 
-            let pipeline: GPURenderPipeline | undefined;
-            let skeletonBindGroup: GPUBindGroup | undefined;
-            let vertexBuffers: GPUBuffer[] | undefined;
+            const vertexBuffer = renderable.vertexBuffers[0].gpuBuffer!;
+            const indexBufferGpu = indexBuffer.gpuBuffer!;
+            const indexFormat = indexBuffer.format;
+            const instanceCount = renderable.isInstanced ? renderable.instanceCount : 1;
+            const subMeshes = renderable.subMeshes;
 
-            if (renderable.isInstanced) {
-                // 实例批：按布局签名复用实例阴影管线，并绑定"基础槽位 + 实例槽位"
-                pipeline = this.getInstancedShadowPipeline(renderable) ?? undefined;
-                if (!pipeline) continue;
-                vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
-            } else {
-                const skeletonComp = entity.getComponentInHierarchy<SkeletonComponent>(COMPONENT_TYPE.SKELETON);
-                if (renderable.isSkinned && skeletonComp?.enabled) {
-                    const skinnedPipeline = this.getSkinnedShadowPipeline(renderable as SkinnedMeshGeometry);
-                    const skinnedBindGroup = this.getSkeletonShadowBindGroup(skeletonComp);
-                    if (skinnedPipeline && skinnedBindGroup) {
-                        pipeline = skinnedPipeline;
-                        skeletonBindGroup = skinnedBindGroup;
-                        vertexBuffers = renderable.vertexBuffers.map(vb => vb.gpuBuffer!);
+            if (subMeshes && subMeshes.length > 0) {
+                let hasCustomShadow = false;
+                for (let s = 0; s < subMeshes.length; s++) {
+                    const subMaterial = graphic.getMaterialAt(subMeshes[s].materialIndex);
+                    if (subMaterial.getShadowShaderSource(renderable)) {
+                        hasCustomShadow = true;
+                        break;
                     }
+                }
+                if (hasCustomShadow) {
+                    for (let s = 0; s < subMeshes.length; s++) {
+                        const subMesh = subMeshes[s];
+                        const subMaterial = graphic.getMaterialAt(subMesh.materialIndex);
+                        const shadowSource = subMaterial.getShadowShaderSource(renderable);
+                        const binding = this._resolveShadowBinding(renderable, subMaterial, entity, shadowSource);
+                        if (!binding) continue;
+                        items.push({
+                            vertexBuffer,
+                            indexBuffer: indexBufferGpu,
+                            indexFormat,
+                            indexCount: subMesh.indexCount,
+                            firstIndex: subMesh.firstIndex,
+                            baseVertex: subMesh.baseVertex ?? 0,
+                            dynamicOffset: offset,
+                            ...binding,
+                            instanceCount,
+                        });
+                    }
+                    continue;
                 }
             }
 
+            const material = graphic.material;
+            const shadowSource = subMeshes && subMeshes.length > 0
+                ? null
+                : material.getShadowShaderSource(renderable);
+            const binding = this._resolveShadowBinding(renderable, material, entity, shadowSource);
+            if (!binding) continue;
             items.push({
-                vertexBuffer: renderable.vertexBuffers[0].gpuBuffer!,
-                indexBuffer: indexBuffer.gpuBuffer!,
-                indexFormat: indexBuffer.format,
+                vertexBuffer,
+                indexBuffer: indexBufferGpu,
+                indexFormat,
                 indexCount: indexBuffer.count,
                 dynamicOffset: offset,
-                pipeline,
-                skeletonBindGroup,
-                vertexBuffers,
-                instanceCount: renderable.isInstanced ? renderable.instanceCount : 1,
+                ...binding,
+                instanceCount,
             });
         }
 
@@ -731,8 +994,12 @@ export class ShadowPass extends RenderPass {
      *  - 实例批 / CPU 网格粒子与普通网格使用同一套收集逻辑，包围体由组件侧 `localAabb` 提供；
      *  - LOD 网格与 `RenderSystem` 的收集白名单**必须成对**，
      *    漏加会导致 LOD 物体不投影；其包围体取全级别并集，故不随切级抖动。
+     *  - receiver / caster 都按当前相机 `layerMask` 过滤：被相机排除的对象既不渲染也不参与阴影。
      */
-    private collectShadowEntities(rootEntities: Entity[]): { receivers: GraphicComponent[]; casters: GraphicComponent[] } {
+    private collectShadowEntities(
+        rootEntities: Entity[],
+        cameraLayerMask: number
+    ): { receivers: GraphicComponent[]; casters: GraphicComponent[] } {
         const result = this._shadowEntityScratch;
         result.receivers.length = 0;
         result.casters.length = 0;
@@ -744,7 +1011,7 @@ export class ShadowPass extends RenderPass {
             const instancedComp = e.getComponent<GraphicComponent>(COMPONENT_TYPE.INSTANCED_MESH);
             const meshParticleComp = e.getComponent<GraphicComponent>(COMPONENT_TYPE.PARTICLE_MESH);
             const comp = meshComp ?? lodComp ?? instancedComp ?? meshParticleComp;
-            if (comp && comp.enabled) {
+            if (comp && comp.enabled && isLayerVisible(comp.layerMask, cameraLayerMask)) {
                 if (comp.receiveShadow) result.receivers.push(comp);
                 if (comp.castShadow) result.casters.push(comp);
             }
@@ -888,6 +1155,11 @@ export class ShadowPass extends RenderPass {
             ResourceManager.instance.release(pipelineRes);
         }
         this._instancedPipelineCache.clear();
+        for (const pipelineRes of this._customShadowPipelineCache.values()) {
+            ResourceManager.instance.release(pipelineRes);
+        }
+        this._customShadowPipelineCache.clear();
+        this._failedCustomShadowKeys.clear();
         this._skinnedBindGroups.clear();
         this._shadowPipelineRes = null;
         this._bindLayoutRes = null;

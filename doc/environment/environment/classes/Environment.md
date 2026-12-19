@@ -6,7 +6,7 @@
 
 # Class: Environment
 
-Defined in: [src/environment/environment.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L52)
+Defined in: [src/environment/environment.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L52)
 
 一个全局环境：预过滤镜面 cube + SH9 漫反射 + 平均色。
 
@@ -19,7 +19,7 @@ Defined in: [src/environment/environment.ts:52](https://github.com/mrjordia/luli
 
 > **new Environment**(`key`, `specularCube`, `sh9`, `averageColor`, `source`, `options`): `Environment`
 
-Defined in: [src/environment/environment.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L64)
+Defined in: [src/environment/environment.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L64)
 
 **`Internal`**
 
@@ -61,7 +61,7 @@ Defined in: [src/environment/environment.ts:64](https://github.com/mrjordia/luli
 
 > `readonly` **averageColor**: \[`number`, `number`, `number`\]
 
-Defined in: [src/environment/environment.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L57)
+Defined in: [src/environment/environment.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L57)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/environment/environment.ts:57](https://github.com/mrjordia/luli
 
 > `readonly` **faceSize**: `number`
 
-Defined in: [src/environment/environment.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L58)
+Defined in: [src/environment/environment.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L58)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [src/environment/environment.ts:58](https://github.com/mrjordia/luli
 
 > `readonly` **key**: `string`
 
-Defined in: [src/environment/environment.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L53)
+Defined in: [src/environment/environment.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L53)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/environment/environment.ts:53](https://github.com/mrjordia/luli
 
 > `readonly` **mipCount**: `number`
 
-Defined in: [src/environment/environment.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L56)
+Defined in: [src/environment/environment.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L56)
 
 ***
 
@@ -93,7 +93,7 @@ Defined in: [src/environment/environment.ts:56](https://github.com/mrjordia/luli
 
 > `readonly` **sh9**: `Float32Array`
 
-Defined in: [src/environment/environment.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L55)
+Defined in: [src/environment/environment.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L55)
 
 ***
 
@@ -101,7 +101,7 @@ Defined in: [src/environment/environment.ts:55](https://github.com/mrjordia/luli
 
 > `readonly` **source**: [`EquirectSource`](../interfaces/EquirectSource.md) \| `null`
 
-Defined in: [src/environment/environment.ts:60](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L60)
+Defined in: [src/environment/environment.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L60)
 
 CPU 侧源数据；`keepSource: false` 时为 null（无法 rebuild）
 
@@ -111,7 +111,7 @@ CPU 侧源数据；`keepSource: false` 时为 null（无法 rebuild）
 
 > `readonly` **specularCube**: [`HdrCubeTexture`](../../../texture/hdr-cube-texture/classes/HdrCubeTexture.md)
 
-Defined in: [src/environment/environment.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L54)
+Defined in: [src/environment/environment.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L54)
 
 ## Methods
 
@@ -119,7 +119,7 @@ Defined in: [src/environment/environment.ts:54](https://github.com/mrjordia/luli
 
 > **estimateBytes**(): `number`
 
-Defined in: [src/environment/environment.ts:103](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L103)
+Defined in: [src/environment/environment.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L103)
 
 估算显存（rgba16float cube 含 mip）。
 
@@ -133,7 +133,7 @@ Defined in: [src/environment/environment.ts:103](https://github.com/mrjordia/lul
 
 > **packSh9**(): `Float32Array`
 
-Defined in: [src/environment/environment.ts:114](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L114)
+Defined in: [src/environment/environment.ts:114](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L114)
 
 shader 用的 9 × vec4 打包（rgb + 填充）。
 
@@ -147,7 +147,7 @@ shader 用的 9 × vec4 打包（rgb + 填充）。
 
 > **rebuild**(): `void`
 
-Defined in: [src/environment/environment.ts:88](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L88)
+Defined in: [src/environment/environment.ts:88](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L88)
 
 设备丢失后重建 GPU 资源（需要保留源数据）。
 
@@ -161,7 +161,7 @@ Defined in: [src/environment/environment.ts:88](https://github.com/mrjordia/luli
 
 > **release**(): `void`
 
-Defined in: [src/environment/environment.ts:98](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L98)
+Defined in: [src/environment/environment.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L98)
 
 #### Returns
 
@@ -173,7 +173,7 @@ Defined in: [src/environment/environment.ts:98](https://github.com/mrjordia/luli
 
 > **roughnessToMipLevel**(`roughness`): `number`
 
-Defined in: [src/environment/environment.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/environment.ts#L83)
+Defined in: [src/environment/environment.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/environment.ts#L83)
 
 材质侧查询：`roughness` → 采样用的 mip 级。
 

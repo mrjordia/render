@@ -8,7 +8,7 @@
 
 > **compileFrameGraph**(`input`): [`RGCompileResult`](../../frame-graph-types/interfaces/RGCompileResult.md)
 
-Defined in: [src/core/frame-graph/frame-graph-compiler.ts:343](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-compiler.ts#L343)
+Defined in: [src/core/frame-graph/frame-graph-compiler.ts:343](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-compiler.ts#L343)
 
 编译 Frame Graph。
 

@@ -8,6 +8,6 @@
 
 > **Element6** = [`Aabb`](../../aabb/classes/Aabb.md)
 
-Defined in: [src/math/algebra.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L23)
+Defined in: [src/math/algebra.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L23)
 
 六分量图元（仅 [Aabb](../../aabb/classes/Aabb.md)）。

@@ -6,7 +6,7 @@
 
 # Interface: GltfCameraPerspective
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:295](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L295)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:295](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L295)
 
 glTF 透视相机参数。
 
@@ -20,7 +20,7 @@ glTF 透视相机参数。
 
 > `optional` **aspectRatio?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:296](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L296)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:296](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L296)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:296](https://github.com/mrjord
 
 > `optional` **extensions?**: [`GltfExtensions`](../type-aliases/GltfExtensions.md)
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L74)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L74)
 
 #### Inherited from
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:74](https://github.com/mrjordi
 
 > `optional` **extras?**: `unknown`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L75)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L75)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:75](https://github.com/mrjordi
 
 > **yfov**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:297](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L297)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:297](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L297)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:297](https://github.com/mrjord
 
 > `optional` **zfar?**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:298](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L298)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:298](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L298)
 
 ***
 
@@ -68,4 +68,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:298](https://github.com/mrjord
 
 > **znear**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:299](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L299)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:299](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L299)

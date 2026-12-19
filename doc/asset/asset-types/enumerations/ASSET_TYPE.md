@@ -6,7 +6,7 @@
 
 # Enumeration: ASSET\_TYPE
 
-Defined in: [src/asset/asset-types.ts:8](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L8)
+Defined in: [src/asset/asset-types.ts:8](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L8)
 
 资产类型。
 注意：与 RESOURCE_TYPE（GPU 资源类型）区分；本枚举描述“用户可加载内容”。
@@ -17,7 +17,7 @@ Defined in: [src/asset/asset-types.ts:8](https://github.com/mrjordia/luli.js/blo
 
 > **AUDIO**: `"audio"`
 
-Defined in: [src/asset/asset-types.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L14)
+Defined in: [src/asset/asset-types.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L14)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/asset/asset-types.ts:14](https://github.com/mrjordia/luli.js/bl
 
 > **BINARY**: `"binary"`
 
-Defined in: [src/asset/asset-types.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L17)
+Defined in: [src/asset/asset-types.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L17)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/asset/asset-types.ts:17](https://github.com/mrjordia/luli.js/bl
 
 > **HDR**: `"hdr"`
 
-Defined in: [src/asset/asset-types.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L12)
+Defined in: [src/asset/asset-types.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L12)
 
 HDR 环境贴图（.hdr / RGBE）
 
@@ -43,7 +43,7 @@ HDR 环境贴图（.hdr / RGBE）
 
 > **IMAGE**: `"image"`
 
-Defined in: [src/asset/asset-types.ts:10](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L10)
+Defined in: [src/asset/asset-types.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L10)
 
 ***
 
@@ -51,7 +51,7 @@ Defined in: [src/asset/asset-types.ts:10](https://github.com/mrjordia/luli.js/bl
 
 > **JSON**: `"json"`
 
-Defined in: [src/asset/asset-types.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L15)
+Defined in: [src/asset/asset-types.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L15)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [src/asset/asset-types.ts:15](https://github.com/mrjordia/luli.js/bl
 
 > **MODEL**: `"model"`
 
-Defined in: [src/asset/asset-types.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L9)
+Defined in: [src/asset/asset-types.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L9)
 
 ***
 
@@ -67,7 +67,7 @@ Defined in: [src/asset/asset-types.ts:9](https://github.com/mrjordia/luli.js/blo
 
 > **TEXT**: `"text"`
 
-Defined in: [src/asset/asset-types.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L16)
+Defined in: [src/asset/asset-types.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L16)
 
 ***
 
@@ -75,4 +75,4 @@ Defined in: [src/asset/asset-types.ts:16](https://github.com/mrjordia/luli.js/bl
 
 > **VIDEO**: `"video"`
 
-Defined in: [src/asset/asset-types.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L13)
+Defined in: [src/asset/asset-types.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L13)

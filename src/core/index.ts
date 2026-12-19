@@ -1,6 +1,7 @@
 export * from './component';
 export * from './engine';
 export * from './entity';
+export * from './frame-driver';
 export * from './frame-graph';
 export * from './hook';
 export * from './render-target';

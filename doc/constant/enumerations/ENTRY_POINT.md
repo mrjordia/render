@@ -6,7 +6,7 @@
 
 # Enumeration: ENTRY\_POINT
 
-Defined in: [src/constant.ts:200](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L200)
+Defined in: [src/constant.ts:200](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L200)
 
 WGSL 着色器入口函数名约定（顶点 / 片元 / 计算）。
 
@@ -16,7 +16,7 @@ WGSL 着色器入口函数名约定（顶点 / 片元 / 计算）。
 
 > **COMPUTE**: `"computeMain"`
 
-Defined in: [src/constant.ts:203](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L203)
+Defined in: [src/constant.ts:203](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L203)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:203](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **FRAGMENT**: `"fragmentMain"`
 
-Defined in: [src/constant.ts:202](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L202)
+Defined in: [src/constant.ts:202](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L202)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:202](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **VERTEX**: `"vertexMain"`
 
-Defined in: [src/constant.ts:201](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L201)
+Defined in: [src/constant.ts:201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L201)

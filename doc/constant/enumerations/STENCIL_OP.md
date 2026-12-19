@@ -6,7 +6,7 @@
 
 # Enumeration: STENCIL\_OP
 
-Defined in: [src/constant.ts:234](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L234)
+Defined in: [src/constant.ts:234](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L234)
 
 模板操作（值与 WebGPU `GPUStencilOperation` 保持一致）
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:234](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DECREMENT\_CLAMP**: `"decrement-clamp"`
 
-Defined in: [src/constant.ts:240](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L240)
+Defined in: [src/constant.ts:240](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L240)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:240](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DECREMENT\_WRAP**: `"decrement-wrap"`
 
-Defined in: [src/constant.ts:242](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L242)
+Defined in: [src/constant.ts:242](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L242)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:242](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INCREMENT\_CLAMP**: `"increment-clamp"`
 
-Defined in: [src/constant.ts:239](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L239)
+Defined in: [src/constant.ts:239](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L239)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:239](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INCREMENT\_WRAP**: `"increment-wrap"`
 
-Defined in: [src/constant.ts:241](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L241)
+Defined in: [src/constant.ts:241](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L241)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/constant.ts:241](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INVERT**: `"invert"`
 
-Defined in: [src/constant.ts:238](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L238)
+Defined in: [src/constant.ts:238](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L238)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/constant.ts:238](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **KEEP**: `"keep"`
 
-Defined in: [src/constant.ts:235](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L235)
+Defined in: [src/constant.ts:235](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L235)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/constant.ts:235](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **REPLACE**: `"replace"`
 
-Defined in: [src/constant.ts:237](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L237)
+Defined in: [src/constant.ts:237](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L237)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [src/constant.ts:237](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ZERO**: `"zero"`
 
-Defined in: [src/constant.ts:236](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L236)
+Defined in: [src/constant.ts:236](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L236)

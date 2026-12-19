@@ -6,7 +6,7 @@
 
 # Interface: SpatialEntry
 
-Defined in: [src/core/spatial/octree.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L17)
+Defined in: [src/core/spatial/octree.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L17)
 
 空间索引条目：一个可渲染组件 + 它的**世界空间**包围体。
 
@@ -19,7 +19,7 @@ Defined in: [src/core/spatial/octree.ts:17](https://github.com/mrjordia/luli.js/
 
 > **component**: [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)
 
-Defined in: [src/core/spatial/octree.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L18)
+Defined in: [src/core/spatial/octree.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L18)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [src/core/spatial/octree.ts:18](https://github.com/mrjordia/luli.js/
 
 > **cx**: `number`
 
-Defined in: [src/core/spatial/octree.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L21)
+Defined in: [src/core/spatial/octree.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L21)
 
 世界空间包围球
 
@@ -37,7 +37,7 @@ Defined in: [src/core/spatial/octree.ts:21](https://github.com/mrjordia/luli.js/
 
 > **cy**: `number`
 
-Defined in: [src/core/spatial/octree.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L22)
+Defined in: [src/core/spatial/octree.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L22)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [src/core/spatial/octree.ts:22](https://github.com/mrjordia/luli.js/
 
 > **cz**: `number`
 
-Defined in: [src/core/spatial/octree.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L23)
+Defined in: [src/core/spatial/octree.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L23)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [src/core/spatial/octree.ts:23](https://github.com/mrjordia/luli.js/
 
 > **entity**: [`Entity`](../../../entity/classes/Entity.md)
 
-Defined in: [src/core/spatial/octree.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L19)
+Defined in: [src/core/spatial/octree.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L19)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/core/spatial/octree.ts:19](https://github.com/mrjordia/luli.js/
 
 > **maxX**: `number`
 
-Defined in: [src/core/spatial/octree.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L29)
+Defined in: [src/core/spatial/octree.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L29)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/core/spatial/octree.ts:29](https://github.com/mrjordia/luli.js/
 
 > **maxY**: `number`
 
-Defined in: [src/core/spatial/octree.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L30)
+Defined in: [src/core/spatial/octree.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L30)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [src/core/spatial/octree.ts:30](https://github.com/mrjordia/luli.js/
 
 > **maxZ**: `number`
 
-Defined in: [src/core/spatial/octree.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L31)
+Defined in: [src/core/spatial/octree.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L31)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/core/spatial/octree.ts:31](https://github.com/mrjordia/luli.js/
 
 > **minX**: `number`
 
-Defined in: [src/core/spatial/octree.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L26)
+Defined in: [src/core/spatial/octree.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L26)
 
 世界空间 AABB（射线粗筛用）
 
@@ -95,7 +95,7 @@ Defined in: [src/core/spatial/octree.ts:26](https://github.com/mrjordia/luli.js/
 
 > **minY**: `number`
 
-Defined in: [src/core/spatial/octree.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L27)
+Defined in: [src/core/spatial/octree.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L27)
 
 ***
 
@@ -103,7 +103,7 @@ Defined in: [src/core/spatial/octree.ts:27](https://github.com/mrjordia/luli.js/
 
 > **minZ**: `number`
 
-Defined in: [src/core/spatial/octree.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L28)
+Defined in: [src/core/spatial/octree.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L28)
 
 ***
 
@@ -111,7 +111,7 @@ Defined in: [src/core/spatial/octree.ts:28](https://github.com/mrjordia/luli.js/
 
 > **node**: [`OctreeNode`](../classes/OctreeNode.md) \| `null`
 
-Defined in: [src/core/spatial/octree.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L35)
+Defined in: [src/core/spatial/octree.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L35)
 
 所属叶子节点（`remove` 时 O(1) 定位）
 
@@ -121,7 +121,7 @@ Defined in: [src/core/spatial/octree.ts:35](https://github.com/mrjordia/luli.js/
 
 > **radius**: `number`
 
-Defined in: [src/core/spatial/octree.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L24)
+Defined in: [src/core/spatial/octree.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L24)
 
 ***
 
@@ -129,6 +129,6 @@ Defined in: [src/core/spatial/octree.ts:24](https://github.com/mrjordia/luli.js/
 
 > **worldVersion**: `number`
 
-Defined in: [src/core/spatial/octree.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L33)
+Defined in: [src/core/spatial/octree.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L33)
 
 建立/更新时的世界矩阵版本（增量刷新用）

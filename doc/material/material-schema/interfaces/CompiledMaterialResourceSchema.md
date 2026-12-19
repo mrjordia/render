@@ -1,0 +1,51 @@
+[**luli.js API文档**](../../../README.md)
+
+***
+
+[luli.js API文档](../../../modules.md) / [material/material-schema](../README.md) / CompiledMaterialResourceSchema
+
+# Interface: CompiledMaterialResourceSchema
+
+Defined in: src/material/material-schema.ts:172
+
+编译后的材质资源 schema。
+
+## Properties
+
+### signature
+
+> `readonly` **signature**: `string`
+
+Defined in: src/material/material-schema.ts:180
+
+确定性资源布局签名（不含贴图资源身份，仅包含 schema 与状态元数据）
+
+***
+
+### textureMap
+
+> `readonly` **textureMap**: `ReadonlyMap`\<`string`, [`MaterialTextureSlotLayout`](MaterialTextureSlotLayout.md)\>
+
+Defined in: src/material/material-schema.ts:178
+
+贴图名到槽位的映射
+
+***
+
+### textures
+
+> `readonly` **textures**: readonly [`MaterialTextureSlotLayout`](MaterialTextureSlotLayout.md)[]
+
+Defined in: src/material/material-schema.ts:176
+
+按槽位下标排列的贴图布局
+
+***
+
+### uniforms
+
+> `readonly` **uniforms**: [`MaterialUniformLayout`](MaterialUniformLayout.md)
+
+Defined in: src/material/material-schema.ts:174
+
+编译后的 uniform 布局

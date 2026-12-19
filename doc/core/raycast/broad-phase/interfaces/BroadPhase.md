@@ -6,7 +6,7 @@
 
 # Interface: BroadPhase
 
-Defined in: src/core/raycast/broad-phase.ts:29
+Defined in: [src/core/raycast/broad-phase.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L29)
 
 射线候选提供者（策略对象）。
 
@@ -21,7 +21,7 @@ Defined in: src/core/raycast/broad-phase.ts:29
 
 > `readonly` **ordered**: `boolean`
 
-Defined in: src/core/raycast/broad-phase.ts:35
+Defined in: [src/core/raycast/broad-phase.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L35)
 
 产出的候选是否已按 `distance` 升序排列。
 
@@ -33,7 +33,7 @@ Defined in: src/core/raycast/broad-phase.ts:35
 
 > **query**(`ray`, `out`): `void`
 
-Defined in: src/core/raycast/broad-phase.ts:41
+Defined in: [src/core/raycast/broad-phase.ts:41](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L41)
 
 查询候选。
 

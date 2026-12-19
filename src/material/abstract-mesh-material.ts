@@ -1,5 +1,14 @@
 import { AbstractMaterial, AbstractMaterialConfig } from "./abstract-material";
-import { DEPTH_COMPARE_MODE, MESH_MATERIAL_SIDE, STENCIL_PASS_MODE, TOPOLOGY, VERTEX_ATTRIBUTE_LOCATION } from '../constant';
+import {
+    DEPTH_COMPARE_MODE,
+    MATERIAL_BINDING_SLOT,
+    MATERIAL_BIND_RESOURCE_KIND,
+    MESH_MATERIAL_SIDE,
+    STENCIL_PASS_MODE,
+    TOPOLOGY,
+    VERTEX_ATTRIBUTE_LOCATION,
+    VIEW_DIMENSION,
+} from '../constant';
 import { AbstractMeshGeometry } from "../geometry/abstract-mesh-geometry";
 import { SkinnedMeshGeometry } from "../geometry/skinned-mesh-geometry";
 import { INSTANCE_SHADER_KEYS } from "../geometry/instance-buffer";
@@ -7,6 +16,51 @@ import { MATERIAL_UBO_FLOATS, packClipPlanes } from "./clip-plane";
 import type { Plane } from '../math/plane';
 import type { RenderableGeometry } from '../geometry/renderable-geometry';
 import { Nullable } from '../util/nullable';
+import { GPUBufferResource } from '../core/resource/gpu-buffer-resource';
+import { ResourceManager } from '../core/resource/resource-manager';
+import type { GPUSamplerResource } from '../core/resource/gpu-sampler-resource';
+import type { AbstractTexture } from '../texture/abstract-texture';
+import {
+    MaterialUniformWriter,
+    compileMaterialResourceSchema,
+    generateMaterialResourceWgsl,
+} from './material-schema';
+import type {
+    CompiledMaterialResourceSchema,
+    MaterialResourceSchema,
+    MaterialTextureDecl,
+    MaterialTextureSlotLayout,
+    MaterialUniformFieldDecl,
+    MaterialUniformInput,
+} from './material-schema';
+import {
+    MATERIAL_FRAGMENT_HOOK_NAMES,
+    MATERIAL_HOOKS,
+    MATERIAL_HOOK_NAMES,
+    MATERIAL_VERTEX_HOOK_NAMES,
+} from './material-hooks';
+import type {
+    MaterialFragmentHookName,
+    MaterialHookMaterialKind,
+    MaterialHookName,
+    MaterialVertexHookName,
+} from './material-hooks';
+import {
+    createMaterialSamplerResource,
+    resolveMaterialTextureView,
+} from './material-layout';
+import {
+    MATERIAL_EXTENSION_UBO_STRUCT_NAME,
+    MATERIAL_EXTENSION_UBO_VARIABLE_NAME,
+    MATERIAL_EXTENSION_WGSL_PLACEHOLDER_KEY,
+    getMaterialExtensionHookFunctionName,
+    sanitizeMaterialExtensionName,
+} from './material-extension';
+import type {
+    MaterialExtension,
+    MaterialExtensionHandle,
+    MaterialExtensionLifecycleContext,
+} from './material-extension';
 
 /**
  * 网格材质基础配置（面朝向、顶点 / 实例色、裁剪平面等）。
@@ -61,12 +115,166 @@ export interface MaterialPassVariantOverrides {
     renderOrder?: number;
 }
 
+interface MaterialExtensionHookRecord<TName extends string = string> {
+    readonly name: TName;
+    readonly body: string;
+}
+
+interface MaterialExtensionRecord {
+    readonly extension: MaterialExtension<any>;
+    readonly safeName: string;
+    readonly priority: number;
+    readonly order: number;
+    readonly uniformFields: readonly string[];
+    readonly textureNames: readonly string[];
+    readonly defines: readonly string[];
+    readonly vertexHooks: ReadonlyArray<MaterialExtensionHookRecord<MaterialVertexHookName>>;
+    readonly fragmentHooks: ReadonlyArray<MaterialExtensionHookRecord<MaterialFragmentHookName>>;
+    state: unknown;
+    handle: MaterialExtensionHandle<any>;
+    removed: boolean;
+}
+
 /**
  * 网格材质抽象基类：在 {@link AbstractMaterial} 基础上处理顶点 / 实例 / 蒙皮 / 裁剪等网格专属逻辑。
  *
  * @remarks
  * 负责创建法线/顶点属性布局、实例矩阵与实例颜色绑定、裁剪平面 UBO 打包，
  * 并支持通过 `createPassVariant` 派生绘制趟变体（如模板 mask / 封口填充趟）。
+ *
+ * **MaterialExtension 契约（冻结）**
+ *
+ * 适用于 `MeshBasicMaterial`、`MeshLambertMaterial`、`MeshStandardMaterial`：
+ * - 扩展由不可变定义 + 每材质运行时 uniform 状态组成；同一材质可叠加多个扩展，按 `priority`
+ *   升序执行（数值越小越先执行，同优先级按注册顺序）。
+ * - 扩展 `name` 在单个材质内唯一；重复添加同名扩展告警并忽略。资源 schema 非法或超限时拒绝整个扩展；
+ *   当前材质不支持的钩子告警并忽略该钩子。
+ * - 钩子以固定签名的 WGSL 函数体形式提供，引擎按扩展名生成唯一函数并注入调用；扩展提供的辅助代码
+ *   不得与引擎公共符号或其他扩展重名。
+ *
+ * 可用钩子：
+ * | 钩子 | 适用材质 | 语义 |
+ * | --- | --- | --- |
+ * | `vertexPosition(localPos: vec3f) -> vec3f` | 全部 | 蒙皮后、实例 / 世界矩阵前的模型空间位置 |
+ * | `vertexNormal(localNormal: vec3f) -> vec3f` | Lambert / Standard | 蒙皮后、法线矩阵前的模型空间法线 |
+ * | `vertexWorldPosition(worldPos: vec3f) -> vec3f` | 全部 | 实例 / 世界矩阵后、投影前的世界空间位置 |
+ * | `fragmentAlbedo(albedo: vec3f) -> vec3f` | 全部 | 线性空间；贴图 / 材质色 / 实例色 / 顶点色合成后、光照前 |
+ * | `fragmentNormal(normalWorld: vec3f) -> vec3f` | Lambert / Standard | 世界空间；法线贴图与背面翻转后、光照前 |
+ * | `fragmentSurface(surface: vec3f) -> vec3f` | Standard | `x=metallic, y=roughness, z=ao`；贴图采样后、光照前 |
+ * | `fragmentAfterLit(color: vec3f) -> vec3f` | 全部 | 线性空间；内置光照 / IBL / lightmap / ambient 后，雾与 `finalizeColor` 前 |
+ * | `fragmentBeforeOutput(output: vec4f) -> vec4f` | 全部 | 雾与 `finalizeColor` 后、最终返回前（最终输出空间，用于 alpha / discard / 最终调整） |
+ *
+ * 扩展资源契约：
+ * - `defines` 为存在性开关（仅支持 `#ifdef` 集合语义）；
+ * - `uniforms` 支持 `f32 / i32 / u32 / vec2 / vec3 / vec4 / mat3 / mat4`（v1 不支持数组），
+ *   合并进 group 3 binding 8 的独立参数 UBO；每材质独立运行时值，CPU 数据保留用于设备丢失恢复；
+ * - `textures` 最多 4 个槽位（binding 9..12，2D / cube），可选独立采样器（binding 13..16）；
+ *   未声明采样器时使用 binding 1 默认采样器；缺失贴图回退默认资源；`colorSpace` 作为元数据进入 `featureKey`，
+ *   引擎不自动解码，扩展 shader 使用公共颜色转换函数处理；
+ * - 扩展不拥有贴图；`clone()` 复制运行时 uniform 状态并共享贴图引用，`createPassVariant()` 保留扩展。
+ *
+ * 已知边界：扩展修改顶点位置或片元 discard 不会改变 `ShadowPass` 的投影几何，也不影响基于 CPU 几何的射线拾取；
+ * `MaterialExtension` 不提供阴影覆盖，需要匹配阴影时请使用 `ShaderMaterial.shadow` 配置。
+ *
+ * **ShaderMaterial 契约（冻结）**
+ *
+ * `ShaderMaterial` 基于本类实现，提供完整的自定义顶点 / 片元 WGSL：
+ * - 配置项：`vertexShader`、`fragmentShader`（WGSL 源码，使用预处理器子集）、`defines`、`uniforms`、
+ *   `textures`、`features` 与继承自 {@link AbstractMaterial} 的渲染状态；
+ * - 绑定与 uniform 布局沿用同一 group 3 槽位契约（0 基础 UBO / 1 默认采样器 / 8 自定义参数 UBO /
+ *   9..12 自定义贴图 / 13..16 自定义采样器）；由 schema 自动生成 WGSL 声明与 BindGroupLayout，
+ *   用户不手写 binding 编号；内置材质专用槽位 2..7 不可用；
+ * - 引擎自动 `#include` `common/binding/basic-ubo`、`common/binding/texture-sampler`，
+ *   `colorOutput: 'engine'` 时自动 `#include` `common/method/tonemap`；保留 WGSL 标识符
+ *   `ubo`、`textureSampler`、`materialParams`（贴图变量名 / `<贴图名>Sampler` 不得冲突）；
+ * - `features.vertex` 支持 `skinning`、`instancing`、`instanceColor`、`vertexColors`、`tangents`、`uv2`；
+ *   `features.fragment` 支持 `fog`、`clipping`、`colorOutput`（`'engine'` / `'raw'`）。引擎按声明追加
+ *   对应 define、填充标准属性 location 占位符，并在几何体不具备对应属性时给出明确校验错误；
+ * - 公共能力通过公共 chunk 接入（裁剪 `common/method/clip-planes`、雾 `common/method/fog`、
+ *   灯光 / 接收阴影 / IBL `common/binding/light-in` / `common/method/calculate-shadow` /
+ *   `common/binding/environment` 等），允许用户自写光照循环或完全替换光照模型；
+ * - `colorOutput: 'engine'` 时引擎按 `MaterialShaderContext` 注入 `OUTPUT_HDR` / `OUTPUT_TONEMAP` /
+ *   `OUTPUT_SRGB` 并提供 `finalizeColor`，用户 shader 调用该 helper 完成色调映射 / 编码；
+ *   `'raw'` 表示不注入输出 define / helper，用户自行负责输出空间，在 HDR / 后处理视口下需自行保证一致性；
+ * - `ShaderMaterial` 不再叠加 `MaterialExtension`（`addExtension` 告警并返回 `null`）；
+ * - 同样遵守 `clone()` / `createPassVariant()` / 设备丢失恢复契约；`passMaterials` 与 `ClipCapComponent`
+ *   可直接配合使用（`ClipCapComponent` 目标材质需开启 `features.fragment.clipping` 并在 shader 中裁剪）；
+ *   顶点位移与片元 discard 默认不改变 `ShadowPass` 投射几何，`Viewport.pick` / `Raycaster` 仍基于 CPU 几何
+ *   （可用 `IntersectorRegistry` 注册自定义 `RayIntersector`）；
+ * - 可选 `shadow` 配置可覆盖阴影投射 shader（自定义顶点位移 / alpha discard 匹配）：仅复用阴影 Pass
+ *   既有绑定组（group 0 阴影矩阵、group 1 骨骼）与几何顶点属性，不能访问材质 group 3 资源；
+ *   未提供时回退标准阴影管线。
+ *
+ * **低层网格材质子类契约（逃生舱）**
+ *
+ * 需要完全自定义网格材质且无法用 `MaterialExtension` / `ShaderMaterial` 表达时，可直接继承本类：
+ * - 材质 UBO 使用 `_materialUboData`（512B 暂存）+ `writeClipPlaneUniformData()` + `writeMaterialUbo()`；
+ *   `initUniformBuffer()` 调用 `initUniformBufferResource()`，`updateMaterialParamsInternal()` 仅在
+ *   `_uniformBufferRes` 存在时整块上传；
+ * - 绑定继续遵守 group 3 冻结槽位：binding 0 基础 UBO、1 默认采样器、2..7 内置贴图、8 扩展 / 自定义 UBO、
+ *   9..12 自定义贴图、13..16 自定义采样器；缺失资源用 `resolveMaterialTextureView` /
+ *   `resolveMaterialDefaultSampler` 回退；需要独立参数 UBO 时复用 `MaterialUniformWriter` 与
+ *   `MaterialBindGroupLayoutBuilder`；
+ * - define 收集使用 `collectClipDefines` / `collectVertexColorDefines` / `collectOutputDefines`；
+ *   扩展相关 define / WGSL / 绑定 / 克隆分别调用 `collectExtensionDefines`、`prepareMaterialExtensionWgsl`、
+ *   `appendExtensionBindGroupEntries`、`cloneExtensionsTo`；
+ * - 影响管线的开关（裁剪有无、顶点色、侧面、颜色空间、扩展变化等）必须进入 `featureKey`；
+ *   uniform 数值更新只调用 `queueUpdateParams()`；
+ * - `clone()` 必须复制全部材质状态、裁剪平面与扩展，创建独立 UBO / BindGroup 并共享贴图；
+ *   `destroy()` 先释放自有资源再调用 `super.destroy()`；`recreate()` 重放额外 GPU 资源后调用 `super.recreate()`。
+ *
+ * 最小实现骨架：
+ * ```ts
+ * class FlatTintMaterial extends AbstractMeshMaterial {
+ *     public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+ *         const defines: string[] = [];
+ *         if (geometry.isSkinned) defines.push('USE_SKINNING');
+ *         if (geometry.isInstanced) defines.push('USE_INSTANCING');
+ *         if (this.fogEnabled) defines.push('USE_FOG');
+ *         this.collectClipDefines(defines);
+ *         this.collectVertexColorDefines(defines, geometry);
+ *         this.collectOutputDefines(defines, context);
+ *         this.collectExtensionDefines(defines);
+ *         return defines;
+ *     }
+ *
+ *     public getShaderCode(geometry: RenderableGeometry, context?: MaterialShaderContext): string {
+ *         this.prepareMaterialExtensionWgsl();
+ *         return ShaderManager.get(
+ *             ['basic/vertex', 'basic/fragment'],
+ *             this.getShaderDefines(geometry, context),
+ *             this._shaderPublic,
+ *         );
+ *     }
+ *
+ *     protected initUniformBuffer(): void { this.initUniformBufferResource(); }
+ *     protected updateMaterialParamsInternal(): void {
+ *         if (!this._uniformBufferRes) return;
+ *         const data = this._materialUboData;
+ *         data.fill(0);
+ *         data[0] = this._albedoColor.r;
+ *         data[1] = this._albedoColor.g;
+ *         data[2] = this._albedoColor.b;
+ *         data[3] = this._opacity;
+ *         this.writeClipPlaneUniformData();
+ *         this.writeMaterialUbo();
+ *     }
+ *     protected setBindGroupEntries(): void {
+ *         this.addBindGroupEntry(
+ *             MATERIAL_BIND_RESOURCE_KIND.UBO,
+ *             GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+ *             { buffer: this._uniformBufferRes!.buffer, offset: 0, size: UNIFORM_BUFFER_SIZE },
+ *         );
+ *         this.addBindGroupEntry(
+ *             MATERIAL_BIND_RESOURCE_KIND.SAMPLER,
+ *             GPUShaderStage.FRAGMENT,
+ *             resolveMaterialDefaultSampler(),
+ *         );
+ *         this.appendExtensionBindGroupEntries();
+ *     }
+ *     // clone(): 复制状态 / 裁剪平面 / 扩展，创建独立 UBO 与 BindGroup 并调用 cloneExtensionsTo()
+ * }
+ * ```
  * @group 材质
  */
 export abstract class AbstractMeshMaterial extends AbstractMaterial {
@@ -104,6 +312,24 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
      */
     protected readonly _materialUboData = new Float32Array(MATERIAL_UBO_FLOATS);
 
+    private readonly _extensionRecords: MaterialExtensionRecord[] = [];
+    private _extensionOrderCounter = 0;
+    private _extensionUniformWriter: Nullable<MaterialUniformWriter> = null;
+    private _extensionCompiledResources: Nullable<CompiledMaterialResourceSchema> = null;
+    private readonly _extensionTextureValues = new Map<string, AbstractTexture | null>();
+    private _extensionUboRes: Nullable<GPUBufferResource> = null;
+    private readonly _extensionSamplerRes = new Map<string, GPUSamplerResource>();
+    private _extensionWgslPrelude = '';
+    private _extensionDefines: string[] = [];
+    private _extensionFeatureSignature = '';
+
+    /**
+     * 当前内置网格材质类别（用于 MaterialExtension 钩子支持校验；由内置材质覆写）。
+     */
+    protected get extensionMaterialKind(): MaterialHookMaterialKind {
+        return 'basic';
+    }
+
     constructor(config: Partial<AbstractMeshMaterialConfig> = {}) {
         super(config);
         this._instanceColorAlpha = config.instanceColorAlpha ?? false;
@@ -130,6 +356,9 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
         this._clipEpsilon = config.clipEpsilon ?? 0;
     }
 
+    /**
+     * 网格材质默认使用三角形列表拓扑；特殊拓扑请继承 `AbstractMaterial` 并返回对应 `TOPOLOGY`。
+     */
     public get topology(): TOPOLOGY {
         return TOPOLOGY.TRIANGLE_LIST;
     }
@@ -366,12 +595,684 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
         return variant;
     }
 
+    /** 当前已挂载扩展名称（按注册顺序）。 */
+    public get extensionNames(): ReadonlyArray<string> {
+        return this._extensionRecords.filter(record => !record.removed).map(record => record.extension.name);
+    }
+
+    /**
+     * 添加材质扩展。
+     *
+     * @remarks
+     * - 重复名称 / 归一化后标识符冲突 / 资源字段或贴图名冲突 / schema 非法时告警并返回 `null`；
+     * - 当前材质不支持的钩子告警并忽略该钩子；
+     * - 成功后会重建扩展 WGSL 与资源布局，并使 `featureKey` / BindGroupLayout 失效。
+     * @param extension 扩展定义（挂载后视为不可变）
+     * @returns 扩展操作句柄；失败返回 `null`
+     */
+    public addExtension<TState = unknown>(extension: MaterialExtension<TState>): MaterialExtensionHandle<TState> | null {
+        const record = this._createExtensionRecord(extension as MaterialExtension<any>);
+        if (!record) return null;
+        this._extensionRecords.push(record);
+        this._rebuildExtensionCaches();
+        this._notifyExtensionAttach(record);
+        return record.handle as MaterialExtensionHandle<TState>;
+    }
+
+    /** 按名称移除已挂载扩展；找到并移除返回 `true`。 */
+    public removeExtension(name: string): boolean {
+        const record = this._findExtensionRecord(name);
+        if (!record) return false;
+        record.removed = true;
+        const index = this._extensionRecords.indexOf(record);
+        if (index !== -1) this._extensionRecords.splice(index, 1);
+        this._notifyExtensionDetach(record);
+        this._rebuildExtensionCaches();
+        return true;
+    }
+
+    /** 按名称获取扩展操作句柄；不存在返回 `null`。 */
+    public getExtension<TState = unknown>(name: string): MaterialExtensionHandle<TState> | null {
+        const record = this._findExtensionRecord(name);
+        return record ? record.handle as MaterialExtensionHandle<TState> : null;
+    }
+
+    /** 将扩展 define 追加到着色器 define 列表（内置材质 `_collectDefines` 调用）。 */
+    protected collectExtensionDefines(defines: string[]): void {
+        for (const define of this._extensionDefines) {
+            defines.push(define);
+        }
+    }
+
+    /** 将扩展 WGSL 前置代码写入 ShaderPublic 占位符（内置材质 `getShaderCode` 在编译前调用）。 */
+    protected prepareMaterialExtensionWgsl(): void {
+        this._shaderPublic.set(MATERIAL_EXTENSION_WGSL_PLACEHOLDER_KEY, this._extensionWgslPrelude);
+    }
+
+    /**
+     * 将扩展资源绑定项追加到当前模板的 BindGroup 布局与条目。
+     *
+     * @remarks
+     * 低层网格子类若希望支持 `MaterialExtension`，必须在 `setBindGroupEntries()` 写完基础绑定后调用本方法，
+     * 并在 define / shader / clone 流程中配套调用 `collectExtensionDefines()`、
+     * `prepareMaterialExtensionWgsl()` 与 `cloneExtensionsTo()`。
+     */
+    protected appendExtensionBindGroupEntries(): void {
+        if (this._extensionRecords.length === 0 || !this._extensionCompiledResources) return;
+        const compiled = this._extensionCompiledResources;
+        const uboRes = this._ensureExtensionUboResource();
+        if (uboRes && this._extensionUniformWriter) {
+            this.addBindGroupEntryAt(
+                MATERIAL_BINDING_SLOT.EXTENSION_UBO,
+                MATERIAL_BIND_RESOURCE_KIND.UBO,
+                GPUShaderStage.VERTEX | GPUShaderStage.FRAGMENT,
+                { buffer: uboRes.buffer, offset: 0, size: this._extensionUniformWriter.layout.size }
+            );
+        }
+        for (const slot of compiled.textures) {
+            const texture = this._extensionTextureValues.has(slot.name)
+                ? this._extensionTextureValues.get(slot.name) ?? null
+                : slot.texture ?? null;
+            const view = resolveMaterialTextureView({ kind: slot.kind, texture });
+            this.addBindGroupEntryAt(
+                slot.binding,
+                slot.kind === 'cube' ? MATERIAL_BIND_RESOURCE_KIND.TEXTURE_CUBE : MATERIAL_BIND_RESOURCE_KIND.TEXTURE_2D,
+                GPUShaderStage.FRAGMENT,
+                view,
+                { viewDimension: slot.kind === 'cube' ? VIEW_DIMENSION.CUBE : VIEW_DIMENSION.TWO_D }
+            );
+            if (slot.hasCustomSampler) {
+                const samplerRes = this._ensureExtensionSamplerResource(slot);
+                this.addBindGroupEntryAt(
+                    slot.samplerBinding,
+                    MATERIAL_BIND_RESOURCE_KIND.SAMPLER,
+                    GPUShaderStage.FRAGMENT,
+                    samplerRes.sampler,
+                    { samplerType: slot.samplerType }
+                );
+            }
+        }
+    }
+
+    /**
+     * 将本材质的扩展定义、状态与运行时值（uniform / 贴图引用）复制到目标材质。
+     *
+     * @remarks
+     * 低层网格子类的 `clone()` 必须调用本方法，保证 `createPassVariant()` 与 `passMaterials` 保留扩展。
+     */
+    protected cloneExtensionsTo(target: AbstractMeshMaterial): void {
+        const sourceRecords = this._extensionRecords.filter(record => !record.removed);
+        if (sourceRecords.length === 0) return;
+        const clonedRecords: MaterialExtensionRecord[] = [];
+        for (const source of sourceRecords) {
+            let clonedState: unknown;
+            try {
+                clonedState = source.extension.cloneState
+                    ? source.extension.cloneState(source.state)
+                    : source.state;
+            } catch (error) {
+                console.warn(`[MaterialExtension] 扩展 "${source.extension.name}" cloneState 失败，将共享原状态`, error);
+                clonedState = source.state;
+            }
+            const record = target._createExtensionRecord(source.extension, { value: clonedState }, source);
+            if (!record) continue;
+            target._extensionRecords.push(record);
+            clonedRecords.push(record);
+        }
+        target._rebuildExtensionCaches();
+        if (this._extensionUniformWriter && target._extensionUniformWriter) {
+            for (const field of this._extensionUniformWriter.layout.fields) {
+                if (target._extensionUniformWriter.layout.fieldMap.has(field.name)) {
+                    target._extensionUniformWriter.set(field.name, this._extensionUniformWriter.get(field.name) as MaterialUniformInput);
+                }
+            }
+        }
+        for (const [name, texture] of this._extensionTextureValues) {
+            if (target._extensionTextureValues.has(name)) {
+                target._extensionTextureValues.set(name, texture);
+            }
+        }
+        for (const record of clonedRecords) {
+            target._notifyExtensionAttach(record);
+        }
+        target.invalidateBindGroup();
+    }
+
+    private _findExtensionRecord(name: string): MaterialExtensionRecord | null {
+        for (const record of this._extensionRecords) {
+            if (!record.removed && record.extension.name === name) return record;
+        }
+        return null;
+    }
+
+    private static _compareExtensionRecords(a: MaterialExtensionRecord, b: MaterialExtensionRecord): number {
+        if (a.priority !== b.priority) return a.priority - b.priority;
+        return a.order - b.order;
+    }
+
+    private static _hashText(text: string): string {
+        let hash = 0x811c9dc5;
+        for (let i = 0; i < text.length; i++) {
+            hash ^= text.charCodeAt(i);
+            hash = Math.imul(hash, 16777619);
+        }
+        return (hash >>> 0).toString(16);
+    }
+
+    private static _buildMergedExtensionResourceSchema(
+        records: ReadonlyArray<MaterialExtensionRecord>
+    ): MaterialResourceSchema {
+        const uniforms: Record<string, MaterialUniformFieldDecl> = {};
+        const textures: Record<string, MaterialTextureDecl> = {};
+        for (const record of records) {
+            const ext = record.extension;
+            if (ext.uniforms) {
+                for (const key of Object.keys(ext.uniforms)) {
+                    uniforms[key] = ext.uniforms[key];
+                }
+            }
+            if (ext.textures) {
+                for (const key of Object.keys(ext.textures)) {
+                    textures[key] = ext.textures[key];
+                }
+            }
+        }
+        return { uniforms, textures };
+    }
+
+    private _createExtensionRecord(
+        extension: MaterialExtension<any>,
+        stateOverride?: { value: unknown },
+        sourceRecord?: MaterialExtensionRecord
+    ): MaterialExtensionRecord | null {
+        if (!extension || typeof extension !== 'object') {
+            console.warn(`[MaterialExtension] 材质 ${this.name} 收到无效扩展定义`);
+            return null;
+        }
+        if (typeof extension.name !== 'string' || extension.name.trim().length === 0) {
+            console.warn(`[MaterialExtension] 材质 ${this.name} 的扩展缺少有效 name`);
+            return null;
+        }
+        const safeName = sourceRecord ? sourceRecord.safeName : sanitizeMaterialExtensionName(extension.name);
+        const activeRecords = this._extensionRecords.filter(record => !record.removed);
+        for (const existing of activeRecords) {
+            if (existing.extension.name === extension.name || existing.safeName === safeName) {
+                console.warn(
+                    `[MaterialExtension] 材质 ${this.name} 已存在扩展 "${extension.name}"` +
+                    (existing.extension.name !== extension.name ? `（名称归一化标识符 "${safeName}" 冲突）` : '') +
+                    '，已忽略'
+                );
+                return null;
+            }
+        }
+        let priority: number;
+        if (sourceRecord) {
+            priority = sourceRecord.priority;
+        } else {
+            const rawPriority = extension.priority ?? 0;
+            if (!Number.isFinite(rawPriority)) {
+                console.warn(`[MaterialExtension] 扩展 "${extension.name}" 的 priority 非法，按 0 处理`);
+                priority = 0;
+            } else {
+                priority = rawPriority;
+            }
+        }
+        const uniformFields = sourceRecord
+            ? sourceRecord.uniformFields.slice()
+            : Object.keys(extension.uniforms ?? {});
+        const textureNames = sourceRecord
+            ? sourceRecord.textureNames.slice()
+            : Object.keys(extension.textures ?? {});
+        for (const existing of activeRecords) {
+            for (const field of uniformFields) {
+                if (existing.uniformFields.indexOf(field) !== -1) {
+                    console.warn(
+                        `[MaterialExtension] 扩展 "${extension.name}" 的 uniform 字段 "${field}" ` +
+                        `与扩展 "${existing.extension.name}" 冲突，已拒绝`
+                    );
+                    return null;
+                }
+            }
+            for (const textureName of textureNames) {
+                if (existing.textureNames.indexOf(textureName) !== -1) {
+                    console.warn(
+                        `[MaterialExtension] 扩展 "${extension.name}" 的贴图 "${textureName}" ` +
+                        `与扩展 "${existing.extension.name}" 冲突，已拒绝`
+                    );
+                    return null;
+                }
+            }
+        }
+
+        let vertexHooks: MaterialExtensionHookRecord<MaterialVertexHookName>[];
+        let fragmentHooks: MaterialExtensionHookRecord<MaterialFragmentHookName>[];
+        let defines: string[];
+        if (sourceRecord) {
+            vertexHooks = sourceRecord.vertexHooks.slice();
+            fragmentHooks = sourceRecord.fragmentHooks.slice();
+            defines = sourceRecord.defines.slice();
+        } else {
+            vertexHooks = [];
+            const rawVertex = extension.vertex as Record<string, unknown> | undefined;
+            if (rawVertex) {
+                for (const key of Object.keys(rawVertex)) {
+                    if ((MATERIAL_VERTEX_HOOK_NAMES as readonly string[]).indexOf(key) === -1) {
+                        console.warn(`[MaterialExtension] 扩展 "${extension.name}" 声明了未知顶点钩子 "${key}"，已忽略`);
+                        continue;
+                    }
+                    const hookName = key as MaterialVertexHookName;
+                    if (MATERIAL_HOOKS[hookName].materials.indexOf(this.extensionMaterialKind) === -1) {
+                        console.warn(
+                            `[MaterialExtension] 材质 ${this.name}（${this.extensionMaterialKind}）` +
+                            `不支持顶点钩子 "${hookName}"，已忽略`
+                        );
+                        continue;
+                    }
+                    const body = rawVertex[key];
+                    if (typeof body !== 'string' || body.trim().length === 0) {
+                        console.warn(`[MaterialExtension] 扩展 "${extension.name}" 的顶点钩子 "${hookName}" 缺少函数体，已忽略`);
+                        continue;
+                    }
+                    vertexHooks.push({ name: hookName, body });
+                }
+            }
+            fragmentHooks = [];
+            const rawFragment = extension.fragment as Record<string, unknown> | undefined;
+            if (rawFragment) {
+                for (const key of Object.keys(rawFragment)) {
+                    if ((MATERIAL_FRAGMENT_HOOK_NAMES as readonly string[]).indexOf(key) === -1) {
+                        console.warn(`[MaterialExtension] 扩展 "${extension.name}" 声明了未知片元钩子 "${key}"，已忽略`);
+                        continue;
+                    }
+                    const hookName = key as MaterialFragmentHookName;
+                    if (MATERIAL_HOOKS[hookName].materials.indexOf(this.extensionMaterialKind) === -1) {
+                        console.warn(
+                            `[MaterialExtension] 材质 ${this.name}（${this.extensionMaterialKind}）` +
+                            `不支持片元钩子 "${hookName}"，已忽略`
+                        );
+                        continue;
+                    }
+                    const body = rawFragment[key];
+                    if (typeof body !== 'string' || body.trim().length === 0) {
+                        console.warn(`[MaterialExtension] 扩展 "${extension.name}" 的片元钩子 "${hookName}" 缺少函数体，已忽略`);
+                        continue;
+                    }
+                    fragmentHooks.push({ name: hookName, body });
+                }
+            }
+            defines = [];
+            if (extension.defines) {
+                for (const define of extension.defines) {
+                    if (typeof define === 'string' && /^[A-Za-z_][A-Za-z0-9_]*$/.test(define)) {
+                        defines.push(define);
+                    } else {
+                        console.warn(`[MaterialExtension] 扩展 "${extension.name}" 的 define "${String(define)}" 非法，已忽略`);
+                    }
+                }
+            }
+        }
+
+        const record: MaterialExtensionRecord = {
+            extension,
+            safeName,
+            priority,
+            order: this._extensionOrderCounter,
+            uniformFields,
+            textureNames,
+            defines,
+            vertexHooks,
+            fragmentHooks,
+            state: undefined,
+            handle: null as unknown as MaterialExtensionHandle<any>,
+            removed: false,
+        };
+        try {
+            const candidates = activeRecords.concat([record]).sort(AbstractMeshMaterial._compareExtensionRecords);
+            compileMaterialResourceSchema(AbstractMeshMaterial._buildMergedExtensionResourceSchema(candidates));
+        } catch (error) {
+            console.warn(`[MaterialExtension] 材质 ${this.name} 扩展 "${extension.name}" 资源 schema 非法，已拒绝`, error);
+            return null;
+        }
+
+        let state: unknown;
+        if (stateOverride) {
+            state = stateOverride.value;
+        } else if (typeof extension.createState === 'function') {
+            try {
+                state = extension.createState();
+            } catch (error) {
+                console.warn(`[MaterialExtension] 扩展 "${extension.name}" createState 失败`, error);
+                return null;
+            }
+        }
+        record.state = state;
+        record.handle = this._createExtensionHandle(record);
+        this._extensionOrderCounter = record.order + 1;
+        return record;
+    }
+
+    private _createExtensionHandle(record: MaterialExtensionRecord): MaterialExtensionHandle<any> {
+        const material = this;
+        const handle: MaterialExtensionHandle<any> = {
+            name: record.extension.name,
+            priority: record.priority,
+            get state(): unknown {
+                return record.state;
+            },
+            setUniform(name: string, value: MaterialUniformInput): typeof handle {
+                material._setExtensionUniform(record, name, value);
+                return handle;
+            },
+            getUniform(name: string): number | number[] {
+                return material._getExtensionUniform(record, name);
+            },
+            setTexture(name: string, texture: Nullable<AbstractTexture>): typeof handle {
+                material._setExtensionTexture(record, name, texture);
+                return handle;
+            },
+            getTexture(name: string): Nullable<AbstractTexture> {
+                return material._getExtensionTexture(record, name);
+            },
+            remove(): boolean {
+                return material.removeExtension(record.extension.name);
+            },
+        };
+        return handle;
+    }
+
+    private _assertExtensionRecordActive(record: MaterialExtensionRecord): void {
+        if (record.removed || this._extensionRecords.indexOf(record) === -1) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 已从材质 ${this.name} 移除`);
+        }
+    }
+
+    private _setExtensionUniform(record: MaterialExtensionRecord, name: string, value: MaterialUniformInput): void {
+        this._assertExtensionRecordActive(record);
+        if (record.uniformFields.indexOf(name) === -1) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 未声明 uniform 字段 "${name}"`);
+        }
+        if (!this._extensionUniformWriter) {
+            throw new Error(`[MaterialExtension] 材质 ${this.name} 当前没有扩展 uniform 缓冲`);
+        }
+        this._extensionUniformWriter.set(name, value);
+        this._writeExtensionUniformData();
+    }
+
+    private _getExtensionUniform(record: MaterialExtensionRecord, name: string): number | number[] {
+        this._assertExtensionRecordActive(record);
+        if (record.uniformFields.indexOf(name) === -1) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 未声明 uniform 字段 "${name}"`);
+        }
+        if (!this._extensionUniformWriter) {
+            throw new Error(`[MaterialExtension] 材质 ${this.name} 当前没有扩展 uniform 缓冲`);
+        }
+        return this._extensionUniformWriter.get(name);
+    }
+
+    private _setExtensionTexture(record: MaterialExtensionRecord, name: string, texture: Nullable<AbstractTexture>): void {
+        this._assertExtensionRecordActive(record);
+        if (record.textureNames.indexOf(name) === -1 || !this._extensionCompiledResources?.textureMap.has(name)) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 未声明贴图 "${name}"`);
+        }
+        const next = texture ?? null;
+        if (next !== null && (typeof next !== 'object' || typeof next.getView !== 'function')) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 贴图 "${name}" 的 texture 不是可用的 AbstractTexture`);
+        }
+        this._extensionTextureValues.set(name, next);
+        this.invalidateBindGroup();
+    }
+
+    private _getExtensionTexture(record: MaterialExtensionRecord, name: string): Nullable<AbstractTexture> {
+        this._assertExtensionRecordActive(record);
+        if (record.textureNames.indexOf(name) === -1) {
+            throw new Error(`[MaterialExtension] 扩展 "${record.extension.name}" 未声明贴图 "${name}"`);
+        }
+        return this._extensionTextureValues.get(name) ?? null;
+    }
+
+    private _notifyExtensionAttach(record: MaterialExtensionRecord): void {
+        const callback = record.extension.onAttach;
+        if (!callback) return;
+        const context: MaterialExtensionLifecycleContext = { material: this };
+        try {
+            callback(record.state, context);
+        } catch (error) {
+            console.warn(`[MaterialExtension] 扩展 "${record.extension.name}" onAttach 失败`, error);
+        }
+    }
+
+    private _notifyExtensionDetach(record: MaterialExtensionRecord): void {
+        const callback = record.extension.onDetach;
+        if (!callback) return;
+        const context: MaterialExtensionLifecycleContext = { material: this };
+        try {
+            callback(record.state, context);
+        } catch (error) {
+            console.warn(`[MaterialExtension] 扩展 "${record.extension.name}" onDetach 失败`, error);
+        }
+    }
+
+    private _buildExtensionWgslPrelude(
+        records: ReadonlyArray<MaterialExtensionRecord>,
+        compiled: CompiledMaterialResourceSchema
+    ): string {
+        const blocks: string[] = [];
+        const resourceWgsl = generateMaterialResourceWgsl(compiled, {
+            structName: MATERIAL_EXTENSION_UBO_STRUCT_NAME,
+            variableName: MATERIAL_EXTENSION_UBO_VARIABLE_NAME,
+        });
+        if (resourceWgsl) blocks.push(resourceWgsl);
+
+        for (const record of records) {
+            const globals = record.extension.globals?.trim();
+            if (globals) {
+                blocks.push(`// material extension globals: ${record.extension.name}\n${globals}`);
+            }
+        }
+        for (const record of records) {
+            for (const hook of record.vertexHooks) {
+                const contract = MATERIAL_HOOKS[hook.name];
+                const fnName = getMaterialExtensionHookFunctionName(record.safeName, hook.name);
+                blocks.push(
+                    `fn ${fnName}(${contract.paramName}: ${contract.paramType}) -> ${contract.returnType} {\n` +
+                    `${hook.body}\n}`
+                );
+            }
+            for (const hook of record.fragmentHooks) {
+                const contract = MATERIAL_HOOKS[hook.name];
+                const fnName = getMaterialExtensionHookFunctionName(record.safeName, hook.name);
+                blocks.push(
+                    `fn ${fnName}(${contract.paramName}: ${contract.paramType}) -> ${contract.returnType} {\n` +
+                    `${hook.body}\n}`
+                );
+            }
+        }
+        for (const hookName of MATERIAL_HOOK_NAMES) {
+            const contract = MATERIAL_HOOKS[hookName];
+            const callers: string[] = [];
+            for (const record of records) {
+                const hasHook = record.vertexHooks.some(hook => hook.name === hookName)
+                    || record.fragmentHooks.some(hook => hook.name === hookName);
+                if (hasHook) {
+                    callers.push(getMaterialExtensionHookFunctionName(record.safeName, hookName));
+                }
+            }
+            if (callers.length === 0) continue;
+            const lines = [
+                `fn ${contract.functionName}(${contract.paramName}: ${contract.paramType}) -> ${contract.returnType} {`,
+                `  var result = ${contract.paramName};`,
+                ...callers.map(fnName => `  result = ${fnName}(result);`),
+                '  return result;',
+                '}',
+            ];
+            blocks.push(lines.join('\n'));
+        }
+        return blocks.join('\n\n');
+    }
+
+    private _collectExtensionDefinesFrom(records: ReadonlyArray<MaterialExtensionRecord>): string[] {
+        const out: string[] = [];
+        const push = (define: string): void => {
+            if (out.indexOf(define) === -1) out.push(define);
+        };
+        for (const record of records) {
+            for (const define of record.defines) push(define);
+        }
+        for (const hookName of MATERIAL_HOOK_NAMES) {
+            const used = records.some(record =>
+                record.vertexHooks.some(hook => hook.name === hookName)
+                || record.fragmentHooks.some(hook => hook.name === hookName)
+            );
+            if (used) push(MATERIAL_HOOKS[hookName].define);
+        }
+        return out;
+    }
+
+    private _rebuildExtensionCaches(): void {
+        const sorted = this._extensionRecords
+            .filter(record => !record.removed)
+            .slice()
+            .sort(AbstractMeshMaterial._compareExtensionRecords);
+        if (sorted.length === 0) {
+            this._releaseExtensionGpuResources();
+            this._extensionUniformWriter = null;
+            this._extensionCompiledResources = null;
+            this._extensionTextureValues.clear();
+            this._extensionWgslPrelude = '';
+            this._extensionDefines = [];
+            this._extensionFeatureSignature = '';
+            this.invalidateBindGroupLayout();
+            this.invalidateFeatureKey();
+            return;
+        }
+        const compiled = compileMaterialResourceSchema(
+            AbstractMeshMaterial._buildMergedExtensionResourceSchema(sorted)
+        );
+
+        const oldWriter = this._extensionUniformWriter;
+        const oldUniformValues = new Map<string, number | number[]>();
+        if (oldWriter) {
+            for (const field of oldWriter.layout.fields) {
+                oldUniformValues.set(field.name, oldWriter.get(field.name));
+            }
+        }
+        const writer = new MaterialUniformWriter(compiled.uniforms);
+        for (const [name, value] of oldUniformValues) {
+            if (writer.layout.fieldMap.has(name)) {
+                writer.set(name, value as MaterialUniformInput);
+            }
+        }
+
+        const newTextureValues = new Map<string, AbstractTexture | null>();
+        for (const slot of compiled.textures) {
+            if (this._extensionTextureValues.has(slot.name)) {
+                newTextureValues.set(slot.name, this._extensionTextureValues.get(slot.name) ?? null);
+            } else {
+                newTextureValues.set(slot.name, slot.texture ?? null);
+            }
+        }
+
+        const prelude = this._buildExtensionWgslPrelude(sorted, compiled);
+        const defines = this._collectExtensionDefinesFrom(sorted);
+
+        this._releaseExtensionGpuResources();
+        this._extensionCompiledResources = compiled;
+        this._extensionUniformWriter = writer;
+        this._extensionTextureValues.clear();
+        for (const [name, texture] of newTextureValues) {
+            this._extensionTextureValues.set(name, texture);
+        }
+        this._extensionWgslPrelude = prelude;
+        this._extensionDefines = defines;
+        const signatureSource = `${this.extensionMaterialKind}|${compiled.signature}|${defines.join(',')}|${prelude}`;
+        this._extensionFeatureSignature = `${sorted.length}:${AbstractMeshMaterial._hashText(signatureSource)}`;
+        this.invalidateBindGroupLayout();
+        this.invalidateFeatureKey();
+    }
+
+    private _ensureExtensionUboResource(): GPUBufferResource | null {
+        const writer = this._extensionUniformWriter;
+        if (!writer || writer.layout.size === 0) return null;
+        if (!this._extensionUboRes) {
+            this._extensionUboRes = new GPUBufferResource({
+                size: writer.layout.size,
+                usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST,
+            });
+            this._extensionUboRes.write(writer.data, 0);
+        }
+        return this._extensionUboRes;
+    }
+
+    private _writeExtensionUniformData(): void {
+        if (this._extensionUboRes && this._extensionUniformWriter) {
+            this._extensionUboRes.write(this._extensionUniformWriter.data, 0);
+        }
+    }
+
+    private _ensureExtensionSamplerResource(slot: MaterialTextureSlotLayout): GPUSamplerResource {
+        let resource = this._extensionSamplerRes.get(slot.name);
+        if (!resource) {
+            if (!slot.samplerDescriptor) {
+                throw new Error(`[MaterialExtension] 贴图 "${slot.name}" 缺少采样器描述`);
+            }
+            resource = createMaterialSamplerResource(slot.samplerDescriptor);
+            this._extensionSamplerRes.set(slot.name, resource);
+        }
+        return resource;
+    }
+
+    private _releaseExtensionGpuResources(): void {
+        if (this._extensionUboRes) {
+            ResourceManager.instance.release(this._extensionUboRes);
+            this._extensionUboRes = null;
+        }
+        for (const resource of this._extensionSamplerRes.values()) {
+            ResourceManager.instance.release(resource);
+        }
+        this._extensionSamplerRes.clear();
+    }
+
+    /**
+     * 设备丢失恢复：基础材质资源重建后，重新创建扩展 UBO 并回放当前扩展 uniform 数据。
+     */
+    public recreate(): void {
+        super.recreate();
+        if (this._extensionUboRes) {
+            this._extensionUboRes.recreate();
+            this._writeExtensionUniformData();
+        }
+    }
+
+    /** 销毁：先通知剩余扩展 detach 并释放扩展 UBO / 采样器资源与扩展记录，再调用基类销毁。 */
+    public destroy(): void {
+        for (const record of this._extensionRecords) {
+            if (record.removed) continue;
+            record.removed = true;
+            this._notifyExtensionDetach(record);
+        }
+        this._releaseExtensionGpuResources();
+        this._extensionRecords.length = 0;
+        this._extensionUniformWriter = null;
+        this._extensionCompiledResources = null;
+        this._extensionTextureValues.clear();
+        this._extensionWgslPrelude = '';
+        this._extensionDefines = [];
+        this._extensionFeatureSignature = '';
+        super.destroy();
+    }
+
+    /**
+     * 追加网格专属管线特征（实例色 alpha、裁剪开关、顶点色开关、扩展签名）。
+     * 子类覆盖时应先调用 `super.computeFeatureKey()`，再追加自己的管线相关因素。
+     */
     protected computeFeatureKey(): string {
         const clip = `${this.hasWorldClipPlanes ? 1 : 0}${this.hasLocalClipPlanes ? 1 : 0}`;
-        return `${super.computeFeatureKey()}:ica:${this._instanceColorAlpha ? 1 : 0}` +
+        const base = `${super.computeFeatureKey()}:ica:${this._instanceColorAlpha ? 1 : 0}` +
             `:clip:${clip}` +
             `:vc:${this._vertexColors ? 1 : 0}` +
             `:vca:${this._vertexColorAlpha ? 1 : 0}`;
+        if (this._extensionRecords.length === 0 || !this._extensionFeatureSignature) return base;
+        return `${base}:ext:${this._extensionFeatureSignature}`;
     }
 
 }

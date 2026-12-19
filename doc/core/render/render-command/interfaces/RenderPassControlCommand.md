@@ -6,7 +6,7 @@
 
 # Interface: RenderPassControlCommand
 
-Defined in: [src/core/render/render-command.ts:67](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L67)
+Defined in: [src/core/render/render-command.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L83)
 
 RenderPass 控制命令（开始 / 结束 / 深度清屏）。
 
@@ -16,7 +16,7 @@ RenderPass 控制命令（开始 / 结束 / 深度清屏）。
 
 > **desc**: [`RenderPassDesc`](RenderPassDesc.md)
 
-Defined in: [src/core/render/render-command.ts:70](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L70)
+Defined in: [src/core/render/render-command.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L86)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command.ts:70](https://github.com/mrjordia/l
 
 > `optional` **isOfflinePass?**: `boolean`
 
-Defined in: [src/core/render/render-command.ts:72](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L72)
+Defined in: [src/core/render/render-command.ts:88](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L88)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/render-command.ts:72](https://github.com/mrjordia/l
 
 > **passPriority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/render/render-command.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L69)
+Defined in: [src/core/render/render-command.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L85)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/render-command.ts:69](https://github.com/mrjordia/l
 
 > **type**: [`BEGIN_RENDER_PASS`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#begin_render_pass) \| [`END_RENDER_PASS`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#end_render_pass) \| [`CLEAR_DEPTH`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#clear_depth)
 
-Defined in: [src/core/render/render-command.ts:68](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L68)
+Defined in: [src/core/render/render-command.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L84)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/core/render/render-command.ts:68](https://github.com/mrjordia/l
 
 > **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/render/render-command.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L71)
+Defined in: [src/core/render/render-command.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L87)

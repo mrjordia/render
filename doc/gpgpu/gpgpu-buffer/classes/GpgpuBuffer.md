@@ -6,7 +6,7 @@
 
 # Class: GpgpuBuffer
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L51)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L51)
 
 通用计算缓冲（CPU 后备 + GPU storage 缓冲）。
 
@@ -31,7 +31,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:51](https://github.com/mrjordia/luli.js/b
 
 > **new GpgpuBuffer**(`config`): `GpgpuBuffer`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L64)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L64)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:64](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **id**: `string`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L52)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L52)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:52](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L53)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L53)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:53](https://github.com/mrjordia/luli.js/b
 
 > `readonly` **stride**: `number`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L54)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L54)
 
 ## Accessors
 
@@ -75,7 +75,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:54](https://github.com/mrjordia/luli.js/b
 
 > **get** **byteLength**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L96)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L96)
 
 缓冲总字节数
 
@@ -91,7 +91,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:96](https://github.com/mrjordia/luli.js/b
 
 > **get** **bytes**(): `Uint8Array`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:101](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L101)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L101)
 
 CPU 后备数组（只读语义；供调试与 CPU 参考实现读取，修改请走 `write`）
 
@@ -107,7 +107,7 @@ CPU 后备数组（只读语义；供调试与 CPU 参考实现读取，修改�
 
 > **get** **capacity**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:91](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L91)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L91)
 
 容量（元素个数）
 
@@ -123,7 +123,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:91](https://github.com/mrjordia/luli.js/b
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L106)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L106)
 
 是否已销毁
 
@@ -139,7 +139,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:106](https://github.com/mrjordia/luli.js/
 
 > **get** **gpuBuffer**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<`GPUBuffer`\>
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:111](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L111)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:111](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L111)
 
 底层 GPUBuffer（惰性创建；销毁后为 null）
 
@@ -155,7 +155,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:111](https://github.com/mrjordia/luli.js/
 
 > **get** **revision**(): `number`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:118](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L118)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:118](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L118)
 
 资源版本号：底层 GPUBuffer 变化即自增
 
@@ -169,7 +169,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:118](https://github.com/mrjordia/luli.js/
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:199](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L199)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:199](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L199)
 
 #### Returns
 
@@ -181,7 +181,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:199](https://github.com/mrjordia/luli.js/
 
 > **getSource**(): [`DynamicVertexInputSource`](../../../geometry/vertex-input-bundle/interfaces/DynamicVertexInputSource.md)
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:128](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L128)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:128](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L128)
 
 顶点输入源（扩容 / 设备恢复后始终返回最新缓冲）
 
@@ -195,7 +195,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:128](https://github.com/mrjordia/luli.js/
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:192](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L192)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:192](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L192)
 
 手动重建底层缓冲并整块回放后备数据（设备丢失恢复由 ResourceManager 统一驱动）
 
@@ -209,7 +209,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:192](https://github.com/mrjordia/luli.js/
 
 > **reserve**(`minCapacity`): `void`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:170](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L170)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L170)
 
 确保容量不小于 `minCapacity`；不足时按 2 倍增长。
 扩容保留已有数据；若 GPU 缓冲已创建，则立即按新容量重建（布局不变，管线无需重建）。
@@ -230,7 +230,7 @@ Defined in: [src/gpgpu/gpgpu-buffer.ts:170](https://github.com/mrjordia/luli.js/
 
 > **write**(`data`, `elementOffset?`): `void`
 
-Defined in: [src/gpgpu/gpgpu-buffer.ts:137](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-buffer.ts#L137)
+Defined in: [src/gpgpu/gpgpu-buffer.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-buffer.ts#L137)
 
 写入一段数据。
 

@@ -6,7 +6,7 @@
 
 # Interface: RGCompileDiagnostics
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:149](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L149)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:149](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L149)
 
 编译诊断。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:149](https://github.com/m
 
 > **culledPasses**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:155](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L155)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:155](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L155)
 
 被裁剪的 Pass（禁用 + 不可达，按声明顺序）。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:155](https://github.com/m
 
 > **culledResources**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:161](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L161)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L161)
 
 被裁剪的资源。
 
@@ -36,7 +36,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:161](https://github.com/m
 
 > **disabledPasses**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:157](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L157)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:157](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L157)
 
 仅因 `enabled === false` 被裁剪的 Pass。
 
@@ -46,7 +46,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:157](https://github.com/m
 
 > **executedPasses**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:153](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L153)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:153](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L153)
 
 实际执行的 Pass 数。
 
@@ -56,7 +56,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:153](https://github.com/m
 
 > **peakTransientBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:165](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L165)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L165)
 
 按生命周期区间计算的瞬态峰值字节（别名前的下界）。
 
@@ -66,7 +66,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:165](https://github.com/m
 
 > **totalPasses**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:151](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L151)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:151](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L151)
 
 声明的 Pass 总数（含被裁剪）。
 
@@ -76,7 +76,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:151](https://github.com/m
 
 > **transientBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:163](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L163)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:163](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L163)
 
 全部瞬态资源字节合计（不做别名）。
 
@@ -86,7 +86,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:163](https://github.com/m
 
 > **unreachablePasses**: `string`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:159](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L159)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L159)
 
 仅因不可达（没有任何存活消费者）被裁剪的 Pass。
 
@@ -96,7 +96,7 @@ Defined in: [src/core/frame-graph/frame-graph-types.ts:159](https://github.com/m
 
 > **writeConflicts**: `object`[]
 
-Defined in: [src/core/frame-graph/frame-graph-types.ts:167](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-types.ts#L167)
+Defined in: [src/core/frame-graph/frame-graph-types.ts:167](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-types.ts#L167)
 
 同资源多写入者的冲突记录。
 

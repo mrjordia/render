@@ -6,7 +6,7 @@
 
 # Enumeration: FILTER\_MODE
 
-Defined in: [src/constant.ts:636](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L636)
+Defined in: [src/constant.ts:702](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L702)
 
 过滤模式（线性 / 最近邻）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:636](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LINEAR**: `"linear"`
 
-Defined in: [src/constant.ts:637](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L637)
+Defined in: [src/constant.ts:703](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L703)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:637](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **NEAREST**: `"nearest"`
 
-Defined in: [src/constant.ts:638](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L638)
+Defined in: [src/constant.ts:704](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L704)

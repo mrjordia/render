@@ -6,7 +6,7 @@
 
 # Enumeration: CULL\_MODE
 
-Defined in: [src/constant.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L64)
+Defined in: [src/constant.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L64)
 
 面剔除模式：剔除正面 / 剔除背面 / 不剔除（双面）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3
 
 > **BACK**: `"back"`
 
-Defined in: [src/constant.ts:66](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L66)
+Defined in: [src/constant.ts:66](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L66)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:66](https://github.com/mrjordia/luli.js/blob/2775e3
 
 > **FRONT**: `"front"`
 
-Defined in: [src/constant.ts:65](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L65)
+Defined in: [src/constant.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L65)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:65](https://github.com/mrjordia/luli.js/blob/2775e3
 
 > **NONE**: `"none"`
 
-Defined in: [src/constant.ts:67](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L67)
+Defined in: [src/constant.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L67)

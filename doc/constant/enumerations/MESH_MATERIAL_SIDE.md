@@ -6,7 +6,7 @@
 
 # Enumeration: MESH\_MATERIAL\_SIDE
 
-Defined in: [src/constant.ts:118](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L118)
+Defined in: [src/constant.ts:118](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L118)
 
 网格材质的渲染面朝向（映射自 [CULL\_MODE](CULL_MODE.md)）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:118](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BACK**: `"back"`
 
-Defined in: [src/constant.ts:120](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L120)
+Defined in: [src/constant.ts:120](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L120)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:120](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DOUBLE**: `"none"`
 
-Defined in: [src/constant.ts:121](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L121)
+Defined in: [src/constant.ts:121](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L121)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:121](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **FRONT**: `"front"`
 
-Defined in: [src/constant.ts:119](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L119)
+Defined in: [src/constant.ts:119](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L119)

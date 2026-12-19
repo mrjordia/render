@@ -34,9 +34,12 @@ fn vertexMain(
   var out: VertexOutMeshBasic;
 
 #ifdef USE_SKINNING
-  let skinnedPos = (getSkinMatrix(joints, weights) * vec4f(pos, 1.0)).xyz;
+  var skinnedPos = (getSkinMatrix(joints, weights) * vec4f(pos, 1.0)).xyz;
 #else
-  let skinnedPos = pos;
+  var skinnedPos = pos;
+#endif
+#ifdef MATERIAL_HOOK_VERTEX_POSITION
+  skinnedPos = materialHookVertexPosition(skinnedPos);
 #endif
 
 #ifdef USE_INSTANCING
@@ -46,7 +49,10 @@ fn vertexMain(
   let world = transform.world;
 #endif
 
-  let worldPos = world * vec4f(skinnedPos, 1.0);
+  var worldPos = world * vec4f(skinnedPos, 1.0);
+#ifdef MATERIAL_HOOK_VERTEX_WORLD_POSITION
+  worldPos = vec4f(materialHookVertexWorldPosition(worldPos.xyz), 1.0);
+#endif
   out.mvpPosition = camera.viewProjection * worldPos;
   out.uv = uv;
 #ifdef USE_VERTEX_COLOR

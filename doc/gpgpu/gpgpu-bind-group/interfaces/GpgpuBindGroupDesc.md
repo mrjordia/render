@@ -6,7 +6,7 @@
 
 # Interface: GpgpuBindGroupDesc
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L53)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L53)
 
 GPGPU 绑定组描述。
 
@@ -16,7 +16,7 @@ GPGPU 绑定组描述。
 
 > **entries**: [`GpgpuBindGroupEntry`](GpgpuBindGroupEntry.md)[]
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L59)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L59)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:59](https://github.com/mrjordia/luli.
 
 > `optional` **group?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L57)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L57)
 
 group 索引（仅参与缓存键与调试标签）
 
@@ -34,7 +34,7 @@ group 索引（仅参与缓存键与调试标签）
 
 > `optional` **label?**: `string`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L58)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L58)
 
 ***
 
@@ -42,6 +42,6 @@ Defined in: [src/gpgpu/gpgpu-bind-group.ts:58](https://github.com/mrjordia/luli.
 
 > **layout**: `GPUBindGroupLayout`
 
-Defined in: [src/gpgpu/gpgpu-bind-group.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-bind-group.ts#L55)
+Defined in: [src/gpgpu/gpgpu-bind-group.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-bind-group.ts#L55)
 
 目标布局（取自 `GpgpuComputePipeline.bindGroupLayout()` 或 `GpgpuBindingLayout`）

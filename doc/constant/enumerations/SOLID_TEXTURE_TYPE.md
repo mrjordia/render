@@ -6,7 +6,7 @@
 
 # Enumeration: SOLID\_TEXTURE\_TYPE
 
-Defined in: [src/constant.ts:515](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L515)
+Defined in: [src/constant.ts:577](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L577)
 
 纯色占位纹理类型（白色 / 品红 / 默认法线）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:515](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MAGENTA**: `"magenta"`
 
-Defined in: [src/constant.ts:517](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L517)
+Defined in: [src/constant.ts:579](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L579)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:517](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **NORMAL\_DEFAULT**: `"normal-default"`
 
-Defined in: [src/constant.ts:518](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L518)
+Defined in: [src/constant.ts:580](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L580)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:518](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **WHITE**: `"white"`
 
-Defined in: [src/constant.ts:516](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L516)
+Defined in: [src/constant.ts:578](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L578)

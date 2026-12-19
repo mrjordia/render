@@ -254,6 +254,12 @@ Re-exports [PassMeta](render-command-queue/interfaces/PassMeta.md)
 
 ***
 
+### PipelineCreationDiagnostic
+
+Re-exports [PipelineCreationDiagnostic](pipeline-manager/interfaces/PipelineCreationDiagnostic.md)
+
+***
+
 ### PipelineManager
 
 Re-exports [PipelineManager](pipeline-manager/classes/PipelineManager.md)

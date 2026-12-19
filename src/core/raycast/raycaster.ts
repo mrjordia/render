@@ -9,6 +9,7 @@ import { Ray } from '../../math/ray';
 import { raySphereAt } from '../../math/ray-intersect';
 import { Sphere } from '../../math/sphere';
 import { Stats } from '../../util/stats';
+import { isLayerVisible } from '../../layer';
 import type { Entity } from '../entity';
 import { RENDER_STATS_TYPE } from '../render/render-stats';
 import type { Scene } from '../scene';
@@ -45,7 +46,7 @@ interface ResolverCacheEntry {
  * 职责严格限定为**编排**，不含任何具体图元的判定知识：
  *
  * 1. 粗相位（`BroadPhase`）：空间索引或场景树遍历产出候选；
- * 2. 候选过滤：`entity.enabled` / `component.enabled` / `pickable` / 类型白名单 / 谓词；
+ * 2. 候选过滤：`entity.enabled` / `component.enabled` / `layerMask` / `pickable` / 类型白名单 / 谓词；
  * 3. 粗筛：组件级聚合包围球（实例批用批级聚合球）；
  * 4. 实例枚举：`instanceBuffer` 逐实例构造世界矩阵（非实例只跑一次）；
  * 5. 窄相位：按 `组件钩子 → 几何钩子 → 注册表（组件类型 → 几何类型 → 图元拓扑）`
@@ -56,6 +57,12 @@ interface ResolverCacheEntry {
  *
  * 本实例持有复用的 scratch 与解析缓存，**不可重入**：`RayIntersector.intersect` 内
  * 不得回调同一 `Raycaster`。返回的 `RayHit` 是新建对象，可安全长期持有。
+ *
+ * **多材质子网格**：三角相交器按 `geometry.subMeshes` 的范围
+ * （含 `firstIndex / indexCount / baseVertex`）遍历，命中后写入 `RayHit.subMeshIndex`；
+ * `Raycaster` 通过 `component.resolveMaterialIndex()` 解析 `RayHit.materialIndex`；
+ * 自定义相交器或包围体近似命中未提供子网格时回退主材质（`materialIndex = 0`），
+ * `primitiveIndex` 保持几何体内全局图元序号语义。
  * @group 空间
  */
 export class Raycaster {
@@ -260,10 +267,14 @@ export class Raycaster {
         return candidates;
     }
 
-    /** 候选过滤：实体 / 组件启用状态、`pickable`、类型白名单、谓词 */
+    /** 候选过滤：实体 / 组件启用状态、`layerMask`、`pickable`、类型白名单、谓词 */
     private _accept(component: GraphicComponent, options: RaycastOptions): boolean {
         const entity = component.entity;
         if (!entity || !entity.enabled || !component.enabled) return false;
+
+        if (options.layerMask !== undefined && !isLayerVisible(component.layerMask, options.layerMask)) {
+            return false;
+        }
 
         if (options.pickableOnly !== false) {
             if (!component.pickable) return false;
@@ -347,6 +358,8 @@ export class Raycaster {
         hit.distance = t;
         hit.instanceIndex = instanceIndex >= 0 ? instanceIndex : undefined;
         hit.primitiveIndex = undefined;
+        hit.subMeshIndex = undefined;
+        hit.materialIndex = 0;
         hit.approximate = true;
         hit.normal = undefined;
         hit.data = undefined;
@@ -373,6 +386,8 @@ export class Raycaster {
         hit.distance = -1;
         hit.instanceIndex = instanceIndex >= 0 ? instanceIndex : undefined;
         hit.primitiveIndex = undefined;
+        hit.subMeshIndex = undefined;
+        hit.materialIndex = 0;
         hit.approximate = false;
         hit.normal = undefined;
         hit.data = undefined;
@@ -416,6 +431,16 @@ export class Raycaster {
 
         const t = intersector.intersect(context, hit);
         if (t < 0) return -1;
+
+        const subMeshes = geometry.subMeshes;
+        const subMeshIndex = hit.subMeshIndex;
+        if (subMeshes && subMeshIndex !== undefined &&
+            Number.isInteger(subMeshIndex) && subMeshIndex >= 0 && subMeshIndex < subMeshes.length) {
+            hit.materialIndex = component.resolveMaterialIndex(subMeshes[subMeshIndex].materialIndex);
+        } else {
+            hit.subMeshIndex = undefined;
+            hit.materialIndex = 0;
+        }
 
         hit.distance = t;
         this._worldRay.getPointAt(t, hit.point);

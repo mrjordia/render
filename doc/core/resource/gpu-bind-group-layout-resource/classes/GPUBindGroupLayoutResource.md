@@ -6,7 +6,7 @@
 
 # Class: GPUBindGroupLayoutResource
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:10](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L10)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L10)
 
 `GPUBindGroupLayout` 资源封装。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:10](https://git
 
 > **new GPUBindGroupLayoutResource**(`desc`): `GPUBindGroupLayoutResource`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L17)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L17)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:17](https://git
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L12)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L12)
 
 #### Overrides
 
@@ -54,7 +54,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:12](https://git
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -66,7 +66,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -81,7 +81,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`BIND_GROUP_LAYOUT`](../../../../constant/enumerations/RESOURCE_TYPE.md#bind_group_layout) = `RESOURCE_TYPE.BIND_GROUP_LAYOUT`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L11)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L11)
 
 #### Overrides
 
@@ -95,7 +95,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:11](https://git
 
 > **get** **layout**(): `GPUBindGroupLayout`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L24)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L24)
 
 ##### Returns
 
@@ -107,7 +107,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:24](https://git
 
 > **destroy**(): `void`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L34)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L34)
 
 #### Returns
 
@@ -123,7 +123,7 @@ Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:34](https://git
 
 > **recreate**(): `void`
 
-Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-bind-group-layout-resource.ts#L40)
+Defined in: [src/core/resource/gpu-bind-group-layout-resource.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-bind-group-layout-resource.ts#L40)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；

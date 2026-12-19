@@ -8,7 +8,7 @@
 
 > **IntersectorFactory** = (`target`) => [`RayIntersector`](../interfaces/RayIntersector.md) \| `null`
 
-Defined in: src/core/raycast/ray-intersector.ts:92
+Defined in: [src/core/raycast/ray-intersector.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/ray-intersector.ts#L95)
 
 相交器工厂：由 `IntersectorRegistry` 在解析阶段调用一次（结果按组件缓存）。
 

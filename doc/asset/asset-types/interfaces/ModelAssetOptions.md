@@ -6,7 +6,7 @@
 
 # Interface: ModelAssetOptions
 
-Defined in: [src/asset/asset-types.ts:137](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L137)
+Defined in: [src/asset/asset-types.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L137)
 
 模型资产选项；由具体模型 Loader 解释。
 保持格式无关，glTF 的材质构建选项放入 formatOptions。
@@ -17,7 +17,7 @@ Defined in: [src/asset/asset-types.ts:137](https://github.com/mrjordia/luli.js/b
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/asset-types.ts:138](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L138)
+Defined in: [src/asset/asset-types.ts:138](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L138)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/asset/asset-types.ts:138](https://github.com/mrjordia/luli.js/b
 
 > `optional` **defaultWrapMode?**: [`ANIMATION_WRAP`](../../../constant/enumerations/ANIMATION_WRAP.md)
 
-Defined in: [src/asset/asset-types.ts:140](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L140)
+Defined in: [src/asset/asset-types.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L140)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [src/asset/asset-types.ts:140](https://github.com/mrjordia/luli.js/b
 
 > `optional` **formatOptions?**: `Record`\<`string`, `unknown`\>
 
-Defined in: [src/asset/asset-types.ts:142](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L142)
+Defined in: [src/asset/asset-types.ts:142](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L142)
 
 ***
 
@@ -41,7 +41,7 @@ Defined in: [src/asset/asset-types.ts:142](https://github.com/mrjordia/luli.js/b
 
 > `optional` **generateTangents?**: `boolean`
 
-Defined in: [src/asset/asset-types.ts:141](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L141)
+Defined in: [src/asset/asset-types.ts:141](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L141)
 
 ***
 
@@ -49,4 +49,4 @@ Defined in: [src/asset/asset-types.ts:141](https://github.com/mrjordia/luli.js/b
 
 > `optional` **maxBones?**: `number`
 
-Defined in: [src/asset/asset-types.ts:139](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L139)
+Defined in: [src/asset/asset-types.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L139)

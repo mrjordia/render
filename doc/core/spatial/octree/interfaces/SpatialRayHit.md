@@ -6,7 +6,7 @@
 
 # Interface: SpatialRayHit
 
-Defined in: [src/core/spatial/octree.ts:42](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L42)
+Defined in: [src/core/spatial/octree.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L42)
 
 射线查询结果（`distance` 为 AABB 粗命中距离）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/spatial/octree.ts:42](https://github.com/mrjordia/luli.js/
 
 > **distance**: `number`
 
-Defined in: [src/core/spatial/octree.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L44)
+Defined in: [src/core/spatial/octree.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L44)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/core/spatial/octree.ts:44](https://github.com/mrjordia/luli.js/
 
 > **entry**: [`SpatialEntry`](SpatialEntry.md)
 
-Defined in: [src/core/spatial/octree.ts:43](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/octree.ts#L43)
+Defined in: [src/core/spatial/octree.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/octree.ts#L43)

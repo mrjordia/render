@@ -6,7 +6,7 @@
 
 # Class: GPUPipelineLayoutResource
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L18)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L18)
 
 `GPUPipelineLayout` 资源封装。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:18](https://githu
 
 > **new GPUPipelineLayoutResource**(`desc`): `GPUPipelineLayoutResource`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L29)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L29)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:29](https://githu
 
 > **destroyed**: `boolean` = `false`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L20)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L20)
 
 #### Overrides
 
@@ -56,7 +56,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:20](https://githu
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/abstract-resource.ts#L15)
+Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L15)
 
 #### Inherited from
 
@@ -68,7 +68,7 @@ Defined in: [src/core/resource/abstract-resource.ts:15](https://github.com/mrjor
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/abstract-resource.ts#L21)
+Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/abstract-resource.ts#L21)
 
 资源重建版本号。
 设备丢失恢复等场景调用 recreate() 后自增，依赖该资源的组件可据此重新上传 CPU 侧数据。
@@ -83,7 +83,7 @@ Defined in: [src/core/resource/abstract-resource.ts:21](https://github.com/mrjor
 
 > `readonly` **type**: [`PIPELINE_LAYOUT`](../../../../constant/enumerations/RESOURCE_TYPE.md#pipeline_layout) = `RESOURCE_TYPE.PIPELINE_LAYOUT`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L19)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L19)
 
 #### Overrides
 
@@ -97,7 +97,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:19](https://githu
 
 > **get** **layout**(): `GPUPipelineLayout`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L40)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L40)
 
 ##### Returns
 
@@ -109,7 +109,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:40](https://githu
 
 > **destroy**(): `void`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L51)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L51)
 
 #### Returns
 
@@ -125,7 +125,7 @@ Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:51](https://githu
 
 > **recreate**(): `void`
 
-Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/resource/gpu-pipeline-layout-resource.ts#L57)
+Defined in: [src/core/resource/gpu-pipeline-layout-resource.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/resource/gpu-pipeline-layout-resource.ts#L57)
 
 重建底层 GPU 资源。
 CPU 资源（骨架、动画剪辑等）可实现为空操作；

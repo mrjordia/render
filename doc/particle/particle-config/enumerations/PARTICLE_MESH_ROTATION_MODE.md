@@ -6,7 +6,7 @@
 
 # Enumeration: PARTICLE\_MESH\_ROTATION\_MODE
 
-Defined in: [src/particle/particle-config.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L36)
+Defined in: [src/particle/particle-config.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L36)
 
 网格粒子朝向模式（仅 CPU/GPU 网格粒子后端使用）
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-config.ts:36](https://github.com/mrjordia/lul
 
 > **ALIGN\_TO\_VELOCITY**: `"align-velocity"`
 
-Defined in: [src/particle/particle-config.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L40)
+Defined in: [src/particle/particle-config.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L40)
 
 初始局部 +Y 对齐速度方向，并绕速度轴自旋
 
@@ -26,6 +26,6 @@ Defined in: [src/particle/particle-config.ts:40](https://github.com/mrjordia/lul
 
 > **RANDOM\_3D**: `"random-3d"`
 
-Defined in: [src/particle/particle-config.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L38)
+Defined in: [src/particle/particle-config.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L38)
 
 随机初始 3D 姿态 + 随机轴翻滚

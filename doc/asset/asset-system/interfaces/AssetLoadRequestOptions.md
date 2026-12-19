@@ -6,7 +6,7 @@
 
 # Interface: AssetLoadRequestOptions
 
-Defined in: [src/asset/asset-system.ts:68](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L68)
+Defined in: [src/asset/asset-system.ts:68](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L68)
 
 单次加载的引用选项。
 
@@ -19,7 +19,7 @@ retain = false 时必须提供 scope：引用由 scope 持有，返回值在 sco
 
 > `optional` **onProgress?**: (`progress`) => `void`
 
-Defined in: [src/asset/asset-system.ts:75](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L75)
+Defined in: [src/asset/asset-system.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L75)
 
 单次加载进度；与全局 onProgress 同时触发
 
@@ -39,7 +39,7 @@ Defined in: [src/asset/asset-system.ts:75](https://github.com/mrjordia/luli.js/b
 
 > `optional` **retain?**: `boolean`
 
-Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L73)
+Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L73)
 
 默认 true
 
@@ -49,7 +49,7 @@ Defined in: [src/asset/asset-system.ts:73](https://github.com/mrjordia/luli.js/b
 
 > `optional` **scope?**: [`AssetScope`](../../asset-scope/interfaces/AssetScope.md)
 
-Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L69)
+Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L69)
 
 ***
 
@@ -57,6 +57,6 @@ Defined in: [src/asset/asset-system.ts:69](https://github.com/mrjordia/luli.js/b
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [src/asset/asset-system.ts:71](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L71)
+Defined in: [src/asset/asset-system.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L71)
 
 覆盖全局 signal；多个 waiter 全部取消后才真正中断底层请求

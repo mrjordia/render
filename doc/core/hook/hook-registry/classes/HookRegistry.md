@@ -6,7 +6,7 @@
 
 # Class: HookRegistry
 
-Defined in: src/core/hook/hook-registry.ts:250
+Defined in: [src/core/hook/hook-registry.ts:250](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L250)
 
 视口级钩子注册表。
 
@@ -39,7 +39,7 @@ Defined in: src/core/hook/hook-registry.ts:250
 
 > **get** **revision**(): `number`
 
-Defined in: src/core/hook/hook-registry.ts:265
+Defined in: [src/core/hook/hook-registry.ts:265](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L265)
 
 结构版本号：注册、注销与销毁时自增。
 
@@ -55,7 +55,7 @@ Defined in: src/core/hook/hook-registry.ts:265
 
 > **add**(`options`): [`HookHandle`](../interfaces/HookHandle.md)
 
-Defined in: src/core/hook/hook-registry.ts:284
+Defined in: [src/core/hook/hook-registry.ts:284](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L284)
 
 注册钩子。
 
@@ -83,7 +83,7 @@ Defined in: src/core/hook/hook-registry.ts:284
 
 > **definitions**(): [`HookDefinition`](../interfaces/HookDefinition.md)[]
 
-Defined in: src/core/hook/hook-registry.ts:347
+Defined in: [src/core/hook/hook-registry.ts:347](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L347)
 
 导出全部仍有效的注册项定义（按相位分桶顺序、桶内按执行顺序）。
 
@@ -104,7 +104,7 @@ Defined in: src/core/hook/hook-registry.ts:347
 
 > **destroy**(): `void`
 
-Defined in: src/core/hook/hook-registry.ts:467
+Defined in: [src/core/hook/hook-registry.ts:467](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L467)
 
 注销全部钩子并清空注册表。
 
@@ -118,7 +118,7 @@ Defined in: src/core/hook/hook-registry.ts:467
 
 > **dispatch**(`phase`, `createContext`): `void`
 
-Defined in: src/core/hook/hook-registry.ts:395
+Defined in: [src/core/hook/hook-registry.ts:395](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L395)
 
 派发指定相位的全部钩子。
 
@@ -148,7 +148,7 @@ Defined in: src/core/hook/hook-registry.ts:395
 
 > **entries**(`phase`): readonly [`HookEntryView`](../interfaces/HookEntryView.md)[]
 
-Defined in: src/core/hook/hook-registry.ts:274
+Defined in: [src/core/hook/hook-registry.ts:274](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L274)
 
 取得指定相位的注册项视图（按执行顺序的只读数组）。
 
@@ -172,7 +172,7 @@ readonly [`HookEntryView`](../interfaces/HookEntryView.md)[]
 
 > **invoke**(`entry`, `context`): `void`
 
-Defined in: src/core/hook/hook-registry.ts:420
+Defined in: [src/core/hook/hook-registry.ts:420](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L420)
 
 执行单个注册项。
 
@@ -205,7 +205,7 @@ Defined in: src/core/hook/hook-registry.ts:420
 
 > **remove**(`handle`): `void`
 
-Defined in: src/core/hook/hook-registry.ts:375
+Defined in: [src/core/hook/hook-registry.ts:375](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L375)
 
 注销钩子。
 
@@ -229,7 +229,7 @@ Defined in: src/core/hook/hook-registry.ts:375
 
 > **snapshot**(): [`HookStatsSnapshot`](../../hook-stats/interfaces/HookStatsSnapshot.md)
 
-Defined in: src/core/hook/hook-registry.ts:431
+Defined in: [src/core/hook/hook-registry.ts:431](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L431)
 
 读取注册表运行统计快照。
 

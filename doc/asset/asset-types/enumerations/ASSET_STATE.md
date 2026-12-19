@@ -6,7 +6,7 @@
 
 # Enumeration: ASSET\_STATE
 
-Defined in: [src/asset/asset-types.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L21)
+Defined in: [src/asset/asset-types.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L21)
 
 资产在缓存中的状态。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-types.ts:21](https://github.com/mrjordia/luli.js/bl
 
 > **FAILED**: `"failed"`
 
-Defined in: [src/asset/asset-types.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L26)
+Defined in: [src/asset/asset-types.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L26)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-types.ts:26](https://github.com/mrjordia/luli.js/bl
 
 > **IDLE**: `"idle"`
 
-Defined in: [src/asset/asset-types.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L23)
+Defined in: [src/asset/asset-types.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L23)
 
 引用归零、仍在缓存中等待 idle 释放
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/asset-types.ts:23](https://github.com/mrjordia/luli.js/bl
 
 > **LOADING**: `"loading"`
 
-Defined in: [src/asset/asset-types.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L24)
+Defined in: [src/asset/asset-types.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L24)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/asset-types.ts:24](https://github.com/mrjordia/luli.js/bl
 
 > **READY**: `"ready"`
 
-Defined in: [src/asset/asset-types.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L25)
+Defined in: [src/asset/asset-types.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L25)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [src/asset/asset-types.ts:25](https://github.com/mrjordia/luli.js/bl
 
 > **RELEASED**: `"released"`
 
-Defined in: [src/asset/asset-types.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L27)
+Defined in: [src/asset/asset-types.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L27)

@@ -10,6 +10,8 @@
 #include "common/method/fog"
 #endif
 
+#{materialExtensionWgsl}
+
 @fragment
 fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
 #ifdef USE_CLIP_PLANES_WORLD
@@ -42,6 +44,9 @@ fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
 #ifdef USE_VERTEX_COLOR
   finalColor *= input.vertexColor.rgb;
 #endif
+#ifdef MATERIAL_HOOK_FRAGMENT_ALBEDO
+  finalColor = materialHookFragmentAlbedo(finalColor);
+#endif
   var finalAlpha = ubo.opacity;
 #ifdef USE_INSTANCE_COLOR_ALPHA
   finalAlpha *= input.instanceColor.a;
@@ -57,9 +62,16 @@ fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
   }
 #endif
 #endif
+#ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT
+  finalColor = materialHookFragmentAfterLit(finalColor);
+#endif
 #ifdef USE_FOG
   finalColor = applyFog(finalColor, input.positionWorld);
 #endif
   finalColor = finalizeColor(finalColor);
-  return vec4f(finalColor, finalAlpha);
+  var finalOutput = vec4f(finalColor, finalAlpha);
+#ifdef MATERIAL_HOOK_FRAGMENT_BEFORE_OUTPUT
+  finalOutput = materialHookFragmentBeforeOutput(finalOutput);
+#endif
+  return finalOutput;
 }

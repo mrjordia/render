@@ -8,7 +8,7 @@
 
 > **integrateBrdf**(`ndotv`, `roughness`, `samples?`): \[`number`, `number`\]
 
-Defined in: [src/environment/brdf-lut.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/brdf-lut.ts#L32)
+Defined in: [src/environment/brdf-lut.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/brdf-lut.ts#L32)
 
 单个 `(NdotV, roughness)` 的 DFG 积分（蒙特卡洛，Smith-Schlick 几何项）。
 

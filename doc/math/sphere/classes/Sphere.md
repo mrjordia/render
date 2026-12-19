@@ -6,7 +6,7 @@
 
 # Class: Sphere
 
-Defined in: [src/math/sphere.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L12)
+Defined in: [src/math/sphere.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L12)
 
 包围球（center.xyz + radius）。
 
@@ -25,7 +25,7 @@ Defined in: [src/math/sphere.ts:12](https://github.com/mrjordia/luli.js/blob/277
 
 > **new Sphere**(`x?`, `y?`, `z?`, `radius?`): `Sphere`
 
-Defined in: [src/math/sphere.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L20)
+Defined in: [src/math/sphere.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L20)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/math/sphere.ts:20](https://github.com/mrjordia/luli.js/blob/277
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -83,7 +83,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **radius**(): `number`
 
-Defined in: [src/math/sphere.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L34)
+Defined in: [src/math/sphere.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L34)
 
 半径
 
@@ -95,7 +95,7 @@ Defined in: [src/math/sphere.ts:34](https://github.com/mrjordia/luli.js/blob/277
 
 > **set** **radius**(`radius`): `void`
 
-Defined in: [src/math/sphere.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L37)
+Defined in: [src/math/sphere.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L37)
 
 ##### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [src/math/sphere.ts:37](https://github.com/mrjordia/luli.js/blob/277
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/sphere.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L25)
+Defined in: [src/math/sphere.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L25)
 
 图元类型标识。
 
@@ -135,7 +135,7 @@ Defined in: [src/math/sphere.ts:25](https://github.com/mrjordia/luli.js/blob/277
 
 > **get** **x**(): `number`
 
-Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector2.ts#L32)
+Defined in: [src/math/vector2.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector2.ts#L32)
 
 X 分量
 
@@ -147,7 +147,7 @@ X 分量
 
 > **set** **x**(`x`): `void`
 
-Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector2.ts#L35)
+Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector2.ts#L35)
 
 ##### Parameters
 
@@ -171,7 +171,7 @@ Defined in: [src/math/vector2.ts:35](https://github.com/mrjordia/luli.js/blob/27
 
 > **get** **y**(): `number`
 
-Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector2.ts#L39)
+Defined in: [src/math/vector2.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector2.ts#L39)
 
 Y 分量
 
@@ -183,7 +183,7 @@ Y 分量
 
 > **set** **y**(`y`): `void`
 
-Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector2.ts#L42)
+Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector2.ts#L42)
 
 ##### Parameters
 
@@ -207,7 +207,7 @@ Defined in: [src/math/vector2.ts:42](https://github.com/mrjordia/luli.js/blob/27
 
 > **get** **z**(): `number`
 
-Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector3.ts#L33)
+Defined in: [src/math/vector3.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector3.ts#L33)
 
 Z 分量
 
@@ -219,7 +219,7 @@ Z 分量
 
 > **set** **z**(`z`): `void`
 
-Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/vector3.ts#L36)
+Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/vector3.ts#L36)
 
 ##### Parameters
 
@@ -241,7 +241,7 @@ Defined in: [src/math/vector3.ts:36](https://github.com/mrjordia/luli.js/blob/27
 
 > **getCenter**(`out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/sphere.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L46)
+Defined in: [src/math/sphere.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L46)
 
 读取球心坐标。
 
@@ -265,7 +265,7 @@ Defined in: [src/math/sphere.ts:46](https://github.com/mrjordia/luli.js/blob/277
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 
@@ -293,7 +293,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjor
 
 > **setCenter**(`x`, `y`, `z`): `this`
 
-Defined in: [src/math/sphere.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/sphere.ts#L57)
+Defined in: [src/math/sphere.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/sphere.ts#L57)
 
 设置球心坐标。
 

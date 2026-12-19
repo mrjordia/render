@@ -8,7 +8,7 @@
 
 > **ComposeMat33AndTranslation**(`mat33`, `translation`, `out`): [`Matrix44`](../../matrix44/classes/Matrix44.md)
 
-Defined in: [src/math/algebra.ts:148](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L148)
+Defined in: [src/math/algebra.ts:148](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L148)
 
 组合「3×3 线性变换 + 平移」为 4×4 矩阵。
 

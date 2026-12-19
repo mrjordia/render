@@ -8,7 +8,7 @@
 
 > `const` **UNIFORM\_BUFFER\_SIZE**: `512` = `512`
 
-Defined in: [src/constant.ts:443](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L443)
+Defined in: [src/constant.ts:505](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L505)
 
 材质 UBO 分配字节数。
 
@@ -19,3 +19,6 @@ Defined in: [src/constant.ts:443](https://github.com/mrjordia/luli.js/blob/2775e
   48..175   worldClipPlanes[8]（世界空间裁剪平面，xyz 法线 + w 常数项）
   176..303  localClipPlanes[8]（对象/实例批本地空间裁剪平面）
   304..511  预留区（新字段必须从 304 起追加并登记，避免偏移漂移）
+
+扩展 / 自定义材质参数必须使用 group 3 的 binding 8 独立 UBO，
+不向本 UBO 的预留区追加字段。

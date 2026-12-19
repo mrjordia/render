@@ -6,7 +6,7 @@
 
 # Interface: GltfAnimationBuildResult
 
-Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-animation-builder.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-animation-builder.ts#L26)
 
 glTF 动画构建结果。
 
@@ -16,7 +16,7 @@ glTF 动画构建结果。
 
 > **animationIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-animation-builder.ts#L28)
+Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-animation-builder.ts#L28)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:28](https://github
 
 > **channelCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-animation-builder.ts#L31)
+Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-animation-builder.ts#L31)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:31](https://github
 
 > **clip**: [`AnimationClip`](../../../../../animation/animation-clip/classes/AnimationClip.md)
 
-Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-animation-builder.ts#L27)
+Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-animation-builder.ts#L27)
 
 ***
 
@@ -40,6 +40,6 @@ Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:27](https://github
 
 > **skinIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-animation-builder.ts#L30)
+Defined in: [src/asset/formats/gltf/gltf-animation-builder.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-animation-builder.ts#L30)
 
 -1 表示没有 skin 的节点动画剪辑

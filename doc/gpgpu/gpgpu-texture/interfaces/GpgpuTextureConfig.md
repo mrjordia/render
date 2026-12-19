@@ -6,7 +6,7 @@
 
 # Interface: GpgpuTextureConfig
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:10](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L10)
+Defined in: [src/gpgpu/gpgpu-texture.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L10)
 
 GPGPU 纹理配置。
 
@@ -16,7 +16,7 @@ GPGPU 纹理配置。
 
 > `optional` **depthOrArrayLayers?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L18)
+Defined in: [src/gpgpu/gpgpu-texture.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L18)
 
 层数 / 深度，默认 1
 
@@ -26,7 +26,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:18](https://github.com/mrjordia/luli.js/
 
 > **format**: `GPUTextureFormat`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L16)
+Defined in: [src/gpgpu/gpgpu-texture.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L16)
 
 必须是 storage 可用格式（校验见 `GpgpuLimits.validateStorageTextureFormat`）
 
@@ -36,7 +36,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:16](https://github.com/mrjordia/luli.js/
 
 > **height**: `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L14)
+Defined in: [src/gpgpu/gpgpu-texture.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L14)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:14](https://github.com/mrjordia/luli.js/
 
 > `optional` **mipLevelCount?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L20)
+Defined in: [src/gpgpu/gpgpu-texture.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L20)
 
 mip 级数，默认 1
 
@@ -54,7 +54,7 @@ mip 级数，默认 1
 
 > `optional` **name?**: `string`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L12)
+Defined in: [src/gpgpu/gpgpu-texture.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L12)
 
 调试标签
 
@@ -64,7 +64,7 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:12](https://github.com/mrjordia/luli.js/
 
 > `optional` **usage?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L22)
+Defined in: [src/gpgpu/gpgpu-texture.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L22)
 
 完整用途覆盖；省略时默认包含 STORAGE_BINDING（计算输出）与 TEXTURE_BINDING（采样）
 
@@ -74,4 +74,4 @@ Defined in: [src/gpgpu/gpgpu-texture.ts:22](https://github.com/mrjordia/luli.js/
 
 > **width**: `number`
 
-Defined in: [src/gpgpu/gpgpu-texture.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-texture.ts#L13)
+Defined in: [src/gpgpu/gpgpu-texture.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-texture.ts#L13)

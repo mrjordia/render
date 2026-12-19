@@ -829,6 +829,8 @@ export class Viewport {
      * 视口只补上点 / 线需要的屏幕上下文（画布像素高度）。
      * 判定逻辑（拓扑分发、实例枚举、精确 / 近似标记）全部位于 `core/raycast`。
      *
+     * 默认按当前相机的 `layerMask` 过滤对象；可通过 `options.layerMask` 显式覆盖。
+     *
      * NDC 约定见 `AbstractCameraComponent.createRay`（`x/y ∈ [-1, 1]`，**+y 向上**）。
      * @param ndcX NDC 横坐标（-1 = 视口左边缘）
      * @param ndcY NDC 纵坐标（-1 = 视口下边缘）
@@ -850,7 +852,7 @@ export class Viewport {
      * 射线拾取（NDC 输入）：返回全部命中（默认按距离升序）。
      * @param ndcX NDC 横坐标
      * @param ndcY NDC 纵坐标
-     * @param options 查询选项（`maxResults` / `sortByDistance` 在此生效）
+     * @param options 查询选项（`maxResults` / `sortByDistance` / `layerMask` 在此生效）
      * @param out 结果数组；省略时新建
      * @returns 命中数组（即 `out`）
      */
@@ -891,16 +893,26 @@ export class Viewport {
         return this.camera.getComponent<AbstractCameraComponent>(COMPONENT_TYPE.CAMERA);
     }
 
-    /** 合并调用方选项并补上屏幕上下文（点 / 线的像素半径换算需要） */
+    /**
+     * 合并调用方选项：补相机 `layerMask` 默认值与屏幕上下文。
+     *
+     * @remarks
+     * 即使画布像素高度无效，也必须保留 `layerMask` 默认值，避免退化为全量查询。
+     */
     private _resolvePickOptions(
         options: RaycastOptions | undefined,
         camera: AbstractCameraComponent
     ): RaycastOptions {
-        const pixelHeight = this.canvasPixelHeight;
-        if (pixelHeight <= 0) return options ?? {};
+        const resolved: RaycastOptions = { ...(options ?? {}) };
+        if (resolved.layerMask === undefined) {
+            resolved.layerMask = camera.layerMask;
+        }
 
-        const screen = { camera, pixelHeight };
-        return options ? { ...options, screen: options.screen ?? screen } : { screen };
+        const pixelHeight = this.canvasPixelHeight;
+        if (pixelHeight > 0 && resolved.screen === undefined) {
+            resolved.screen = { camera, pixelHeight };
+        }
+        return resolved;
     }
 
     public destroy(): void {

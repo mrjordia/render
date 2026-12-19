@@ -21,6 +21,7 @@ import BindingCameraOutput from './common/binding/output.wgsl';
 import BindingTransform from './common/binding/transform.wgsl';
 import BindingSkeleton from './common/binding/skeleton.wgsl';
 import BindingSkeletonShadow from './common/binding/skeleton-shadow.wgsl';
+import BindingShadowMatrix from './common/binding/shadow-matrix.wgsl';
 import BindingPointUBO from './common/binding/point-ubo.wgsl';
 import BindingStandardUBO from './common/binding/standard-ubo.wgsl';
 import BindingTextureNormal from './common/binding/texture-normal.wgsl';
@@ -79,6 +80,30 @@ import ShadowFrag from './shadow/fragment.wgsl';
 
 /**
  * 着色器库：注册 / 查询命名的 WGSL 着色器源。
+ *
+ * @remarks
+ * 材质作者可依赖的稳定公共 chunk（随 npm 版本保持语义兼容）：
+ * - 常量：`common/constants`（`MAX_LIGHTS` / `LIGHT_TYPE_*` 等）；
+ * - 绑定：`common/binding/camera`、`common/binding/transform`、`common/binding/light-in`、
+ *   `common/binding/environment`、`common/binding/output`、`common/binding/fog`、`common/binding/skeleton`、
+ *   `common/binding/shadow-matrix`（自定义阴影 shader 用）、`common/binding/basic-ubo`、
+ *   `common/binding/standard-ubo`、`common/binding/texture-*`；
+ * - 方法：`common/method/color`、`common/method/tonemap`、`common/method/fog`、`common/method/clip-planes`、
+ *   `common/method/calculate-shadow`、`common/method/instancing`、`common/method/skinning`、
+ *   `common/method/distribution-ggx`、`common/method/geometry-smith`、`common/method/fresnel-schlick`；
+ * - 顶点输出：`common/vertex-out/mesh-basic`、`common/vertex-out/mesh-lambert`、`common/vertex-out/mesh-standard`。
+ *
+ * 供 `MaterialExtension` 与 `ShaderMaterial` 使用的注意事项：
+ * - 扩展 / 自定义材质的 group 3 布局不含内置贴图槽 2..7，不要 `#include` 声明这些槽位的
+ *   `common/binding/texture-*` 或 `common/binding/standard-ubo`；资源请通过材质 schema 声明；
+ * - `ShaderMaterial` 已自动 `#include` `common/binding/basic-ubo`、`common/binding/texture-sampler`，
+ *   `colorOutput: 'engine'` 时自动 `#include` `common/method/tonemap`，重复 include 会按路径去重；
+ * - 灯光 / 接收阴影 / IBL 可直接 `#include` `common/binding/light-in`、`common/method/calculate-shadow`、
+ *   `common/binding/environment`（后两者依赖 camera / light 组绑定，按需同时 include `common/binding/camera`）；
+ *
+ * 其余路径（base-line / base-point / particle / skybox / shadow / post 等）属于引擎内部实现，
+ * 可能随版本调整。通过 `ShaderManager.registerShader` 注册外部着色器时应使用独立命名空间前缀，
+ * 避免与内置名称冲突。
  * @group 着色器
  */
 export class ShaderLibrary {
@@ -100,6 +125,7 @@ export class ShaderLibrary {
     this.registerShaderSource('common/binding/transform', BindingTransform);
     this.registerShaderSource('common/binding/skeleton', BindingSkeleton);
     this.registerShaderSource('common/binding/skeleton-shadow', BindingSkeletonShadow);
+    this.registerShaderSource('common/binding/shadow-matrix', BindingShadowMatrix);
     this.registerShaderSource('common/binding/point-ubo', BindingPointUBO);
     this.registerShaderSource('common/binding/standard-ubo', BindingStandardUBO);
     this.registerShaderSource('common/binding/texture-normal', BindingTextureNormal);

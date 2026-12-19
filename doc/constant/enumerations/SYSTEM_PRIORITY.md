@@ -6,7 +6,7 @@
 
 # Enumeration: SYSTEM\_PRIORITY
 
-Defined in: [src/constant.ts:127](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L127)
+Defined in: [src/constant.ts:127](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L127)
 
 内建系统的执行优先级（数值越大越晚执行）；同一帧内按此顺序遍历系统。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:127](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ANIMATION**: `500`
 
-Defined in: [src/constant.ts:129](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L129)
+Defined in: [src/constant.ts:129](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L129)
 
 在 TRANSFORM 之前：属性动画写入 Transform 后同帧计算世界矩阵
 
@@ -26,7 +26,7 @@ Defined in: [src/constant.ts:129](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ATTACHMENT**: `2500`
 
-Defined in: [src/constant.ts:133](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L133)
+Defined in: [src/constant.ts:133](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L133)
 
 在 Transform 之后、渲染之前：读取骨骼世界矩阵同步挂点
 
@@ -36,7 +36,7 @@ Defined in: [src/constant.ts:133](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CAMERA**: `3000`
 
-Defined in: [src/constant.ts:134](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L134)
+Defined in: [src/constant.ts:134](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L134)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/constant.ts:134](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CLIP\_CAP**: `4800`
 
-Defined in: [src/constant.ts:141](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L141)
+Defined in: [src/constant.ts:141](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L141)
 
 在 Transform 之后、Render 之前：同步裁剪封口面片（依赖世界矩阵与目标包围体）
 
@@ -54,7 +54,7 @@ Defined in: [src/constant.ts:141](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **GPGPU**: `4900`
 
-Defined in: [src/constant.ts:139](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L139)
+Defined in: [src/constant.ts:139](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L139)
 
 在粒子之后、Render 之前：推进 GPGPU 作业（uniform 打包、回读请求入队）
 
@@ -64,7 +64,7 @@ Defined in: [src/constant.ts:139](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT**: `4000`
 
-Defined in: [src/constant.ts:135](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L135)
+Defined in: [src/constant.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L135)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/constant.ts:135](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **PARTICLE**: `4500`
 
-Defined in: [src/constant.ts:137](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L137)
+Defined in: [src/constant.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L137)
 
 在 Transform/Attachment/Light 之后、Render 之前：读取当前帧姿态并提交粒子数据
 
@@ -82,7 +82,7 @@ Defined in: [src/constant.ts:137](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **RENDER**: `5000`
 
-Defined in: [src/constant.ts:130](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L130)
+Defined in: [src/constant.ts:130](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L130)
 
 ***
 
@@ -90,4 +90,4 @@ Defined in: [src/constant.ts:130](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TRANSFORM**: `1000`
 
-Defined in: [src/constant.ts:131](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L131)
+Defined in: [src/constant.ts:131](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L131)

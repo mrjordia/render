@@ -38,6 +38,14 @@ export interface RenderPassDesc {
 
 /**
  * 绘制命令：几何 + 材质 + 变换 + 相机 / 灯光系统，供队列排序后编码为 draw。
+ *
+ * @remarks
+ * **多材质子网格契约**
+ * 可选 `subMeshIndex?` 用于排序 tie-breaker，`drawRange?: { firstIndex; indexCount; baseVertex }`
+ * 用于索引范围绘制。
+ * 存在 `drawRange` 时编码为
+ * `drawIndexed(drawRange.indexCount, instanceCount, drawRange.firstIndex, drawRange.baseVertex, 0)`，
+ * 且 `RenderFrameStats.totalTriangles` / draw call 统计按范围计算；缺省时保持整几何体绘制。
  * @group 渲染管
  */
 export interface DrawCommand {
@@ -58,6 +66,14 @@ export interface DrawCommand {
     lightSystem: LightSystem;
     viewport: Viewport;
     worldMatrix: Matrix44;
+    /** 子网格下标（`geometry.subMeshes` 下标；整几何体绘制时省略），用作排序稳定 tie-breaker。 */
+    subMeshIndex?: number;
+    /** 子网格索引绘制范围；省略时绘制整几何体。 */
+    drawRange?: {
+        readonly firstIndex: number;
+        readonly indexCount: number;
+        readonly baseVertex: number;
+    };
 }
 
 /**
@@ -195,6 +211,11 @@ export interface DrawIndexedRawCommand {
 
 /**
  * 阴影绘制命令（阴影 Pass 使用，绑定阴影管线与骨骼调色板）。
+ *
+ * @remarks
+ * **多材质子网格**：可选 `firstIndex?`、`baseVertex?` 传给阴影 `drawIndexed`（缺省 0 保持旧行为）；
+ * `indexCount` 表示实际绘制范围索引数量。全部子网格使用标准阴影时仍只提交一次完整范围绘制；
+ * 存在自定义阴影材质时按子网格拆分。
  * @group 渲染管
  */
 export interface ShadowDrawCommand {
@@ -206,6 +227,10 @@ export interface ShadowDrawCommand {
     indexBuffer: GPUBuffer;
     indexFormat: GPUIndexFormat;
     indexCount: number;
+    /** 子网格索引起始下标（元素下标，缺省 0） */
+    firstIndex?: number;
+    /** 子网格 `drawIndexed` 的 `baseVertex`（缺省 0） */
+    baseVertex?: number;
     skeletonBindGroup?: GPUBindGroup;
     vertexBuffers?: GPUBuffer[];
     /** 实例数量；未设置时按 1 处理 */

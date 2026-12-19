@@ -6,7 +6,7 @@
 
 # Interface: GltfSkeletonBuildResult
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L24)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L24)
 
 glTF 骨骼构建结果。
 
@@ -16,7 +16,7 @@ glTF 骨骼构建结果。
 
 > **boneNodeIndices**: `number`[]
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L32)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L32)
 
 骨骼新索引 -> glTF node 索引
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:32](https://github.
 
 > **jointRemap**: `Int32Array`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L28)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L28)
 
 skin.joints 原索引 -> Skeleton.bones 新索引，-1 表示被裁剪/无效
 
@@ -36,7 +36,7 @@ skin.joints 原索引 -> Skeleton.bones 新索引，-1 表示被裁剪/无效
 
 > **keptBoneCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L36)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L36)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:36](https://github.
 
 > **meshNodeIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L34)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L34)
 
 用于确定骨骼空间的蒙皮网格 node 索引，-1 表示未指定
 
@@ -54,7 +54,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:34](https://github.
 
 > **nodeToBone**: `Map`\<`number`, `number`\>
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L30)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L30)
 
 glTF node 索引 -> 骨骼新索引
 
@@ -64,7 +64,7 @@ glTF node 索引 -> 骨骼新索引
 
 > **originalBoneCount**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L35)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L35)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:35](https://github.
 
 > **skeleton**: [`Skeleton`](../../../../../animation/skeleton/classes/Skeleton.md)
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L26)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L26)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:26](https://github.
 
 > **skinIndex**: `number`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L25)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L25)
 
 ***
 
@@ -88,4 +88,4 @@ Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:25](https://github.
 
 > **truncated**: `boolean`
 
-Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-skeleton-builder.ts#L37)
+Defined in: [src/asset/formats/gltf/gltf-skeleton-builder.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-skeleton-builder.ts#L37)

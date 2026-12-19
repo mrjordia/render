@@ -6,7 +6,7 @@
 
 # Enumeration: HOOK\_PHASE
 
-Defined in: src/core/hook/hook-phase.ts:18
+Defined in: [src/core/hook/hook-phase.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L18)
 
 生命周期钩子相位。
 
@@ -30,7 +30,7 @@ Defined in: src/core/hook/hook-phase.ts:18
 
 > **AFTER\_RECORD**: `"after-record"`
 
-Defined in: src/core/hook/hook-phase.ts:52
+Defined in: [src/core/hook/hook-phase.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L52)
 
 视口级：所有 Pass 录制完成、命令排序与提交之前。
 
@@ -42,7 +42,7 @@ Defined in: src/core/hook/hook-phase.ts:52
 
 > **AFTER\_SUBMIT**: `"after-submit"`
 
-Defined in: src/core/hook/hook-phase.ts:54
+Defined in: [src/core/hook/hook-phase.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L54)
 
 视口级：命令缓冲已提交、组级最终输出之前。
 
@@ -52,7 +52,7 @@ Defined in: src/core/hook/hook-phase.ts:54
 
 > **AFTER\_UPDATE**: `"after-update"`
 
-Defined in: src/core/hook/hook-phase.ts:40
+Defined in: [src/core/hook/hook-phase.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L40)
 
 视口级：系统更新、灯光预算选择与空间索引刷新完成后。
 
@@ -65,7 +65,7 @@ Defined in: src/core/hook/hook-phase.ts:40
 
 > **BEFORE\_RENDER**: `"before-render"`
 
-Defined in: src/core/hook/hook-phase.ts:46
+Defined in: [src/core/hook/hook-phase.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L46)
 
 视口级：所有 Pass 的资源准备完成、开始录制绘制之前。
 
@@ -77,7 +77,7 @@ Defined in: src/core/hook/hook-phase.ts:46
 
 > **BEFORE\_UPDATE**: `"before-update"`
 
-Defined in: src/core/hook/hook-phase.ts:26
+Defined in: [src/core/hook/hook-phase.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L26)
 
 视口级：场景目标同步完成后、系统更新之前。
 
@@ -89,7 +89,7 @@ Defined in: src/core/hook/hook-phase.ts:26
 
 > **FRAME\_BEGIN**: `"frame-begin"`
 
-Defined in: src/core/hook/hook-phase.ts:20
+Defined in: [src/core/hook/hook-phase.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L20)
 
 引擎级：每帧开始，在 `Renderer.beginFrame` 之后、任何视口更新之前。
 
@@ -99,7 +99,7 @@ Defined in: src/core/hook/hook-phase.ts:20
 
 > **FRAME\_END**: `"frame-end"`
 
-Defined in: src/core/hook/hook-phase.ts:56
+Defined in: [src/core/hook/hook-phase.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L56)
 
 引擎级：每帧结束，在纹理池回收之后、请求下一帧之前。
 
@@ -109,7 +109,7 @@ Defined in: src/core/hook/hook-phase.ts:56
 
 > **UPDATE**: `"update"`
 
-Defined in: src/core/hook/hook-phase.ts:33
+Defined in: [src/core/hook/hook-phase.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L33)
 
 视口级：与系统合并派发。
 

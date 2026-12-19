@@ -6,7 +6,7 @@
 
 # Class: GltfMaterialBuilder
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:186](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L186)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:186](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L186)
 
 glTF material/texture -> 现有 MeshStandardMaterial / MeshBasicMaterial。
 纹理解析默认接入 TextureManager；测试或自定义资源系统可注入 resolver。
@@ -17,7 +17,7 @@ glTF material/texture -> 现有 MeshStandardMaterial / MeshBasicMaterial。
 
 > **new GltfMaterialBuilder**(`container`, `options?`, `textureResolver?`): `GltfMaterialBuilder`
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:194](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L194)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:194](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L194)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:194](https://github
 
 > **get** **json**(): [`GltfRoot`](../../gltf-types/interfaces/GltfRoot.md)
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:205](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L205)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:205](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L205)
 
 ##### Returns
 
@@ -57,7 +57,7 @@ Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:205](https://github
 
 > **build**(`materialIndex?`): `Promise`\<[`AbstractMaterial`](../../../../../material/abstract-material/classes/AbstractMaterial.md)\>
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:210](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L210)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:210](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L210)
 
 构建指定 material；不传索引时构建 glTF 默认材质
 
@@ -77,7 +77,7 @@ Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:210](https://github
 
 > **buildAll**(): `Promise`\<[`AbstractMaterial`](../../../../../material/abstract-material/classes/AbstractMaterial.md)[]\>
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:234](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L234)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:234](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L234)
 
 构建全部 glTF material
 
@@ -91,7 +91,7 @@ Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:234](https://github
 
 > **buildForPrimitive**(`primitive`): `Promise`\<[`AbstractMaterial`](../../../../../material/abstract-material/classes/AbstractMaterial.md)\>
 
-Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:229](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-material-builder.ts#L229)
+Defined in: [src/asset/formats/gltf/gltf-material-builder.ts:229](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-material-builder.ts#L229)
 
 构建 primitive 引用的材质；未指定时使用默认材质
 

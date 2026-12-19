@@ -7,6 +7,7 @@ import { GPUBufferResource } from "../core/resource/gpu-buffer-resource";
 import { DefaultValue } from "../default-value";
 import { AbstractTexture } from "../texture/abstract-texture";
 import { PointsGeometry } from "../geometry/points-geometry";
+import type { RenderableGeometry } from '../geometry/renderable-geometry';
 import type { MaterialShaderContext } from './material-shader-context';
 
 /**
@@ -47,6 +48,19 @@ export class PointsMaterial extends AbstractMaterial {
         return `${super.computeFeatureKey()}:ats:${this._albedoTexture?.colorSpace ?? '-'}`;
     }
 
+    private _collectDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        const def: string[] = [];
+        if (this.fogEnabled) def.push('USE_FOG');
+        this.collectAlbedoSrgbDefines(def, context, this._albedoTexture?.colorSpace ?? null, true);
+        this.collectInstanceColorSrgbDefines(def, context, geometry.hasInstanceColor, geometry.instanceColorSpace);
+        this.collectOutputDefines(def, context);
+        return def;
+    }
+
+    public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        return this._collectDefines(geometry, context);
+    }
+
     public getShaderCode(geometry: PointsGeometry, context?: MaterialShaderContext): string {
         this._shaderPublic.set(PointsGeometry.UV_LOCATION_KEY, PointsGeometry.UV_LOCATION);
         this._shaderPublic.set(PointsGeometry.INSTANCE_POSITION_LOCATION_KEY, PointsGeometry.INSTANCE_POSITION_LOCATION);
@@ -55,11 +69,7 @@ export class PointsMaterial extends AbstractMaterial {
         this._shaderPublic.set(PointsGeometry.INSTANCE_UV_LOCATION_KEY, PointsGeometry.INSTANCE_UV_LOCATION);
         this._shaderPublic.set(PointsMaterial.BINDING_TEXTURE_ALBEDO_KEY, PointsMaterial.BINDING_TEXTURE_ALBEDO);
 
-        const def: string[] = [];
-        if (this.fogEnabled) def.push('USE_FOG');
-        this.collectAlbedoSrgbDefines(def, context, this._albedoTexture?.colorSpace ?? null, true);
-        this.collectInstanceColorSrgbDefines(def, context, geometry.hasInstanceColor, geometry.instanceColorSpace);
-        this.collectOutputDefines(def, context);
+        const def = this._collectDefines(geometry, context);
         return ShaderManager.get(['points/vertex', 'points/fragment'], def, this._shaderPublic);
     }
 

@@ -6,7 +6,7 @@
 
 # Class: AnimationScheduler
 
-Defined in: [src/animation/animation-scheduler.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L14)
+Defined in: [src/animation/animation-scheduler.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L14)
 
 动画全局调度器。
 
@@ -25,7 +25,7 @@ AnimationSystem / AnimationComponent 完成。
 
 > **maxDelta**: `number` = `0.1`
 
-Defined in: [src/animation/animation-scheduler.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L26)
+Defined in: [src/animation/animation-scheduler.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L26)
 
 单帧最大推进时间（秒）；<=0 表示不限制
 
@@ -35,7 +35,7 @@ Defined in: [src/animation/animation-scheduler.ts:26](https://github.com/mrjordi
 
 > **paused**: `boolean` = `false`
 
-Defined in: [src/animation/animation-scheduler.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L30)
+Defined in: [src/animation/animation-scheduler.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L30)
 
 是否暂停所有动画推进
 
@@ -45,7 +45,7 @@ Defined in: [src/animation/animation-scheduler.ts:30](https://github.com/mrjordi
 
 > **timeScale**: `number` = `1`
 
-Defined in: [src/animation/animation-scheduler.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L28)
+Defined in: [src/animation/animation-scheduler.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L28)
 
 全局时间缩放，>=0
 
@@ -57,7 +57,7 @@ Defined in: [src/animation/animation-scheduler.ts:28](https://github.com/mrjordi
 
 > **get** `static` **instance**(): `AnimationScheduler`
 
-Defined in: [src/animation/animation-scheduler.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L18)
+Defined in: [src/animation/animation-scheduler.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L18)
 
 单例（懒创建）。
 
@@ -71,7 +71,7 @@ Defined in: [src/animation/animation-scheduler.ts:18](https://github.com/mrjordi
 
 > **getEffectiveDelta**(`delta`): `number`
 
-Defined in: [src/animation/animation-scheduler.ts:79](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L79)
+Defined in: [src/animation/animation-scheduler.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L79)
 
 计算本帧实际使用的 delta。
 
@@ -99,7 +99,7 @@ Defined in: [src/animation/animation-scheduler.ts:79](https://github.com/mrjordi
 
 > **pause**(): `void`
 
-Defined in: [src/animation/animation-scheduler.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L38)
+Defined in: [src/animation/animation-scheduler.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L38)
 
 暂停所有动画；已计算的姿态与调色板保留
 
@@ -113,7 +113,7 @@ Defined in: [src/animation/animation-scheduler.ts:38](https://github.com/mrjordi
 
 > **reset**(): `void`
 
-Defined in: [src/animation/animation-scheduler.ts:110](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L110)
+Defined in: [src/animation/animation-scheduler.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L110)
 
 清除所有调度状态（恢复默认时间参数）
 
@@ -127,7 +127,7 @@ Defined in: [src/animation/animation-scheduler.ts:110](https://github.com/mrjord
 
 > **resume**(): `void`
 
-Defined in: [src/animation/animation-scheduler.ts:43](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L43)
+Defined in: [src/animation/animation-scheduler.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L43)
 
 恢复动画推进
 
@@ -141,7 +141,7 @@ Defined in: [src/animation/animation-scheduler.ts:43](https://github.com/mrjordi
 
 > **setMaxDelta**(`value`): `void`
 
-Defined in: [src/animation/animation-scheduler.ts:63](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L63)
+Defined in: [src/animation/animation-scheduler.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L63)
 
 设置单帧最大推进时间（`<= 0` 表示不限制）。
 
@@ -163,7 +163,7 @@ Defined in: [src/animation/animation-scheduler.ts:63](https://github.com/mrjordi
 
 > **setTimeScale**(`value`): `void`
 
-Defined in: [src/animation/animation-scheduler.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L51)
+Defined in: [src/animation/animation-scheduler.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L51)
 
 设置全局时间缩放。
 
@@ -185,7 +185,7 @@ Defined in: [src/animation/animation-scheduler.ts:51](https://github.com/mrjordi
 
 > **shouldUpdateScene**(`sceneRoots`, `frameId?`): `boolean`
 
-Defined in: [src/animation/animation-scheduler.ts:99](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-scheduler.ts#L99)
+Defined in: [src/animation/animation-scheduler.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-scheduler.ts#L99)
 
 判断指定 Scene 本帧是否应更新动画。
 

@@ -6,7 +6,7 @@
 
 # Interface: AssetFetchConfig
 
-Defined in: [src/asset/core/asset-fetch.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L11)
+Defined in: [src/asset/core/asset-fetch.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L11)
 
 AssetFetch 配置（baseUrl / 重试 / 超时等）。
 
@@ -16,7 +16,7 @@ AssetFetch 配置（baseUrl / 重试 / 超时等）。
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/core/asset-fetch.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L13)
+Defined in: [src/asset/core/asset-fetch.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L13)
 
 相对 URL 的基准目录
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/core/asset-fetch.ts:13](https://github.com/mrjordia/luli.
 
 > `optional` **fetchImpl?**: \{(`input`, `init?`): `Promise`\<`Response`\>; (`input`, `init?`): `Promise`\<`Response`\>; \}
 
-Defined in: [src/asset/core/asset-fetch.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L15)
+Defined in: [src/asset/core/asset-fetch.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L15)
 
 可注入的 fetch 实现，便于测试或接入统一网络层
 
@@ -76,7 +76,7 @@ Defined in: [src/asset/core/asset-fetch.ts:15](https://github.com/mrjordia/luli.
 
 > `optional` **headers?**: `HeadersInit`
 
-Defined in: [src/asset/core/asset-fetch.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L21)
+Defined in: [src/asset/core/asset-fetch.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L21)
 
 默认请求头
 
@@ -86,7 +86,7 @@ Defined in: [src/asset/core/asset-fetch.ts:21](https://github.com/mrjordia/luli.
 
 > `optional` **retry?**: [`RetryPolicy`](../../../asset-types/interfaces/RetryPolicy.md)
 
-Defined in: [src/asset/core/asset-fetch.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L17)
+Defined in: [src/asset/core/asset-fetch.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L17)
 
 默认重试策略
 
@@ -96,6 +96,6 @@ Defined in: [src/asset/core/asset-fetch.ts:17](https://github.com/mrjordia/luli.
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/core/asset-fetch.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-fetch.ts#L19)
+Defined in: [src/asset/core/asset-fetch.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-fetch.ts#L19)
 
 默认超时，毫秒；0 表示不超时

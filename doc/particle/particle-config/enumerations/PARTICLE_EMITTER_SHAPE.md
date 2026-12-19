@@ -6,7 +6,7 @@
 
 # Enumeration: PARTICLE\_EMITTER\_SHAPE
 
-Defined in: [src/particle/particle-config.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L9)
+Defined in: [src/particle/particle-config.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L9)
 
 发射器形状（P1：点 / 球 / 盒；锥形与环形留待后续）
 
@@ -16,7 +16,7 @@ Defined in: [src/particle/particle-config.ts:9](https://github.com/mrjordia/luli
 
 > **BOX**: `"box"`
 
-Defined in: [src/particle/particle-config.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L12)
+Defined in: [src/particle/particle-config.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L12)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/particle/particle-config.ts:12](https://github.com/mrjordia/lul
 
 > **POINT**: `"point"`
 
-Defined in: [src/particle/particle-config.ts:10](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L10)
+Defined in: [src/particle/particle-config.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L10)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/particle/particle-config.ts:10](https://github.com/mrjordia/lul
 
 > **SPHERE**: `"sphere"`
 
-Defined in: [src/particle/particle-config.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/particle/particle-config.ts#L11)
+Defined in: [src/particle/particle-config.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/particle/particle-config.ts#L11)

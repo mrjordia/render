@@ -6,7 +6,7 @@
 
 # Class: Matrix33
 
-Defined in: [src/math/matrix33.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix33.ts#L13)
+Defined in: [src/math/matrix33.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix33.ts#L13)
 
 3×3 矩阵（列主序存储）。
 
@@ -30,7 +30,7 @@ Defined in: [src/math/matrix33.ts:13](https://github.com/mrjordia/luli.js/blob/2
 
 > **new Matrix33**(): `Matrix33`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L19)
+Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L19)
 
 #### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:19](https://github.com/mrjor
 
 > `readonly` **elements**: `Float32Array`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L17)
+Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L17)
 
 扁平数值存储；长度由子类 `init` 决定（如 Vector3 为 3、Matrix44 为 16）。
 
@@ -62,7 +62,7 @@ Defined in: [src/math/abstract-algebra-primitive.ts:17](https://github.com/mrjor
 
 > **get** **type**(): [`ALGEBRA_PRIMITIVE_TYPE`](../../../constant/enumerations/ALGEBRA_PRIMITIVE_TYPE.md)
 
-Defined in: [src/math/matrix33.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/matrix33.ts#L15)
+Defined in: [src/math/matrix33.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/matrix33.ts#L15)
 
 图元类型标识。
 
@@ -80,7 +80,7 @@ Defined in: [src/math/matrix33.ts:15](https://github.com/mrjordia/luli.js/blob/2
 
 > **set**(...`elements`): `this`
 
-Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/abstract-algebra-primitive.ts#L34)
+Defined in: [src/math/abstract-algebra-primitive.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/abstract-algebra-primitive.ts#L34)
 
 批量覆盖分量值（按顺序写入，未提供的分量保持不变）。
 

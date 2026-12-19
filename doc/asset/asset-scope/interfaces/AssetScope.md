@@ -6,7 +6,7 @@
 
 # Interface: AssetScope
 
-Defined in: [src/asset/asset-scope.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L14)
+Defined in: [src/asset/asset-scope.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L14)
 
 资源作用域。
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-scope.ts:14](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **name**: `string`
 
-Defined in: [src/asset/asset-scope.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L15)
+Defined in: [src/asset/asset-scope.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L15)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-scope.ts:15](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **size**: `number`
 
-Defined in: [src/asset/asset-scope.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L17)
+Defined in: [src/asset/asset-scope.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L17)
 
 当前持有的资产数量
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/asset-scope.ts:17](https://github.com/mrjordia/luli.js/bl
 
 > **add**\<`T`\>(`asset`): `T`
 
-Defined in: [src/asset/asset-scope.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L18)
+Defined in: [src/asset/asset-scope.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L18)
 
 #### Type Parameters
 
@@ -66,7 +66,7 @@ Defined in: [src/asset/asset-scope.ts:18](https://github.com/mrjordia/luli.js/bl
 
 > **has**(`asset`): `boolean`
 
-Defined in: [src/asset/asset-scope.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L20)
+Defined in: [src/asset/asset-scope.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L20)
 
 是否已持有该资产
 
@@ -86,7 +86,7 @@ Defined in: [src/asset/asset-scope.ts:20](https://github.com/mrjordia/luli.js/bl
 
 > **release**(): `void`
 
-Defined in: [src/asset/asset-scope.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L23)
+Defined in: [src/asset/asset-scope.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L23)
 
 #### Returns
 
@@ -98,7 +98,7 @@ Defined in: [src/asset/asset-scope.ts:23](https://github.com/mrjordia/luli.js/bl
 
 > **remove**(`asset`): `void`
 
-Defined in: [src/asset/asset-scope.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-scope.ts#L22)
+Defined in: [src/asset/asset-scope.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-scope.ts#L22)
 
 释放并移除单个资产；未持有时为 no-op
 

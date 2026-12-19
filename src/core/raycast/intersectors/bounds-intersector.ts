@@ -27,6 +27,8 @@ export class BoundsIntersector implements RayIntersector {
         out.distance = t;
         out.approximate = true;
         out.normal = undefined;
+        out.subMeshIndex = undefined;
+        out.materialIndex = 0;
         ctx.worldRay.getPointAt(t, out.point);
         return t;
     }

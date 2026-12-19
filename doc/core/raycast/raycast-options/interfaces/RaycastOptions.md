@@ -6,13 +6,15 @@
 
 # Interface: RaycastOptions
 
-Defined in: src/core/raycast/raycast-options.ts:27
+Defined in: [src/core/raycast/raycast-options.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L29)
 
 射线查询选项。
 
 ## Remarks
 
 全部字段可选，省略时按"精确 + 尊重 `pickable` + 使用空间索引"的默认行为执行。
+`Viewport.pick*` 会额外填入当前相机的 `layerMask`；直接调用 `scene.raycaster`
+时 `layerMask` 保持未设置，即不按层过滤。
 
 ## Properties
 
@@ -20,7 +22,7 @@ Defined in: src/core/raycast/raycast-options.ts:27
 
 > `optional` **componentTypes?**: [`COMPONENT_TYPE`](../../../../constant/enumerations/COMPONENT_TYPE.md)[]
 
-Defined in: src/core/raycast/raycast-options.ts:47
+Defined in: [src/core/raycast/raycast-options.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L61)
 
 组件类型白名单（可选快捷过滤）。
 
@@ -33,7 +35,7 @@ Defined in: src/core/raycast/raycast-options.ts:47
 
 > `optional` **filter?**: (`component`) => `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:49
+Defined in: [src/core/raycast/raycast-options.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L63)
 
 追加谓词过滤（在其它候选条件之后执行）
 
@@ -53,9 +55,28 @@ Defined in: src/core/raycast/raycast-options.ts:49
 
 > `optional` **includeInstances?**: `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:51
+Defined in: [src/core/raycast/raycast-options.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L65)
 
 是否逐实例判定并返回 `instanceIndex`（默认 `true`）
+
+***
+
+### layerMask?
+
+> `optional` **layerMask?**: `number`
+
+Defined in: [src/core/raycast/raycast-options.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L54)
+
+相机层掩码过滤器（可选）。
+
+#### Remarks
+
+- 省略：不按层过滤（直接调用 `scene.raycaster` 的默认行为）；
+- 数字：仅命中 `(component.layerMask & layerMask) !== 0` 的对象；
+- `0`：过滤掉所有对象。
+
+`Viewport.pick*` 会默认填入当前相机的 [AbstractCameraComponent.layerMask](../../../../camera/abstract-camera-component/classes/AbstractCameraComponent.md#layermask)；
+显式传入可覆盖（例如编辑器查询被相机排除的层时传 `LAYER_ALL`）。
 
 ***
 
@@ -63,7 +84,7 @@ Defined in: src/core/raycast/raycast-options.ts:51
 
 > `optional` **lineRadius?**: `number`
 
-Defined in: src/core/raycast/raycast-options.ts:59
+Defined in: [src/core/raycast/raycast-options.ts:73](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L73)
 
 线段命中半径（世界单位）；省略时按 `screen` 换算，再退回世界单位默认值
 
@@ -73,7 +94,7 @@ Defined in: src/core/raycast/raycast-options.ts:59
 
 > `optional` **maxResults?**: `number`
 
-Defined in: src/core/raycast/raycast-options.ts:55
+Defined in: [src/core/raycast/raycast-options.ts:69](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L69)
 
 结果数量上限（超出部分被截断，配合 `sortByDistance` 生效）
 
@@ -83,7 +104,7 @@ Defined in: src/core/raycast/raycast-options.ts:55
 
 > `optional` **pickableOnly?**: `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:40
+Defined in: [src/core/raycast/raycast-options.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L42)
 
 是否跳过 `pickable = false` 的组件与实体子树。
 
@@ -95,7 +116,7 @@ Defined in: src/core/raycast/raycast-options.ts:40
 
 > `optional` **pointRadius?**: `number`
 
-Defined in: src/core/raycast/raycast-options.ts:61
+Defined in: [src/core/raycast/raycast-options.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L75)
 
 点命中半径（世界单位）；省略时同上
 
@@ -105,7 +126,7 @@ Defined in: src/core/raycast/raycast-options.ts:61
 
 > `optional` **precise?**: `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:34
+Defined in: [src/core/raycast/raycast-options.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L36)
 
 是否做几何级精确判定。
 
@@ -118,7 +139,7 @@ Defined in: src/core/raycast/raycast-options.ts:34
 
 > `optional` **screen?**: [`RayScreenContext`](RayScreenContext.md)
 
-Defined in: src/core/raycast/raycast-options.ts:63
+Defined in: [src/core/raycast/raycast-options.ts:77](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L77)
 
 屏幕空间换算上下文（点 / 线需要；三角网格可省略）
 
@@ -128,7 +149,7 @@ Defined in: src/core/raycast/raycast-options.ts:63
 
 > `optional` **sortByDistance?**: `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:57
+Defined in: [src/core/raycast/raycast-options.ts:71](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L71)
 
 是否按距离升序（默认 `true`）
 
@@ -138,6 +159,6 @@ Defined in: src/core/raycast/raycast-options.ts:57
 
 > `optional` **useSpatialIndex?**: `boolean`
 
-Defined in: src/core/raycast/raycast-options.ts:53
+Defined in: [src/core/raycast/raycast-options.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/raycast-options.ts#L67)
 
 有空间索引时是否用它做粗筛（默认 `true`）

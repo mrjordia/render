@@ -150,7 +150,8 @@ export class RenderCommandQueue {
         this._commands.push(cmd);
         if (cmd.type === RENDER_COMMAND_TYPE.DRAW_INDEXED) {
             this.stats.indexedDrawCall++;
-            this.stats.totalTriangles += Math.floor((cmd.geometry.indexCount ?? 0) / 3) * Math.max(1, cmd.geometry.instanceCount);
+            const indexCount = cmd.drawRange?.indexCount ?? cmd.geometry.indexCount ?? 0;
+            this.stats.totalTriangles += Math.floor(indexCount / 3) * Math.max(1, cmd.geometry.instanceCount);
         } else {
             this.stats.drawCall++;
         }
@@ -386,7 +387,8 @@ export class RenderCommandQueue {
 
     /**
      * 偏序：renderingGroupId 升序 → 不透明优先 → **同桶内 sortOrder 升序** →
-     * 不透明按 viewZ 降序、透明按 viewZ 升序（视图空间 z 为负，即前者由近到远、后者由远到近）。
+     * 不透明按 viewZ 降序、透明按 viewZ 升序（视图空间 z 为负，即前者由近到远、后者由远到近）→
+     * `subMeshIndex` 升序（稳定 tie-breaker，缺省按 0 处理）。
      *
      * `sortOrder` 必须位于混合桶之后：封口多趟（mask→cap）都属于不透明桶，
      * 这样顺序就是"不透明物体 → mask → cap → 透明物体"。默认 0 时与旧排序完全一致。
@@ -399,7 +401,9 @@ export class RenderCommandQueue {
         const aOrder = a.sortOrder ?? 0;
         const bOrder = b.sortOrder ?? 0;
         if (aOrder !== bOrder) return aOrder - bOrder;
-        return aBlend ? a.viewZ - b.viewZ : b.viewZ - a.viewZ;
+        const z = aBlend ? a.viewZ - b.viewZ : b.viewZ - a.viewZ;
+        if (z !== 0) return z;
+        return (a.subMeshIndex ?? 0) - (b.subMeshIndex ?? 0);
     }
 
     /**
@@ -742,7 +746,13 @@ export class RenderCommandQueue {
                             currentPass.setVertexBuffer(0, sd.vertexBuffer);
                         }
                         currentPass.setIndexBuffer(sd.indexBuffer, sd.indexFormat);
-                        currentPass.drawIndexed(sd.indexCount, sd.instanceCount ?? 1, 0, 0, 0);
+                        currentPass.drawIndexed(
+                            sd.indexCount,
+                            sd.instanceCount ?? 1,
+                            sd.firstIndex ?? 0,
+                            sd.baseVertex ?? 0,
+                            0
+                        );
                         break;
                     }
                 case RENDER_COMMAND_TYPE.COMPUTE_DISPATCH:
@@ -916,7 +926,12 @@ export class RenderCommandQueue {
         const indexInfo = geometry.indexBuffer;
         if (cmd.type === RENDER_COMMAND_TYPE.DRAW_INDEXED && indexInfo) {
             pass.setIndexBuffer(indexInfo.gpuBuffer!, indexInfo.format, 0, indexInfo.byteLength);
-            pass.drawIndexed(indexInfo.count, geometry.instanceCount, 0, 0, 0);
+            const range = cmd.drawRange;
+            if (range) {
+                pass.drawIndexed(range.indexCount, geometry.instanceCount, range.firstIndex, range.baseVertex, 0);
+            } else {
+                pass.drawIndexed(indexInfo.count, geometry.instanceCount, 0, 0, 0);
+            }
         } else {
             pass.draw(geometry.vertexCount, geometry.instanceCount, 0, 0);
         }

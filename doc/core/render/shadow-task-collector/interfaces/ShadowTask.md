@@ -6,7 +6,7 @@
 
 # Interface: ShadowTask
 
-Defined in: [src/core/render/shadow-task-collector.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L33)
+Defined in: [src/core/render/shadow-task-collector.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L42)
 
 阴影任务（单个投射灯光的一次阴影渲染任务）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:33](https://github.com/mrj
 
 > **arraySliceIndex**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L35)
+Defined in: [src/core/render/shadow-task-collector.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L44)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:35](https://github.com/mrj
 
 > **bindGroup**: `GPUBindGroup`
 
-Defined in: [src/core/render/shadow-task-collector.ts:41](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L41)
+Defined in: [src/core/render/shadow-task-collector.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L50)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:41](https://github.com/mrj
 
 > **casters**: [`ShadowCasterItem`](ShadowCasterItem.md)[]
 
-Defined in: [src/core/render/shadow-task-collector.ts:42](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L42)
+Defined in: [src/core/render/shadow-task-collector.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L51)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:42](https://github.com/mrj
 
 > **depthView**: `GPUTextureView`
 
-Defined in: [src/core/render/shadow-task-collector.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L39)
+Defined in: [src/core/render/shadow-task-collector.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L48)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:39](https://github.com/mrj
 
 > **light**: [`AbstractLightComponent`](../../../../light/abstract-light-component/classes/AbstractLightComponent.md)
 
-Defined in: [src/core/render/shadow-task-collector.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L34)
+Defined in: [src/core/render/shadow-task-collector.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L43)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:34](https://github.com/mrj
 
 > **pipeline**: `GPURenderPipeline`
 
-Defined in: [src/core/render/shadow-task-collector.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L40)
+Defined in: [src/core/render/shadow-task-collector.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L49)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:40](https://github.com/mrj
 
 > **shadowBias**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L38)
+Defined in: [src/core/render/shadow-task-collector.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L47)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:38](https://github.com/mrj
 
 > **shadowMapSize**: `number`
 
-Defined in: [src/core/render/shadow-task-collector.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L37)
+Defined in: [src/core/render/shadow-task-collector.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L46)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:37](https://github.com/mrj
 
 > **shadowViewProj**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/render/shadow-task-collector.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L36)
+Defined in: [src/core/render/shadow-task-collector.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L45)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [src/core/render/shadow-task-collector.ts:36](https://github.com/mrj
 
 > `optional` **viewportId?**: `string`
 
-Defined in: [src/core/render/shadow-task-collector.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/shadow-task-collector.ts#L48)
+Defined in: [src/core/render/shadow-task-collector.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/shadow-task-collector.ts#L57)
 
 归属的 Viewport id。
 多视口场景下阴影任务必须按视口隔离：每个视口有独立的 LightSystem

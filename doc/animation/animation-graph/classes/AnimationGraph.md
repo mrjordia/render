@@ -6,7 +6,7 @@
 
 # Class: AnimationGraph
 
-Defined in: [src/animation/animation-graph.ts:94](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L94)
+Defined in: [src/animation/animation-graph.ts:94](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L94)
 
 动画状态机 + 混合树。
 
@@ -21,7 +21,7 @@ Defined in: [src/animation/animation-graph.ts:94](https://github.com/mrjordia/lu
 
 > **new AnimationGraph**(`config?`): `AnimationGraph`
 
-Defined in: [src/animation/animation-graph.ts:103](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L103)
+Defined in: [src/animation/animation-graph.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L103)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/animation/animation-graph.ts:103](https://github.com/mrjordia/l
 
 > **get** **currentState**(): `string` \| `null`
 
-Defined in: [src/animation/animation-graph.ts:191](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L191)
+Defined in: [src/animation/animation-graph.ts:191](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L191)
 
 ##### Returns
 
@@ -55,7 +55,7 @@ Defined in: [src/animation/animation-graph.ts:191](https://github.com/mrjordia/l
 
 > **get** **isTransitioning**(): `boolean`
 
-Defined in: [src/animation/animation-graph.ts:199](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L199)
+Defined in: [src/animation/animation-graph.ts:199](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L199)
 
 ##### Returns
 
@@ -69,7 +69,7 @@ Defined in: [src/animation/animation-graph.ts:199](https://github.com/mrjordia/l
 
 > **get** **targetState**(): `string` \| `null`
 
-Defined in: [src/animation/animation-graph.ts:195](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L195)
+Defined in: [src/animation/animation-graph.ts:195](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L195)
 
 ##### Returns
 
@@ -81,7 +81,7 @@ Defined in: [src/animation/animation-graph.ts:195](https://github.com/mrjordia/l
 
 > **addParameter**(`name`, `config`): `this`
 
-Defined in: [src/animation/animation-graph.ts:121](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L121)
+Defined in: [src/animation/animation-graph.ts:121](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L121)
 
 #### Parameters
 
@@ -103,7 +103,7 @@ Defined in: [src/animation/animation-graph.ts:121](https://github.com/mrjordia/l
 
 > **addState**(`config`): `this`
 
-Defined in: [src/animation/animation-graph.ts:131](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L131)
+Defined in: [src/animation/animation-graph.ts:131](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L131)
 
 #### Parameters
 
@@ -121,7 +121,7 @@ Defined in: [src/animation/animation-graph.ts:131](https://github.com/mrjordia/l
 
 > **addTransition**(`config`): `this`
 
-Defined in: [src/animation/animation-graph.ts:141](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L141)
+Defined in: [src/animation/animation-graph.ts:141](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L141)
 
 #### Parameters
 
@@ -139,7 +139,7 @@ Defined in: [src/animation/animation-graph.ts:141](https://github.com/mrjordia/l
 
 > **attach**(`component`): `void`
 
-Defined in: [src/animation/animation-graph.ts:203](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L203)
+Defined in: [src/animation/animation-graph.ts:203](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L203)
 
 #### Parameters
 
@@ -157,7 +157,7 @@ Defined in: [src/animation/animation-graph.ts:203](https://github.com/mrjordia/l
 
 > **destroy**(): `void`
 
-Defined in: [src/animation/animation-graph.ts:431](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L431)
+Defined in: [src/animation/animation-graph.ts:431](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L431)
 
 #### Returns
 
@@ -169,7 +169,7 @@ Defined in: [src/animation/animation-graph.ts:431](https://github.com/mrjordia/l
 
 > **detach**(): `void`
 
-Defined in: [src/animation/animation-graph.ts:218](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L218)
+Defined in: [src/animation/animation-graph.ts:218](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L218)
 
 #### Returns
 
@@ -181,7 +181,7 @@ Defined in: [src/animation/animation-graph.ts:218](https://github.com/mrjordia/l
 
 > **getBool**(`name`): `boolean`
 
-Defined in: [src/animation/animation-graph.ts:185](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L185)
+Defined in: [src/animation/animation-graph.ts:185](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L185)
 
 #### Parameters
 
@@ -199,7 +199,7 @@ Defined in: [src/animation/animation-graph.ts:185](https://github.com/mrjordia/l
 
 > **getDebugInfo**(): `object`
 
-Defined in: [src/animation/animation-graph.ts:383](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L383)
+Defined in: [src/animation/animation-graph.ts:383](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L383)
 
 #### Returns
 
@@ -235,7 +235,7 @@ Defined in: [src/animation/animation-graph.ts:383](https://github.com/mrjordia/l
 
 > **getFloat**(`name`): `number`
 
-Defined in: [src/animation/animation-graph.ts:176](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L176)
+Defined in: [src/animation/animation-graph.ts:176](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L176)
 
 #### Parameters
 
@@ -253,7 +253,7 @@ Defined in: [src/animation/animation-graph.ts:176](https://github.com/mrjordia/l
 
 > **getState**(`name`): [`AnimationStateNode`](../../animation-state-node/classes/AnimationStateNode.md) \| `null`
 
-Defined in: [src/animation/animation-graph.ts:427](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L427)
+Defined in: [src/animation/animation-graph.ts:427](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L427)
 
 #### Parameters
 
@@ -271,7 +271,7 @@ Defined in: [src/animation/animation-graph.ts:427](https://github.com/mrjordia/l
 
 > **setBool**(`name`, `value`): `void`
 
-Defined in: [src/animation/animation-graph.ts:164](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L164)
+Defined in: [src/animation/animation-graph.ts:164](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L164)
 
 #### Parameters
 
@@ -293,7 +293,7 @@ Defined in: [src/animation/animation-graph.ts:164](https://github.com/mrjordia/l
 
 > **setFloat**(`name`, `value`): `void`
 
-Defined in: [src/animation/animation-graph.ts:158](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L158)
+Defined in: [src/animation/animation-graph.ts:158](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L158)
 
 #### Parameters
 
@@ -315,7 +315,7 @@ Defined in: [src/animation/animation-graph.ts:158](https://github.com/mrjordia/l
 
 > **setInitialState**(`name`): `this`
 
-Defined in: [src/animation/animation-graph.ts:149](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L149)
+Defined in: [src/animation/animation-graph.ts:149](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L149)
 
 #### Parameters
 
@@ -333,7 +333,7 @@ Defined in: [src/animation/animation-graph.ts:149](https://github.com/mrjordia/l
 
 > **setTrigger**(`name`): `void`
 
-Defined in: [src/animation/animation-graph.ts:170](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L170)
+Defined in: [src/animation/animation-graph.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L170)
 
 #### Parameters
 
@@ -351,7 +351,7 @@ Defined in: [src/animation/animation-graph.ts:170](https://github.com/mrjordia/l
 
 > **update**(`delta`): `void`
 
-Defined in: [src/animation/animation-graph.ts:233](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-graph.ts#L233)
+Defined in: [src/animation/animation-graph.ts:233](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-graph.ts#L233)
 
 #### Parameters
 

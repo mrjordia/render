@@ -5,12 +5,22 @@ import { COMPONENT_TYPE } from "../constant";
 import { Frustum } from "../math/frustum";
 import { Ray } from "../math/ray";
 import { Vector3 } from "../math/vector3";
+import { LAYER_ALL, normalizeLayerMask } from "../layer";
 
 /**
  * 相机组件基础配置。
  * @group 相机
  */
 export interface AbstractCameraComponentConfig extends ComponentConfig {
+    /**
+     * 相机可见层掩码（32 位）。
+     *
+     * @remarks
+     * 省略时默认 {@link LAYER_ALL}（全部层可见）。
+     * 渲染系统、阴影 Pass 与 `Viewport.pick*` 读取该值过滤对象；
+     * 判定条件为 `(object.layerMask & camera.layerMask) !== 0`。
+     */
+    layerMask?: number;
 }
 
 /**
@@ -42,6 +52,9 @@ export abstract class AbstractCameraComponent extends Component {
     /** 是否需要重算相机矩阵（投影参数或变换变化时置 true）。 */
     public needUpdate: boolean = true;
 
+    /** 相机可见层掩码；修改不需要重算矩阵，也不触发管线重建。 */
+    private _layerMask: number;
+
     /** 上次用于计算视图矩阵的 Transform 世界矩阵版本，用于检测"仅移动相机"的情况 */
     private _lastTransformWorldVersion = -1;
 
@@ -53,7 +66,22 @@ export abstract class AbstractCameraComponent extends Component {
 
     constructor(config: AbstractCameraComponentConfig = {}) {
         super(COMPONENT_TYPE.CAMERA, config);
+        this._layerMask = normalizeLayerMask(config.layerMask ?? LAYER_ALL);
+    }
 
+    /**
+     * 相机可见层掩码（32 位）。
+     *
+     * @remarks
+     * 默认 {@link LAYER_ALL}；`0` 表示该相机不渲染任何层。
+     * 修改只影响后续渲染 / 阴影 / 拾取，不影响相机矩阵，因此不会置 `needUpdate`。
+     */
+    public get layerMask(): number {
+        return this._layerMask;
+    }
+
+    public set layerMask(value: number) {
+        this._layerMask = normalizeLayerMask(value);
     }
 
     protected abstract updateProjectionMatrix(): void;

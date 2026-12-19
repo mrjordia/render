@@ -8,6 +8,6 @@
 
 > `const` **DEFAULT\_FOG\_FAR**: `100` = `100`
 
-Defined in: [src/core/system/fog-uniform.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/fog-uniform.ts#L14)
+Defined in: [src/core/system/fog-uniform.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/fog-uniform.ts#L14)
 
 默认线性雾远端距离。

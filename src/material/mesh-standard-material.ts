@@ -11,6 +11,7 @@ import { AbstractTexture } from "../texture/abstract-texture";
 import { Color3 } from '../math/color3';
 import type { MaterialShaderContext } from './material-shader-context';
 import { COLOR_SPACE } from '../color/color-space';
+import type { MaterialHookMaterialKind } from './material-hooks';
 
 /**
  * 标准 PBR 材质配置（金属度-粗糙度 + 可选 IBL）。
@@ -51,10 +52,20 @@ export interface MeshStandardMaterialConfig extends AbstractMeshMaterialConfig {
  * @remarks
  * 支持法线 / AO / 金属粗糙度等贴图；开启 `useEnvironment` 后走 IBL：
  * 镜面用 split-sum（预过滤 cube × BRDF LUT），漫反射用 SH9（需 `scene.config.environment`）。
+ *
+ * 支持全部 `MaterialExtension` 钩子：`vertexPosition`、`vertexNormal`、`vertexWorldPosition`、
+ * `fragmentAlbedo`、`fragmentNormal`、`fragmentSurface`、`fragmentAfterLit`、`fragmentBeforeOutput`。
+ * 使用 group 3 binding 0（材质 UBO）、1（默认采样器）、2..7（albedo / normal / metallicRoughness /
+ * ao / reflection cube / lightmap），扩展槽位见 `MATERIAL_BIND_GROUP_INDEX`。
+ * 扩展契约见 `AbstractMeshMaterial`。
  * @group 材质
  */
 export class MeshStandardMaterial extends AbstractMeshMaterial {
     protected readonly MATERIAL_PARAMS_OFFSET = 0;
+
+    protected override get extensionMaterialKind(): MaterialHookMaterialKind {
+        return 'standard';
+    }
 
     private _albedoTexture: Nullable<AbstractTexture> = null;
     private _normalTexture: Nullable<AbstractTexture> = null;
@@ -200,13 +211,7 @@ export class MeshStandardMaterial extends AbstractMeshMaterial {
         this.invalidateBindGroup();
     }
 
-    public getShaderCode(geometry: RenderableGeometry, context?: MaterialShaderContext): string {
-        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_NORMAL_KEY, MeshStandardMaterial.BINDING_TEXTURE_NORMAL);
-        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_METALLIC_ROUGHNESS_KEY, MeshStandardMaterial.BINDING_TEXTURE_METALLIC_ROUGHNESS);
-        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_AO_KEY, MeshStandardMaterial.BINDING_TEXTURE_AO);
-        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_REFLECTION_KEY, MeshStandardMaterial.BINDING_TEXTURE_REFLECTION);
-        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_LIGHTMAP_KEY, MeshStandardMaterial.BINDING_TEXTURE_LIGHTMAP);
-
+    private _collectDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
         const defines: string[] = [];
         if (geometry.hasTangents) defines.push('USE_TANGENT');
         if (geometry.isSkinned) defines.push('USE_SKINNING');
@@ -233,7 +238,23 @@ export class MeshStandardMaterial extends AbstractMeshMaterial {
         this.collectAlbedoSrgbDefines(defines, context, this._albedoTexture?.colorSpace ?? null);
         this.collectInstanceColorSrgbDefines(defines, context, geometry.hasInstanceColor, geometry.instanceColorSpace);
         this.collectOutputDefines(defines, context);
+        this.collectExtensionDefines(defines);
+        return defines;
+    }
 
+    public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        return this._collectDefines(geometry, context);
+    }
+
+    public getShaderCode(geometry: RenderableGeometry, context?: MaterialShaderContext): string {
+        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_NORMAL_KEY, MeshStandardMaterial.BINDING_TEXTURE_NORMAL);
+        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_METALLIC_ROUGHNESS_KEY, MeshStandardMaterial.BINDING_TEXTURE_METALLIC_ROUGHNESS);
+        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_AO_KEY, MeshStandardMaterial.BINDING_TEXTURE_AO);
+        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_REFLECTION_KEY, MeshStandardMaterial.BINDING_TEXTURE_REFLECTION);
+        this._shaderPublic.set(MeshStandardMaterial.BINDING_TEXTURE_LIGHTMAP_KEY, MeshStandardMaterial.BINDING_TEXTURE_LIGHTMAP);
+
+        const defines = this._collectDefines(geometry, context);
+        this.prepareMaterialExtensionWgsl();
         return ShaderManager.get(['standard/vertex', 'standard/fragment'], defines, this._shaderPublic);
     }
 
@@ -305,6 +326,7 @@ export class MeshStandardMaterial extends AbstractMeshMaterial {
             GPUShaderStage.FRAGMENT,
             this._lightmapTexture?.getView() ?? DefaultValue.emptyTexture.getView()!
         );
+        this.appendExtensionBindGroupEntries();
     }
 
     /**
@@ -344,6 +366,7 @@ export class MeshStandardMaterial extends AbstractMeshMaterial {
         variant.fogEnabled = this._fogEnabled;
         variant.renderOrder = this.renderOrder;
         variant.enabled = this.enabled;
+        this.cloneExtensionsTo(variant);
         return variant;
     }
 

@@ -6,7 +6,7 @@
 
 # Class: PostDepthResources
 
-Defined in: [src/effect/post-depth-resources.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L25)
+Defined in: [src/effect/post-depth-resources.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L25)
 
 | binding | 内容 |
 |---|---|
@@ -24,7 +24,7 @@ uniform 同样由 `UniformArena` 的每 Pass 槽位提供。
 
 > **new PostDepthResources**(`shaderKey`, `extraTextureCount?`, `options?`): `PostDepthResources`
 
-Defined in: [src/effect/post-depth-resources.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L52)
+Defined in: [src/effect/post-depth-resources.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L52)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ binding 0 是否为 `texture_depth_multisampled_2d`（S4 深度解析）
 
 > `readonly` `static` **EXTRA\_BINDING\_BASE**: `3` = `3`
 
-Defined in: [src/effect/post-depth-resources.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L31)
+Defined in: [src/effect/post-depth-resources.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L31)
 
 额外纹理的起始 binding（与 `PostPassUniforms` 保持一致）。
 
@@ -75,7 +75,7 @@ Defined in: [src/effect/post-depth-resources.ts:31](https://github.com/mrjordia/
 
 > `readonly` `static` **FRAME\_BINDING**: `2` = `2`
 
-Defined in: [src/effect/post-depth-resources.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L28)
+Defined in: [src/effect/post-depth-resources.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L28)
 
 ***
 
@@ -83,7 +83,7 @@ Defined in: [src/effect/post-depth-resources.ts:28](https://github.com/mrjordia/
 
 > `readonly` `static` **FRAME\_BYTES**: `48` = `48`
 
-Defined in: [src/effect/post-depth-resources.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L29)
+Defined in: [src/effect/post-depth-resources.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L29)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [src/effect/post-depth-resources.ts:29](https://github.com/mrjordia/
 
 > `readonly` `static` **SAMPLER\_BINDING**: `1` = `1`
 
-Defined in: [src/effect/post-depth-resources.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L27)
+Defined in: [src/effect/post-depth-resources.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L27)
 
 ***
 
@@ -99,7 +99,7 @@ Defined in: [src/effect/post-depth-resources.ts:27](https://github.com/mrjordia/
 
 > `readonly` `static` **SRC\_BINDING**: `0` = `0`
 
-Defined in: [src/effect/post-depth-resources.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L26)
+Defined in: [src/effect/post-depth-resources.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L26)
 
 ## Accessors
 
@@ -109,7 +109,7 @@ Defined in: [src/effect/post-depth-resources.ts:26](https://github.com/mrjordia/
 
 > **get** **shaderKey**(): `string`
 
-Defined in: [src/effect/post-depth-resources.ts:75](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L75)
+Defined in: [src/effect/post-depth-resources.ts:75](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L75)
 
 着色器名。
 
@@ -123,7 +123,7 @@ Defined in: [src/effect/post-depth-resources.ts:75](https://github.com/mrjordia/
 
 > **bind**(`depthView`, `extraViews`, `uniformBuffer`, `slot`): `object`
 
-Defined in: [src/effect/post-depth-resources.ts:123](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L123)
+Defined in: [src/effect/post-depth-resources.ts:123](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L123)
 
 为深度 Pass 的槽位创建 bind group。
 
@@ -173,7 +173,7 @@ bindGroup 与 dynamicOffsets
 
 > **destroy**(): `void`
 
-Defined in: [src/effect/post-depth-resources.ts:217](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L217)
+Defined in: [src/effect/post-depth-resources.ts:217](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L217)
 
 释放采样器、BindGroup 布局、全部管线与兜底 buffer。
 
@@ -187,7 +187,7 @@ Defined in: [src/effect/post-depth-resources.ts:217](https://github.com/mrjordia
 
 > **pipeline**(`format`): `GPURenderPipeline`
 
-Defined in: [src/effect/post-depth-resources.ts:109](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L109)
+Defined in: [src/effect/post-depth-resources.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L109)
 
 取指定格式的输出管线（须先 `prepare`）。
 
@@ -215,7 +215,7 @@ Defined in: [src/effect/post-depth-resources.ts:109](https://github.com/mrjordia
 
 > **prepare**(`format`): `void`
 
-Defined in: [src/effect/post-depth-resources.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/post-depth-resources.ts#L83)
+Defined in: [src/effect/post-depth-resources.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/post-depth-resources.ts#L83)
 
 准备资源并按键与目标格式惰性创建管线。
 

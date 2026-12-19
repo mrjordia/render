@@ -10,6 +10,7 @@ import { MATERIAL_BIND_RESOURCE_KIND, UNIFORM_BUFFER_SIZE } from '../constant';
 import { AbstractTexture } from '../texture/abstract-texture';
 import { RenderableGeometry } from '../geometry/renderable-geometry';
 import type { MaterialShaderContext } from './material-shader-context';
+import type { MaterialHookMaterialKind } from './material-hooks';
 
 /**
  * 基础网格材质配置（无光照）。
@@ -21,11 +22,21 @@ export interface MeshBasicMaterialConfig extends AbstractMeshMaterialConfig {
 
 /**
  * 基础网格材质：不受光照影响，直接输出 albedo × 贴图（可选顶点色 / 雾）。
+ *
+ * @remarks
+ * 支持 `MaterialExtension` 钩子：`vertexPosition`、`vertexWorldPosition`、`fragmentAlbedo`、
+ * `fragmentAfterLit`、`fragmentBeforeOutput`；不支持法线 / 表面参数钩子（注册时告警并忽略）。
+ * 使用 group 3 binding 0（材质 UBO）、1（默认采样器）、2（albedo 贴图），扩展槽位见
+ * `MATERIAL_BIND_GROUP_INDEX`。扩展契约见 `AbstractMeshMaterial`。
  * @group 材质
  */
 export class MeshBasicMaterial extends AbstractMeshMaterial {
 
     protected readonly MATERIAL_PARAMS_OFFSET = 0;
+
+    protected override get extensionMaterialKind(): MaterialHookMaterialKind {
+        return 'basic';
+    }
 
     private _albedoTexture: Nullable<AbstractTexture> = null;
 
@@ -49,7 +60,7 @@ export class MeshBasicMaterial extends AbstractMeshMaterial {
         return `${super.computeFeatureKey()}:ats:${this._albedoTexture?.colorSpace ?? '-'}`;
     }
 
-    public getShaderCode(geometry: RenderableGeometry, context?: MaterialShaderContext): string {
+    private _collectDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
         const def: string[] = [];
         if (geometry.isSkinned) def.push('USE_SKINNING');
         if (geometry.isInstanced) {
@@ -65,6 +76,17 @@ export class MeshBasicMaterial extends AbstractMeshMaterial {
         this.collectAlbedoSrgbDefines(def, context, this._albedoTexture?.colorSpace ?? null);
         this.collectInstanceColorSrgbDefines(def, context, geometry.hasInstanceColor, geometry.instanceColorSpace);
         this.collectOutputDefines(def, context);
+        this.collectExtensionDefines(def);
+        return def;
+    }
+
+    public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        return this._collectDefines(geometry, context);
+    }
+
+    public getShaderCode(geometry: RenderableGeometry, context?: MaterialShaderContext): string {
+        const def = this._collectDefines(geometry, context);
+        this.prepareMaterialExtensionWgsl();
         return ShaderManager.get(['basic/vertex', 'basic/fragment'], def, this._shaderPublic);
     }
 
@@ -109,6 +131,7 @@ export class MeshBasicMaterial extends AbstractMeshMaterial {
             GPUShaderStage.FRAGMENT,
             this._albedoTexture?.getView() ?? DefaultValue.emptyTexture.getView()!
         );
+        this.appendExtensionBindGroupEntries();
     }
 
     public get albedoColor(): Color3 { return this._albedoColor; }
@@ -153,6 +176,7 @@ export class MeshBasicMaterial extends AbstractMeshMaterial {
         variant.fogEnabled = this._fogEnabled;
         variant.renderOrder = this.renderOrder;
         variant.enabled = this.enabled;
+        this.cloneExtensionsTo(variant);
         return variant;
     }
 

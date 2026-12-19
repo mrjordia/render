@@ -6,7 +6,7 @@
 
 # Class: GpgpuTimer
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:60](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L60)
+Defined in: [src/gpgpu/gpgpu-timer.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L60)
 
 GPGPU GPU 计时（`timestamp-query`）。
 
@@ -26,7 +26,7 @@ GPGPU GPU 计时（`timestamp-query`）。
 
 > **new GpgpuTimer**(`config?`): `GpgpuTimer`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:72](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L72)
+Defined in: [src/gpgpu/gpgpu-timer.ts:72](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L72)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:72](https://github.com/mrjordia/luli.js/bl
 
 > `readonly` **name**: `string`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:61](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L61)
+Defined in: [src/gpgpu/gpgpu-timer.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L61)
 
 ## Accessors
 
@@ -54,7 +54,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:61](https://github.com/mrjordia/luli.js/bl
 
 > **get** **attached**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:82](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L82)
+Defined in: [src/gpgpu/gpgpu-timer.ts:82](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L82)
 
 ##### Returns
 
@@ -68,7 +68,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:82](https://github.com/mrjordia/luli.js/bl
 
 > **get** **destroyed**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:86](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L86)
+Defined in: [src/gpgpu/gpgpu-timer.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L86)
 
 ##### Returns
 
@@ -82,7 +82,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:86](https://github.com/mrjordia/luli.js/bl
 
 > **get** **latestMs**(): `number` \| `null`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:78](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L78)
+Defined in: [src/gpgpu/gpgpu-timer.ts:78](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L78)
 
 最近一次测量结果（毫秒；尚未测得为 null）
 
@@ -98,7 +98,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:78](https://github.com/mrjordia/luli.js/bl
 
 > **get** **supported**(): `boolean`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:91](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L91)
+Defined in: [src/gpgpu/gpgpu-timer.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L91)
 
 当前设备是否支持 timestamp-query
 
@@ -112,7 +112,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:91](https://github.com/mrjordia/luli.js/bl
 
 > **attach**(`queue`): `void`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L96)
+Defined in: [src/gpgpu/gpgpu-timer.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L96)
 
 挂到视口队列（跨帧保持；无需每帧调用）
 
@@ -132,7 +132,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:96](https://github.com/mrjordia/luli.js/bl
 
 > **destroy**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:126](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L126)
+Defined in: [src/gpgpu/gpgpu-timer.ts:126](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L126)
 
 #### Returns
 
@@ -144,7 +144,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:126](https://github.com/mrjordia/luli.js/b
 
 > **detach**(`queue`): `void`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:113](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L113)
+Defined in: [src/gpgpu/gpgpu-timer.ts:113](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L113)
 
 #### Parameters
 
@@ -162,7 +162,7 @@ Defined in: [src/gpgpu/gpgpu-timer.ts:113](https://github.com/mrjordia/luli.js/b
 
 > **recreate**(): `void`
 
-Defined in: [src/gpgpu/gpgpu-timer.ts:119](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-timer.ts#L119)
+Defined in: [src/gpgpu/gpgpu-timer.ts:119](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-timer.ts#L119)
 
 设备恢复：重建查询集与缓冲，并保持原队列挂载
 

@@ -8,7 +8,7 @@
 
 > **resolveGroupTransitionLoadOps**(`preserveDepth`, `preserveStencil`): [`GroupTransitionLoadOps`](../interfaces/GroupTransitionLoadOps.md)
 
-Defined in: [src/core/render/render-command-queue.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L59)
+Defined in: [src/core/render/render-command-queue.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L59)
 
 渲染组切换（开启新 RenderPass）时的附件加载策略（pass 屏障）。
 

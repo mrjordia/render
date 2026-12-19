@@ -6,7 +6,7 @@
 
 # Interface: MorphComponentConfig
 
-Defined in: [src/animation/morph-component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L11)
+Defined in: [src/animation/morph-component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L11)
 
 Morph target 权重组件。
 
@@ -23,7 +23,7 @@ Morph target 权重组件。
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -37,6 +37,6 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **ownsGeometry?**: `boolean`
 
-Defined in: [src/animation/morph-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/morph-component.ts#L13)
+Defined in: [src/animation/morph-component.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/morph-component.ts#L13)
 
 几何体是否是本实例独占（由 morph 克隆产生），销毁组件时一并释放

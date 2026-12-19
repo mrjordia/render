@@ -8,7 +8,7 @@
 
 > **Set6**\<`T`\>(`out`, `v0`, `v1`, `v2`, `v3`, `v4`, `v5`): `T`
 
-Defined in: [src/math/algebra.ts:1093](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L1093)
+Defined in: [src/math/algebra.ts:1093](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L1093)
 
 一次性设置六分量图元（[Aabb](../../aabb/classes/Aabb.md)）：`min(xyz)` + `max(xyz)`。
 

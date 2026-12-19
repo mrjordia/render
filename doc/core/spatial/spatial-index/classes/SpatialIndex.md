@@ -6,7 +6,7 @@
 
 # Class: SpatialIndex
 
-Defined in: [src/core/spatial/spatial-index.ts:67](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L67)
+Defined in: [src/core/spatial/spatial-index.ts:67](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L67)
 
 场景空间索引：**opt-in** 的查询加速器。
 
@@ -23,7 +23,7 @@ Defined in: [src/core/spatial/spatial-index.ts:67](https://github.com/mrjordia/l
 
 > **new SpatialIndex**(`scene`, `options?`): `SpatialIndex`
 
-Defined in: [src/core/spatial/spatial-index.ts:86](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L86)
+Defined in: [src/core/spatial/spatial-index.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L86)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/core/spatial/spatial-index.ts:86](https://github.com/mrjordia/l
 
 > **get** **stats**(): [`SpatialIndexStats`](../interfaces/SpatialIndexStats.md)
 
-Defined in: [src/core/spatial/spatial-index.ts:220](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L220)
+Defined in: [src/core/spatial/spatial-index.ts:220](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L220)
 
 ##### Returns
 
@@ -59,7 +59,7 @@ Defined in: [src/core/spatial/spatial-index.ts:220](https://github.com/mrjordia/
 
 > **destroy**(): `void`
 
-Defined in: [src/core/spatial/spatial-index.ts:229](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L229)
+Defined in: [src/core/spatial/spatial-index.ts:229](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L229)
 
 #### Returns
 
@@ -71,7 +71,7 @@ Defined in: [src/core/spatial/spatial-index.ts:229](https://github.com/mrjordia/
 
 > **queryAabb**(`minX`, `minY`, `minZ`, `maxX`, `maxY`, `maxZ`, `out`): [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)[]
 
-Defined in: [src/core/spatial/spatial-index.ts:180](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L180)
+Defined in: [src/core/spatial/spatial-index.ts:180](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L180)
 
 #### Parameters
 
@@ -113,7 +113,7 @@ Defined in: [src/core/spatial/spatial-index.ts:180](https://github.com/mrjordia/
 
 > **queryFrustum**(`frustum`, `out`): [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)[]
 
-Defined in: [src/core/spatial/spatial-index.ts:153](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L153)
+Defined in: [src/core/spatial/spatial-index.ts:153](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L153)
 
 #### Parameters
 
@@ -135,7 +135,7 @@ Defined in: [src/core/spatial/spatial-index.ts:153](https://github.com/mrjordia/
 
 > **querySphere**(`cx`, `cy`, `cz`, `radius`, `out`): [`GraphicComponent`](../../../../graphic/graphic-component/classes/GraphicComponent.md)[]
 
-Defined in: [src/core/spatial/spatial-index.ts:165](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L165)
+Defined in: [src/core/spatial/spatial-index.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L165)
 
 #### Parameters
 
@@ -169,7 +169,7 @@ Defined in: [src/core/spatial/spatial-index.ts:165](https://github.com/mrjordia/
 
 > **raycast**(`ray`, `out`): `void`
 
-Defined in: [src/core/spatial/spatial-index.ts:207](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L207)
+Defined in: [src/core/spatial/spatial-index.ts:207](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L207)
 
 射线查询。
 
@@ -204,7 +204,7 @@ Defined in: [src/core/spatial/spatial-index.ts:207](https://github.com/mrjordia/
 
 > **rebuild**(): `void`
 
-Defined in: [src/core/spatial/spatial-index.ts:98](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L98)
+Defined in: [src/core/spatial/spatial-index.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L98)
 
 #### Returns
 
@@ -216,7 +216,7 @@ Defined in: [src/core/spatial/spatial-index.ts:98](https://github.com/mrjordia/l
 
 > **refresh**(`frameId?`): `void`
 
-Defined in: [src/core/spatial/spatial-index.ts:123](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/spatial/spatial-index.ts#L123)
+Defined in: [src/core/spatial/spatial-index.ts:123](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/spatial/spatial-index.ts#L123)
 
 每帧刷新一次（`Engine` 会调用；同一帧重复调用是幂等的）。
 

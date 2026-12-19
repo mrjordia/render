@@ -6,7 +6,7 @@
 
 # Enumeration: TONE\_MAPPING\_ID
 
-Defined in: [src/color/tone-mapping.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L23)
+Defined in: [src/color/tone-mapping.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L23)
 
 写入 GPU uniform 的稳定数值 ID（不要重排）。
 
@@ -16,7 +16,7 @@ Defined in: [src/color/tone-mapping.ts:23](https://github.com/mrjordia/luli.js/b
 
 > **ACES\_FILMIC**: `3`
 
-Defined in: [src/color/tone-mapping.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L27)
+Defined in: [src/color/tone-mapping.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L27)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/color/tone-mapping.ts:27](https://github.com/mrjordia/luli.js/b
 
 > **FILMIC**: `4`
 
-Defined in: [src/color/tone-mapping.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L28)
+Defined in: [src/color/tone-mapping.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L28)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/color/tone-mapping.ts:28](https://github.com/mrjordia/luli.js/b
 
 > **NONE**: `0`
 
-Defined in: [src/color/tone-mapping.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L24)
+Defined in: [src/color/tone-mapping.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L24)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/color/tone-mapping.ts:24](https://github.com/mrjordia/luli.js/b
 
 > **REINHARD**: `1`
 
-Defined in: [src/color/tone-mapping.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L25)
+Defined in: [src/color/tone-mapping.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L25)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/color/tone-mapping.ts:25](https://github.com/mrjordia/luli.js/b
 
 > **REINHARD\_LUMINANCE**: `2`
 
-Defined in: [src/color/tone-mapping.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/tone-mapping.ts#L26)
+Defined in: [src/color/tone-mapping.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/tone-mapping.ts#L26)

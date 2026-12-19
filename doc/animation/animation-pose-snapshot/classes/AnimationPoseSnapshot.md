@@ -6,7 +6,7 @@
 
 # Class: AnimationPoseSnapshot
 
-Defined in: [src/animation/animation-pose-snapshot.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-snapshot.ts#L14)
+Defined in: [src/animation/animation-pose-snapshot.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-snapshot.ts#L14)
 
 骨骼局部姿态快照，复用 [AnimationPoseBuffer](../../animation-pose-buffer/classes/AnimationPoseBuffer.md) 的数据结构。
 
@@ -25,7 +25,7 @@ Defined in: [src/animation/animation-pose-snapshot.ts:14](https://github.com/mrj
 
 > **new AnimationPoseSnapshot**(`boneCount`): `AnimationPoseSnapshot`
 
-Defined in: [src/animation/animation-pose-snapshot.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-snapshot.ts#L18)
+Defined in: [src/animation/animation-pose-snapshot.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-snapshot.ts#L18)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/animation/animation-pose-snapshot.ts:18](https://github.com/mrj
 
 > `readonly` **positions**: [`Vector3`](../../../math/vector3/classes/Vector3.md)[] = `[]`
 
-Defined in: [src/animation/animation-pose-buffer.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L44)
+Defined in: [src/animation/animation-pose-buffer.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L44)
 
 #### Inherited from
 
@@ -61,7 +61,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:44](https://github.com/mrjor
 
 > `readonly` **rotations**: [`Quaternion`](../../../math/quaternion/classes/Quaternion.md)[] = `[]`
 
-Defined in: [src/animation/animation-pose-buffer.ts:45](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L45)
+Defined in: [src/animation/animation-pose-buffer.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L45)
 
 #### Inherited from
 
@@ -73,7 +73,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:45](https://github.com/mrjor
 
 > `readonly` **scales**: [`Vector3`](../../../math/vector3/classes/Vector3.md)[] = `[]`
 
-Defined in: [src/animation/animation-pose-buffer.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L46)
+Defined in: [src/animation/animation-pose-buffer.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L46)
 
 #### Inherited from
 
@@ -87,7 +87,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:46](https://github.com/mrjor
 
 > **get** **boneCount**(): `number`
 
-Defined in: [src/animation/animation-pose-buffer.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L52)
+Defined in: [src/animation/animation-pose-buffer.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L52)
 
 ##### Returns
 
@@ -103,7 +103,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:52](https://github.com/mrjor
 
 > **applyTo**(`outPositions`, `outRotations`, `outScales`, `alpha`, `boneCount`, `quaternionBlend?`): `void`
 
-Defined in: [src/animation/animation-pose-snapshot.ts:61](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-snapshot.ts#L61)
+Defined in: [src/animation/animation-pose-snapshot.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-snapshot.ts#L61)
 
 将快照按 alpha 混合到 `out`。
 
@@ -160,7 +160,7 @@ readonly [`Vector3`](../../../math/vector3/classes/Vector3.md)[]
 
 > **capture**(`positions`, `rotations`, `scales`, `boneCount`): `void`
 
-Defined in: [src/animation/animation-pose-snapshot.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-snapshot.ts#L33)
+Defined in: [src/animation/animation-pose-snapshot.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-snapshot.ts#L33)
 
 从当前局部姿态复制一份快照。
 
@@ -204,7 +204,7 @@ readonly [`Vector3`](../../../math/vector3/classes/Vector3.md)[]
 
 > **clear**(): `void`
 
-Defined in: [src/animation/animation-pose-buffer.ts:86](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L86)
+Defined in: [src/animation/animation-pose-buffer.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L86)
 
 #### Returns
 
@@ -220,7 +220,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:86](https://github.com/mrjor
 
 > **copyFrom**(`other`): `void`
 
-Defined in: [src/animation/animation-pose-buffer.ts:76](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L76)
+Defined in: [src/animation/animation-pose-buffer.ts:76](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L76)
 
 从另一个姿态缓冲复制
 
@@ -244,7 +244,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:76](https://github.com/mrjor
 
 > **ensureCapacity**(`boneCount`): `void`
 
-Defined in: [src/animation/animation-pose-buffer.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L56)
+Defined in: [src/animation/animation-pose-buffer.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L56)
 
 #### Parameters
 
@@ -266,7 +266,7 @@ Defined in: [src/animation/animation-pose-buffer.ts:56](https://github.com/mrjor
 
 > **resetToBind**(`bones`, `boneCount`): `void`
 
-Defined in: [src/animation/animation-pose-buffer.ts:65](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-pose-buffer.ts#L65)
+Defined in: [src/animation/animation-pose-buffer.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-pose-buffer.ts#L65)
 
 重置为骨骼绑定姿态
 

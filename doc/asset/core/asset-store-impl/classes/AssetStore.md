@@ -6,7 +6,7 @@
 
 # Class: AssetStore
 
-Defined in: [src/asset/core/asset-store-impl.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L106)
+Defined in: [src/asset/core/asset-store-impl.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L106)
 
 AssetStore 默认实现（`IAssetStore` 的默认实现；全局单例见 `AssetStore.global`）。
 
@@ -29,7 +29,7 @@ Store 本身不负责解析 URL 或加载资源，只负责：
 
 > **new AssetStore**(`config?`): `AssetStore`
 
-Defined in: [src/asset/core/asset-store-impl.ts:127](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L127)
+Defined in: [src/asset/core/asset-store-impl.ts:127](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L127)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:127](https://github.com/mrjordia
 
 > **get** `static` **global**(): `AssetStore`
 
-Defined in: [src/asset/core/asset-store-impl.ts:110](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L110)
+Defined in: [src/asset/core/asset-store-impl.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L110)
 
 全局单例（懒创建）。
 
@@ -63,7 +63,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:110](https://github.com/mrjordia
 
 > **acquire**\<`T`\>(`key`, `factory`, `options?`): `Promise`\<`T`\>
 
-Defined in: [src/asset/core/asset-store-impl.ts:161](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L161)
+Defined in: [src/asset/core/asset-store-impl.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L161)
 
 获取资产：命中缓存则复用并增加引用；否则通过 `factory` 创建（in-flight 去重）。
 
@@ -114,7 +114,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:161](https://github.com/mrjordia
 
 > **configure**(`config`): `void`
 
-Defined in: [src/asset/core/asset-store-impl.ts:140](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L140)
+Defined in: [src/asset/core/asset-store-impl.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L140)
 
 运行时更新空闲释放 / 条目上限配置（不影响已加载资产）。
 
@@ -140,7 +140,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:140](https://github.com/mrjordia
 
 > **debugPrintStats**(): `void`
 
-Defined in: [src/asset/core/asset-store-impl.ts:369](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L369)
+Defined in: [src/asset/core/asset-store-impl.ts:369](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L369)
 
 在控制台打印统计与条目表格（调试用）。
 
@@ -154,7 +154,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:369](https://github.com/mrjordia
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/core/asset-store-impl.ts:356](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L356)
+Defined in: [src/asset/core/asset-store-impl.ts:356](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L356)
 
 销毁所有条目：中止在途加载并释放全部资产。
 
@@ -172,7 +172,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:356](https://github.com/mrjordia
 
 > **entries**(): readonly [`AssetStoreEntrySnapshot`](../../asset-store/interfaces/AssetStoreEntrySnapshot.md)[]
 
-Defined in: [src/asset/core/asset-store-impl.ts:330](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L330)
+Defined in: [src/asset/core/asset-store-impl.ts:330](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L330)
 
 所有缓存条目的快照（用于调试 / 监控面板）。
 
@@ -192,7 +192,7 @@ readonly [`AssetStoreEntrySnapshot`](../../asset-store/interfaces/AssetStoreEntr
 
 > **evict**(`key`): `void`
 
-Defined in: [src/asset/core/asset-store-impl.ts:277](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L277)
+Defined in: [src/asset/core/asset-store-impl.ts:277](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L277)
 
 主动移除缓存条目；若仍有引用则推迟到引用归零时销毁。
 
@@ -218,7 +218,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:277](https://github.com/mrjordia
 
 > **peek**\<`T`\>(`key`): `T` \| `null`
 
-Defined in: [src/asset/core/asset-store-impl.ts:203](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L203)
+Defined in: [src/asset/core/asset-store-impl.ts:203](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L203)
 
 只读查看已就绪的缓存资产（不增加引用，不触发加载）。
 
@@ -252,7 +252,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:203](https://github.com/mrjordia
 
 > **recreate**(`key`): `Promise`\<`void`\>
 
-Defined in: [src/asset/core/asset-store-impl.ts:349](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L349)
+Defined in: [src/asset/core/asset-store-impl.ts:349](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L349)
 
 对指定条目执行设备恢复重建（仅当条目配置了 `recreate` 时生效）。
 
@@ -278,7 +278,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:349](https://github.com/mrjordia
 
 > **release**(`asset`): `void`
 
-Defined in: [src/asset/core/asset-store-impl.ts:240](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L240)
+Defined in: [src/asset/core/asset-store-impl.ts:240](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L240)
 
 释放一次引用；计数归零后按缓存策略销毁 / 进入空闲计时。
 
@@ -304,7 +304,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:240](https://github.com/mrjordia
 
 > **retain**\<`T`\>(`asset`): `T`
 
-Defined in: [src/asset/core/asset-store-impl.ts:218](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L218)
+Defined in: [src/asset/core/asset-store-impl.ts:218](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L218)
 
 增加资产引用计数，并取消其空闲释放计时。
 
@@ -342,7 +342,7 @@ Defined in: [src/asset/core/asset-store-impl.ts:218](https://github.com/mrjordia
 
 > **stats**(): [`AssetSystemStats`](../../../asset-types/interfaces/AssetSystemStats.md)
 
-Defined in: [src/asset/core/asset-store-impl.ts:291](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-store-impl.ts#L291)
+Defined in: [src/asset/core/asset-store-impl.ts:291](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-store-impl.ts#L291)
 
 统计快照（总数 / 加载中 / 就绪 / 失败 / 空闲 / 总字节数）。
 

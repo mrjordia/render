@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_BLEND\_MODE
 
-Defined in: [src/constant.ts:742](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L742)
+Defined in: [src/constant.ts:808](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L808)
 
 动画层混合模式
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:742](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **ADDITIVE**: `"additive"`
 
-Defined in: [src/constant.ts:746](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L746)
+Defined in: [src/constant.ts:812](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L812)
 
 加法层：将采样姿态与绑定姿态的差值叠加到下层姿态
 
@@ -26,6 +26,6 @@ Defined in: [src/constant.ts:746](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **NORMAL**: `"normal"`
 
-Defined in: [src/constant.ts:744](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L744)
+Defined in: [src/constant.ts:810](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L810)
 
 普通层：按权重覆盖/插值到下层姿态

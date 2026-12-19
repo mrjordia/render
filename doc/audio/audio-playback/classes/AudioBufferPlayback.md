@@ -6,7 +6,7 @@
 
 # Class: AudioBufferPlayback
 
-Defined in: [src/audio/audio-playback.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-playback.ts#L17)
+Defined in: [src/audio/audio-playback.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L17)
 
 基于 `AudioBufferSourceNode` 的播放句柄。
 
@@ -24,7 +24,7 @@ Defined in: [src/audio/audio-playback.ts:17](https://github.com/mrjordia/luli.js
 
 > **new AudioBufferPlayback**(`context`, `destination`, `buffer`, `options`, `onEnded?`): `AudioBufferPlayback`
 
-Defined in: [src/audio/audio-playback.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-playback.ts#L36)
+Defined in: [src/audio/audio-playback.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L36)
 
 创建并立即开始播放。
 
@@ -70,7 +70,7 @@ Defined in: [src/audio/audio-playback.ts:36](https://github.com/mrjordia/luli.js
 
 > `readonly` **ended**: `Promise`\<`void`\>
 
-Defined in: [src/audio/audio-playback.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-playback.ts#L19)
+Defined in: [src/audio/audio-playback.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L19)
 
 播放结束（自然结束或被停止）时 resolve 的 Promise。
 
@@ -84,7 +84,7 @@ Defined in: [src/audio/audio-playback.ts:19](https://github.com/mrjordia/luli.js
 
 > **setVolume**(`volume`, `fade?`): `void`
 
-Defined in: [src/audio/audio-playback.ts:79](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-playback.ts#L79)
+Defined in: [src/audio/audio-playback.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L79)
 
 设置音量。
 
@@ -116,7 +116,7 @@ Defined in: [src/audio/audio-playback.ts:79](https://github.com/mrjordia/luli.js
 
 > **stop**(`fadeOut?`): `void`
 
-Defined in: [src/audio/audio-playback.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/audio/audio-playback.ts#L96)
+Defined in: [src/audio/audio-playback.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/audio/audio-playback.ts#L96)
 
 停止播放。
 

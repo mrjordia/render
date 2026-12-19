@@ -6,7 +6,7 @@
 
 # Enumeration: ANIMATION\_EVENT\_TYPE
 
-Defined in: [src/constant.ts:750](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L750)
+Defined in: [src/constant.ts:816](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L816)
 
 动画事件类型
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:750](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **COMPLETE**: `"complete"`
 
-Defined in: [src/constant.ts:752](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L752)
+Defined in: [src/constant.ts:818](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L818)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:752](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **KEYFRAME**: `"keyframe"`
 
-Defined in: [src/constant.ts:754](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L754)
+Defined in: [src/constant.ts:820](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L820)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:754](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LOOP**: `"loop"`
 
-Defined in: [src/constant.ts:753](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L753)
+Defined in: [src/constant.ts:819](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L819)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/constant.ts:753](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **START**: `"start"`
 
-Defined in: [src/constant.ts:751](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L751)
+Defined in: [src/constant.ts:817](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L817)

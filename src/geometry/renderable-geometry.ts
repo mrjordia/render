@@ -2,6 +2,7 @@ import type { Aabb } from '../math/aabb';
 import type { Sphere } from '../math/sphere';
 import type { Nullable } from '../util/nullable';
 import type { IndexInfo, VertexBuffer } from './vertex-input-bundle';
+import type { GeometrySubMesh } from './geometry-sub-mesh';
 import type { COLOR_SPACE } from '../color/color-space';
 
 /**
@@ -19,6 +20,9 @@ import type { COLOR_SPACE } from '../color/color-space';
  *  - `instanceCount` 表示"本次绘制产生的实例数"，非实例化几何体固定为 1；
  *  - 索引相关成员是可选的：`BasePointsGeometry` / `BaseLineGeometry` 等非索引几何体
  *    没有索引缓冲，读取前必须判空；
+ *  - `subMeshes` 为可选子网格 / 材质分段描述：未提供或空数组表示按单材质完整绘制；
+ *    非空时由渲染 / 阴影 / 拾取按每个 {@link GeometrySubMesh} 的索引区间与材质映射处理；
+ *  - 实例绑定（`InstanceBinding`）必须原样转发基础几何体的 `subMeshes`，不得吞掉材质分段；
  *  - `getVertexBufferLayouts()` 与 `gatherGPUBuffers()` 的槽位顺序必须严格一致。
  */
 export interface RenderableGeometry {
@@ -63,6 +67,16 @@ export interface RenderableGeometry {
     readonly indexCount?: number;
     /** 索引格式；非索引几何体为 undefined */
     readonly indexFormat?: GPUIndexFormat;
+
+    /**
+     * 可选的子网格 / 材质分段描述。
+     *
+     * @remarks
+     * 未提供或为空数组时：保持单材质、整几何体一次绘制；
+     * 非空时：每个子网格提供索引绘制区间与 `materialIndex`（映射组件材质数组）。
+     * 仅索引几何体有效；范围校验与字段语义见 {@link GeometrySubMesh}。
+     */
+    readonly subMeshes?: ReadonlyArray<GeometrySubMesh>;
 
     /** 顶点布局签名，参与渲染管线缓存键 */
     getPipelineSignature(): string;

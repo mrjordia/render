@@ -6,7 +6,7 @@
 
 # Interface: UniformSlot
 
-Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L31)
+Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L31)
 
 分配到的 uniform 槽位。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/uniform-arena.ts:31](https://github.com/mrjordia/lu
 
 > **data**: `Float32Array`
 
-Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L35)
+Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L35)
 
 该槽的 CPU 视图，长度 = `structFloats`。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/uniform-arena.ts:35](https://github.com/mrjordia/lu
 
 > **fallback**: `boolean`
 
-Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L42)
+Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L42)
 
 是否为「溢出兜底」槽位。
 
@@ -39,6 +39,6 @@ Defined in: [src/core/render/uniform-arena.ts:42](https://github.com/mrjordia/lu
 
 > **offset**: `number`
 
-Defined in: [src/core/render/uniform-arena.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/uniform-arena.ts#L33)
+Defined in: [src/core/render/uniform-arena.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/uniform-arena.ts#L33)
 
 本帧内的绝对字节偏移（可直接作为 dynamic offset）；溢出兜底时为 `-1`。

@@ -8,7 +8,7 @@
 
 > **ComputeMeshTangents**(`positions`, `uvs`, `indices`, `vertexCount`, `out`): `void`
 
-Defined in: [src/geometry/geometry-util.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/geometry-util.ts#L12)
+Defined in: [src/geometry/geometry-util.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/geometry-util.ts#L12)
 
 由位置 / UV / 索引计算每顶点切线（带符号的 vec4 切线，供法线贴图使用）。
 

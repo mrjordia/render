@@ -6,7 +6,7 @@
 
 # Class: GpgpuPass
 
-Defined in: [src/core/pass/gpgpu-pass.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L20)
+Defined in: [src/core/pass/gpgpu-pass.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L20)
 
 GPGPU 入队 Pass（优先级 20，早于粒子 ComputePass 的 25）。
 
@@ -41,7 +41,7 @@ GPGPU 入队 Pass（优先级 20，早于粒子 ComputePass 的 25）。
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L19)
 
 #### Inherited from
 
@@ -53,7 +53,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L15)
 
 #### Inherited from
 
@@ -65,7 +65,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `readonly` **name**: [`GPGPU`](../../../../constant/enumerations/PASS_NAME.md#gpgpu) = `PASS_NAME.GPGPU`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L22)
+Defined in: [src/core/pass/gpgpu-pass.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L22)
 
 Pass 名称。
 
@@ -79,7 +79,7 @@ Pass 名称。
 
 > `readonly` **priority**: [`GPGPU`](../../../../constant/enumerations/PASS_PRIORITY.md#gpgpu) = `PASS_PRIORITY.GPGPU`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L24)
+Defined in: [src/core/pass/gpgpu-pass.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L24)
 
 执行优先级（早于粒子 ComputePass）。
 
@@ -95,7 +95,7 @@ Defined in: [src/core/pass/gpgpu-pass.ts:24](https://github.com/mrjordia/luli.js
 
 > **get** **runners**(): `ReadonlySet`\<[`GpgpuRunner`](../../../../gpgpu/gpgpu-runner/classes/GpgpuRunner.md)\>
 
-Defined in: [src/core/pass/gpgpu-pass.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L49)
+Defined in: [src/core/pass/gpgpu-pass.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L49)
 
 已注册的独立 Runner 集合（只读）。
 
@@ -109,7 +109,7 @@ Defined in: [src/core/pass/gpgpu-pass.ts:49](https://github.com/mrjordia/luli.js
 
 > **addRunner**(`runner`): `this`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L33)
+Defined in: [src/core/pass/gpgpu-pass.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L33)
 
 注册独立 Runner（与场景无关；由 Pass 生命周期管理引用，不负责销毁）。
 
@@ -133,7 +133,7 @@ Defined in: [src/core/pass/gpgpu-pass.ts:33](https://github.com/mrjordia/luli.js
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:76](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L76)
+Defined in: [src/core/pass/gpgpu-pass.ts:76](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L76)
 
 清空已注册的 Runner（不销毁 Runner 本身）。
 
@@ -151,7 +151,7 @@ Defined in: [src/core/pass/gpgpu-pass.ts:76](https://github.com/mrjordia/luli.js
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L21)
+Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L21)
 
 #### Parameters
 
@@ -177,7 +177,7 @@ Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.j
 
 > **removeRunner**(`runner`): `this`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:43](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L43)
+Defined in: [src/core/pass/gpgpu-pass.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L43)
 
 注销独立 Runner。
 
@@ -201,7 +201,7 @@ Defined in: [src/core/pass/gpgpu-pass.ts:43](https://github.com/mrjordia/luli.js
 
 > **render**(`_renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/gpgpu-pass.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/gpgpu-pass.ts#L59)
+Defined in: [src/core/pass/gpgpu-pass.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/gpgpu-pass.ts#L59)
 
 收集并提交本帧的 GPGPU 作业：遍历场景 `GpgpuComputeComponent` 与已注册 Runner，
 把作业入队到命令队列（真正的 compute 编码由 `submit()` 统一完成）。

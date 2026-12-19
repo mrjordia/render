@@ -2,6 +2,7 @@ import { AbstractGeometry } from './abstract-geometry';
 import { InstanceSource } from './instance-buffer';
 import { RenderableGeometry } from './renderable-geometry';
 import { IndexInfo, VertexBuffer } from './vertex-input-bundle';
+import type { GeometrySubMesh } from './geometry-sub-mesh';
 import { Aabb } from '../math/aabb';
 import { Sphere } from '../math/sphere';
 import { Nullable } from '../util/nullable';
@@ -22,6 +23,8 @@ interface IndexedSource {
  *    实例批的聚合包围体由组件侧计算；
  *  - **槽位顺序即绑定顺序**：`getVertexBufferLayouts()` 与 `gatherGPUBuffers()` 都是
  *    "基础几何体槽位（0..n-1）→ 实例槽（n）"，渲染层按返回顺序直接绑定；
+ *  - **`subMeshes` 原样转发**：基础几何体的材质分段在实例化批次中保持可用，
+ *    渲染 / 阴影 / 拾取可继续按子网格范围与材质槽处理；空数组表示整几何体单材质绘制；
  *  - 实例矩阵语义为"批内局部矩阵"：`world = transform.world * instanceMatrix`，
  *    与 three.js `InstancedMesh`、Babylon `InstancedMesh` 一致。
  *
@@ -126,6 +129,11 @@ export class InstanceBinding implements RenderableGeometry {
     /** 索引格式。 */
     public get indexFormat(): GPUIndexFormat | undefined {
         return this.indexBuffer?.format;
+    }
+
+    /** 基础几何体的子网格 / 材质分段（原样转发；空数组表示整几何体单材质绘制）。 */
+    public get subMeshes(): ReadonlyArray<GeometrySubMesh> {
+        return this._base.subMeshes;
     }
 
     /**

@@ -6,7 +6,7 @@
 
 # Class: SpatialIndexBroadPhase
 
-Defined in: src/core/raycast/broad-phase.ts:54
+Defined in: [src/core/raycast/broad-phase.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L54)
 
 基于 `SpatialIndex` 的粗相位（结果按包围盒入口距离升序）。
 
@@ -20,7 +20,7 @@ Defined in: src/core/raycast/broad-phase.ts:54
 
 > **new SpatialIndexBroadPhase**(`scene`): `SpatialIndexBroadPhase`
 
-Defined in: src/core/raycast/broad-phase.ts:61
+Defined in: [src/core/raycast/broad-phase.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L61)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: src/core/raycast/broad-phase.ts:61
 
 > `readonly` **ordered**: `true` = `true`
 
-Defined in: src/core/raycast/broad-phase.ts:56
+Defined in: [src/core/raycast/broad-phase.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L56)
 
 产出的候选是否已按 `distance` 升序排列。
 
@@ -54,7 +54,7 @@ Defined in: src/core/raycast/broad-phase.ts:56
 
 > **query**(`ray`, `out`): `void`
 
-Defined in: src/core/raycast/broad-phase.ts:65
+Defined in: [src/core/raycast/broad-phase.ts:65](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/raycast/broad-phase.ts#L65)
 
 查询候选。
 

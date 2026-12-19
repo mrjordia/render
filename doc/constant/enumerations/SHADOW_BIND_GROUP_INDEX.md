@@ -6,7 +6,7 @@
 
 # Enumeration: SHADOW\_BIND\_GROUP\_INDEX
 
-Defined in: [src/constant.ts:374](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L374)
+Defined in: [src/constant.ts:427](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L427)
 
 阴影 Pass 的 BindGroup 索引
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:374](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **LIGHT\_MATRIX**: `0`
 
-Defined in: [src/constant.ts:375](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L375)
+Defined in: [src/constant.ts:428](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L428)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:375](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SKELETON**: `1`
 
-Defined in: [src/constant.ts:376](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L376)
+Defined in: [src/constant.ts:429](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L429)

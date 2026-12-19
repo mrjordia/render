@@ -8,6 +8,6 @@
 
 > `const` **DEFAULT\_MATERIAL\_SHADER\_CONTEXT**: [`MaterialShaderContext`](../interfaces/MaterialShaderContext.md)
 
-Defined in: [src/material/material-shader-context.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/material/material-shader-context.ts#L22)
+Defined in: [src/material/material-shader-context.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/material/material-shader-context.ts#L34)
 
 单测 / 直接调用材质时的默认上下文：AUTO，产生默认解码 / 输出 define。

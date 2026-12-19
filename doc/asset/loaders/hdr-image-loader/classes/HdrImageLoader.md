@@ -6,7 +6,7 @@
 
 # Class: HdrImageLoader
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L26)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L26)
 
 HDR 环境贴图 Loader。
 
@@ -25,7 +25,7 @@ HDR 环境贴图 Loader。
 
 > **new HdrImageLoader**(`config?`): `HdrImageLoader`
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L34)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L34)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:34](https://github.com/mrjord
 
 > `readonly` **extensions**: readonly \[`".hdr"`, `".rgbe"`\]
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L28)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L28)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -61,7 +61,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:28](https://github.com/mrjord
 
 > `readonly` **mimeTypes**: readonly \[`"image/vnd.radiance"`, `"image/x-hdr"`\]
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L29)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L29)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -75,7 +75,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:29](https://github.com/mrjord
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -87,7 +87,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`HDR`](../../../asset-types/enumerations/ASSET_TYPE.md#hdr) = `ASSET_TYPE.HDR`
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L27)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L27)
 
 #### Overrides
 
@@ -101,7 +101,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:27](https://github.com/mrjord
 
 > **get** `static` **instance**(): `HdrImageLoader`
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L39)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L39)
 
 ##### Returns
 
@@ -113,7 +113,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:39](https://github.com/mrjord
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -135,7 +135,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`HdrTexture`](../../../../texture/hdr-texture/classes/HdrTexture.md)\>
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L46)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L46)
 
 #### Parameters
 
@@ -161,7 +161,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:46](https://github.com/mrjord
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L59)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L59)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -185,7 +185,7 @@ Defined in: [src/asset/loaders/hdr-image-loader.ts:59](https://github.com/mrjord
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`HdrTexture`](../../../../texture/hdr-texture/classes/HdrTexture.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -211,7 +211,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`HdrTexture`](../../../../texture/hdr-texture/classes/HdrTexture.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -235,7 +235,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`asset`): `void`
 
-Defined in: [src/asset/loaders/hdr-image-loader.ts:63](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/hdr-image-loader.ts#L63)
+Defined in: [src/asset/loaders/hdr-image-loader.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/hdr-image-loader.ts#L63)
 
 #### Parameters
 

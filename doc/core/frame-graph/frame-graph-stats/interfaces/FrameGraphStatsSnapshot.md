@@ -6,7 +6,7 @@
 
 # Interface: FrameGraphStatsSnapshot
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L32)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L32)
 
 帧图统计快照。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:32](https://github.com/mr
 
 > **executedPasses**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L39)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L39)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:39](https://github.com/mr
 
 > **frameId**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L34)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L34)
 
 采集时的帧号（由调用方提供）。
 
@@ -34,7 +34,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:34](https://github.com/mr
 
 > **gpuTiming**: `boolean`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L36)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L36)
 
 本次是否拿到了 GPU 计时。
 
@@ -44,7 +44,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:36](https://github.com/mr
 
 > **passes**: [`FrameGraphPassStats`](FrameGraphPassStats.md)[]
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L38)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L38)
 
 各 Pass 的统计（按执行顺序）。
 
@@ -54,7 +54,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:38](https://github.com/mr
 
 > **peakTransientBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L48)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L48)
 
 编译器给出的形状无关峰值下界。
 
@@ -64,7 +64,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:48](https://github.com/mr
 
 > **physicalBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:44](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L44)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:44](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L44)
 
 瞬态资源物理字节（别名后实际占用）。
 
@@ -74,7 +74,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:44](https://github.com/mr
 
 > **savedBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L46)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L46)
 
 别名节省字节。
 
@@ -84,7 +84,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:46](https://github.com/mr
 
 > **skippedPasses**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L40)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L40)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:40](https://github.com/mr
 
 > **totalGpuMs**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L50)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L50)
 
 所有 Pass 的 GPU 毫秒合计（无计时时为 0）。
 
@@ -102,7 +102,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:50](https://github.com/mr
 
 > **transientBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:42](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L42)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:42](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L42)
 
 瞬态资源逻辑字节（不做别名时的占用）。
 
@@ -112,7 +112,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:42](https://github.com/mr
 
 > **uniformBytes**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L54)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L54)
 
 本帧 uniform 上传字节数（含对齐填充）。
 
@@ -122,7 +122,7 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:54](https://github.com/mr
 
 > **uniformOverflowFallbacks**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L56)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L56)
 
 累计 uniform 槽位耗尽次数（溢出兜底）。
 
@@ -132,6 +132,6 @@ Defined in: [src/core/frame-graph/frame-graph-stats.ts:56](https://github.com/mr
 
 > **uniformSlots**: `number`
 
-Defined in: [src/core/frame-graph/frame-graph-stats.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/frame-graph/frame-graph-stats.ts#L52)
+Defined in: [src/core/frame-graph/frame-graph-stats.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/frame-graph/frame-graph-stats.ts#L52)
 
 本帧占用的 uniform 槽位数（Phase C6）。

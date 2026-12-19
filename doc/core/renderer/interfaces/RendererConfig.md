@@ -6,7 +6,7 @@
 
 # Interface: RendererConfig
 
-Defined in: [src/core/renderer.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L36)
+Defined in: [src/core/renderer.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L36)
 
 渲染器配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/renderer.ts:36](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **alphaMode?**: [`ALPHA_MODE`](../../../constant/enumerations/ALPHA_MODE.md)
 
-Defined in: [src/core/renderer.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L47)
+Defined in: [src/core/renderer.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L47)
 
 Canvas alpha mode。
 `Engine.Create` 未显式配置时按实际颜色模式解析：
@@ -29,7 +29,7 @@ LDR_SRGB / HDR / AUTO → OPAQUE。
 
 > `optional` **antialias?**: `boolean`
 
-Defined in: [src/core/renderer.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L40)
+Defined in: [src/core/renderer.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L40)
 
 是否开启 MSAA 抗锯齿，默认 true。
 
@@ -39,7 +39,7 @@ Defined in: [src/core/renderer.ts:40](https://github.com/mrjordia/luli.js/blob/2
 
 > **canvas**: `HTMLCanvasElement`
 
-Defined in: [src/core/renderer.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L38)
+Defined in: [src/core/renderer.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L38)
 
 目标 Canvas。
 
@@ -49,7 +49,7 @@ Defined in: [src/core/renderer.ts:38](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **colorManagement?**: `Partial`\<[`ColorManagementConfig`](../../../color/color-management/interfaces/ColorManagementConfig.md)\>
 
-Defined in: [src/core/renderer.ts:64](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L64)
+Defined in: [src/core/renderer.ts:64](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L64)
 
 颜色管理配置。
 `Engine.Create` 会传入已解析值；直接 `new Renderer` 时使用默认 `AUTO`。
@@ -60,7 +60,7 @@ Defined in: [src/core/renderer.ts:64](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **depth?**: `boolean`
 
-Defined in: [src/core/renderer.ts:49](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L49)
+Defined in: [src/core/renderer.ts:49](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L49)
 
 是否启用深度缓冲，默认 true。
 
@@ -70,7 +70,7 @@ Defined in: [src/core/renderer.ts:49](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **hdrSampleCount?**: `number`
 
-Defined in: [src/core/renderer.ts:66](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L66)
+Defined in: [src/core/renderer.ts:66](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L66)
 
 HDR（rgba16float）可用采样数；0 表示不支持。由 Engine 探测后注入。
 
@@ -80,7 +80,7 @@ HDR（rgba16float）可用采样数；0 表示不支持。由 Engine 探测后�
 
 > `optional` **height?**: `number`
 
-Defined in: [src/core/renderer.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L59)
+Defined in: [src/core/renderer.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L59)
 
 逻辑高度，默认 600。
 
@@ -90,7 +90,7 @@ Defined in: [src/core/renderer.ts:59](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **pixelRatio?**: `number`
 
-Defined in: [src/core/renderer.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L55)
+Defined in: [src/core/renderer.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L55)
 
 设备像素比，默认 1。
 
@@ -100,7 +100,7 @@ Defined in: [src/core/renderer.ts:55](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **powerPreference?**: [`GPU_POWER_PREFERENCE`](../../../constant/enumerations/GPU_POWER_PREFERENCE.md)
 
-Defined in: [src/core/renderer.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L53)
+Defined in: [src/core/renderer.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L53)
 
 GPU 功耗偏好，默认 HIGH_PERFORMANCE。
 
@@ -110,7 +110,7 @@ GPU 功耗偏好，默认 HIGH_PERFORMANCE。
 
 > `optional` **stencil?**: `boolean`
 
-Defined in: [src/core/renderer.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L51)
+Defined in: [src/core/renderer.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L51)
 
 是否启用模板缓冲，默认 false。
 
@@ -120,6 +120,6 @@ Defined in: [src/core/renderer.ts:51](https://github.com/mrjordia/luli.js/blob/2
 
 > `optional` **width?**: `number`
 
-Defined in: [src/core/renderer.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/renderer.ts#L57)
+Defined in: [src/core/renderer.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/renderer.ts#L57)
 
 逻辑宽度，默认 800。

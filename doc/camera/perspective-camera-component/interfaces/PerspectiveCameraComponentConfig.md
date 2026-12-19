@@ -6,7 +6,7 @@
 
 # Interface: PerspectiveCameraComponentConfig
 
-Defined in: [src/camera/perspective-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/perspective-camera-component.ts#L9)
+Defined in: [src/camera/perspective-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L9)
 
 透视相机配置。
 
@@ -20,7 +20,7 @@ Defined in: [src/camera/perspective-camera-component.ts:9](https://github.com/mr
 
 > `optional` **aspect?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/abstract-frustum-camera-component.ts#L9)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L9)
 
 宽高比（宽 / 高），默认 16/9
 
@@ -34,7 +34,7 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:9](https://github.c
 
 > `optional` **far?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/abstract-frustum-camera-component.ts#L13)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L13)
 
 远裁剪面距离，默认 100
 
@@ -48,9 +48,29 @@ Defined in: [src/camera/abstract-frustum-camera-component.ts:13](https://github.
 
 > `optional` **fovInRadian?**: `number`
 
-Defined in: [src/camera/perspective-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/perspective-camera-component.ts#L11)
+Defined in: [src/camera/perspective-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/perspective-camera-component.ts#L11)
 
 垂直视场角（弧度），默认 60°
+
+***
+
+### layerMask?
+
+> `optional` **layerMask?**: `number`
+
+Defined in: [src/camera/abstract-camera-component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-camera-component.ts#L23)
+
+相机可见层掩码（32 位）。
+
+#### Remarks
+
+省略时默认 [LAYER\_ALL](../../../layer/variables/LAYER_ALL.md)（全部层可见）。
+渲染系统、阴影 Pass 与 `Viewport.pick*` 读取该值过滤对象；
+判定条件为 `(object.layerMask & camera.layerMask) !== 0`。
+
+#### Inherited from
+
+[`AbstractFrustumCameraComponentConfig`](../../abstract-frustum-camera-component/interfaces/AbstractFrustumCameraComponentConfig.md).[`layerMask`](../../abstract-frustum-camera-component/interfaces/AbstractFrustumCameraComponentConfig.md#layermask)
 
 ***
 
@@ -58,7 +78,7 @@ Defined in: [src/camera/perspective-camera-component.ts:11](https://github.com/m
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -72,7 +92,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **near?**: `number`
 
-Defined in: [src/camera/abstract-frustum-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/camera/abstract-frustum-camera-component.ts#L11)
+Defined in: [src/camera/abstract-frustum-camera-component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/camera/abstract-frustum-camera-component.ts#L11)
 
 近裁剪面距离，默认 0.1
 

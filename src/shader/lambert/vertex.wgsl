@@ -39,11 +39,17 @@ fn vertexMain(
 
 #ifdef USE_SKINNING
   let skinMatrix = getSkinMatrix(joints, weights);
-  let skinnedPos = (skinMatrix * vec4f(pos, 1.0)).xyz;
-  let skinnedNormal = (skinMatrix * vec4f(normal, 0.0)).xyz;
+  var skinnedPos = (skinMatrix * vec4f(pos, 1.0)).xyz;
+  var skinnedNormal = (skinMatrix * vec4f(normal, 0.0)).xyz;
 #else
-  let skinnedPos = pos;
-  let skinnedNormal = normal;
+  var skinnedPos = pos;
+  var skinnedNormal = normal;
+#endif
+#ifdef MATERIAL_HOOK_VERTEX_POSITION
+  skinnedPos = materialHookVertexPosition(skinnedPos);
+#endif
+#ifdef MATERIAL_HOOK_VERTEX_NORMAL
+  skinnedNormal = materialHookVertexNormal(skinnedNormal);
 #endif
 
 #ifdef USE_INSTANCING
@@ -55,7 +61,10 @@ fn vertexMain(
   let normalMat = transform.normal;
 #endif
 
-  let worldPos = world * vec4f(skinnedPos, 1.0);
+  var worldPos = world * vec4f(skinnedPos, 1.0);
+#ifdef MATERIAL_HOOK_VERTEX_WORLD_POSITION
+  worldPos = vec4f(materialHookVertexWorldPosition(worldPos.xyz), 1.0);
+#endif
   out.mvpPosition = camera.viewProjection * worldPos;
   out.positionWorld = worldPos.xyz;
   out.normalWorld = normalize((normalMat * vec4f(skinnedNormal, 0.0)).xyz);

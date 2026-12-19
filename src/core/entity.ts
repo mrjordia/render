@@ -2,6 +2,15 @@ import { UUIDGenerator } from '../util/uuid';
 import { Component } from './component';
 import { TransformComponent } from './transform-component';
 import { COMPONENT_TYPE } from '../constant';
+import { GraphicComponent } from '../graphic/graphic-component';
+import {
+    LAYER_DEFAULT,
+    MAX_CAMERA_LAYERS,
+    isValidLayerIndex,
+    layerBit,
+    layerIndexOf,
+    normalizeLayerMask,
+} from '../layer';
 // 仅类型引用：`scene.ts` 以值方式依赖 `Entity`，这里若用值导入会形成运行时循环依赖。
 import type { Scene } from './scene';
 
@@ -22,7 +31,8 @@ export interface EntityQueryOptions {
  * 场景实体（Ecs 中的节点 / 对象）。
  *
  * @remarks
- * 每个实体自带一个 {@link TransformComponent}，并可挂载任意多个 {@link Component}。
+ * 每个实体自带一个 {@link TransformComponent}，并可挂载多种 {@link Component}（每种类型最多一个）；
+ * 但每种图形子类共享同一个图形槽位，**最多承载一个 {@link GraphicComponent}**，多图形组合请使用父子实体。
  * 支持父子层级（{@link Entity.add}/{@link Entity.remove}），世界矩阵由 `TransformSystem` 每帧计算。
  * 组件增删 / 子树增删会触发所属场景的结构版本号自增（`Scene.revision`）。
  * @group 场景实体
@@ -44,6 +54,77 @@ export class Entity {
      * 由 `core/raycast` 读取：线性遍历时直接剪枝子树，索引路径上逐候选检查祖先链。
      */
     public pickable = true;
+
+    /**
+     * 渲染层掩码（32 位），作为本实体上图形组件的默认层。
+     *
+     * @remarks
+     * - `GraphicComponent` 未显式指定 `layerMask` 时继承该值；
+     * - 默认 {@link LAYER_DEFAULT}（第 0 层）；
+     * - 与 {@link enabled} / {@link pickable} 正交，不改变更新、渲染开关或拾取开关；
+     * - 修改不会触发场景结构版本号、空间索引重建或管线重建。
+     */
+    private _layerMask: number = LAYER_DEFAULT;
+
+    /**
+     * 渲染层掩码（32 位）。
+     *
+     * @remarks
+     * 可组合多位表达"同时属于多个层"；`0` 表示该实体的非显式图形组件对所有相机都不可见。
+     * 读取时始终返回归一化后的 32 位无符号值。
+     */
+    public get layerMask(): number {
+        return this._layerMask;
+    }
+
+    public set layerMask(value: number) {
+        this._layerMask = normalizeLayerMask(value);
+    }
+
+    /**
+     * 渲染层索引快捷方式（`0 ~ 31`）。
+     *
+     * @remarks
+     * - 读取：掩码为单层时返回该层索引，多层或空掩码返回 `-1`；
+     * - 写入：等价于 `layerMask = 1 << index`，非法索引告警并保持原值；
+     * - 仅影响本实体上**未显式指定** `layerMask` 的图形组件。
+     */
+    public get layer(): number {
+        return layerIndexOf(this._layerMask);
+    }
+
+    public set layer(index: number) {
+        if (!isValidLayerIndex(index)) {
+            console.warn(`[Entity] 非法 layer 索引: ${index}，应为 0..${MAX_CAMERA_LAYERS - 1}`);
+            return;
+        }
+        this._layerMask = layerBit(index);
+    }
+
+    /**
+     * 递归设置本实体与整棵子树的层索引。
+     *
+     * @remarks
+     * 只修改各实体的 `layerMask`，不会覆盖图形组件显式指定的 `layerMask`；
+     * 不触发场景结构版本号、空间索引重建或管线重建。
+     * @param layer 层索引（`0 ~ 31`）
+     * @returns 当前实体，便于链式调用
+     */
+    public setLayerRecursive(layer: number): this {
+        if (!isValidLayerIndex(layer)) {
+            console.warn(`[Entity] 非法 layer 索引: ${layer}，应为 0..${MAX_CAMERA_LAYERS - 1}`);
+            return this;
+        }
+        const mask = layerBit(layer);
+        const apply = (entity: Entity): void => {
+            entity._layerMask = mask;
+            for (let i = 0; i < entity.children.length; i++) {
+                apply(entity.children[i]);
+            }
+        };
+        apply(this);
+        return this;
+    }
 
     private _components: Map<COMPONENT_TYPE, Component> = new Map();
     private _transformComponent: TransformComponent;
@@ -100,10 +181,36 @@ export class Entity {
         this.addComponent(this._transformComponent);
     }
 
+    /**
+     * 挂载组件。
+     *
+     * @remarks
+     * 每种 {@link COMPONENT_TYPE} 最多一个组件；此外每个实体最多挂载一个
+     * {@link GraphicComponent}（Mesh / Points / LOD / 实例化 / 粒子等所有图形子类共享该槽位）。
+     * 重复类型或再次添加图形组件会被忽略并输出警告；多图形组合请使用父子实体。
+     * @param component 待挂载组件
+     * @returns 当前实体，便于链式调用
+     */
     public addComponent(component: Component): this {
         if (this._components.has(component.type)) {
             console.warn(`Entity ${this.name} 已存在 ${COMPONENT_TYPE[component.type]} 组件`);
             return this;
+        }
+        if (component instanceof GraphicComponent) {
+            let existingGraphic: GraphicComponent | null = null;
+            for (const existing of this._components.values()) {
+                if (existing instanceof GraphicComponent) {
+                    existingGraphic = existing;
+                    break;
+                }
+            }
+            if (existingGraphic) {
+                console.warn(
+                    `Entity ${this.name} 已存在图形组件 ${COMPONENT_TYPE[existingGraphic.type]}，`
+                    + `无法再添加 ${COMPONENT_TYPE[component.type]}：一个 Entity 最多挂载一个 GraphicComponent，多图形请使用父子 Entity`
+                );
+                return this;
+            }
         }
         this._components.set(component.type, component);
         component.onAttach(this);

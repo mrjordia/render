@@ -6,7 +6,7 @@
 
 # Interface: AudioPlayback
 
-Defined in: [src/asset/assets/audio-asset.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L21)
+Defined in: [src/asset/assets/audio-asset.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L21)
 
 音频播放句柄（用于暂停 / 停止 / 调节音量等）。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/assets/audio-asset.ts:21](https://github.com/mrjordia/lul
 
 > `readonly` **ended**: `Promise`\<`void`\>
 
-Defined in: [src/asset/assets/audio-asset.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L23)
+Defined in: [src/asset/assets/audio-asset.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L23)
 
 播放自然结束或 stop() 后 resolve
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/assets/audio-asset.ts:23](https://github.com/mrjordia/lul
 
 > `optional` **pause**(): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L27)
+Defined in: [src/asset/assets/audio-asset.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L27)
 
 仅流式模式支持
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/assets/audio-asset.ts:27](https://github.com/mrjordia/lul
 
 > `optional` **seek**(`time`): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L29)
+Defined in: [src/asset/assets/audio-asset.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L29)
 
 仅流式模式支持
 
@@ -60,7 +60,7 @@ Defined in: [src/asset/assets/audio-asset.ts:29](https://github.com/mrjordia/lul
 
 > **setVolume**(`volume`, `fade?`): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L24)
+Defined in: [src/asset/assets/audio-asset.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L24)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/asset/assets/audio-asset.ts:24](https://github.com/mrjordia/lul
 
 > **stop**(`fadeOut?`): `void`
 
-Defined in: [src/asset/assets/audio-asset.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/assets/audio-asset.ts#L25)
+Defined in: [src/asset/assets/audio-asset.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/assets/audio-asset.ts#L25)
 
 #### Parameters
 

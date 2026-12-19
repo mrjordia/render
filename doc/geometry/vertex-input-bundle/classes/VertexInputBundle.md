@@ -6,7 +6,7 @@
 
 # Class: VertexInputBundle
 
-Defined in: [src/geometry/vertex-input-bundle.ts:84](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L84)
+Defined in: [src/geometry/vertex-input-bundle.ts:84](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L84)
 
 顶点输入捆绑：管理顶点 / 索引缓冲与管线顶点布局。
 
@@ -32,7 +32,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:84](https://github.com/mrjordia
 
 > **get** **entries**(): readonly `VertexInputEntry`[]
 
-Defined in: [src/geometry/vertex-input-bundle.ts:304](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L304)
+Defined in: [src/geometry/vertex-input-bundle.ts:304](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L304)
 
 ##### Returns
 
@@ -46,7 +46,7 @@ readonly `VertexInputEntry`[]
 
 > **get** **index**(): [`Nullable`](../../../util/nullable/type-aliases/Nullable.md)\<[`IndexInfo`](../interfaces/IndexInfo.md)\>
 
-Defined in: [src/geometry/vertex-input-bundle.ts:279](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L279)
+Defined in: [src/geometry/vertex-input-bundle.ts:279](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L279)
 
 ##### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:279](https://github.com/mrjordi
 
 > **get** **slotCount**(): `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:269](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L269)
+Defined in: [src/geometry/vertex-input-bundle.ts:269](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L269)
 
 ##### Returns
 
@@ -72,7 +72,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:269](https://github.com/mrjordi
 
 > **addBoneIndexEntry**(`shaderLocation`, `data`, `usage`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:140](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L140)
+Defined in: [src/geometry/vertex-input-bundle.ts:140](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L140)
 
 添加骨骼索引顶点输入槽位。
 格式根据数据类型自动选择: Uint8Array -> uint8x4, Uint16Array -> uint16x4。
@@ -102,7 +102,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:140](https://github.com/mrjordi
 
 > **addBoneWeightEntry**(`shaderLocation`, `data`, `usage`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:163](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L163)
+Defined in: [src/geometry/vertex-input-bundle.ts:163](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L163)
 
 添加骨骼权重顶点输入槽位, 格式固定为 float32x4。
 每个顶点固定包含 4 个骨骼权重。
@@ -131,7 +131,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:163](https://github.com/mrjordi
 
 > **addDynamicEntry**(`desc`, `source`): `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:130](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L130)
+Defined in: [src/geometry/vertex-input-bundle.ts:130](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L130)
 
 添加由外部持有的顶点输入槽位（如实例矩阵缓冲）。
 
@@ -163,7 +163,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:130](https://github.com/mrjordi
 
 > **addEntry**(`desc`, `data`, `usage`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L106)
+Defined in: [src/geometry/vertex-input-bundle.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L106)
 
 #### Parameters
 
@@ -189,7 +189,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:106](https://github.com/mrjordi
 
 > **destroy**(): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:290](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L290)
+Defined in: [src/geometry/vertex-input-bundle.ts:290](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L290)
 
 #### Returns
 
@@ -201,7 +201,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:290](https://github.com/mrjordi
 
 > **gatherGPUBuffers**(`out`): `number`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:257](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L257)
+Defined in: [src/geometry/vertex-input-bundle.ts:257](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L257)
 
 把顶点 GPUBuffer 写入复用数组（不生成临时对象/数组）。
 返回有效槽位数量；调用方按该数量遍历。
@@ -223,7 +223,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:257](https://github.com/mrjordi
 
 > **getLayoutAt**(`slotIndex`): `GPUVertexBufferLayout` \| `undefined`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:273](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L273)
+Defined in: [src/geometry/vertex-input-bundle.ts:273](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L273)
 
 #### Parameters
 
@@ -241,7 +241,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:273](https://github.com/mrjordi
 
 > **getLayouts**(): `GPUVertexBufferLayout`[]
 
-Defined in: [src/geometry/vertex-input-bundle.ts:265](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L265)
+Defined in: [src/geometry/vertex-input-bundle.ts:265](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L265)
 
 #### Returns
 
@@ -253,7 +253,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:265](https://github.com/mrjordi
 
 > **getVertexBuffers**(): [`VertexBuffer`](../interfaces/VertexBuffer.md)[]
 
-Defined in: [src/geometry/vertex-input-bundle.ts:245](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L245)
+Defined in: [src/geometry/vertex-input-bundle.ts:245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L245)
 
 #### Returns
 
@@ -265,7 +265,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:245](https://github.com/mrjordi
 
 > **setIndex**(`data`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:177](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L177)
+Defined in: [src/geometry/vertex-input-bundle.ts:177](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L177)
 
 #### Parameters
 
@@ -283,7 +283,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:177](https://github.com/mrjordi
 
 > **update**(`slotIndex`, `data`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:201](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L201)
+Defined in: [src/geometry/vertex-input-bundle.ts:201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L201)
 
 #### Parameters
 
@@ -305,7 +305,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:201](https://github.com/mrjordi
 
 > **updateIndex**(`data`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:231](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L231)
+Defined in: [src/geometry/vertex-input-bundle.ts:231](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L231)
 
 #### Parameters
 
@@ -323,7 +323,7 @@ Defined in: [src/geometry/vertex-input-bundle.ts:231](https://github.com/mrjordi
 
 > **updateRange**(`slotIndex`, `data`, `bufferByteOffset`, `dataElementOffset`, `elementCount`): `void`
 
-Defined in: [src/geometry/vertex-input-bundle.ts:216](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/geometry/vertex-input-bundle.ts#L216)
+Defined in: [src/geometry/vertex-input-bundle.ts:216](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/geometry/vertex-input-bundle.ts#L216)
 
 按区间更新某个拥有型槽位（逐帧局部更新使用）。
 

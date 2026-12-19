@@ -6,7 +6,7 @@
 
 # Interface: AssetLoadErrorConfig
 
-Defined in: [src/asset/asset-error.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L14)
+Defined in: [src/asset/asset-error.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L14)
 
 资产加载错误配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-error.ts:14](https://github.com/mrjordia/luli.js/bl
 
 > **assetType**: [`ASSET_TYPE`](../../asset-types/enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-error.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L16)
+Defined in: [src/asset/asset-error.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L16)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-error.ts:16](https://github.com/mrjordia/luli.js/bl
 
 > **key**: `string`
 
-Defined in: [src/asset/asset-error.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L15)
+Defined in: [src/asset/asset-error.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L15)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-error.ts:15](https://github.com/mrjordia/luli.js/bl
 
 > **message**: `string`
 
-Defined in: [src/asset/asset-error.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L18)
+Defined in: [src/asset/asset-error.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L18)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/asset-error.ts:18](https://github.com/mrjordia/luli.js/bl
 
 > `optional` **originalError?**: `unknown`
 
-Defined in: [src/asset/asset-error.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L21)
+Defined in: [src/asset/asset-error.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L21)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/asset-error.ts:21](https://github.com/mrjordia/luli.js/bl
 
 > **phase**: [`ASSET_ERROR_PHASE`](../enumerations/ASSET_ERROR_PHASE.md)
 
-Defined in: [src/asset/asset-error.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L17)
+Defined in: [src/asset/asset-error.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L17)
 
 ***
 
@@ -56,6 +56,6 @@ Defined in: [src/asset/asset-error.ts:17](https://github.com/mrjordia/luli.js/bl
 
 > `optional` **retryable?**: `boolean`
 
-Defined in: [src/asset/asset-error.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-error.ts#L20)
+Defined in: [src/asset/asset-error.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-error.ts#L20)
 
 默认 false；网络错误与 5xx 由加载层标记为 true

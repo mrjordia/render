@@ -8,7 +8,7 @@
 
 > **TransformVecByMat33**(`v`, `m`, `out`): [`Vector3`](../../vector3/classes/Vector3.md)
 
-Defined in: [src/math/algebra.ts:1248](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/math/algebra.ts#L1248)
+Defined in: [src/math/algebra.ts:1248](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/algebra.ts#L1248)
 
 用 3×3 矩阵线性变换三维向量（不含平移）。
 

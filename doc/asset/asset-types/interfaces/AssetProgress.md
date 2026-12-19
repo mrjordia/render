@@ -6,7 +6,7 @@
 
 # Interface: AssetProgress
 
-Defined in: [src/asset/asset-types.ts:207](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L207)
+Defined in: [src/asset/asset-types.ts:207](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L207)
 
 单个资产加载进度。
 
@@ -16,7 +16,7 @@ Defined in: [src/asset/asset-types.ts:207](https://github.com/mrjordia/luli.js/b
 
 > `optional` **item?**: `string`
 
-Defined in: [src/asset/asset-types.ts:218](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L218)
+Defined in: [src/asset/asset-types.ts:218](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L218)
 
 当前子项，例如 glTF 内部图片名
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/asset-types.ts:218](https://github.com/mrjordia/luli.js/b
 
 > **key**: `string`
 
-Defined in: [src/asset/asset-types.ts:208](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L208)
+Defined in: [src/asset/asset-types.ts:208](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L208)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/asset/asset-types.ts:208](https://github.com/mrjordia/luli.js/b
 
 > **loaded**: `number`
 
-Defined in: [src/asset/asset-types.ts:212](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L212)
+Defined in: [src/asset/asset-types.ts:212](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L212)
 
 已处理字节；无法统计时为 0
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/asset-types.ts:212](https://github.com/mrjordia/luli.js/b
 
 > **phase**: [`ASSET_LOAD_PHASE`](../enumerations/ASSET_LOAD_PHASE.md)
 
-Defined in: [src/asset/asset-types.ts:210](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L210)
+Defined in: [src/asset/asset-types.ts:210](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L210)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/asset-types.ts:210](https://github.com/mrjordia/luli.js/b
 
 > **ratio**: `number`
 
-Defined in: [src/asset/asset-types.ts:216](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L216)
+Defined in: [src/asset/asset-types.ts:216](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L216)
 
 0~1；total 为 0 时由实现按条目进度计算
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/asset-types.ts:216](https://github.com/mrjordia/luli.js/b
 
 > **total**: `number`
 
-Defined in: [src/asset/asset-types.ts:214](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L214)
+Defined in: [src/asset/asset-types.ts:214](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L214)
 
 总字节；无法统计时为 0
 
@@ -72,4 +72,4 @@ Defined in: [src/asset/asset-types.ts:214](https://github.com/mrjordia/luli.js/b
 
 > **type**: [`ASSET_TYPE`](../enumerations/ASSET_TYPE.md)
 
-Defined in: [src/asset/asset-types.ts:209](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L209)
+Defined in: [src/asset/asset-types.ts:209](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L209)

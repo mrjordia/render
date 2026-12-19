@@ -164,6 +164,12 @@ Re-exports [AbstractValueAsset](../asset/assets/abstract-value-asset/classes/Abs
 
 ***
 
+### addMaterialResourceLayoutItems
+
+Re-exports [addMaterialResourceLayoutItems](../material/material-layout/functions/addMaterialResourceLayoutItems.md)
+
+***
+
 ### ADDRESS\_MODE
 
 Re-exports [ADDRESS_MODE](../constant/enumerations/ADDRESS_MODE.md)
@@ -1052,6 +1058,12 @@ Re-exports [buildFrameGraphStats](../core/frame-graph/frame-graph-stats/function
 
 ***
 
+### buildMaterialResourceBindGroupLayout
+
+Re-exports [buildMaterialResourceBindGroupLayout](../material/material-layout/functions/buildMaterialResourceBindGroupLayout.md)
+
+***
+
 ### buildMultiviewPlanKey
 
 Re-exports [buildMultiviewPlanKey](../core/render/multiview-plan/functions/buildMultiviewPlanKey.md)
@@ -1298,9 +1310,27 @@ Re-exports [ColorManagementConfig](../color/color-management/interfaces/ColorMan
 
 ***
 
+### CompiledMaterialResourceSchema
+
+Re-exports [CompiledMaterialResourceSchema](../material/material-schema/interfaces/CompiledMaterialResourceSchema.md)
+
+***
+
 ### compileFrameGraph
 
 Re-exports [compileFrameGraph](../core/frame-graph/frame-graph-compiler/functions/compileFrameGraph.md)
+
+***
+
+### compileMaterialResourceSchema
+
+Re-exports [compileMaterialResourceSchema](../material/material-schema/functions/compileMaterialResourceSchema.md)
+
+***
+
+### compileMaterialUniformSchema
+
+Re-exports [compileMaterialUniformSchema](../material/material-schema/functions/compileMaterialUniformSchema.md)
 
 ***
 
@@ -1439,6 +1469,18 @@ Re-exports [createInstanceLayout](../geometry/instance-buffer/functions/createIn
 ### CreateLayerOptions
 
 Re-exports [CreateLayerOptions](../animation/animation-component/type-aliases/CreateLayerOptions.md)
+
+***
+
+### createMaterialSamplerResource
+
+Re-exports [createMaterialSamplerResource](../material/material-layout/functions/createMaterialSamplerResource.md)
+
+***
+
+### createMaterialUniformWriter
+
+Re-exports [createMaterialUniformWriter](../material/material-schema/functions/createMaterialUniformWriter.md)
 
 ***
 
@@ -1988,6 +2030,12 @@ Re-exports [FrameDedupe](../util/frame-dedupe/classes/FrameDedupe.md)
 
 ***
 
+### FrameDriver
+
+Re-exports [FrameDriver](../core/frame-driver/interfaces/FrameDriver.md)
+
+***
+
 ### FrameGraphPassStats
 
 Re-exports [FrameGraphPassStats](../core/frame-graph/frame-graph-stats/interfaces/FrameGraphPassStats.md)
@@ -2042,6 +2090,18 @@ Re-exports [FxaaEffect](../effect/fxaa-effect/classes/FxaaEffect.md)
 
 ***
 
+### generateMaterialResourceWgsl
+
+Re-exports [generateMaterialResourceWgsl](../material/material-schema/functions/generateMaterialResourceWgsl.md)
+
+***
+
+### generateMaterialUniformWgsl
+
+Re-exports [generateMaterialUniformWgsl](../material/material-schema/functions/generateMaterialUniformWgsl.md)
+
+***
+
 ### Geometry
 
 Re-exports [Geometry](../math/geometry/classes/Geometry.md)
@@ -2063,6 +2123,30 @@ Re-exports [GeometryIntersectorProvider](../core/raycast/ray-intersector/interfa
 ### GeometryPass
 
 Re-exports [GeometryPass](../core/pass/geometry-pass/classes/GeometryPass.md)
+
+***
+
+### GeometrySubMesh
+
+Re-exports [GeometrySubMesh](../geometry/geometry-sub-mesh/interfaces/GeometrySubMesh.md)
+
+***
+
+### getMaterialExtensionHookFunctionName
+
+Re-exports [getMaterialExtensionHookFunctionName](../material/material-extension/functions/getMaterialExtensionHookFunctionName.md)
+
+***
+
+### getMaterialUniformComponentCount
+
+Re-exports [getMaterialUniformComponentCount](../material/material-schema/functions/getMaterialUniformComponentCount.md)
+
+***
+
+### getMaterialUniformWgslType
+
+Re-exports [getMaterialUniformWgslType](../material/material-schema/functions/getMaterialUniformWgslType.md)
 
 ***
 
@@ -2984,6 +3068,12 @@ Re-exports [hammersley](../environment/pmrem/functions/hammersley.md)
 
 ***
 
+### hasLayer
+
+Re-exports [hasLayer](../layer/functions/hasLayer.md)
+
+***
+
 ### HdrAsset
 
 Re-exports [HdrAsset](../asset/assets/hdr-asset/type-aliases/HdrAsset.md)
@@ -3326,6 +3416,18 @@ Re-exports [isHdrColorFormat](../color/color-management/functions/isHdrColorForm
 
 ***
 
+### isLayerVisible
+
+Re-exports [isLayerVisible](../layer/functions/isLayerVisible.md)
+
+***
+
+### isMaterialUniformType
+
+Re-exports [isMaterialUniformType](../material/material-schema/functions/isMaterialUniformType.md)
+
+***
+
 ### isMultiviewResourceMode
 
 Re-exports [isMultiviewResourceMode](../core/render/multiview-config/functions/isMultiviewResourceMode.md)
@@ -3392,6 +3494,12 @@ Re-exports [isToneMapping](../color/tone-mapping/functions/isToneMapping.md)
 
 ***
 
+### isValidLayerIndex
+
+Re-exports [isValidLayerIndex](../layer/functions/isValidLayerIndex.md)
+
+***
+
 ### isViewportHookPhase
 
 Re-exports [isViewportHookPhase](../core/hook/hook-phase/functions/isViewportHookPhase.md)
@@ -3419,6 +3527,42 @@ Re-exports [JsonLoader](../asset/loaders/json-loader/classes/JsonLoader.md)
 ### JsonLoaderConfig
 
 Re-exports [JsonLoaderConfig](../asset/loaders/json-loader/interfaces/JsonLoaderConfig.md)
+
+***
+
+### LAYER\_ALL
+
+Re-exports [LAYER_ALL](../layer/variables/LAYER_ALL.md)
+
+***
+
+### LAYER\_DEFAULT
+
+Re-exports [LAYER_DEFAULT](../layer/variables/LAYER_DEFAULT.md)
+
+***
+
+### LAYER\_NONE
+
+Re-exports [LAYER_NONE](../layer/variables/LAYER_NONE.md)
+
+***
+
+### layerBit
+
+Re-exports [layerBit](../layer/functions/layerBit.md)
+
+***
+
+### layerIndexOf
+
+Re-exports [layerIndexOf](../layer/functions/layerIndexOf.md)
+
+***
+
+### layerMaskOf
+
+Re-exports [layerMaskOf](../layer/functions/layerMaskOf.md)
 
 ***
 
@@ -3536,6 +3680,60 @@ Re-exports [MATERIAL_BIND_RESOURCE_KIND](../constant/enumerations/MATERIAL_BIND_
 
 ***
 
+### MATERIAL\_BINDING\_SLOT
+
+Re-exports [MATERIAL_BINDING_SLOT](../constant/enumerations/MATERIAL_BINDING_SLOT.md)
+
+***
+
+### MATERIAL\_CUSTOM\_UBO\_MAX\_BYTES
+
+Re-exports [MATERIAL_CUSTOM_UBO_MAX_BYTES](../constant/variables/MATERIAL_CUSTOM_UBO_MAX_BYTES.md)
+
+***
+
+### MATERIAL\_EXTENSION\_DEFAULT\_SAMPLER\_NAME
+
+Re-exports [MATERIAL_EXTENSION_DEFAULT_SAMPLER_NAME](../material/material-extension/variables/MATERIAL_EXTENSION_DEFAULT_SAMPLER_NAME.md)
+
+***
+
+### MATERIAL\_EXTENSION\_UBO\_STRUCT\_NAME
+
+Re-exports [MATERIAL_EXTENSION_UBO_STRUCT_NAME](../material/material-extension/variables/MATERIAL_EXTENSION_UBO_STRUCT_NAME.md)
+
+***
+
+### MATERIAL\_EXTENSION\_UBO\_VARIABLE\_NAME
+
+Re-exports [MATERIAL_EXTENSION_UBO_VARIABLE_NAME](../material/material-extension/variables/MATERIAL_EXTENSION_UBO_VARIABLE_NAME.md)
+
+***
+
+### MATERIAL\_EXTENSION\_WGSL\_PLACEHOLDER\_KEY
+
+Re-exports [MATERIAL_EXTENSION_WGSL_PLACEHOLDER_KEY](../material/material-extension/variables/MATERIAL_EXTENSION_WGSL_PLACEHOLDER_KEY.md)
+
+***
+
+### MATERIAL\_FRAGMENT\_HOOK\_NAMES
+
+Re-exports [MATERIAL_FRAGMENT_HOOK_NAMES](../material/material-hooks/variables/MATERIAL_FRAGMENT_HOOK_NAMES.md)
+
+***
+
+### MATERIAL\_HOOK\_NAMES
+
+Re-exports [MATERIAL_HOOK_NAMES](../material/material-hooks/variables/MATERIAL_HOOK_NAMES.md)
+
+***
+
+### MATERIAL\_HOOKS
+
+Re-exports [MATERIAL_HOOKS](../material/material-hooks/variables/MATERIAL_HOOKS.md)
+
+***
+
 ### MATERIAL\_UBO\_FLOATS
 
 Re-exports [MATERIAL_UBO_FLOATS](../material/clip-plane/variables/MATERIAL_UBO_FLOATS.md)
@@ -3554,15 +3752,183 @@ Re-exports [MATERIAL_UBO_USED_FLOATS](../material/clip-plane/variables/MATERIAL_
 
 ***
 
+### MATERIAL\_VERTEX\_HOOK\_NAMES
+
+Re-exports [MATERIAL_VERTEX_HOOK_NAMES](../material/material-hooks/variables/MATERIAL_VERTEX_HOOK_NAMES.md)
+
+***
+
+### MaterialBindGroupLayout
+
+Re-exports [MaterialBindGroupLayout](../material/material-layout/classes/MaterialBindGroupLayout.md)
+
+***
+
+### MaterialBindGroupLayoutBuilder
+
+Re-exports [MaterialBindGroupLayoutBuilder](../material/material-layout/classes/MaterialBindGroupLayoutBuilder.md)
+
+***
+
+### MaterialBindingLayoutItem
+
+Re-exports [MaterialBindingLayoutItem](../material/material-layout/interfaces/MaterialBindingLayoutItem.md)
+
+***
+
+### MaterialExtension
+
+Re-exports [MaterialExtension](../material/material-extension/interfaces/MaterialExtension.md)
+
+***
+
+### MaterialExtensionHandle
+
+Re-exports [MaterialExtensionHandle](../material/material-extension/interfaces/MaterialExtensionHandle.md)
+
+***
+
+### MaterialExtensionLifecycleContext
+
+Re-exports [MaterialExtensionLifecycleContext](../material/material-extension/interfaces/MaterialExtensionLifecycleContext.md)
+
+***
+
+### MaterialFragmentHookName
+
+Re-exports [MaterialFragmentHookName](../material/material-hooks/type-aliases/MaterialFragmentHookName.md)
+
+***
+
+### MaterialHookContract
+
+Re-exports [MaterialHookContract](../material/material-hooks/interfaces/MaterialHookContract.md)
+
+***
+
+### MaterialHookMaterialKind
+
+Re-exports [MaterialHookMaterialKind](../material/material-hooks/type-aliases/MaterialHookMaterialKind.md)
+
+***
+
+### MaterialHookName
+
+Re-exports [MaterialHookName](../material/material-hooks/type-aliases/MaterialHookName.md)
+
+***
+
 ### MaterialPassVariantOverrides
 
 Re-exports [MaterialPassVariantOverrides](../material/abstract-mesh-material/interfaces/MaterialPassVariantOverrides.md)
 
 ***
 
+### MaterialResourceLayoutOptions
+
+Re-exports [MaterialResourceLayoutOptions](../material/material-layout/interfaces/MaterialResourceLayoutOptions.md)
+
+***
+
+### MaterialResourceSchema
+
+Re-exports [MaterialResourceSchema](../material/material-schema/interfaces/MaterialResourceSchema.md)
+
+***
+
+### MaterialResourceWgslOptions
+
+Re-exports [MaterialResourceWgslOptions](../material/material-schema/interfaces/MaterialResourceWgslOptions.md)
+
+***
+
 ### MaterialShaderContext
 
 Re-exports [MaterialShaderContext](../material/material-shader-context/interfaces/MaterialShaderContext.md)
+
+***
+
+### MaterialShadowShaderSource
+
+Re-exports [MaterialShadowShaderSource](../material/material-shadow/interfaces/MaterialShadowShaderSource.md)
+
+***
+
+### MaterialTextureDecl
+
+Re-exports [MaterialTextureDecl](../material/material-schema/interfaces/MaterialTextureDecl.md)
+
+***
+
+### MaterialTextureKind
+
+Re-exports [MaterialTextureKind](../material/material-schema/type-aliases/MaterialTextureKind.md)
+
+***
+
+### MaterialTextureSchema
+
+Re-exports [MaterialTextureSchema](../material/material-schema/type-aliases/MaterialTextureSchema.md)
+
+***
+
+### MaterialTextureSlotLayout
+
+Re-exports [MaterialTextureSlotLayout](../material/material-schema/interfaces/MaterialTextureSlotLayout.md)
+
+***
+
+### MaterialUniformFieldDecl
+
+Re-exports [MaterialUniformFieldDecl](../material/material-schema/interfaces/MaterialUniformFieldDecl.md)
+
+***
+
+### MaterialUniformFieldLayout
+
+Re-exports [MaterialUniformFieldLayout](../material/material-schema/interfaces/MaterialUniformFieldLayout.md)
+
+***
+
+### MaterialUniformInput
+
+Re-exports [MaterialUniformInput](../material/material-schema/type-aliases/MaterialUniformInput.md)
+
+***
+
+### MaterialUniformLayout
+
+Re-exports [MaterialUniformLayout](../material/material-schema/interfaces/MaterialUniformLayout.md)
+
+***
+
+### MaterialUniformSchema
+
+Re-exports [MaterialUniformSchema](../material/material-schema/type-aliases/MaterialUniformSchema.md)
+
+***
+
+### MaterialUniformType
+
+Re-exports [MaterialUniformType](../material/material-schema/type-aliases/MaterialUniformType.md)
+
+***
+
+### MaterialUniformWgslOptions
+
+Re-exports [MaterialUniformWgslOptions](../material/material-schema/interfaces/MaterialUniformWgslOptions.md)
+
+***
+
+### MaterialUniformWriter
+
+Re-exports [MaterialUniformWriter](../material/material-schema/classes/MaterialUniformWriter.md)
+
+***
+
+### MaterialVertexHookName
+
+Re-exports [MaterialVertexHookName](../material/material-hooks/type-aliases/MaterialVertexHookName.md)
 
 ***
 
@@ -3587,6 +3953,24 @@ Re-exports [MAX_BLUR_RADIUS](../effect/ssao-effect/variables/MAX_BLUR_RADIUS.md)
 ### MAX\_BONES
 
 Re-exports [MAX_BONES](../constant/variables/MAX_BONES.md)
+
+***
+
+### MAX\_CAMERA\_LAYERS
+
+Re-exports [MAX_CAMERA_LAYERS](../layer/variables/MAX_CAMERA_LAYERS.md)
+
+***
+
+### MAX\_CUSTOM\_MATERIAL\_SAMPLERS
+
+Re-exports [MAX_CUSTOM_MATERIAL_SAMPLERS](../constant/variables/MAX_CUSTOM_MATERIAL_SAMPLERS.md)
+
+***
+
+### MAX\_CUSTOM\_MATERIAL\_TEXTURES
+
+Re-exports [MAX_CUSTOM_MATERIAL_TEXTURES](../constant/variables/MAX_CUSTOM_MATERIAL_TEXTURES.md)
 
 ***
 
@@ -3791,6 +4175,12 @@ Re-exports [NormalizedJointWeightsResult](../asset/formats/gltf/gltf-geometry-ut
 ### normalizeJointWeights
 
 Re-exports [normalizeJointWeights](../asset/formats/gltf/gltf-geometry-util/functions/normalizeJointWeights.md)
+
+***
+
+### normalizeLayerMask
+
+Re-exports [normalizeLayerMask](../layer/functions/normalizeLayerMask.md)
 
 ***
 
@@ -4148,6 +4538,12 @@ Re-exports [PerspectiveCameraComponentConfig](../camera/perspective-camera-compo
 
 ***
 
+### PipelineCreationDiagnostic
+
+Re-exports [PipelineCreationDiagnostic](../core/render/pipeline-manager/interfaces/PipelineCreationDiagnostic.md)
+
+***
+
 ### PipelineLayoutDescProvider
 
 Re-exports [PipelineLayoutDescProvider](../core/resource/gpu-pipeline-layout-resource/type-aliases/PipelineLayoutDescProvider.md)
@@ -4361,6 +4757,12 @@ Re-exports [Quaternion](../math/quaternion/classes/Quaternion.md)
 ### R2D
 
 Re-exports [R2D](../math/algebra/variables/R2D.md)
+
+***
+
+### RafFrameDriver
+
+Re-exports [RafFrameDriver](../core/frame-driver/classes/RafFrameDriver.md)
 
 ***
 
@@ -4664,6 +5066,18 @@ Re-exports [resolveGroupTransitionLoadOps](../core/render/render-command-queue/f
 
 ***
 
+### resolveMaterialDefaultSampler
+
+Re-exports [resolveMaterialDefaultSampler](../material/material-layout/functions/resolveMaterialDefaultSampler.md)
+
+***
+
+### resolveMaterialTextureView
+
+Re-exports [resolveMaterialTextureView](../material/material-layout/functions/resolveMaterialTextureView.md)
+
+***
+
 ### resolveMultiviewConfig
 
 Re-exports [resolveMultiviewConfig](../core/render/multiview-config/functions/resolveMultiviewConfig.md)
@@ -4934,6 +5348,12 @@ Re-exports [SAMPLER_TYPE](../constant/enumerations/SAMPLER_TYPE.md)
 
 ***
 
+### sanitizeMaterialExtensionName
+
+Re-exports [sanitizeMaterialExtensionName](../material/material-extension/functions/sanitizeMaterialExtensionName.md)
+
+***
+
 ### Scene
 
 Re-exports [Scene](../core/scene/classes/Scene.md)
@@ -5024,6 +5444,24 @@ Re-exports [Sh9Result](../environment/sh9/interfaces/Sh9Result.md)
 
 ***
 
+### SHADER\_MATERIAL\_DEFAULT\_SAMPLER\_NAME
+
+Re-exports [SHADER_MATERIAL_DEFAULT_SAMPLER_NAME](../material/shader-material/variables/SHADER_MATERIAL_DEFAULT_SAMPLER_NAME.md)
+
+***
+
+### SHADER\_MATERIAL\_UBO\_STRUCT\_NAME
+
+Re-exports [SHADER_MATERIAL_UBO_STRUCT_NAME](../material/shader-material/variables/SHADER_MATERIAL_UBO_STRUCT_NAME.md)
+
+***
+
+### SHADER\_MATERIAL\_UBO\_VARIABLE\_NAME
+
+Re-exports [SHADER_MATERIAL_UBO_VARIABLE_NAME](../material/shader-material/variables/SHADER_MATERIAL_UBO_VARIABLE_NAME.md)
+
+***
+
 ### SHADER\_PUBLIC\_RESERVE\_KEY
 
 Re-exports [SHADER_PUBLIC_RESERVE_KEY](../constant/enumerations/SHADER_PUBLIC_RESERVE_KEY.md)
@@ -5048,6 +5486,42 @@ Re-exports [ShaderManager](../shader/shader-manager/classes/ShaderManager.md)
 
 ***
 
+### ShaderMaterial
+
+Re-exports [ShaderMaterial](../material/shader-material/classes/ShaderMaterial.md)
+
+***
+
+### ShaderMaterialConfig
+
+Re-exports [ShaderMaterialConfig](../material/shader-material/interfaces/ShaderMaterialConfig.md)
+
+***
+
+### ShaderMaterialFeatures
+
+Re-exports [ShaderMaterialFeatures](../material/shader-material/interfaces/ShaderMaterialFeatures.md)
+
+***
+
+### ShaderMaterialFragmentFeatures
+
+Re-exports [ShaderMaterialFragmentFeatures](../material/shader-material/interfaces/ShaderMaterialFragmentFeatures.md)
+
+***
+
+### ShaderMaterialShadowConfig
+
+Re-exports [ShaderMaterialShadowConfig](../material/material-shadow/interfaces/ShaderMaterialShadowConfig.md)
+
+***
+
+### ShaderMaterialVertexFeatures
+
+Re-exports [ShaderMaterialVertexFeatures](../material/shader-material/interfaces/ShaderMaterialVertexFeatures.md)
+
+***
+
 ### ShaderPreprocessor
 
 Re-exports [ShaderPreprocessor](../shader/shader-preprocessor/classes/ShaderPreprocessor.md)
@@ -5063,6 +5537,12 @@ Re-exports [ShaderPublic](../shader/shader-public/classes/ShaderPublic.md)
 ### SHADOW\_BIND\_GROUP\_INDEX
 
 Re-exports [SHADOW_BIND_GROUP_INDEX](../constant/enumerations/SHADOW_BIND_GROUP_INDEX.md)
+
+***
+
+### SHADOW\_BINDING\_INDEX
+
+Re-exports [SHADOW_BINDING_INDEX](../constant/enumerations/SHADOW_BINDING_INDEX.md)
 
 ***
 
@@ -5111,6 +5591,12 @@ Re-exports [ShareBlocker](../core/render/multiview-plan/interfaces/ShareBlocker.
 ### SHARED\_OUTPUT\_CONFIG\_FIELDS
 
 Re-exports [SHARED_OUTPUT_CONFIG_FIELDS](../core/render/multiview-plan/variables/SHARED_OUTPUT_CONFIG_FIELDS.md)
+
+***
+
+### SharedMaterialLayoutCache
+
+Re-exports [SharedMaterialLayoutCache](../material/material-layout/classes/SharedMaterialLayoutCache.md)
 
 ***
 

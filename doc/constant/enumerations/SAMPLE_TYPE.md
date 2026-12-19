@@ -6,7 +6,7 @@
 
 # Enumeration: SAMPLE\_TYPE
 
-Defined in: [src/constant.ts:617](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L617)
+Defined in: [src/constant.ts:683](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L683)
 
 纹理采样的数据类型（深度 / 浮点）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:617](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DEPTH**: `"depth"`
 
-Defined in: [src/constant.ts:618](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L618)
+Defined in: [src/constant.ts:684](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L684)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:618](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **FLOAT**: `"float"`
 
-Defined in: [src/constant.ts:619](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L619)
+Defined in: [src/constant.ts:685](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L685)

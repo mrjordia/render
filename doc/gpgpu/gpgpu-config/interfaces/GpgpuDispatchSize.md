@@ -6,7 +6,7 @@
 
 # Interface: GpgpuDispatchSize
 
-Defined in: [src/gpgpu/gpgpu-config.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-config.ts#L36)
+Defined in: [src/gpgpu/gpgpu-config.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L36)
 
 固定 dispatch 规模（线程组数量，而不是线程数量）
 
@@ -16,7 +16,7 @@ Defined in: [src/gpgpu/gpgpu-config.ts:36](https://github.com/mrjordia/luli.js/b
 
 > **x**: `number`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:37](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-config.ts#L37)
+Defined in: [src/gpgpu/gpgpu-config.ts:37](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L37)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/gpgpu/gpgpu-config.ts:37](https://github.com/mrjordia/luli.js/b
 
 > `optional` **y?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-config.ts#L38)
+Defined in: [src/gpgpu/gpgpu-config.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L38)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/gpgpu/gpgpu-config.ts:38](https://github.com/mrjordia/luli.js/b
 
 > `optional` **z?**: `number`
 
-Defined in: [src/gpgpu/gpgpu-config.ts:39](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-config.ts#L39)
+Defined in: [src/gpgpu/gpgpu-config.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-config.ts#L39)

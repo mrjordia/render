@@ -80,17 +80,24 @@ const NORMAL_EPSILON = 1e-6;
  *    挂在目标的子实体上（局部变换为单位矩阵 → 世界变换一致）；
  * 2. **cap 趟**：平面上的一块四边形（`PlaneGeometry`），`TEST_EQUAL` 只填充模板区域，
  *    `depthCompare = LESS` 保证不覆盖更近的表面；
- * 3. 绘制顺序由 `sortOrder` 保证：不透明物体(0) → mask(1000) → cap(1001) → 透明物体。
+ * 3. 绘制顺序由 `sortOrder` 保证：不透明物体(0) → mask(1000) → cap(1001) → 透明物体；
+ * 4. mask / cap 内部实体的 `layerMask` 每帧同步为 target 的 `layerMask`，保证与目标同层可见。
  *
  * cap 材质：
  * - `color/opacity` 是快捷路径（内置 `MeshBasicMaterial`，默认不受雾影响）；
  * - `capMaterial` 传入模板时由 `createPassVariant()` 克隆，外观完全由模板决定；
  *   组件强制模板测试 / 参考值 / 颜色写 / 绘制顺序，并清空裁剪平面；
+ * - `target.material` 支持任意 `AbstractMeshMaterial` 子类；使用 `ShaderMaterial` 作为目标时需声明
+ *   `features.fragment.clipping` 并在 shader 中通过公共 clip-planes chunk 执行裁剪，封口才会生效；
+ * - `capMaterial` 模板同样支持 `ShaderMaterial`（`clone()` / `createPassVariant()` 保留 shader / features /
+ *   资源状态）；
  * - 运行时可通过 `cap.capMaterial` 调整外观（`albedoColor` / 贴图等）。
  *
  * 由 `ClipCapSystem` 每帧调用 {@link sync}（优先级 4800，位于 Transform 之后、Render 之前）。
  *
  * 限制：
+ * - 多材质目标（`target.materials.length > 1`）不支持：挂载时告警并跳过封口；运行时目标变为多材质时
+ *   禁用 mask / cap 并告警一次，避免材质 / 裁剪平面语义不一致；
  * - 仅支持**世界空间**裁剪平面（`material.clipPlanes`），本地裁剪暂不封口；
  * - 目标为封闭网格时效果最好；多个封口请使用不同的 `stencilReference`；
  * - 面片按目标世界包围盒放大生成，依赖包围体保守性（实例批暂不支持）；
@@ -121,6 +128,8 @@ export class ClipCapComponent extends Component {
     private _maskMaterial: Nullable<AbstractMeshMaterial> = null;
     private _capEntity: Nullable<Entity> = null;
     private _capMaterial: Nullable<AbstractMeshMaterial> = null;
+    /** 运行时目标变为多材质时只告警一次 */
+    private _warnedRuntimeMultiMaterial = false;
 
     /** 复用的临时对象（避免每帧分配） */
     private readonly _normal = new Vector3(1, 0, 0);
@@ -201,6 +210,13 @@ export class ClipCapComponent extends Component {
             this.releaseStencilReference();
             return;
         }
+        if (target.materials.length > 1) {
+            console.warn(
+                '[ClipCapComponent] 目标为多材质网格（materials.length > 1），多材质封口暂不支持，已跳过'
+            );
+            this.releaseStencilReference();
+            return;
+        }
         if (!(target.material instanceof AbstractMeshMaterial)) {
             console.warn('[ClipCapComponent] 目标材质不支持绘制趟变体（仅 Mesh 材质支持封口）');
             this.releaseStencilReference();
@@ -233,6 +249,7 @@ export class ClipCapComponent extends Component {
         }));
         entity.add(maskEntity);
         this._maskEntity = maskEntity;
+        maskEntity.layerMask = target.layerMask;
 
         // —— cap 趟：平面上的四边形，模板相等处填充 ——
         const capMaterial = this._capMaterialTemplate
@@ -274,6 +291,7 @@ export class ClipCapComponent extends Component {
         ));
         entity.add(capEntity);
         this._capEntity = capEntity;
+        capEntity.layerMask = target.layerMask;
 
         this.sync();
     }
@@ -366,6 +384,23 @@ export class ClipCapComponent extends Component {
         if (!entity || !target || !this._maskEntity || !this._capEntity || !this._maskMaterial || !this._capMaterial) {
             return;
         }
+
+        if (target.materials.length > 1) {
+            if (!this._warnedRuntimeMultiMaterial) {
+                this._warnedRuntimeMultiMaterial = true;
+                console.warn(
+                    '[ClipCapComponent] 目标已变为多材质网格（materials.length > 1），多材质封口暂不支持，已跳过'
+                );
+            }
+            this._maskEntity.enabled = false;
+            this._capEntity.enabled = false;
+            return;
+        }
+        this._warnedRuntimeMultiMaterial = false;
+
+        // mask / cap 是内部子实体，必须跟随目标组件的相机层；target 可能在运行时换层。
+        this._maskEntity.layerMask = target.layerMask;
+        this._capEntity.layerMask = target.layerMask;
 
         const source = target.material as AbstractMeshMaterial;
         const elements = this._plane.elements;

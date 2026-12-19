@@ -8,7 +8,7 @@
 
 > **HookDedupeMode** = `"none"` \| `"hook"` \| `"scene"`
 
-Defined in: src/core/hook/hook-registry.ts:19
+Defined in: [src/core/hook/hook-registry.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-registry.ts#L19)
 
 钩子去重模式。
 

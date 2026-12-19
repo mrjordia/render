@@ -5,6 +5,7 @@ import { RenderTarget } from './render-target';
 import { RenderSystem } from './system/render-system';
 import { Viewport, ViewportConfig } from './viewport';
 import { EnvironmentRegistry } from '../environment/environment-registry';
+import { FrameDriver, RafFrameDriver } from './frame-driver';
 import { UUID_MODE } from '../constant';
 import { COMPONENT_TYPE } from '../constant';
 import type { AbstractCameraComponent } from '../camera/abstract-camera-component';
@@ -109,6 +110,28 @@ export interface EngineConfig {
      * 省略时使用规范默认值；首期迭代求解的规模在默认限额内，
      */
     requiredLimits?: Record<string, number>;
+    /**
+     * 默认帧驱动（自动循环的调度载体）。
+     *
+     * @remarks
+     * 省略时使用内置 {@link RafFrameDriver}（`requestAnimationFrame`）。
+     * 传入后由 `start()` 在未显式指定驱动时使用；手动 {@link Engine.tick} 不依赖它。
+     *
+     * 设备丢失恢复时会沿用同一配置并重新 `start()`，因此传入的驱动必须可被重复
+     * `start()` / `stop()`；若驱动绑定一次性资源（如 WebXR session），请不要放在这里，
+     * 而是在 `EngineLifecycleListener.onDeviceRestored` 中重新 `start(newDriver)`。
+     */
+    frameDriver?: FrameDriver;
+    /**
+     * 自动循环单帧间隔上限（秒）。
+     *
+     * @remarks
+     * 仅约束 `start()` / 帧驱动计算出的帧间隔，用于避免切后台恢复、断点或卡顿时出现
+     * 巨大 delta；超过上限时按该值推进，时间戳回退（负间隔）按 0 处理。
+     * 手动 {@link Engine.tick} 的 `deltaSeconds` 由调用方自行控制，不受此限制。
+     * 省略或非法值表示不限制（默认，保持原始间隔）。
+     */
+    maxDeltaSeconds?: number;
 }
 
 /**
@@ -116,9 +139,25 @@ export interface EngineConfig {
  * @group 引擎
  */
 export interface EngineLifecycleListener {
-    /** GPU 设备丢失时回调。 */
+    /**
+     * GPU 设备丢失时回调。
+     *
+     * @remarks
+     * 回调时自动渲染循环已停止（活动帧驱动已调用 `stop()`）；旧引擎实例随后被重建。
+     */
     onDeviceLost?(): void;
-    /** GPU 设备恢复后回调。 */
+    /**
+     * GPU 设备恢复后回调。
+     *
+     * @remarks
+     * 新引擎实例已重建视口、帧钩子与视口钩子；若旧引擎在设备丢失前处于自动运行状态，
+     * 已按 `EngineConfig.frameDriver`（或默认 RAF）重新 `start()`，否则保持停止
+     * （例如手动 `tick()` 驱动时可直接对新实例继续手动推进）。
+     *
+     * 通过 `start(driver)` 运行时传入的驱动不会跨设备恢复保留；若驱动绑定一次性资源
+     * （如 WebXR session），请在此回调中按需调用 `engine.stop()` 后重新
+     * `engine.start(newDriver)`。
+     */
     onDeviceRestored?(): void;
     /** 引擎销毁时回调。 */
     onDestroy?(): void;
@@ -168,8 +207,12 @@ export interface MultiviewStats {
  *
  * @remarks
  * 通过 {@link Engine.Create} 异步创建；负责 GPU 设备 / 适配器生命周期、视口管理、
- * 多视口共享 HDR 场景目标调度、颜色管理解析与每帧驱动（`start` / `stop`）。
+ * 多视口共享 HDR 场景目标调度、颜色管理解析与每帧驱动（`start` / `stop` / `tick`）。
  * 同一时刻仅存在一个实例；设备丢失会自动重建并恢复视口。
+ *
+ * 帧调度可替换：默认 `start()` 使用 `requestAnimationFrame`，可通过
+ * `EngineConfig.frameDriver` 或 `start(driver)` 注入自定义驱动；需要完全手动控制时
+ * 停止自动循环后调用 {@link Engine.tick} 单帧推进。
  *
  * @example
  * ```ts
@@ -188,7 +231,18 @@ export class Engine {
     private _viewports: Viewport[] = [];
     private _isRunning = false;
     private _clock = { delta: 0, elapsed: 0, lastTime: 0 };
-    private _requestId = 0;
+    /** 默认帧驱动（构造时确定，未注入则使用 RAF） */
+    private readonly _defaultFrameDriver: FrameDriver;
+    /** 当前自动循环使用的驱动；未运行时为 null */
+    private _activeDriver: Nullable<FrameDriver> = null;
+    /** 是否正在执行单帧管线（防 tick 重入 / 驱动回调重入） */
+    private _isTicking = false;
+    /** 自动循环单帧最大 delta（秒）；null 表示不限制 */
+    private readonly _maxDeltaSeconds: number | null;
+    /** 自动循环运行中调用 tick 被忽略的告警只输出一次 */
+    private _warnedTickWhileRunning = false;
+    /** tick 重入被忽略的告警只输出一次 */
+    private _warnedTickReentry = false;
     /** 单调递增的渲染帧号，供系统做跨 Viewport 去重 */
     private _frameId = 0;
     /** Canvas 级资源组（共享目标所有权 + 组级输出） */
@@ -262,6 +316,8 @@ export class Engine {
         const inst = Engine._instance;
         if (!inst) return;
 
+        // 记录是否处于自动循环：手动 tick 模式下恢复后不应擅自启动 RAF 循环
+        const wasRunning = inst.isRunning;
         inst.stop();
         Engine._emitLifecycle('onDeviceLost');
         Engine.onDeviceLost?.();
@@ -307,7 +363,11 @@ export class Engine {
             for (const definition of frameHookDefinitions) {
                 newEngine.addHook(definition);
             }
-            newEngine.start();
+            // 恢复后的新引擎使用 EngineConfig.frameDriver（或默认 RAF）；
+            // 运行时 start(driver) 的覆盖不跨设备恢复保留，需要时由 onDeviceRestored 重新接管。
+            if (wasRunning) {
+                newEngine.start();
+            }
             Engine._emitLifecycle('onDeviceRestored');
             Engine.onDeviceRestored?.();
             console.info("GPU设备已恢复");
@@ -370,7 +430,9 @@ export class Engine {
             config.limits,
             colorManagement,
             requestedColorManagement,
-            resolveMultiviewConfig(config.multiview)
+            resolveMultiviewConfig(config.multiview),
+            config.frameDriver,
+            config.maxDeltaSeconds
         );
     }
 
@@ -416,6 +478,16 @@ export class Engine {
         return Math.round(Math.max(64, Math.min(4096, value)));
     }
 
+    /** 帧间隔上限的合法性校验；未配置时返回 null（不限制） */
+    private static _resolveMaxDeltaSeconds(value: number | undefined): number | null {
+        if (value === undefined) return null;
+        if (!Number.isFinite(value) || value <= 0) {
+            console.warn(`[Engine] 非法 maxDeltaSeconds: ${value}，已忽略`);
+            return null;
+        }
+        return value;
+    }
+
     public static get instance(): Engine {
         if (!Engine._instance) throw new Error("Engine实例未创建. 请先调用 Engine.Create() 创建实例.");
         return Engine._instance;
@@ -436,13 +508,17 @@ export class Engine {
         limits?: EngineLimits,
         colorManagement: ResolvedColorManagementConfig = DEFAULT_COLOR_MANAGEMENT,
         requestedColorManagement: ResolvedColorManagementConfig = colorManagement,
-        multiviewConfig: ResolvedMultiviewConfig = resolveMultiviewConfig()
+        multiviewConfig: ResolvedMultiviewConfig = resolveMultiviewConfig(),
+        frameDriver?: FrameDriver,
+        maxDeltaSeconds?: number
     ) {
         this.renderer = renderer;
         this._shadowMapSize = Engine._resolveShadowMapSize(limits?.shadowMapSize);
         this._colorManagement = colorManagement;
         this._requestedColorManagement = requestedColorManagement;
         this._multiviewConfig = multiviewConfig;
+        this._defaultFrameDriver = frameDriver ?? new RafFrameDriver();
+        this._maxDeltaSeconds = Engine._resolveMaxDeltaSeconds(maxDeltaSeconds);
         if (Engine._instance) throw new Error('Engine实例已存在');
         Engine._instance = this;
     }
@@ -672,106 +748,203 @@ export class Engine {
         }
     }
 
-    public start(): void {
-        if (this._isRunning) return;
-        this._isRunning = true;
-        this._clock.lastTime = performance.now();
-        const loop = (time: number) => {
-            if (!Engine._instance || !this._isRunning) return;
-
-            Stats.flushFrame();
-            this._frameId++;
-            this._clock.delta = (time - this._clock.lastTime) / 1000;
-            this._clock.elapsed += this._clock.delta;
-            this._clock.lastTime = time;
-
-            this.renderer.beginFrame();
-            this._frameHooks.dispatch(HOOK_PHASE.FRAME_BEGIN, () => this._createFrameContext());
-            this._viewports.forEach(vp => {
-                if (!vp.enabled) return;
-                // 帧首统一刷新像素矩形，保证所有 Pass（含 ClearPass）使用同一套像素尺寸
-                vp.syncPixelRect(this.renderer.pixelWidth, this.renderer.pixelHeight);
-            });
-            // 同一 Canvas 的多 HDR 视口优先共享场景颜色/深度目标。
-            this._syncSharedCanvasSceneTarget();
-            this._viewports.forEach(vp => {
-                if (!vp.enabled) return;
-                // HDR 模式：私有目标按视口像素矩形创建/调整；共享目标由 Engine 管理
-                vp.syncSceneTarget(this.renderer);
-                vp.dispatchHooks(HOOK_PHASE.BEFORE_UPDATE, this._clock.delta, this._frameId);
-                vp.update(this._clock.delta, this._frameId);
-                // 灯光预算选择：必须早于各 Pass 的 prepare()，
-                // 使"投影灯 ⊆ 选中灯"（否则会出现"没有光照却有阴影"）。
-                const cameraComp = vp.camera.getComponent<AbstractCameraComponent>(COMPONENT_TYPE.CAMERA);
-                vp.lightSystem.updateSelection(cameraComp ?? null);
-                // 空间索引（opt-in）：每帧刷新一次（同一帧多视口幂等）
-                vp.scene.spatialIndex?.refresh(this._frameId);
-                vp.dispatchHooks(HOOK_PHASE.AFTER_UPDATE, this._clock.delta, this._frameId);
-            });
-            this._checkCanvasModeConsistency();
-
-            ShadowTaskCollector.beginFrame();
-            this._viewports.forEach(vp => {
-                if (!vp.enabled) return;
-                vp.commandQueue.frameReset();
-                vp.passes.forEach(pass => {
-                    if (pass.enabled) pass.prepare(this.renderer, vp);
-                });
-                // setEnvironment 内部做引用比较，未变化时不会重建 bind group。
-                const sceneEnvironment = vp.scene.config.environment ?? null;
-                vp.lightSystem.setEnvironment(
-                    sceneEnvironment,
-                    sceneEnvironment ? EnvironmentRegistry.instance.getBrdfLut() : null,
-                    vp.scene.config.environmentRotation
-                );
-                vp.lightSystem.updateData(vp.effectiveColorManagement);
-            });
-            // 组级 Presenter：等组内最后一个参与者提交后统一输出一次。
-            const plan = this._multiviewPlan;
-            const presentAfterId = plan?.shared ? plan.presentAfterViewportId : null;
-            this._groupPresenter.beginFrame();
-            this._viewports.forEach(vp=>{
-                if(!vp.enabled)return;
-                const queue=vp.commandQueue;
-                // 阴影任务按视口隔离：否则多视口会互相重复编译/覆盖彼此的阴影图
-                ShadowTaskCollector.compileAll(queue, vp.id);
-                vp.dispatchHooks(HOOK_PHASE.BEFORE_RENDER, this._clock.delta, this._frameId);
-                vp.passes.forEach(pass=>{
-                    if(pass.enabled)pass.render(this.renderer,vp);
-                });
-                vp.dispatchHooks(HOOK_PHASE.AFTER_RECORD, this._clock.delta, this._frameId);
-                queue.sortAndOptimize();
-                // 后处理参数 arena：提交前一次性上传（多视口安全，重复写同一区间幂等）
-                this.renderer.flushUniforms();
-                queue.submit(this.renderer);
-                vp.dispatchHooks(HOOK_PHASE.AFTER_SUBMIT, this._clock.delta, this._frameId);
-                if (presentAfterId !== null && vp.id === presentAfterId) {
-                    this._groupPresenter.present(this.renderer, plan!, this._viewports);
-                }
-            });
-            // 安全网：Presenter 视口被禁用/移除时不会触发上面的时机，
-            // 这里补一次，避免共享组整帧没有最终输出（黑屏）。
-            if (plan?.shared && !this._groupPresenter.presentedThisFrame) {
-                this._groupPresenter.present(this.renderer, plan, this._viewports);
+    /**
+     * 手动推进一帧。
+     *
+     * @remarks
+     * 只推进当前引擎一帧，不会调度下一帧；可在 `stop()` 之后用于编辑器单步、
+     * 确定性测试或自定义调度载体。
+     *
+     * - `deltaSeconds` 单位为秒，必须为非负有限数，非法值告警并忽略；
+     * - `timeMs` 为可选的毫秒时间戳，传入时同步写入 `clock.lastTime`，省略时保持不变；
+     * - `maxDeltaSeconds` 只约束自动循环，手动 `tick` 的 delta 由调用方自行控制；
+     * - 自动循环（`start()`）运行期间调用会被忽略并告警一次（避免同一帧被推进两次）；
+     * - 帧管线执行期间重入调用同样会被忽略并告警一次。
+     * @param deltaSeconds 帧间隔（秒）
+     * @param timeMs 时间戳（毫秒，可选）
+     * @group 引擎
+     */
+    public tick(deltaSeconds: number, timeMs?: number): void {
+        if (!Engine._instance) return;
+        if (this._isRunning) {
+            if (!this._warnedTickWhileRunning) {
+                this._warnedTickWhileRunning = true;
+                console.warn('[Engine] 自动循环运行中调用 tick() 已被忽略；请先 stop() 或改用 start()');
             }
-            ShadowTaskCollector.endFrame();
+            return;
+        }
+        if (this._isTicking) {
+            if (!this._warnedTickReentry) {
+                this._warnedTickReentry = true;
+                console.warn('[Engine] tick() 重入已被忽略');
+            }
+            return;
+        }
+        if (!Number.isFinite(deltaSeconds) || deltaSeconds < 0) {
+            console.warn(`[Engine] tick 需要非负有限 deltaSeconds，收到 ${deltaSeconds}`);
+            return;
+        }
+        this._tickFrame(deltaSeconds, timeMs);
+    }
 
-            GPUTexturePool.instance.flush();
-            this._frameHooks.dispatch(HOOK_PHASE.FRAME_END, () => this._createFrameContext());
-            this._requestId = requestAnimationFrame(loop);
-        };
+    /** 单帧入口：防重入保护，随后执行 {@link _runFramePipeline}。 */
+    private _tickFrame(deltaSeconds: number, timeMs?: number): void {
+        if (this._isTicking) {
+            if (!this._warnedTickReentry) {
+                this._warnedTickReentry = true;
+                console.warn('[Engine] tick() 重入已被忽略');
+            }
+            return;
+        }
+        this._isTicking = true;
+        try {
+            this._runFramePipeline(deltaSeconds, timeMs);
+        } finally {
+            this._isTicking = false;
+        }
+    }
 
-        this._requestId = requestAnimationFrame(loop);
+    /** 单帧帧管线：更新时钟/统计并驱动全部视口完成更新与渲染（不负责下一帧调度）。 */
+    private _runFramePipeline(deltaSeconds: number, timeMs?: number): void {
+        Stats.flushFrame();
+        this._frameId++;
+        this._clock.delta = deltaSeconds;
+        this._clock.elapsed += deltaSeconds;
+        if (timeMs !== undefined) this._clock.lastTime = timeMs;
+
+        this.renderer.beginFrame();
+        this._frameHooks.dispatch(HOOK_PHASE.FRAME_BEGIN, () => this._createFrameContext());
+        this._viewports.forEach(vp => {
+            if (!vp.enabled) return;
+            // 帧首统一刷新像素矩形，保证所有 Pass（含 ClearPass）使用同一套像素尺寸
+            vp.syncPixelRect(this.renderer.pixelWidth, this.renderer.pixelHeight);
+        });
+        // 同一 Canvas 的多 HDR 视口优先共享场景颜色/深度目标。
+        this._syncSharedCanvasSceneTarget();
+        this._viewports.forEach(vp => {
+            if (!vp.enabled) return;
+            // HDR 模式：私有目标按视口像素矩形创建/调整；共享目标由 Engine 管理
+            vp.syncSceneTarget(this.renderer);
+            vp.dispatchHooks(HOOK_PHASE.BEFORE_UPDATE, this._clock.delta, this._frameId);
+            vp.update(this._clock.delta, this._frameId);
+            // 灯光预算选择：必须早于各 Pass 的 prepare()，
+            // 使"投影灯 ⊆ 选中灯"（否则会出现"没有光照却有阴影"）。
+            const cameraComp = vp.camera.getComponent<AbstractCameraComponent>(COMPONENT_TYPE.CAMERA);
+            vp.lightSystem.updateSelection(cameraComp ?? null);
+            // 空间索引（opt-in）：每帧刷新一次（同一帧多视口幂等）
+            vp.scene.spatialIndex?.refresh(this._frameId);
+            vp.dispatchHooks(HOOK_PHASE.AFTER_UPDATE, this._clock.delta, this._frameId);
+        });
+        this._checkCanvasModeConsistency();
+
+        ShadowTaskCollector.beginFrame();
+        this._viewports.forEach(vp => {
+            if (!vp.enabled) return;
+            vp.commandQueue.frameReset();
+            vp.passes.forEach(pass => {
+                if (pass.enabled) pass.prepare(this.renderer, vp);
+            });
+            // setEnvironment 内部做引用比较，未变化时不会重建 bind group。
+            const sceneEnvironment = vp.scene.config.environment ?? null;
+            vp.lightSystem.setEnvironment(
+                sceneEnvironment,
+                sceneEnvironment ? EnvironmentRegistry.instance.getBrdfLut() : null,
+                vp.scene.config.environmentRotation
+            );
+            vp.lightSystem.updateData(vp.effectiveColorManagement);
+        });
+        // 组级 Presenter：等组内最后一个参与者提交后统一输出一次。
+        const plan = this._multiviewPlan;
+        const presentAfterId = plan?.shared ? plan.presentAfterViewportId : null;
+        this._groupPresenter.beginFrame();
+        this._viewports.forEach(vp=>{
+            if(!vp.enabled)return;
+            const queue=vp.commandQueue;
+            // 阴影任务按视口隔离：否则多视口会互相重复编译/覆盖彼此的阴影图
+            ShadowTaskCollector.compileAll(queue, vp.id);
+            vp.dispatchHooks(HOOK_PHASE.BEFORE_RENDER, this._clock.delta, this._frameId);
+            vp.passes.forEach(pass=>{
+                if(pass.enabled)pass.render(this.renderer,vp);
+            });
+            vp.dispatchHooks(HOOK_PHASE.AFTER_RECORD, this._clock.delta, this._frameId);
+            queue.sortAndOptimize();
+            // 后处理参数 arena：提交前一次性上传（多视口安全，重复写同一区间幂等）
+            this.renderer.flushUniforms();
+            queue.submit(this.renderer);
+            vp.dispatchHooks(HOOK_PHASE.AFTER_SUBMIT, this._clock.delta, this._frameId);
+            if (presentAfterId !== null && vp.id === presentAfterId) {
+                this._groupPresenter.present(this.renderer, plan!, this._viewports);
+            }
+        });
+        // 安全网：Presenter 视口被禁用/移除时不会触发上面的时机，
+        // 这里补一次，避免共享组整帧没有最终输出（黑屏）。
+        if (plan?.shared && !this._groupPresenter.presentedThisFrame) {
+            this._groupPresenter.present(this.renderer, plan, this._viewports);
+        }
+        ShadowTaskCollector.endFrame();
+
+        GPUTexturePool.instance.flush();
+        this._frameHooks.dispatch(HOOK_PHASE.FRAME_END, () => this._createFrameContext());
+    }
+
+    /**
+     * 启动自动渲染循环。
+     *
+     * @remarks
+     * 幂等：已在运行时忽略。使用 `driver`（省略时使用 `EngineConfig.frameDriver`，
+     * 再省略时使用内置 {@link RafFrameDriver}）调度帧回调，每帧执行内部帧管线；
+     * 使用 `stop()` 停止，手动驱动请改用 {@link tick}。
+     *
+     * 首帧回调只建立时间基准（`delta = 0`），之后按驱动传入的毫秒时间戳差计算帧间隔；
+     * 因此自定义驱动的时间源只要单调递增即可，无需与 `performance.now()` 同源。
+     * 时间戳回退（负间隔）按 `delta = 0` 处理；配置了 `EngineConfig.maxDeltaSeconds` 时，
+     * 超过上限的间隔会被钳制到该值。
+     *
+     * `driver` 仅对本次运行生效：设备丢失恢复后会改用 `EngineConfig.frameDriver`（或默认 RAF）。
+     * @param driver 自定义帧驱动（本次运行覆盖默认驱动）
+     */
+    public start(driver?: FrameDriver): void {
+        if (this._isRunning) return;
+        const activeDriver = driver ?? this._defaultFrameDriver;
+        this._isRunning = true;
+        this._activeDriver = activeDriver;
+
+        let lastFrameTime: number | null = null;
+        try {
+            activeDriver.start((timeMs: number) => {
+                if (!Engine._instance || !this._isRunning) return;
+                const rawDelta = lastFrameTime === null ? 0 : (timeMs - lastFrameTime) / 1000;
+                lastFrameTime = timeMs;
+                let delta = rawDelta > 0 ? rawDelta : 0;
+                if (this._maxDeltaSeconds !== null && delta > this._maxDeltaSeconds) {
+                    delta = this._maxDeltaSeconds;
+                }
+                this._tickFrame(delta, timeMs);
+            });
+        } catch (error) {
+            this._isRunning = false;
+            this._activeDriver = null;
+            throw error;
+        }
     }
 
     public stop(): void {
         if (!this._isRunning) return;
-        cancelAnimationFrame(this._requestId);
         this._isRunning = false;
+        const driver = this._activeDriver;
+        this._activeDriver = null;
+        if (!driver) return;
+        try {
+            driver.stop();
+        } catch (error) {
+            console.error('[Engine] 停止帧驱动失败', error);
+        }
     }
 
     public destroy(): void {
+        // 先停止自动循环并释放驱动引用，避免销毁过程中继续触发帧回调
         this.stop();
+        this._activeDriver = null;
         this._frameHooks.destroy();
         Engine._emitLifecycle('onDestroy');
 
@@ -788,6 +961,7 @@ export class Engine {
         TextureManager.instance.destroy();
         this.renderer.pipelineManager.destroy();
         this.renderer.destroy();
+        AbstractMaterial.clearSharedLayoutCache();
         ResourceManager.instance.releaseAll();
         Engine._instance = null;
         Engine._lifecycleListeners.clear();

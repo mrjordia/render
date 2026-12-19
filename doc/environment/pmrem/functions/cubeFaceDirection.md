@@ -8,7 +8,7 @@
 
 > **cubeFaceDirection**(`face`, `u`, `v`): [`Vec3`](../type-aliases/Vec3.md)
 
-Defined in: [src/environment/pmrem.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/environment/pmrem.ts#L34)
+Defined in: [src/environment/pmrem.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/environment/pmrem.ts#L34)
 
 面内 uv（`-1..1`）转方向（与 `AbstractCubeTexture` 完全一致）。
 

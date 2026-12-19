@@ -6,7 +6,7 @@
 
 # Interface: BlitCommand
 
-Defined in: [src/core/render/render-command.ts:79](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L79)
+Defined in: [src/core/render/render-command.ts:95](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L95)
 
 Blit 命令（后处理 / 屏幕拷贝）：把源纹理绘制到目标视图。
 
@@ -16,7 +16,7 @@ Blit 命令（后处理 / 屏幕拷贝）：把源纹理绘制到目标视图。
 
 > **bindGroup**: `GPUBindGroup`
 
-Defined in: [src/core/render/render-command.ts:85](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L85)
+Defined in: [src/core/render/render-command.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L101)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/render/render-command.ts:85](https://github.com/mrjordia/l
 
 > `optional` **clearValue?**: `GPUColor`
 
-Defined in: [src/core/render/render-command.ts:94](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L94)
+Defined in: [src/core/render/render-command.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L110)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/render/render-command.ts:94](https://github.com/mrjordia/l
 
 > **dstView**: `GPUTextureView`
 
-Defined in: [src/core/render/render-command.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L83)
+Defined in: [src/core/render/render-command.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L99)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/render/render-command.ts:83](https://github.com/mrjordia/l
 
 > `optional` **dynamicOffsets?**: `number`[]
 
-Defined in: [src/core/render/render-command.ts:102](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L102)
+Defined in: [src/core/render/render-command.ts:118](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L118)
 
 动态偏移（`hasDynamicOffset` 的绑定）。
 
@@ -52,7 +52,7 @@ Defined in: [src/core/render/render-command.ts:102](https://github.com/mrjordia/
 
 > `optional` **loadOp?**: `GPULoadOp`
 
-Defined in: [src/core/render/render-command.ts:93](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L93)
+Defined in: [src/core/render/render-command.ts:109](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L109)
 
 默认 clear；多视口 Present 时后续视口使用 load
 
@@ -62,7 +62,7 @@ Defined in: [src/core/render/render-command.ts:93](https://github.com/mrjordia/l
 
 > **passPriority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/render/render-command.ts:81](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L81)
+Defined in: [src/core/render/render-command.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L97)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/core/render/render-command.ts:81](https://github.com/mrjordia/l
 
 > **pipeline**: `GPURenderPipeline`
 
-Defined in: [src/core/render/render-command.ts:84](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L84)
+Defined in: [src/core/render/render-command.ts:100](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L100)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/core/render/render-command.ts:84](https://github.com/mrjordia/l
 
 > **srcView**: `GPUTextureView`
 
-Defined in: [src/core/render/render-command.ts:82](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L82)
+Defined in: [src/core/render/render-command.ts:98](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L98)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/core/render/render-command.ts:82](https://github.com/mrjordia/l
 
 > `optional` **timestampWrites?**: `GPURenderPassTimestampWrites`
 
-Defined in: [src/core/render/render-command.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L96)
+Defined in: [src/core/render/render-command.ts:112](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L112)
 
 Pass 级 GPU 计时（`timestamp-query`）；省略则不写时间戳
 
@@ -96,7 +96,7 @@ Pass 级 GPU 计时（`timestamp-query`）；省略则不写时间戳
 
 > **type**: [`POST_BLIT`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#post_blit) \| [`COPY_SCREEN`](../../../../constant/enumerations/RENDER_COMMAND_TYPE.md#copy_screen)
 
-Defined in: [src/core/render/render-command.ts:80](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L80)
+Defined in: [src/core/render/render-command.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L96)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/core/render/render-command.ts:80](https://github.com/mrjordia/l
 
 > **viewport**: [`Viewport`](../../../viewport/classes/Viewport.md)
 
-Defined in: [src/core/render/render-command.ts:86](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L86)
+Defined in: [src/core/render/render-command.ts:102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L102)
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [src/core/render/render-command.ts:86](https://github.com/mrjordia/l
 
 > `optional` **viewportH?**: `number`
 
-Defined in: [src/core/render/render-command.ts:91](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L91)
+Defined in: [src/core/render/render-command.ts:107](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L107)
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [src/core/render/render-command.ts:91](https://github.com/mrjordia/l
 
 > `optional` **viewportW?**: `number`
 
-Defined in: [src/core/render/render-command.ts:90](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L90)
+Defined in: [src/core/render/render-command.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L106)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [src/core/render/render-command.ts:90](https://github.com/mrjordia/l
 
 > `optional` **viewportX?**: `number`
 
-Defined in: [src/core/render/render-command.ts:88](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L88)
+Defined in: [src/core/render/render-command.ts:104](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L104)
 
 目标矩形；省略时覆盖整个附件（后处理内部 RT 使用）
 
@@ -138,4 +138,4 @@ Defined in: [src/core/render/render-command.ts:88](https://github.com/mrjordia/l
 
 > `optional` **viewportY?**: `number`
 
-Defined in: [src/core/render/render-command.ts:89](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command.ts#L89)
+Defined in: [src/core/render/render-command.ts:105](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command.ts#L105)

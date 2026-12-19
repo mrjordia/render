@@ -6,7 +6,7 @@
 
 # Class: AnimationComponent
 
-Defined in: [src/animation/animation-component.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L83)
+Defined in: [src/animation/animation-component.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L83)
 
 动画组件：播放 / 混合 / 过渡动画，并驱动 Transform 与骨骼。
 
@@ -25,7 +25,7 @@ Defined in: [src/animation/animation-component.ts:83](https://github.com/mrjordi
 
 > **new AnimationComponent**(`config?`): `AnimationComponent`
 
-Defined in: [src/animation/animation-component.ts:137](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L137)
+Defined in: [src/animation/animation-component.ts:137](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L137)
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Defined in: [src/animation/animation-component.ts:137](https://github.com/mrjord
 
 > **additiveReference**: [`AnimationPoseBuffer`](../../animation-pose-buffer/classes/AnimationPoseBuffer.md) \| `null` = `null`
 
-Defined in: [src/animation/animation-component.ts:122](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L122)
+Defined in: [src/animation/animation-component.ts:122](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L122)
 
 加法层参考姿态；null 表示使用骨骼绑定姿态
 
@@ -57,7 +57,7 @@ Defined in: [src/animation/animation-component.ts:122](https://github.com/mrjord
 
 > `readonly` **baseLayer**: [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md)
 
-Defined in: [src/animation/animation-component.ts:135](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L135)
+Defined in: [src/animation/animation-component.ts:135](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L135)
 
 基础动作层，所有动画默认位于该层
 
@@ -67,7 +67,7 @@ Defined in: [src/animation/animation-component.ts:135](https://github.com/mrjord
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L27)
+Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L27)
 
 #### Inherited from
 
@@ -79,7 +79,7 @@ Defined in: [src/core/component.ts:27](https://github.com/mrjordia/luli.js/blob/
 
 > **entity**: [`Entity`](../../../core/entity/classes/Entity.md) \| `null` = `null`
 
-Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L26)
+Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L26)
 
 #### Inherited from
 
@@ -91,7 +91,7 @@ Defined in: [src/core/component.ts:26](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L23)
+Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L23)
 
 #### Inherited from
 
@@ -103,7 +103,7 @@ Defined in: [src/core/component.ts:23](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **name**: `string`
 
-Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L24)
+Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L24)
 
 #### Inherited from
 
@@ -115,7 +115,7 @@ Defined in: [src/core/component.ts:24](https://github.com/mrjordia/luli.js/blob/
 
 > `readonly` **poseBlendOptions**: `Required`\<[`AnimationPoseBlendOptions`](../../animation-pose-buffer/interfaces/AnimationPoseBlendOptions.md)\>
 
-Defined in: [src/animation/animation-component.ts:118](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L118)
+Defined in: [src/animation/animation-component.ts:118](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L118)
 
 层混合 / 缺失通道 / 四元数策略
 
@@ -125,7 +125,7 @@ Defined in: [src/animation/animation-component.ts:118](https://github.com/mrjord
 
 > `readonly` **rootMotionDelta**: [`Vector3`](../../../math/vector3/classes/Vector3.md)
 
-Defined in: [src/animation/animation-component.ts:128](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L128)
+Defined in: [src/animation/animation-component.ts:128](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L128)
 
 最近一帧提取出的根运动位移
 
@@ -135,7 +135,7 @@ Defined in: [src/animation/animation-component.ts:128](https://github.com/mrjord
 
 > `readonly` **rootMotionOptions**: `Required`\<[`RootMotionOptions`](../../root-motion/interfaces/RootMotionOptions.md)\>
 
-Defined in: [src/animation/animation-component.ts:124](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L124)
+Defined in: [src/animation/animation-component.ts:124](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L124)
 
 根运动配置
 
@@ -145,7 +145,7 @@ Defined in: [src/animation/animation-component.ts:124](https://github.com/mrjord
 
 > `readonly` **type**: [`COMPONENT_TYPE`](../../../constant/enumerations/COMPONENT_TYPE.md)
 
-Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L25)
+Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L25)
 
 #### Inherited from
 
@@ -159,7 +159,7 @@ Defined in: [src/core/component.ts:25](https://github.com/mrjordia/luli.js/blob/
 
 > **get** **actions**(): readonly [`AnimationAction`](../../animation-action/classes/AnimationAction.md)[]
 
-Defined in: [src/animation/animation-component.ts:362](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L362)
+Defined in: [src/animation/animation-component.ts:362](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L362)
 
 全部 Action（会分配数组，仅用于调试/编辑）
 
@@ -175,7 +175,7 @@ readonly [`AnimationAction`](../../animation-action/classes/AnimationAction.md)[
 
 > **get** **activeStates**(): readonly [`AnimationState`](../../animation-state/classes/AnimationState.md)[]
 
-Defined in: [src/animation/animation-component.ts:1057](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1057)
+Defined in: [src/animation/animation-component.ts:1057](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1057)
 
 获取所有活跃动画状态（系统内部使用）
 
@@ -191,7 +191,7 @@ readonly [`AnimationState`](../../animation-state/classes/AnimationState.md)[]
 
 > **get** **graph**(): [`AnimationGraph`](../../animation-graph/classes/AnimationGraph.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:367](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L367)
+Defined in: [src/animation/animation-component.ts:367](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L367)
 
 当前动画状态机
 
@@ -207,7 +207,7 @@ Defined in: [src/animation/animation-component.ts:367](https://github.com/mrjord
 
 > **get** **hasCrossFades**(): `boolean`
 
-Defined in: [src/animation/animation-component.ts:891](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L891)
+Defined in: [src/animation/animation-component.ts:891](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L891)
 
 是否存在进行中的过渡
 
@@ -223,7 +223,7 @@ Defined in: [src/animation/animation-component.ts:891](https://github.com/mrjord
 
 > **get** **hasPoseModifiers**(): `boolean`
 
-Defined in: [src/animation/animation-component.ts:452](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L452)
+Defined in: [src/animation/animation-component.ts:452](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L452)
 
 是否存在 IK/约束；存在时系统每帧都会重新求解姿态
 
@@ -239,7 +239,7 @@ Defined in: [src/animation/animation-component.ts:452](https://github.com/mrjord
 
 > **get** **layers**(): readonly [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md)[]
 
-Defined in: [src/animation/animation-component.ts:1037](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1037)
+Defined in: [src/animation/animation-component.ts:1037](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1037)
 
 获取全部动画层（按 order 升序）。
 返回内部复用数组，调用方不得修改；仅用于遍历。
@@ -256,7 +256,7 @@ readonly [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md)[]
 
 > **get** **needsEvaluation**(): `boolean`
 
-Defined in: [src/animation/animation-component.ts:1062](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1062)
+Defined in: [src/animation/animation-component.ts:1062](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1062)
 
 是否需要重新求解姿态（无活跃状态时用于早退判断）
 
@@ -272,7 +272,7 @@ Defined in: [src/animation/animation-component.ts:1062](https://github.com/mrjor
 
 > **get** **transitions**(): readonly [`AnimationTransition`](../../animation-transition/classes/AnimationTransition.md)[]
 
-Defined in: [src/animation/animation-component.ts:896](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L896)
+Defined in: [src/animation/animation-component.ts:896](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L896)
 
 进行中的过渡（系统内部读取）
 
@@ -288,7 +288,7 @@ readonly [`AnimationTransition`](../../animation-transition/classes/AnimationTra
 
 > **get** **updateInterval**(): `number`
 
-Defined in: [src/animation/animation-component.ts:397](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L397)
+Defined in: [src/animation/animation-component.ts:397](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L397)
 
 ##### Returns
 
@@ -300,7 +300,7 @@ Defined in: [src/animation/animation-component.ts:397](https://github.com/mrjord
 
 > **addClip**(`clip`, `layerName?`): [`AnimationAction`](../../animation-action/classes/AnimationAction.md)
 
-Defined in: [src/animation/animation-component.ts:147](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L147)
+Defined in: [src/animation/animation-component.ts:147](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L147)
 
 添加动画剪辑，返回默认 Action。
 与旧 API 兼容：同名 clip 只创建一个默认 Action。
@@ -325,7 +325,7 @@ Defined in: [src/animation/animation-component.ts:147](https://github.com/mrjord
 
 > **addConstraint**(`constraint`): `this`
 
-Defined in: [src/animation/animation-component.ts:435](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L435)
+Defined in: [src/animation/animation-component.ts:435](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L435)
 
 #### Parameters
 
@@ -343,7 +343,7 @@ Defined in: [src/animation/animation-component.ts:435](https://github.com/mrjord
 
 > **addEventListener**(`type`, `listener`): () => `void`
 
-Defined in: [src/animation/animation-component.ts:1245](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1245)
+Defined in: [src/animation/animation-component.ts:1245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1245)
 
 监听动画事件
 
@@ -371,7 +371,7 @@ Defined in: [src/animation/animation-component.ts:1245](https://github.com/mrjor
 
 > **addIKSolver**(`solver`): `this`
 
-Defined in: [src/animation/animation-component.ts:419](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L419)
+Defined in: [src/animation/animation-component.ts:419](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L419)
 
 #### Parameters
 
@@ -389,7 +389,7 @@ Defined in: [src/animation/animation-component.ts:419](https://github.com/mrjord
 
 > **addSkippedDelta**(`delta`): `void`
 
-Defined in: [src/animation/animation-component.ts:407](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L407)
+Defined in: [src/animation/animation-component.ts:407](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L407)
 
 #### Parameters
 
@@ -407,7 +407,7 @@ Defined in: [src/animation/animation-component.ts:407](https://github.com/mrjord
 
 > **applyPoseModifiers**(`context`): `void`
 
-Defined in: [src/animation/animation-component.ts:457](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L457)
+Defined in: [src/animation/animation-component.ts:457](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L457)
 
 在最终姿态上应用 IK 与约束（由 AnimationSystem 调用）
 
@@ -427,7 +427,7 @@ Defined in: [src/animation/animation-component.ts:457](https://github.com/mrjord
 
 > **applyPoseSnapshots**(`positions`, `rotations`, `scales`, `boneCount`): `void`
 
-Defined in: [src/animation/animation-component.ts:939](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L939)
+Defined in: [src/animation/animation-component.ts:939](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L939)
 
 在层混合后应用 snapshot 淡入
 
@@ -459,7 +459,7 @@ readonly [`Vector3`](../../../math/vector3/classes/Vector3.md)[]
 
 > **applyPropertyChannels**(): `void`
 
-Defined in: [src/animation/animation-component.ts:617](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L617)
+Defined in: [src/animation/animation-component.ts:617](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L617)
 
 应用非骨骼属性通道（节点 Transform / morph / 材质 / 自定义）。
 多个 Action 命中同一目标时按权重累积；权重不足 1 时与 binding.get 的当前值混合。
@@ -474,7 +474,7 @@ Defined in: [src/animation/animation-component.ts:617](https://github.com/mrjord
 
 > **applyPropertySnapshots**(): `void`
 
-Defined in: [src/animation/animation-component.ts:771](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L771)
+Defined in: [src/animation/animation-component.ts:771](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L771)
 
 将 snapshot 属性值按过渡进度混合到当前绑定值。
 需要 binding.get 才能读回当前值。
@@ -489,7 +489,7 @@ Defined in: [src/animation/animation-component.ts:771](https://github.com/mrjord
 
 > **applyRootMotion**(`pose`, `skeleton`): `void`
 
-Defined in: [src/animation/animation-component.ts:1136](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1136)
+Defined in: [src/animation/animation-component.ts:1136](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1136)
 
 从最终姿态提取根骨骼位移。
 - 默认把 delta 写入实体 Transform；
@@ -515,7 +515,7 @@ Defined in: [src/animation/animation-component.ts:1136](https://github.com/mrjor
 
 > **bind**(`target`, `valueType`, `components`, `set`, `get?`): [`AnimationBinding`](../../animation-binding/interfaces/AnimationBinding.md)
 
-Defined in: [src/animation/animation-component.ts:481](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L481)
+Defined in: [src/animation/animation-component.ts:481](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L481)
 
 绑定非骨骼属性。
 
@@ -553,7 +553,7 @@ Defined in: [src/animation/animation-component.ts:481](https://github.com/mrjord
 
 > **bindMorph**(`nodeIndex`, `morphComponents`, `components?`): `void`
 
-Defined in: [src/animation/animation-component.ts:576](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L576)
+Defined in: [src/animation/animation-component.ts:576](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L576)
 
 绑定 glTF 节点的 morph weights。
 一个节点可能有多个 primitive，每个 primitive 的 target 数量可以不同。
@@ -582,7 +582,7 @@ Defined in: [src/animation/animation-component.ts:576](https://github.com/mrjord
 
 > **bindNode**(`nodeIndex`, `entity`): `void`
 
-Defined in: [src/animation/animation-component.ts:516](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L516)
+Defined in: [src/animation/animation-component.ts:516](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L516)
 
 把 glTF 节点绑定到实体 Transform。
 同一 AnimationComponent 可绑定多个节点（节点动画不一定在骨骼上）。
@@ -607,7 +607,7 @@ Defined in: [src/animation/animation-component.ts:516](https://github.com/mrjord
 
 > **cancelCrossFade**(`fade`): `void`
 
-Defined in: [src/animation/animation-component.ts:883](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L883)
+Defined in: [src/animation/animation-component.ts:883](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L883)
 
 取消指定过渡，保留当前权重且不触发完成回调
 
@@ -627,7 +627,7 @@ Defined in: [src/animation/animation-component.ts:883](https://github.com/mrjord
 
 > **capturePendingSnapshots**(`positions`, `rotations`, `scales`, `boneCount`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:904](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L904)
+Defined in: [src/animation/animation-component.ts:904](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L904)
 
 用当前姿态捕获尚未捕获的 snapshot，并切换到目标权重。
 返回 true 时调用方需要重新求值一次姿态（来源 → 目标）。
@@ -660,7 +660,7 @@ readonly [`Vector3`](../../../math/vector3/classes/Vector3.md)[]
 
 > **clearEvaluationFlag**(): `void`
 
-Defined in: [src/animation/animation-component.ts:1196](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1196)
+Defined in: [src/animation/animation-component.ts:1196](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1196)
 
 由 AnimationSystem 在完成本帧求解后调用
 
@@ -674,7 +674,7 @@ Defined in: [src/animation/animation-component.ts:1196](https://github.com/mrjor
 
 > **copyActiveStatesTo**(`out`): `number`
 
-Defined in: [src/animation/animation-component.ts:1201](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1201)
+Defined in: [src/animation/animation-component.ts:1201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1201)
 
 将活跃状态复制到外部数组，避免每帧分配；返回实际数量
 
@@ -694,7 +694,7 @@ Defined in: [src/animation/animation-component.ts:1201](https://github.com/mrjor
 
 > **copyStatesByLayer**(`layer`, `out`): `number`
 
-Defined in: [src/animation/animation-component.ts:1214](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1214)
+Defined in: [src/animation/animation-component.ts:1214](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1214)
 
 将指定层内参与混合的状态复制到外部数组（weight > 0）。
 供 AnimationSystem 复用 scratch 数组，避免每帧 filter 分配。
@@ -719,7 +719,7 @@ Defined in: [src/animation/animation-component.ts:1214](https://github.com/mrjor
 
 > **createAction**(`clip`, `options?`): [`AnimationAction`](../../animation-action/classes/AnimationAction.md)
 
-Defined in: [src/animation/animation-component.ts:159](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L159)
+Defined in: [src/animation/animation-component.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L159)
 
 创建一个独立 Action，不要求 clip 名称唯一。
 同一 clip 可创建多个 Action（不同层、权重、时间），通过返回的 id 操作。
@@ -744,7 +744,7 @@ Defined in: [src/animation/animation-component.ts:159](https://github.com/mrjord
 
 > **createLayer**(`name`, `options?`): [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md)
 
-Defined in: [src/animation/animation-component.ts:975](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L975)
+Defined in: [src/animation/animation-component.ts:975](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L975)
 
 创建动画层，名称已存在时合并传入配置并返回已有层。
 合并会打印一次警告，避免“隐式创建的层配置被静默忽略”。
@@ -769,7 +769,7 @@ Defined in: [src/animation/animation-component.ts:975](https://github.com/mrjord
 
 > **crossFade**(`fromRef`, `toRef`, `duration`, `options?`): [`AnimationTransition`](../../animation-transition/classes/AnimationTransition.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:804](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L804)
+Defined in: [src/animation/animation-component.ts:804](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L804)
 
 两个 Action 之间的过渡。
 
@@ -807,7 +807,7 @@ Defined in: [src/animation/animation-component.ts:804](https://github.com/mrjord
 
 > **destroy**(): `void`
 
-Defined in: [src/animation/animation-component.ts:1280](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1280)
+Defined in: [src/animation/animation-component.ts:1280](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1280)
 
 释放组件内部状态
 
@@ -825,7 +825,7 @@ Defined in: [src/animation/animation-component.ts:1280](https://github.com/mrjor
 
 > **getAction**(`idOrName`): [`AnimationAction`](../../animation-action/classes/AnimationAction.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:357](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L357)
+Defined in: [src/animation/animation-component.ts:357](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L357)
 
 按 id / 名称获取 Action
 
@@ -845,7 +845,7 @@ Defined in: [src/animation/animation-component.ts:357](https://github.com/mrjord
 
 > **getBinding**(`target`): [`AnimationBinding`](../../animation-binding/interfaces/AnimationBinding.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:508](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L508)
+Defined in: [src/animation/animation-component.ts:508](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L508)
 
 #### Parameters
 
@@ -863,7 +863,7 @@ Defined in: [src/animation/animation-component.ts:508](https://github.com/mrjord
 
 > **getLayer**(`name`): [`AnimationLayer`](../../animation-layer/classes/AnimationLayer.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:998](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L998)
+Defined in: [src/animation/animation-component.ts:998](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L998)
 
 获取动画层
 
@@ -883,7 +883,7 @@ Defined in: [src/animation/animation-component.ts:998](https://github.com/mrjord
 
 > **getState**(`name`): [`AnimationAction`](../../animation-action/classes/AnimationAction.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:352](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L352)
+Defined in: [src/animation/animation-component.ts:352](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L352)
 
 兼容旧 API：按名称获取默认 Action
 
@@ -903,7 +903,7 @@ Defined in: [src/animation/animation-component.ts:352](https://github.com/mrjord
 
 > **getStatesByLayer**(`layer`): [`AnimationState`](../../animation-state/classes/AnimationState.md)[]
 
-Defined in: [src/animation/animation-component.ts:1050](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1050)
+Defined in: [src/animation/animation-component.ts:1050](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1050)
 
 获取指定层内参与混合的活跃动画（会分配数组，热路径请用 copyStatesByLayer）
 
@@ -923,7 +923,7 @@ Defined in: [src/animation/animation-component.ts:1050](https://github.com/mrjor
 
 > **markDirty**(): `void`
 
-Defined in: [src/animation/animation-component.ts:1067](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1067)
+Defined in: [src/animation/animation-component.ts:1067](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1067)
 
 标记姿态需要重算；用于外部修改骨骼绑定姿态等场景
 
@@ -937,7 +937,7 @@ Defined in: [src/animation/animation-component.ts:1067](https://github.com/mrjor
 
 > **onAttach**(`entity`): `void`
 
-Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L34)
+Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L34)
 
 #### Parameters
 
@@ -959,7 +959,7 @@ Defined in: [src/core/component.ts:34](https://github.com/mrjordia/luli.js/blob/
 
 > **onComplete**(`listener`): () => `void`
 
-Defined in: [src/animation/animation-component.ts:1265](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1265)
+Defined in: [src/animation/animation-component.ts:1265](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1265)
 
 监听动画完成事件
 
@@ -979,7 +979,7 @@ Defined in: [src/animation/animation-component.ts:1265](https://github.com/mrjor
 
 > **onDetach**(): `void`
 
-Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L38)
+Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L38)
 
 #### Returns
 
@@ -995,7 +995,7 @@ Defined in: [src/core/component.ts:38](https://github.com/mrjordia/luli.js/blob/
 
 > **onKeyframeEvent**(`listener`): () => `void`
 
-Defined in: [src/animation/animation-component.ts:1275](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1275)
+Defined in: [src/animation/animation-component.ts:1275](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1275)
 
 监听关键帧事件
 
@@ -1015,7 +1015,7 @@ Defined in: [src/animation/animation-component.ts:1275](https://github.com/mrjor
 
 > **onLoop**(`listener`): () => `void`
 
-Defined in: [src/animation/animation-component.ts:1270](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1270)
+Defined in: [src/animation/animation-component.ts:1270](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1270)
 
 监听动画循环事件
 
@@ -1035,7 +1035,7 @@ Defined in: [src/animation/animation-component.ts:1270](https://github.com/mrjor
 
 > **pause**(`name`): `void`
 
-Defined in: [src/animation/animation-component.ts:264](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L264)
+Defined in: [src/animation/animation-component.ts:264](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L264)
 
 暂停指定动画
 
@@ -1055,7 +1055,7 @@ Defined in: [src/animation/animation-component.ts:264](https://github.com/mrjord
 
 > **pauseAll**(): `void`
 
-Defined in: [src/animation/animation-component.ts:283](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L283)
+Defined in: [src/animation/animation-component.ts:283](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L283)
 
 暂停所有动画
 
@@ -1069,7 +1069,7 @@ Defined in: [src/animation/animation-component.ts:283](https://github.com/mrjord
 
 > **play**(`nameOrAction`, `options?`): [`AnimationState`](../../animation-state/classes/AnimationState.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:206](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L206)
+Defined in: [src/animation/animation-component.ts:206](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L206)
 
 播放指定动画
 
@@ -1095,7 +1095,7 @@ Defined in: [src/animation/animation-component.ts:206](https://github.com/mrjord
 
 > **playAction**(`action`, `options?`): [`AnimationState`](../../animation-state/classes/AnimationState.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:237](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L237)
+Defined in: [src/animation/animation-component.ts:237](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L237)
 
 播放指定 Action（语义与 play 相同，便于表达意图）
 
@@ -1119,7 +1119,7 @@ Defined in: [src/animation/animation-component.ts:237](https://github.com/mrjord
 
 > **playAdditive**(`name`, `layerName?`): [`AnimationState`](../../animation-state/classes/AnimationState.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:253](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L253)
+Defined in: [src/animation/animation-component.ts:253](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L253)
 
 以加法方式播放（用于表情、微动作叠加）
 
@@ -1145,7 +1145,7 @@ Defined in: [src/animation/animation-component.ts:253](https://github.com/mrjord
 
 > **playReverse**(`name`): [`AnimationState`](../../animation-state/classes/AnimationState.md) \| `null`
 
-Defined in: [src/animation/animation-component.ts:245](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L245)
+Defined in: [src/animation/animation-component.ts:245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L245)
 
 倒放指定动画
 
@@ -1165,7 +1165,7 @@ Defined in: [src/animation/animation-component.ts:245](https://github.com/mrjord
 
 > **pruneCompletedStates**(): `void`
 
-Defined in: [src/animation/animation-component.ts:1230](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1230)
+Defined in: [src/animation/animation-component.ts:1230](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1230)
 
 清理已完成且 holdLastFrame=false 的状态。
 默认 holdLastFrame=true，完成后保留末帧，保持旧行为。
@@ -1180,7 +1180,7 @@ Defined in: [src/animation/animation-component.ts:1230](https://github.com/mrjor
 
 > **removeAction**(`actionOrName`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:180](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L180)
+Defined in: [src/animation/animation-component.ts:180](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L180)
 
 移除 Action（传 id / 旧名称 / Action 实例）并销毁
 
@@ -1200,7 +1200,7 @@ Defined in: [src/animation/animation-component.ts:180](https://github.com/mrjord
 
 > **removeClip**(`name`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:198](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L198)
+Defined in: [src/animation/animation-component.ts:198](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L198)
 
 兼容旧 API：按名称移除 Action
 
@@ -1220,7 +1220,7 @@ Defined in: [src/animation/animation-component.ts:198](https://github.com/mrjord
 
 > **removeConstraint**(`constraint`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:443](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L443)
+Defined in: [src/animation/animation-component.ts:443](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L443)
 
 #### Parameters
 
@@ -1238,7 +1238,7 @@ Defined in: [src/animation/animation-component.ts:443](https://github.com/mrjord
 
 > **removeEventListener**(`type`, `listener`): `void`
 
-Defined in: [src/animation/animation-component.ts:1255](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1255)
+Defined in: [src/animation/animation-component.ts:1255](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1255)
 
 #### Parameters
 
@@ -1260,7 +1260,7 @@ Defined in: [src/animation/animation-component.ts:1255](https://github.com/mrjor
 
 > **removeIKSolver**(`solver`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:427](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L427)
+Defined in: [src/animation/animation-component.ts:427](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L427)
 
 #### Parameters
 
@@ -1278,7 +1278,7 @@ Defined in: [src/animation/animation-component.ts:427](https://github.com/mrjord
 
 > **removeLayer**(`name`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:1003](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1003)
+Defined in: [src/animation/animation-component.ts:1003](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1003)
 
 删除动画层，层内动画回到基础层；基础层不可删除
 
@@ -1298,7 +1298,7 @@ Defined in: [src/animation/animation-component.ts:1003](https://github.com/mrjor
 
 > **resetRootMotion**(): `void`
 
-Defined in: [src/animation/animation-component.ts:1124](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1124)
+Defined in: [src/animation/animation-component.ts:1124](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1124)
 
 重置根运动差分，避免播放/切动作时产生跳变
 
@@ -1312,7 +1312,7 @@ Defined in: [src/animation/animation-component.ts:1124](https://github.com/mrjor
 
 > **seek**(`name`, `time`): `void`
 
-Defined in: [src/animation/animation-component.ts:347](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L347)
+Defined in: [src/animation/animation-component.ts:347](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L347)
 
 指定时间跳转（setTime 的别名）
 
@@ -1336,7 +1336,7 @@ Defined in: [src/animation/animation-component.ts:347](https://github.com/mrjord
 
 > **setAdditive**(`name`, `additive`): `void`
 
-Defined in: [src/animation/animation-component.ts:1026](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1026)
+Defined in: [src/animation/animation-component.ts:1026](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1026)
 
 设置是否以加法方式叠加
 
@@ -1360,7 +1360,7 @@ Defined in: [src/animation/animation-component.ts:1026](https://github.com/mrjor
 
 > **setAdditiveReference**(`reference`): `void`
 
-Defined in: [src/animation/animation-component.ts:1102](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1102)
+Defined in: [src/animation/animation-component.ts:1102](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1102)
 
 设置加法层参考姿态；null 表示绑定姿态
 
@@ -1380,7 +1380,7 @@ Defined in: [src/animation/animation-component.ts:1102](https://github.com/mrjor
 
 > **setGraph**(`graph`): `void`
 
-Defined in: [src/animation/animation-component.ts:375](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L375)
+Defined in: [src/animation/animation-component.ts:375](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L375)
 
 挂载动画状态机。挂载时会自动进入 initial state。
 旧状态机的 Action 会被停止。
@@ -1401,7 +1401,7 @@ Defined in: [src/animation/animation-component.ts:375](https://github.com/mrjord
 
 > **setHoldLastFrame**(`name`, `hold`): `void`
 
-Defined in: [src/animation/animation-component.ts:315](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L315)
+Defined in: [src/animation/animation-component.ts:315](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L315)
 
 设置 ONCE 完成后是否保留最后一帧
 
@@ -1425,7 +1425,7 @@ Defined in: [src/animation/animation-component.ts:315](https://github.com/mrjord
 
 > **setLayer**(`name`, `layerName`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:1017](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1017)
+Defined in: [src/animation/animation-component.ts:1017](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1017)
 
 设置动画所在层
 
@@ -1449,7 +1449,7 @@ Defined in: [src/animation/animation-component.ts:1017](https://github.com/mrjor
 
 > **setPoseBlendOptions**(`options`): `void`
 
-Defined in: [src/animation/animation-component.ts:1072](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1072)
+Defined in: [src/animation/animation-component.ts:1072](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1072)
 
 设置层混合策略（缺失通道 / 四元数 / 层权重上限）
 
@@ -1469,7 +1469,7 @@ Defined in: [src/animation/animation-component.ts:1072](https://github.com/mrjor
 
 > **setReverse**(`name`, `reverse`): `void`
 
-Defined in: [src/animation/animation-component.ts:331](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L331)
+Defined in: [src/animation/animation-component.ts:331](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L331)
 
 设置倒放
 
@@ -1493,7 +1493,7 @@ Defined in: [src/animation/animation-component.ts:331](https://github.com/mrjord
 
 > **setRootMotionOptions**(`options`): `void`
 
-Defined in: [src/animation/animation-component.ts:1108](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L1108)
+Defined in: [src/animation/animation-component.ts:1108](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L1108)
 
 设置根运动配置
 
@@ -1513,7 +1513,7 @@ Defined in: [src/animation/animation-component.ts:1108](https://github.com/mrjor
 
 > **setSpeed**(`name`, `speed`): `void`
 
-Defined in: [src/animation/animation-component.ts:308](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L308)
+Defined in: [src/animation/animation-component.ts:308](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L308)
 
 设置播放速度（0.5x / 2x 等）
 
@@ -1537,7 +1537,7 @@ Defined in: [src/animation/animation-component.ts:308](https://github.com/mrjord
 
 > **setTime**(`name`, `time`): `void`
 
-Defined in: [src/animation/animation-component.ts:339](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L339)
+Defined in: [src/animation/animation-component.ts:339](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L339)
 
 指定时间跳转（秒）
 
@@ -1561,7 +1561,7 @@ Defined in: [src/animation/animation-component.ts:339](https://github.com/mrjord
 
 > **setUpdateInterval**(`frames`): `void`
 
-Defined in: [src/animation/animation-component.ts:391](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L391)
+Defined in: [src/animation/animation-component.ts:391](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L391)
 
 设置更新间隔（帧）；>1 时跳过若干帧并累计 delta
 
@@ -1581,7 +1581,7 @@ Defined in: [src/animation/animation-component.ts:391](https://github.com/mrjord
 
 > **setWeight**(`name`, `weight`): `void`
 
-Defined in: [src/animation/animation-component.ts:300](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L300)
+Defined in: [src/animation/animation-component.ts:300](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L300)
 
 设置动画混合权重
 
@@ -1605,7 +1605,7 @@ Defined in: [src/animation/animation-component.ts:300](https://github.com/mrjord
 
 > **setWrapMode**(`name`, `mode`): `void`
 
-Defined in: [src/animation/animation-component.ts:323](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L323)
+Defined in: [src/animation/animation-component.ts:323](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L323)
 
 设置循环模式
 
@@ -1629,7 +1629,7 @@ Defined in: [src/animation/animation-component.ts:323](https://github.com/mrjord
 
 > **shouldUpdate**(`frameId?`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:402](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L402)
+Defined in: [src/animation/animation-component.ts:402](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L402)
 
 当前帧是否应该更新；frameId 未提供时始终更新
 
@@ -1649,7 +1649,7 @@ Defined in: [src/animation/animation-component.ts:402](https://github.com/mrjord
 
 > **stop**(`name`): `void`
 
-Defined in: [src/animation/animation-component.ts:272](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L272)
+Defined in: [src/animation/animation-component.ts:272](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L272)
 
 停止并重置指定动画
 
@@ -1669,7 +1669,7 @@ Defined in: [src/animation/animation-component.ts:272](https://github.com/mrjord
 
 > **stopAll**(): `void`
 
-Defined in: [src/animation/animation-component.ts:289](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L289)
+Defined in: [src/animation/animation-component.ts:289](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L289)
 
 停止所有动画
 
@@ -1683,7 +1683,7 @@ Defined in: [src/animation/animation-component.ts:289](https://github.com/mrjord
 
 > **takeSkippedDelta**(): `number`
 
-Defined in: [src/animation/animation-component.ts:413](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L413)
+Defined in: [src/animation/animation-component.ts:413](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L413)
 
 #### Returns
 
@@ -1695,7 +1695,7 @@ Defined in: [src/animation/animation-component.ts:413](https://github.com/mrjord
 
 > **unbind**(`targetOrKey`): `boolean`
 
-Defined in: [src/animation/animation-component.ts:500](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L500)
+Defined in: [src/animation/animation-component.ts:500](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L500)
 
 移除属性绑定
 
@@ -1715,7 +1715,7 @@ Defined in: [src/animation/animation-component.ts:500](https://github.com/mrjord
 
 > **update**(`delta`): `void`
 
-Defined in: [src/animation/animation-component.ts:960](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L960)
+Defined in: [src/animation/animation-component.ts:960](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L960)
 
 更新过渡进度（由 AnimationSystem 每帧调用）
 
@@ -1735,7 +1735,7 @@ Defined in: [src/animation/animation-component.ts:960](https://github.com/mrjord
 
 > **updateGraph**(`delta`): `void`
 
-Defined in: [src/animation/animation-component.ts:386](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-component.ts#L386)
+Defined in: [src/animation/animation-component.ts:386](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-component.ts#L386)
 
 由 AnimationSystem 在推进 Action 时间前调用
 

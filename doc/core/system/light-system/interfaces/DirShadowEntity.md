@@ -6,7 +6,7 @@
 
 # Interface: DirShadowEntity
 
-Defined in: [src/core/system/light-system.ts:57](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L57)
+Defined in: [src/core/system/light-system.ts:57](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L57)
 
 方向光级联阴影的投射实体绑定点。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/system/light-system.ts:57](https://github.com/mrjordia/lul
 
 > **cascadeCount**: `number`
 
-Defined in: [src/core/system/light-system.ts:62](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L62)
+Defined in: [src/core/system/light-system.ts:62](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L62)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/core/system/light-system.ts:62](https://github.com/mrjordia/lul
 
 > **cascadeSplits**: `number`[]
 
-Defined in: [src/core/system/light-system.ts:63](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L63)
+Defined in: [src/core/system/light-system.ts:63](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L63)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/core/system/light-system.ts:63](https://github.com/mrjordia/lul
 
 > **lightRef**: [`Nullable`](../../../../util/nullable/type-aliases/Nullable.md)\<[`AbstractLightComponent`](../../../../light/abstract-light-component/classes/AbstractLightComponent.md)\>
 
-Defined in: [src/core/system/light-system.ts:61](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L61)
+Defined in: [src/core/system/light-system.ts:61](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L61)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/core/system/light-system.ts:61](https://github.com/mrjordia/lul
 
 > **shadowBias**: `number`
 
-Defined in: [src/core/system/light-system.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L59)
+Defined in: [src/core/system/light-system.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L59)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/core/system/light-system.ts:59](https://github.com/mrjordia/lul
 
 > **shadowMapSize**: `number`
 
-Defined in: [src/core/system/light-system.ts:60](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L60)
+Defined in: [src/core/system/light-system.ts:60](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L60)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/core/system/light-system.ts:60](https://github.com/mrjordia/lul
 
 > **viewProj**: [`Matrix44`](../../../../math/matrix44/classes/Matrix44.md)
 
-Defined in: [src/core/system/light-system.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/light-system.ts#L58)
+Defined in: [src/core/system/light-system.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/light-system.ts#L58)

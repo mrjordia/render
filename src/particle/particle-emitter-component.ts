@@ -110,6 +110,7 @@ export class ParticleEmitterComponent extends GraphicComponent {
             name: graphicConfig.name,
             renderOrder: graphicConfig.renderOrder,
             renderingGroupId: graphicConfig.renderingGroupId,
+            layerMask: graphicConfig.layerMask,
             receiveShadow: false,
             castShadow: false,
             ownsGeometry: graphicConfig.ownsGeometry ?? true,

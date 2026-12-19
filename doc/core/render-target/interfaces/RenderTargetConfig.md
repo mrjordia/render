@@ -6,7 +6,7 @@
 
 # Interface: RenderTargetConfig
 
-Defined in: [src/core/render-target.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L15)
+Defined in: [src/core/render-target.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L15)
 
 渲染目标配置。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render-target.ts:15](https://github.com/mrjordia/luli.js/b
 
 > `optional` **colorSpace?**: [`COLOR_SPACE`](../../../color/color-space/enumerations/COLOR_SPACE.md)
 
-Defined in: [src/core/render-target.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L23)
+Defined in: [src/core/render-target.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L23)
 
 颜色空间；rgba16float 默认线性，其他格式默认 sRGB。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render-target.ts:23](https://github.com/mrjordia/luli.js/b
 
 > `optional` **depthEnabled?**: `boolean`
 
-Defined in: [src/core/render-target.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L25)
+Defined in: [src/core/render-target.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L25)
 
 是否启用深度/模板，默认 true
 
@@ -36,7 +36,7 @@ Defined in: [src/core/render-target.ts:25](https://github.com/mrjordia/luli.js/b
 
 > `optional` **depthStencilFormat?**: `GPUTextureFormat`
 
-Defined in: [src/core/render-target.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L27)
+Defined in: [src/core/render-target.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L27)
 
 深度/模板格式，默认 `depth24plus-stencil8`
 
@@ -46,7 +46,7 @@ Defined in: [src/core/render-target.ts:27](https://github.com/mrjordia/luli.js/b
 
 > `optional` **depthTextureBinding?**: `boolean`
 
-Defined in: [src/core/render-target.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L34)
+Defined in: [src/core/render-target.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L34)
 
 深度纹理是否可用于**采样**（`TEXTURE_BINDING`），默认 `true`。
 
@@ -59,7 +59,7 @@ Defined in: [src/core/render-target.ts:34](https://github.com/mrjordia/luli.js/b
 
 > `optional` **format?**: `GPUTextureFormat`
 
-Defined in: [src/core/render-target.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L21)
+Defined in: [src/core/render-target.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L21)
 
 颜色格式，默认取 Canvas 首选格式
 
@@ -69,7 +69,7 @@ Defined in: [src/core/render-target.ts:21](https://github.com/mrjordia/luli.js/b
 
 > **height**: `number`
 
-Defined in: [src/core/render-target.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L19)
+Defined in: [src/core/render-target.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L19)
 
 目标高度（像素）
 
@@ -79,7 +79,7 @@ Defined in: [src/core/render-target.ts:19](https://github.com/mrjordia/luli.js/b
 
 > `optional` **sampleCount?**: `number`
 
-Defined in: [src/core/render-target.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L36)
+Defined in: [src/core/render-target.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L36)
 
 颜色附件采样数（MSAA），默认 1
 
@@ -89,7 +89,7 @@ Defined in: [src/core/render-target.ts:36](https://github.com/mrjordia/luli.js/b
 
 > `optional` **usage?**: `number`
 
-Defined in: [src/core/render-target.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L38)
+Defined in: [src/core/render-target.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L38)
 
 颜色纹理 usage，默认 `RENDER_ATTACHMENT | TEXTURE_BINDING`
 
@@ -99,6 +99,6 @@ Defined in: [src/core/render-target.ts:38](https://github.com/mrjordia/luli.js/b
 
 > **width**: `number`
 
-Defined in: [src/core/render-target.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render-target.ts#L17)
+Defined in: [src/core/render-target.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render-target.ts#L17)
 
 目标宽度（像素）

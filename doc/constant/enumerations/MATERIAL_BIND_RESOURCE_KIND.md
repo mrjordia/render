@@ -6,7 +6,7 @@
 
 # Enumeration: MATERIAL\_BIND\_RESOURCE\_KIND
 
-Defined in: [src/constant.ts:601](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L601)
+Defined in: [src/constant.ts:667](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L667)
 
 材质绑定资源种类（UBO / 采样器 / 2D 纹理 / cube 纹理）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:601](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SAMPLER**: `1`
 
-Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L602)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L668)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TEXTURE\_2D**: `2`
 
-Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L602)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L668)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TEXTURE\_CUBE**: `3`
 
-Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L602)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L668)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **UBO**: `0`
 
-Defined in: [src/constant.ts:602](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L602)
+Defined in: [src/constant.ts:668](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L668)

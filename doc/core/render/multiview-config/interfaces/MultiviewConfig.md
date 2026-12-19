@@ -6,7 +6,7 @@
 
 # Interface: MultiviewConfig
 
-Defined in: [src/core/render/multiview-config.ts:10](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L10)
+Defined in: [src/core/render/multiview-config.ts:10](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L10)
 
 多视口资源策略（组级配置）。
 
@@ -19,7 +19,7 @@ Defined in: [src/core/render/multiview-config.ts:10](https://github.com/mrjordia
 
 > **colorScope**: [`COLOR_SCOPE`](../../multiview-plan/enumerations/COLOR_SCOPE.md)
 
-Defined in: [src/core/render/multiview-config.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L40)
+Defined in: [src/core/render/multiview-config.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L40)
 
 颜色作用域（契约 C6）。
 
@@ -33,7 +33,7 @@ Defined in: [src/core/render/multiview-config.ts:40](https://github.com/mrjordia
 
 > **resourceMode**: [`MULTIVIEW_RESOURCE_MODE`](../../multiview-plan/enumerations/MULTIVIEW_RESOURCE_MODE.md)
 
-Defined in: [src/core/render/multiview-config.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L17)
+Defined in: [src/core/render/multiview-config.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L17)
 
 共享策略：
 - `AUTO`（默认）：按条件自动推导；
@@ -46,7 +46,7 @@ Defined in: [src/core/render/multiview-config.ts:17](https://github.com/mrjordia
 
 > **sharedColor**: `boolean`
 
-Defined in: [src/core/render/multiview-config.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L24)
+Defined in: [src/core/render/multiview-config.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L24)
 
 是否共享颜色目标。
 
@@ -59,7 +59,7 @@ Defined in: [src/core/render/multiview-config.ts:24](https://github.com/mrjordia
 
 > **sharedDepth**: `boolean`
 
-Defined in: [src/core/render/multiview-config.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L30)
+Defined in: [src/core/render/multiview-config.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L30)
 
 是否共享深度目标。
 
@@ -71,6 +71,6 @@ Defined in: [src/core/render/multiview-config.ts:30](https://github.com/mrjordia
 
 > **warnOnFallback**: `boolean`
 
-Defined in: [src/core/render/multiview-config.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L32)
+Defined in: [src/core/render/multiview-config.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L32)
 
 显式请求共享但条件不满足时是否输出一次告警；默认 true。

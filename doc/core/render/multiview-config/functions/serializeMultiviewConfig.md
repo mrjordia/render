@@ -8,7 +8,7 @@
 
 > **serializeMultiviewConfig**(`config`): [`MultiviewConfig`](../interfaces/MultiviewConfig.md)
 
-Defined in: [src/core/render/multiview-config.ts:170](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-config.ts#L170)
+Defined in: [src/core/render/multiview-config.ts:170](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-config.ts#L170)
 
 序列化为纯数据配置（只含已知字段，可写入 JSON / 配置存储）。
 

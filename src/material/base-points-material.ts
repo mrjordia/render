@@ -3,6 +3,7 @@ import { AbstractMaterial } from "./abstract-material";
 import { TOPOLOGY, UNIFORM_BUFFER_SIZE } from "../constant";
 import { ShaderManager } from "../shader/shader-manager";
 import { BasePointsGeometry } from "../geometry/base-points-geometry";
+import type { RenderableGeometry } from '../geometry/renderable-geometry';
 import type { MaterialShaderContext } from './material-shader-context';
 import { ResourceManager } from "../core/resource/resource-manager";
 import { GPUBufferResource } from "../core/resource/gpu-buffer-resource";
@@ -31,13 +32,22 @@ export class BasePointsMaterial extends AbstractMaterial {
         return TOPOLOGY.POINT_LIST;
     }
 
-    public getShaderCode(geometry: BasePointsGeometry, context?: MaterialShaderContext): string {
-        this._shaderPublic.set(BasePointsGeometry.COLOR_LOCATION_KEY, BasePointsGeometry.COLOR_LOCATION);
-        this._shaderPublic.set(BasePointsMaterial.BINDING_TEXTURE_ALBEDO_KEY, BasePointsMaterial.BINDING_TEXTURE_ALBEDO);
+    private _collectDefines(geometry: BasePointsGeometry, context?: MaterialShaderContext): string[] {
         const def: string[] = [];
         if (this.fogEnabled) def.push('USE_FOG');
         this.collectVertexColorSrgbDefines(def, context, true, geometry.colorsColorSpace);
         this.collectOutputDefines(def, context);
+        return def;
+    }
+
+    public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        return this._collectDefines(geometry as BasePointsGeometry, context);
+    }
+
+    public getShaderCode(geometry: BasePointsGeometry, context?: MaterialShaderContext): string {
+        this._shaderPublic.set(BasePointsGeometry.COLOR_LOCATION_KEY, BasePointsGeometry.COLOR_LOCATION);
+        this._shaderPublic.set(BasePointsMaterial.BINDING_TEXTURE_ALBEDO_KEY, BasePointsMaterial.BINDING_TEXTURE_ALBEDO);
+        const def = this._collectDefines(geometry, context);
         return ShaderManager.get(['base-points/vertex', 'base-points/fragment'], def, this._shaderPublic);
     }
 

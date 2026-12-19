@@ -8,7 +8,7 @@
 
 > **hashString**(`value`): `string`
 
-Defined in: [src/asset/core/asset-key.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/core/asset-key.ts#L38)
+Defined in: [src/asset/core/asset-key.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/core/asset-key.ts#L38)
 
 FNV-1a 32 位哈希，输出 base36。
 

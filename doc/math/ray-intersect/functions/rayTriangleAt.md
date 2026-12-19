@@ -8,7 +8,7 @@
 
 > **rayTriangleAt**(`ray`, `ax`, `ay`, `az`, `bx`, `by`, `bz`, `cx`, `cy`, `cz`): `number`
 
-Defined in: src/math/ray-intersect.ts:169
+Defined in: [src/math/ray-intersect.ts:169](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/math/ray-intersect.ts#L169)
 
 射线 × 三角形（Möller–Trumbore，双面命中）。
 

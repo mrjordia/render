@@ -6,7 +6,7 @@
 
 # Enumeration: COLOR\_SCOPE
 
-Defined in: [src/core/render/multiview-plan.ts:97](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L97)
+Defined in: [src/core/render/multiview-plan.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L97)
 
 说明共享模式下只能有一套 `exposure / toneMapping / dither / hdrFormat / outputColorSpace`，
 因此共享成立时等价于「组级颜色」，否则为「视图级颜色」。
@@ -17,7 +17,7 @@ Defined in: [src/core/render/multiview-plan.ts:97](https://github.com/mrjordia/l
 
 > **AUTO**: `"auto"`
 
-Defined in: [src/core/render/multiview-plan.ts:99](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L99)
+Defined in: [src/core/render/multiview-plan.ts:99](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L99)
 
 自动：共享时组级，否则视图级。
 
@@ -27,7 +27,7 @@ Defined in: [src/core/render/multiview-plan.ts:99](https://github.com/mrjordia/l
 
 > **GROUP**: `"group"`
 
-Defined in: [src/core/render/multiview-plan.ts:101](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L101)
+Defined in: [src/core/render/multiview-plan.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L101)
 
 组级：要求所有 Canvas 输出视口输出参数一致；不一致则退出共享。
 
@@ -37,6 +37,6 @@ Defined in: [src/core/render/multiview-plan.ts:101](https://github.com/mrjordia/
 
 > **VIEW**: `"view"`
 
-Defined in: [src/core/render/multiview-plan.ts:103](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L103)
+Defined in: [src/core/render/multiview-plan.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L103)
 
 视图级：每个视口按自身配置输出 → 无法共享场景目标。

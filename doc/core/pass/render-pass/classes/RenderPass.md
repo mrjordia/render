@@ -6,7 +6,7 @@
 
 # Abstract Class: RenderPass
 
-Defined in: [src/core/pass/render-pass.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L14)
+Defined in: [src/core/pass/render-pass.ts:14](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L14)
 
 渲染 Pass 抽象基类。
 
@@ -42,7 +42,7 @@ Pass 是视口每帧渲染的最小执行单元，按 `priority`（[PASS\_PRIORI
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L19)
+Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L19)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/core/pass/render-pass.ts:19](https://github.com/mrjordia/luli.j
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L15)
+Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L15)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/core/pass/render-pass.ts:15](https://github.com/mrjordia/luli.j
 
 > `abstract` `readonly` **name**: `string`
 
-Defined in: [src/core/pass/render-pass.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L16)
+Defined in: [src/core/pass/render-pass.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L16)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/core/pass/render-pass.ts:16](https://github.com/mrjordia/luli.j
 
 > `abstract` `readonly` **priority**: [`PASS_PRIORITY`](../../../../constant/enumerations/PASS_PRIORITY.md)
 
-Defined in: [src/core/pass/render-pass.ts:17](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L17)
+Defined in: [src/core/pass/render-pass.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L17)
 
 ## Methods
 
@@ -74,7 +74,7 @@ Defined in: [src/core/pass/render-pass.ts:17](https://github.com/mrjordia/luli.j
 
 > **destroy**(): `void`
 
-Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L25)
+Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L25)
 
 #### Returns
 
@@ -86,7 +86,7 @@ Defined in: [src/core/pass/render-pass.ts:25](https://github.com/mrjordia/luli.j
 
 > **prepare**(`renderer`, `viewport?`): `void`
 
-Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L21)
+Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L21)
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/core/pass/render-pass.ts:21](https://github.com/mrjordia/luli.j
 
 > `abstract` **render**(`renderer`, `viewport`): `void`
 
-Defined in: [src/core/pass/render-pass.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/pass/render-pass.ts#L23)
+Defined in: [src/core/pass/render-pass.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/pass/render-pass.ts#L23)
 
 #### Parameters
 

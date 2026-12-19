@@ -6,7 +6,7 @@
 
 # Class: GpgpuSystem
 
-Defined in: [src/core/system/gpgpu-system.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/gpgpu-system.ts#L18)
+Defined in: [src/core/system/gpgpu-system.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/gpgpu-system.ts#L18)
 
 GPGPU 系统（优先级 4900：粒子之后、渲染之前）。
 
@@ -37,7 +37,7 @@ GPGPU 系统（优先级 4900：粒子之后、渲染之前）。
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -49,7 +49,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`GPGPU`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#gpgpu) = `SYSTEM_PRIORITY.GPGPU`
 
-Defined in: [src/core/system/gpgpu-system.ts:20](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/gpgpu-system.ts#L20)
+Defined in: [src/core/system/gpgpu-system.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/gpgpu-system.ts#L20)
 
 #### Overrides
 
@@ -61,7 +61,7 @@ Defined in: [src/core/system/gpgpu-system.ts:20](https://github.com/mrjordia/lul
 
 > `readonly` **type**: [`GPGPU`](../../../../constant/enumerations/SYSTEM_TYPE.md#gpgpu) = `SYSTEM_TYPE.GPGPU`
 
-Defined in: [src/core/system/gpgpu-system.ts:19](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/gpgpu-system.ts#L19)
+Defined in: [src/core/system/gpgpu-system.ts:19](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/gpgpu-system.ts#L19)
 
 #### Overrides
 
@@ -73,7 +73,7 @@ Defined in: [src/core/system/gpgpu-system.ts:19](https://github.com/mrjordia/lul
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L31)
+Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L31)
 
 #### Returns
 
@@ -89,7 +89,7 @@ Defined in: [src/core/system/abstract-system.ts:31](https://github.com/mrjordia/
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/gpgpu-system.ts:22](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/gpgpu-system.ts#L22)
+Defined in: [src/core/system/gpgpu-system.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/gpgpu-system.ts#L22)
 
 #### Parameters
 

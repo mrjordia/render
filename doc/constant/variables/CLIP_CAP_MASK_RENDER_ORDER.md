@@ -8,7 +8,7 @@
 
 > `const` **CLIP\_CAP\_MASK\_RENDER\_ORDER**: `1000` = `1000`
 
-Defined in: [src/constant.ts:456](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L456)
+Defined in: [src/constant.ts:518](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L518)
 
 裁剪封口多趟绘制顺序。
 - mask 趟（背面写模板）先于 cap 趟（模板相等填充）；

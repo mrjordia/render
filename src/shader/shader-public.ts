@@ -8,6 +8,7 @@ import {
     MAX_LOCAL_CLIP_PLANES,
     MAX_SHADOW_TEXTURE_LAYERS,
     MAX_WORLD_CLIP_PLANES,
+    SHADOW_BINDING_INDEX,
     SHADOW_BIND_GROUP_INDEX,
     SHADER_PUBLIC_RESERVE_KEY,
     SKELETON_BINDING_INDEX,
@@ -17,6 +18,11 @@ import { DestroyableResource } from '../util/destroyable';
 
 /**
  * 着色器公共资源：提供模板替换所需的公共绑定 / 键（实现 {@link DestroyableResource}）。
+ *
+ * @remarks
+ * 内置保留占位符键定义于 {@link SHADER_PUBLIC_RESERVE_KEY}（bind group / binding 索引、常量上限、
+ * 顶点属性 location 等），不允许材质或扩展覆盖。自定义占位符键应使用自身命名空间前缀，
+ * 避免与其他扩展或引擎内置键冲突。
  * @group 着色器
  */
 export class ShaderPublic implements DestroyableResource {
@@ -45,6 +51,8 @@ export class ShaderPublic implements DestroyableResource {
         this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_TRANSFORM_MATRIX] = TRANSFORM_BINDING_INDEX.TRANSFORM_MATRIX;
         this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_TRANSFORM_SKELETON] = TRANSFORM_BINDING_INDEX.SKELETON_BONES;
         this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_SKELETON_BONES] = SKELETON_BINDING_INDEX.BONES;
+        this._map[SHADER_PUBLIC_RESERVE_KEY.BIND_GROUP_SHADOW_MATRIX] = SHADOW_BIND_GROUP_INDEX.LIGHT_MATRIX;
+        this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_SHADOW_MATRIX] = SHADOW_BINDING_INDEX.MATRICES;
         this._map[SHADER_PUBLIC_RESERVE_KEY.BIND_GROUP_SHADOW_SKELETON] = SHADOW_BIND_GROUP_INDEX.SKELETON;
         this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_CAMERA_VIEW_PROJECTION] = CAMERA_BINDING_INDEX.VIEW_PROJECTION_MATRIX;
         this._map[SHADER_PUBLIC_RESERVE_KEY.BINDING_CAMERA_FOG] = CAMERA_BINDING_INDEX.FOG;

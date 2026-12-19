@@ -6,7 +6,7 @@
 
 # Class: RenderCommandQueue
 
-Defined in: [src/core/render/render-command-queue.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L74)
+Defined in: [src/core/render/render-command-queue.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L74)
 
 渲染命令队列：收集、排序、优化并一次性提交一帧的渲染命令。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/render-command-queue.ts:74](https://github.com/mrjo
 
 > **new RenderCommandQueue**(`viewport`): `RenderCommandQueue`
 
-Defined in: [src/core/render/render-command-queue.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L106)
+Defined in: [src/core/render/render-command-queue.ts:106](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L106)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/core/render/render-command-queue.ts:106](https://github.com/mrj
 
 > **computeTiming**: [`ComputeTimingConfig`](../interfaces/ComputeTimingConfig.md) \| `null` = `null`
 
-Defined in: [src/core/render/render-command-queue.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L83)
+Defined in: [src/core/render/render-command-queue.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L83)
 
 ComputePass GPU 计时配置（由 `GpgpuTimer.attach()` 设置；跨帧保持）
 
@@ -44,7 +44,7 @@ ComputePass GPU 计时配置（由 `GpgpuTimer.attach()` 设置；跨帧保持�
 
 > `readonly` **postSubmitHooks**: (() => `void`)[] = `[]`
 
-Defined in: [src/core/render/render-command-queue.ts:81](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L81)
+Defined in: [src/core/render/render-command-queue.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L81)
 
 `submit()` 完成后执行的回调（回读 mapAsync 等）。
 每帧由 `frameReset()` 清空；回调异常会被捕获并记录，不影响后续回调。
@@ -59,7 +59,7 @@ Defined in: [src/core/render/render-command-queue.ts:81](https://github.com/mrjo
 
 > `readonly` **stats**: [`RenderFrameStats`](../../render-command/classes/RenderFrameStats.md)
 
-Defined in: [src/core/render/render-command-queue.ts:76](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L76)
+Defined in: [src/core/render/render-command-queue.ts:76](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L76)
 
 ## Methods
 
@@ -67,7 +67,7 @@ Defined in: [src/core/render/render-command-queue.ts:76](https://github.com/mrjo
 
 > **enqueueBeginPass**(`desc`, `meta?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:116](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L116)
+Defined in: [src/core/render/render-command-queue.ts:116](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L116)
 
 #### Parameters
 
@@ -89,7 +89,7 @@ Defined in: [src/core/render/render-command-queue.ts:116](https://github.com/mrj
 
 > **enqueueBindGroup**(`index`, `bindGroup`, `dynamicOffsets?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:181](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L181)
+Defined in: [src/core/render/render-command-queue.ts:182](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L182)
 
 #### Parameters
 
@@ -115,7 +115,7 @@ Defined in: [src/core/render/render-command-queue.ts:181](https://github.com/mrj
 
 > **enqueueBindPipeline**(`pipeline`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:174](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L174)
+Defined in: [src/core/render/render-command-queue.ts:175](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L175)
 
 #### Parameters
 
@@ -133,7 +133,7 @@ Defined in: [src/core/render/render-command-queue.ts:174](https://github.com/mrj
 
 > **enqueueBlit**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:159](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L159)
+Defined in: [src/core/render/render-command-queue.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L160)
 
 #### Parameters
 
@@ -151,7 +151,7 @@ Defined in: [src/core/render/render-command-queue.ts:159](https://github.com/mrj
 
 > **enqueueBufferCopy**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:256](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L256)
+Defined in: [src/core/render/render-command-queue.ts:257](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L257)
 
 入队一次缓冲拷贝。
 与 compute 一同先于所有 RenderPass 编码（回读暂存依赖本帧计算结果）。
@@ -172,7 +172,7 @@ Defined in: [src/core/render/render-command-queue.ts:256](https://github.com/mrj
 
 > **enqueueClearDepth**(`desc`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:136](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L136)
+Defined in: [src/core/render/render-command-queue.ts:136](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L136)
 
 #### Parameters
 
@@ -190,7 +190,7 @@ Defined in: [src/core/render/render-command-queue.ts:136](https://github.com/mrj
 
 > **enqueueCompute**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:244](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L244)
+Defined in: [src/core/render/render-command-queue.ts:245](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L245)
 
 入队一次 GPU 计算分发。
 命令会在 `submit()` 中先于所有 RenderPass 编码（不受 Draw 排序影响）。
@@ -211,7 +211,7 @@ Defined in: [src/core/render/render-command-queue.ts:244](https://github.com/mrj
 
 > **enqueueDraw**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:145](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L145)
+Defined in: [src/core/render/render-command-queue.ts:145](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L145)
 
 #### Parameters
 
@@ -229,7 +229,7 @@ Defined in: [src/core/render/render-command-queue.ts:145](https://github.com/mrj
 
 > **enqueueDrawIndexed**(`indexCount`, `instanceCount?`, `firstIndex?`, `baseVertex?`, `firstInstance?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:221](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L221)
+Defined in: [src/core/render/render-command-queue.ts:222](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L222)
 
 #### Parameters
 
@@ -263,7 +263,7 @@ Defined in: [src/core/render/render-command-queue.ts:221](https://github.com/mrj
 
 > **enqueueDrawRaw**(`vertexCount`, `instanceCount?`, `firstVertex?`, `firstInstance?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:210](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L210)
+Defined in: [src/core/render/render-command-queue.ts:211](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L211)
 
 #### Parameters
 
@@ -293,7 +293,7 @@ Defined in: [src/core/render/render-command-queue.ts:210](https://github.com/mrj
 
 > **enqueueDrawShadow**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:234](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L234)
+Defined in: [src/core/render/render-command-queue.ts:235](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L235)
 
 #### Parameters
 
@@ -311,7 +311,7 @@ Defined in: [src/core/render/render-command-queue.ts:234](https://github.com/mrj
 
 > **enqueueEndPass**(): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:127](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L127)
+Defined in: [src/core/render/render-command-queue.ts:127](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L127)
 
 #### Returns
 
@@ -323,7 +323,7 @@ Defined in: [src/core/render/render-command-queue.ts:127](https://github.com/mrj
 
 > **enqueueFullscreenDraw**(`data`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:168](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L168)
+Defined in: [src/core/render/render-command-queue.ts:169](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L169)
 
 用于天空盒这类**必须插在 Clear 与 Geometry 之间**的全屏绘制：
 不复用 `POST_BLIT`，因为它会结束当前 pass。
@@ -344,7 +344,7 @@ Defined in: [src/core/render/render-command-queue.ts:168](https://github.com/mrj
 
 > **enqueueSetIndexBuffer**(`buffer`, `format?`, `offset?`, `size?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:200](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L200)
+Defined in: [src/core/render/render-command-queue.ts:201](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L201)
 
 #### Parameters
 
@@ -374,7 +374,7 @@ Defined in: [src/core/render/render-command-queue.ts:200](https://github.com/mrj
 
 > **enqueueSetVertexBuffer**(`slot`, `buffer`, `offset?`, `size?`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:190](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L190)
+Defined in: [src/core/render/render-command-queue.ts:191](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L191)
 
 #### Parameters
 
@@ -404,7 +404,7 @@ Defined in: [src/core/render/render-command-queue.ts:190](https://github.com/mrj
 
 > **frameReset**(): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:110](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L110)
+Defined in: [src/core/render/render-command-queue.ts:110](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L110)
 
 #### Returns
 
@@ -416,7 +416,7 @@ Defined in: [src/core/render/render-command-queue.ts:110](https://github.com/mrj
 
 > **sortAndOptimize**(): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:264](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L264)
+Defined in: [src/core/render/render-command-queue.ts:265](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L265)
 
 #### Returns
 
@@ -428,7 +428,7 @@ Defined in: [src/core/render/render-command-queue.ts:264](https://github.com/mrj
 
 > **submit**(`renderer`): `void`
 
-Defined in: [src/core/render/render-command-queue.ts:445](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/render-command-queue.ts#L445)
+Defined in: [src/core/render/render-command-queue.ts:449](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/render-command-queue.ts#L449)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: AbstractAssetLoaderConfig
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L24)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L24)
 
 资产加载器基础配置。
 
@@ -26,7 +26,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:24](https://github.com/m
 
 > `optional` **baseUrl?**: `string`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L28)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L28)
 
 相对 URL 基准目录
 
@@ -36,7 +36,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:28](https://github.com/m
 
 > `optional` **fetch?**: [`AssetFetch`](../../../asset-types/type-aliases/AssetFetch.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L29)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L29)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:29](https://github.com/m
 
 > `optional` **headers?**: `HeadersInit`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L35)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L35)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:35](https://github.com/m
 
 > `optional` **resolver?**: [`AssetResolver`](../../../asset-loader/interfaces/AssetResolver.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L32)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L32)
 
 依赖资产解析器（glTF 等需要）；普通 Loader 可省略
 
@@ -62,7 +62,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:32](https://github.com/m
 
 > `optional` **retry?**: [`RetryPolicy`](../../../asset-types/interfaces/RetryPolicy.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L33)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L33)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:33](https://github.com/m
 
 > `optional` **scheduler?**: [`AssetScheduler`](../../../asset-loader/interfaces/AssetScheduler.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L30)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L30)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:30](https://github.com/m
 
 > `optional` **store?**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L26)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L26)
 
 共享缓存；默认 AssetStore.global
 
@@ -88,4 +88,4 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:26](https://github.com/m
 
 > `optional` **timeoutMs?**: `number`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L34)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L34)

@@ -8,7 +8,7 @@
 
 > **debugViewMode**(`value`): `number`
 
-Defined in: [src/effect/ssao-effect.ts:104](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/ssao-effect.ts#L104)
+Defined in: [src/effect/ssao-effect.ts:104](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/ssao-effect.ts#L104)
 
 `debugView` → apply 着色器的 mode 数值（0/1/2）。
 

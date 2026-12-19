@@ -8,7 +8,7 @@
 
 > **uploadCubeMips**(`texRes`, `options`): `void`
 
-Defined in: [src/texture/hdr-cube-texture.ts:132](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/texture/hdr-cube-texture.ts#L132)
+Defined in: [src/texture/hdr-cube-texture.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/texture/hdr-cube-texture.ts#L132)
 
 逐 mip / 逐面上传（cube 的 face 通过 `origin.z` 指定）。
 

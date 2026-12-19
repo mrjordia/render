@@ -34,7 +34,10 @@ export interface IntersectTarget {
  *  - `ray`：**模型空间**射线。构造方式是把世界射线的起点与方向各自乘 `inverseMatrix`
  *    且**不归一化**，因此 `t` 与世界空间数值一致（可直接与世界距离比较）；
  *  - `worldRay`：原始世界空间射线（法线朝向、屏幕换算、世界命中点都基于它）；
- *  - 需要世界半径判定的图元（线 / 点 / billboard）应把顶点变换到世界空间后用 `worldRay` 判定。
+ *  - 需要世界半径判定的图元（线 / 点 / billboard）应把顶点变换到世界空间后用 `worldRay` 判定；
+ *  - 多材质网格：`geometry.subMeshes` 描述子网格索引范围；三角相交器按
+ *    子网格范围（含 `baseVertex`）遍历并把命中的 `subMeshIndex` 写入 `out`；自定义相交器未提供时
+ *    由 `Raycaster` 回退主材质（`materialIndex = 0`）。
  * @group 空间
  */
 export interface RayIntersectContext {
@@ -77,7 +80,7 @@ export interface RayIntersector {
     /**
      * 执行窄相位判定。
      * @param ctx 相交上下文（只读）
-     * @param out 命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` 等
+     * @param out 命中记录：命中时写入 `point` / `distance` / `normal` / `primitiveIndex` / `subMeshIndex` 等
      * @returns 命中距离 `t`（>= 0）；未命中返回 `-1`
      */
     intersect(ctx: RayIntersectContext, out: RayHit): number;

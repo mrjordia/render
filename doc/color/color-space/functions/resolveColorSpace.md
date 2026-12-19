@@ -8,7 +8,7 @@
 
 > **resolveColorSpace**(`value?`): [`COLOR_SPACE`](../enumerations/COLOR_SPACE.md)
 
-Defined in: [src/color/color-space.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/color/color-space.ts#L34)
+Defined in: [src/color/color-space.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/color/color-space.ts#L34)
 
 解析非空 colorSpace；省略（`null` / `undefined`）时按线性处理（数据纹理 / 未知来源）。
 

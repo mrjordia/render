@@ -6,7 +6,7 @@
 
 # Enumeration: CLEAR\_INTENT
 
-Defined in: [src/core/render/multiview-plan.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L83)
+Defined in: [src/core/render/multiview-plan.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L83)
 
 颜色清屏意图（最终 `loadOp` 仍由 `ClearPass` 解析）。
 
@@ -16,7 +16,7 @@ Defined in: [src/core/render/multiview-plan.ts:83](https://github.com/mrjordia/l
 
 > **GROUP\_FIRST**: `"group-first"`
 
-Defined in: [src/core/render/multiview-plan.ts:85](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L85)
+Defined in: [src/core/render/multiview-plan.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L85)
 
 组内第一个参与者负责清屏。
 
@@ -26,7 +26,7 @@ Defined in: [src/core/render/multiview-plan.ts:85](https://github.com/mrjordia/l
 
 > **GROUP\_LOAD**: `"group-load"`
 
-Defined in: [src/core/render/multiview-plan.ts:87](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L87)
+Defined in: [src/core/render/multiview-plan.ts:87](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L87)
 
 组内后续参与者必须加载。
 
@@ -36,6 +36,6 @@ Defined in: [src/core/render/multiview-plan.ts:87](https://github.com/mrjordia/l
 
 > **SELF**: `"self"`
 
-Defined in: [src/core/render/multiview-plan.ts:89](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/render/multiview-plan.ts#L89)
+Defined in: [src/core/render/multiview-plan.ts:89](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/render/multiview-plan.ts#L89)
 
 自己负责（私有 HDR / 用户 RT）。

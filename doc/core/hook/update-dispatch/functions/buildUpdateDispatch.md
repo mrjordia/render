@@ -8,7 +8,7 @@
 
 > **buildUpdateDispatch**(`systems`, `hooks`): [`UpdateDispatchUnit`](../interfaces/UpdateDispatchUnit.md)[]
 
-Defined in: src/core/hook/update-dispatch.ts:31
+Defined in: [src/core/hook/update-dispatch.ts:31](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/update-dispatch.ts#L31)
 
 把系统与 `UPDATE` 相位钩子合并为一个有序派发序列。
 

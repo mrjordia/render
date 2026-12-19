@@ -6,7 +6,7 @@
 
 # Interface: EngineConfig
 
-Defined in: [src/core/engine.ts:78](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L78)
+Defined in: [src/core/engine.ts:79](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L79)
 
 引擎配置。
 
@@ -16,10 +16,29 @@ Defined in: [src/core/engine.ts:78](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **colorManagement?**: `Partial`\<[`ColorManagementConfig`](../../../color/color-management/interfaces/ColorManagementConfig.md)\>
 
-Defined in: [src/core/engine.ts:90](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L90)
+Defined in: [src/core/engine.ts:91](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L91)
 
 颜色管理 / HDR / 色调映射配置。
 默认 `AUTO`：支持 HDR 时使用内部 rgba16float 场景目标 + OutputPass，否则回退 LDR_SRGB。
+
+***
+
+### frameDriver?
+
+> `optional` **frameDriver?**: [`FrameDriver`](../../frame-driver/interfaces/FrameDriver.md)
+
+Defined in: [src/core/engine.ts:124](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L124)
+
+默认帧驱动（自动循环的调度载体）。
+
+#### Remarks
+
+省略时使用内置 [RafFrameDriver](../../frame-driver/classes/RafFrameDriver.md)（`requestAnimationFrame`）。
+传入后由 `start()` 在未显式指定驱动时使用；手动 [Engine.tick](../classes/Engine.md#tick) 不依赖它。
+
+设备丢失恢复时会沿用同一配置并重新 `start()`，因此传入的驱动必须可被重复
+`start()` / `stop()`；若驱动绑定一次性资源（如 WebXR session），请不要放在这里，
+而是在 `EngineLifecycleListener.onDeviceRestored` 中重新 `start(newDriver)`。
 
 ***
 
@@ -27,7 +46,24 @@ Defined in: [src/core/engine.ts:90](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **limits?**: [`EngineLimits`](EngineLimits.md)
 
-Defined in: [src/core/engine.ts:85](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L85)
+Defined in: [src/core/engine.ts:86](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L86)
+
+***
+
+### maxDeltaSeconds?
+
+> `optional` **maxDeltaSeconds?**: `number`
+
+Defined in: [src/core/engine.ts:134](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L134)
+
+自动循环单帧间隔上限（秒）。
+
+#### Remarks
+
+仅约束 `start()` / 帧驱动计算出的帧间隔，用于避免切后台恢复、断点或卡顿时出现
+巨大 delta；超过上限时按该值推进，时间戳回退（负间隔）按 0 处理。
+手动 [Engine.tick](../classes/Engine.md#tick) 的 `deltaSeconds` 由调用方自行控制，不受此限制。
+省略或非法值表示不限制（默认，保持原始间隔）。
 
 ***
 
@@ -35,7 +71,7 @@ Defined in: [src/core/engine.ts:85](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **multiview?**: `Partial`\<[`MultiviewConfig`](../../render/multiview-config/interfaces/MultiviewConfig.md)\>
 
-Defined in: [src/core/engine.ts:100](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L100)
+Defined in: [src/core/engine.ts:101](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L101)
 
 多视口资源策略（组级）。
 
@@ -51,7 +87,7 @@ Defined in: [src/core/engine.ts:100](https://github.com/mrjordia/luli.js/blob/27
 
 > **renderer**: [`RendererConfig`](../../renderer/interfaces/RendererConfig.md)
 
-Defined in: [src/core/engine.ts:82](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L82)
+Defined in: [src/core/engine.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L83)
 
 渲染器配置（canvas 等）。
 
@@ -61,7 +97,7 @@ Defined in: [src/core/engine.ts:82](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **requiredFeatures?**: `GPUFeatureName`[]
 
-Defined in: [src/core/engine.ts:106](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L106)
+Defined in: [src/core/engine.ts:107](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L107)
 
 需要申请的 WebGPU 特性（如 `'timestamp-query'`）。
 省略时不申请任何特性；适配器不支持时 `requestDevice` 会拒绝，
@@ -73,7 +109,7 @@ Defined in: [src/core/engine.ts:106](https://github.com/mrjordia/luli.js/blob/27
 
 > `optional` **requiredLimits?**: `Record`\<`string`, `number`\>
 
-Defined in: [src/core/engine.ts:111](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L111)
+Defined in: [src/core/engine.ts:112](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L112)
 
 需要申请的设备限额（键名见 `GPUDevice.limits`）。
 省略时使用规范默认值；首期迭代求解的规模在默认限额内，
@@ -84,7 +120,7 @@ Defined in: [src/core/engine.ts:111](https://github.com/mrjordia/luli.js/blob/27
 
 > `optional` **texturePoolSizeInMB?**: `number`
 
-Defined in: [src/core/engine.ts:84](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L84)
+Defined in: [src/core/engine.ts:85](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L85)
 
 纹理池预算（MB）；等价于 limits.texturePoolSizeInMB，保留以兼容旧调用
 
@@ -94,6 +130,6 @@ Defined in: [src/core/engine.ts:84](https://github.com/mrjordia/luli.js/blob/277
 
 > `optional` **UUIDMode?**: [`UUID_MODE`](../../../constant/enumerations/UUID_MODE.md)
 
-Defined in: [src/core/engine.ts:80](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/engine.ts#L80)
+Defined in: [src/core/engine.ts:81](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/engine.ts#L81)
 
 唯一 ID 生成模式，默认 `PERFORMANCE`

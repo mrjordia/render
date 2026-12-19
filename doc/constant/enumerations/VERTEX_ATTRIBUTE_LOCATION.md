@@ -6,7 +6,7 @@
 
 # Enumeration: VERTEX\_ATTRIBUTE\_LOCATION
 
-Defined in: [src/constant.ts:699](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L699)
+Defined in: [src/constant.ts:765](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L765)
 
 通用网格渲染的顶点 `@location` 预算（集中登记，避免不同组件互相占位冲突）。
 
@@ -26,7 +26,7 @@ Defined in: [src/constant.ts:699](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE\_COLOR**: `10`
 
-Defined in: [src/constant.ts:710](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L710)
+Defined in: [src/constant.ts:776](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L776)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/constant.ts:710](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE\_MATRIX\_0**: `6`
 
-Defined in: [src/constant.ts:706](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L706)
+Defined in: [src/constant.ts:772](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L772)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/constant.ts:706](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE\_MATRIX\_1**: `7`
 
-Defined in: [src/constant.ts:707](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L707)
+Defined in: [src/constant.ts:773](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L773)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/constant.ts:707](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE\_MATRIX\_2**: `8`
 
-Defined in: [src/constant.ts:708](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L708)
+Defined in: [src/constant.ts:774](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L774)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/constant.ts:708](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE\_MATRIX\_3**: `9`
 
-Defined in: [src/constant.ts:709](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L709)
+Defined in: [src/constant.ts:775](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L775)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/constant.ts:709](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **JOINTS**: `4`
 
-Defined in: [src/constant.ts:704](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L704)
+Defined in: [src/constant.ts:770](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L770)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/constant.ts:704](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **NORMAL**: `2`
 
-Defined in: [src/constant.ts:702](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L702)
+Defined in: [src/constant.ts:768](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L768)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/constant.ts:702](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **POSITION**: `0`
 
-Defined in: [src/constant.ts:700](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L700)
+Defined in: [src/constant.ts:766](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L766)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/constant.ts:700](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TANGENT**: `3`
 
-Defined in: [src/constant.ts:703](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L703)
+Defined in: [src/constant.ts:769](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L769)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/constant.ts:703](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **UV**: `1`
 
-Defined in: [src/constant.ts:701](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L701)
+Defined in: [src/constant.ts:767](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L767)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/constant.ts:701](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **UV2**: `12`
 
-Defined in: [src/constant.ts:714](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L714)
+Defined in: [src/constant.ts:780](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L780)
 
 第二套 UV（lightmap 采样；占用预留区第一个槽）
 
@@ -116,7 +116,7 @@ Defined in: [src/constant.ts:714](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **VERTEX\_COLOR**: `11`
 
-Defined in: [src/constant.ts:712](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L712)
+Defined in: [src/constant.ts:778](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L778)
 
 每顶点颜色（网格几何体可选属性，占用第 7 个基础槽）
 
@@ -126,4 +126,4 @@ Defined in: [src/constant.ts:712](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **WEIGHTS**: `5`
 
-Defined in: [src/constant.ts:705](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L705)
+Defined in: [src/constant.ts:771](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L771)

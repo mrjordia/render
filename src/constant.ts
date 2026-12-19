@@ -352,6 +352,25 @@ export const SAFE_LOOP = 500;
 
 /**
  * 材质相关 BindGroup 的组索引（与 WGSL `@group` 一致）。
+ *
+ * @remarks
+ * 材质绑定固定使用 {@link MATERIAL_BIND_GROUP_INDEX.MATERIAL}（group 3）。
+ * WebGPU 默认 `maxBindGroups = 4` 已被 camera / light / transform / material 用满，
+ * `MaterialExtension`、`ShaderMaterial` 与低层自定义材质均**不得**新增 bind group。
+ *
+ * group 3 内的 binding 槽位契约（冻结；扩展 / 自定义材质须遵守）：
+ * - `0`：材质 UBO（512B，布局见 {@link UNIFORM_BUFFER_SIZE} 与 `material/clip-plane.ts`）；
+ * - `1`：默认共享采样器；
+ * - `2..7`：引擎内置贴图槽（albedo=2、normal=3、metallicRoughness=4、ao=5、reflection cube=6、lightmap=7）；
+ *   各内置材质只声明实际使用的槽位；
+ * - `8`：扩展 / 自定义材质参数 UBO（独立绑定，不占用 512B 材质 UBO 的预留区）；
+ * - `9..12`：自定义贴图槽（最多 4 个，2D / cube，按声明顺序分配）；未声明槽位不进入布局，
+ *   缺失贴图回退默认空纹理；
+ * - `13..16`：自定义采样器槽（最多 4 个，与自定义贴图槽一一对应）；省略时回退 binding 1 的默认采样器；
+ * - `17+`：预留给引擎，材质作者不得占用。
+ *
+ * 槽位数量按 WebGPU 默认限制（每阶段 uniform buffer 12、采样纹理 16、采样器 16）核算；
+ * 新增槽位前必须重新核算各 shader 阶段的资源总数。
  * @group 常量
  */
 export enum MATERIAL_BIND_GROUP_INDEX {
@@ -360,6 +379,40 @@ export enum MATERIAL_BIND_GROUP_INDEX {
     TRANSFORM = 2,
     MATERIAL = 3,
 }
+
+/**
+ * 材质 BindGroup（group 3）内的冻结 binding 槽位编号。
+ *
+ * @remarks
+ * 与 {@link MATERIAL_BIND_GROUP_INDEX}.MATERIAL 配套使用：
+ * - `MATERIAL_UBO`：内置材质 UBO；
+ * - `DEFAULT_SAMPLER`：默认共享采样器；
+ * - `BUILTIN_TEXTURE_START`..`BUILTIN_TEXTURE_END`：内置贴图槽（albedo=2 .. lightmap=7）；
+ * - `EXTENSION_UBO`：扩展 / 自定义材质参数 UBO（独立于内置 512B 材质 UBO）；
+ * - `CUSTOM_TEXTURE_START`：自定义贴图槽起始，最多 {@link MAX_CUSTOM_MATERIAL_TEXTURES} 个；
+ * - `CUSTOM_SAMPLER_START`：自定义采样器槽起始，最多 {@link MAX_CUSTOM_MATERIAL_SAMPLERS} 个；
+ * - `RESERVED_START` 及以后：引擎保留，材质作者不得占用。
+ * @group 常量
+ */
+export enum MATERIAL_BINDING_SLOT {
+    MATERIAL_UBO = 0,
+    DEFAULT_SAMPLER = 1,
+    BUILTIN_TEXTURE_START = 2,
+    BUILTIN_TEXTURE_END = 7,
+    EXTENSION_UBO = 8,
+    CUSTOM_TEXTURE_START = 9,
+    CUSTOM_SAMPLER_START = 13,
+    RESERVED_START = 17,
+}
+
+/** 材质自定义贴图槽最大数量（group 3 binding 9..12）。 */
+export const MAX_CUSTOM_MATERIAL_TEXTURES = 4;
+
+/** 材质自定义采样器槽最大数量（group 3 binding 13..16）。 */
+export const MAX_CUSTOM_MATERIAL_SAMPLERS = 4;
+
+/** 材质扩展 / 自定义参数 UBO 的字节上限（默认 4KB，缓冲大小按 16 字节对齐）。 */
+export const MATERIAL_CUSTOM_UBO_MAX_BYTES = 4096;
 
 /**
  * Transform BindGroup 内的 binding 索引。
@@ -374,6 +427,12 @@ export enum TRANSFORM_BINDING_INDEX {
 export enum SHADOW_BIND_GROUP_INDEX {
     LIGHT_MATRIX = 0,
     SKELETON = 1,
+}
+
+/** 阴影 Pass 的 LIGHT_MATRIX BindGroup 内 binding 索引 */
+export enum SHADOW_BINDING_INDEX {
+    /** 阴影矩阵动态 UBO（每投射体 256B 槽位：mvp / world / lightViewProjection） */
+    MATRICES = 0,
 }
 
 /** 骨骼矩阵 BindGroup 内的 binding 索引 */
@@ -439,6 +498,9 @@ export const ENVIRONMENT_UNIFORM_BYTES = 160;
  *   48..175   worldClipPlanes[8]（世界空间裁剪平面，xyz 法线 + w 常数项）
  *   176..303  localClipPlanes[8]（对象/实例批本地空间裁剪平面）
  *   304..511  预留区（新字段必须从 304 起追加并登记，避免偏移漂移）
+ *
+ * 扩展 / 自定义材质参数必须使用 group 3 的 binding 8 独立 UBO，
+ * 不向本 UBO 的预留区追加字段。
  */
 export const UNIFORM_BUFFER_SIZE = 512;
 
@@ -555,6 +617,10 @@ export enum SHADER_PUBLIC_RESERVE_KEY {
     /** 裁剪平面数组长度占位符（世界空间 / 对象本地空间） */
     MAX_WORLD_CLIP_PLANE_COUNT = 'maxWorldClipPlaneCount',
     MAX_LOCAL_CLIP_PLANE_COUNT = 'maxLocalClipPlaneCount',
+    /** 阴影 Pass 的矩阵 BindGroup 索引（group 0） */
+    BIND_GROUP_SHADOW_MATRIX = 'bindGroupShadowMatrix',
+    /** 阴影 Pass 的矩阵 binding 索引（binding 0） */
+    BINDING_SHADOW_MATRIX = 'bindingShadowMatrix',
 }
 
 /**

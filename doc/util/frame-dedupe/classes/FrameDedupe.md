@@ -6,7 +6,7 @@
 
 # Class: FrameDedupe
 
-Defined in: src/util/frame-dedupe.ts:11
+Defined in: [src/util/frame-dedupe.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/frame-dedupe.ts#L11)
 
 按对象身份 + 帧号去重的通用工具。
 
@@ -33,7 +33,7 @@ Defined in: src/util/frame-dedupe.ts:11
 
 > **clear**(): `void`
 
-Defined in: src/util/frame-dedupe.ts:35
+Defined in: [src/util/frame-dedupe.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/frame-dedupe.ts#L35)
 
 清除全部去重状态。
 
@@ -47,7 +47,7 @@ Defined in: src/util/frame-dedupe.ts:35
 
 > **forget**(`key`): `void`
 
-Defined in: src/util/frame-dedupe.ts:30
+Defined in: [src/util/frame-dedupe.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/frame-dedupe.ts#L30)
 
 清除单个键的去重状态。
 
@@ -69,7 +69,7 @@ Defined in: src/util/frame-dedupe.ts:30
 
 > **shouldRun**(`key`, `frameId`): `boolean`
 
-Defined in: src/util/frame-dedupe.ts:20
+Defined in: [src/util/frame-dedupe.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/frame-dedupe.ts#L20)
 
 判断并登记：同一 `key` 在 `frameId` 内首次调用返回 `true`。
 

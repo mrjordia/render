@@ -4,6 +4,7 @@ export * from './abstract-mesh-geometry';
 export * from './base-line-geometry';
 export * from './base-points-geometry';
 export * from './box-geometry';
+export * from './geometry-sub-mesh';
 export * from './capsule-geometry';
 export * from './circle-geometry';
 export * from './cone-geometry';

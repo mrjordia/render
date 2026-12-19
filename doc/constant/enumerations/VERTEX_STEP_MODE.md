@@ -6,7 +6,7 @@
 
 # Enumeration: VERTEX\_STEP\_MODE
 
-Defined in: [src/constant.ts:681](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L681)
+Defined in: [src/constant.ts:747](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L747)
 
 顶点步进模式（逐顶点 / 逐实例）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:681](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **INSTANCE**: `"instance"`
 
-Defined in: [src/constant.ts:683](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L683)
+Defined in: [src/constant.ts:749](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L749)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:683](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **VERTEX**: `"vertex"`
 
-Defined in: [src/constant.ts:682](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L682)
+Defined in: [src/constant.ts:748](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L748)

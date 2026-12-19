@@ -6,7 +6,7 @@
 
 # Class: ImageLoader
 
-Defined in: [src/asset/loaders/image-loader.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L23)
+Defined in: [src/asset/loaders/image-loader.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L23)
 
 图片 Loader；返回可直接赋给材质的 ImageTexture。
 
@@ -20,7 +20,7 @@ Defined in: [src/asset/loaders/image-loader.ts:23](https://github.com/mrjordia/l
 
 > **new ImageLoader**(`config?`): `ImageLoader`
 
-Defined in: [src/asset/loaders/image-loader.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L46)
+Defined in: [src/asset/loaders/image-loader.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L46)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/asset/loaders/image-loader.ts:46](https://github.com/mrjordia/l
 
 > `readonly` **extensions**: readonly \[`".png"`, `".jpg"`, `".jpeg"`, `".webp"`, `".gif"`, `".bmp"`, `".avif"`\]
 
-Defined in: [src/asset/loaders/image-loader.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L25)
+Defined in: [src/asset/loaders/image-loader.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L25)
 
 可处理的扩展名；供 AssetSystem 按 URL 推断 Loader
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/loaders/image-loader.ts:25](https://github.com/mrjordia/l
 
 > `readonly` **mimeTypes**: readonly \[`"image/png"`, `"image/jpeg"`, `"image/webp"`, `"image/gif"`, `"image/bmp"`, `"image/avif"`\]
 
-Defined in: [src/asset/loaders/image-loader.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L34)
+Defined in: [src/asset/loaders/image-loader.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L34)
 
 可处理的 MIME；供 AssetSystem 按响应/扩展名推断 Loader
 
@@ -70,7 +70,7 @@ Defined in: [src/asset/loaders/image-loader.ts:34](https://github.com/mrjordia/l
 
 > `readonly` **store**: [`AssetStore`](../../../core/asset-store-impl/classes/AssetStore.md)
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L59)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L59)
 
 #### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:59](https://github.com/m
 
 > `readonly` **type**: [`IMAGE`](../../../asset-types/enumerations/ASSET_TYPE.md#image) = `ASSET_TYPE.IMAGE`
 
-Defined in: [src/asset/loaders/image-loader.ts:24](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L24)
+Defined in: [src/asset/loaders/image-loader.ts:24](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L24)
 
 #### Overrides
 
@@ -96,7 +96,7 @@ Defined in: [src/asset/loaders/image-loader.ts:24](https://github.com/mrjordia/l
 
 > **get** `static` **instance**(): `ImageLoader`
 
-Defined in: [src/asset/loaders/image-loader.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L51)
+Defined in: [src/asset/loaders/image-loader.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L51)
 
 ##### Returns
 
@@ -108,7 +108,7 @@ Defined in: [src/asset/loaders/image-loader.ts:51](https://github.com/mrjordia/l
 
 > **canLoad**(`descriptor`): `boolean`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L111)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L111)
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:111](https://github.com/
 
 > **create**(`descriptor`, `context`): `Promise`\<[`ImageTexture`](../../../../texture/image-texture/classes/ImageTexture.md)\>
 
-Defined in: [src/asset/loaders/image-loader.ts:58](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L58)
+Defined in: [src/asset/loaders/image-loader.ts:58](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L58)
 
 #### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/asset/loaders/image-loader.ts:58](https://github.com/mrjordia/l
 
 > **destroy**(`asset`): `void`
 
-Defined in: [src/asset/loaders/image-loader.ts:74](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L74)
+Defined in: [src/asset/loaders/image-loader.ts:74](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L74)
 
 默认回退到资产的 destroy()；具体 Loader 可覆盖以释放额外资源。
 
@@ -180,7 +180,7 @@ Defined in: [src/asset/loaders/image-loader.ts:74](https://github.com/mrjordia/l
 
 > **load**(`descriptor`, `options?`): `Promise`\<[`ImageTexture`](../../../../texture/image-texture/classes/ImageTexture.md)\>
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L80)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L80)
 
 #### Parameters
 
@@ -206,7 +206,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:80](https://github.com/m
 
 > **peek**(`key`): [`ImageTexture`](../../../../texture/image-texture/classes/ImageTexture.md) \| `null`
 
-Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/abstract-asset-loader.ts#L115)
+Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/abstract-asset-loader.ts#L115)
 
 已缓存的资产；没有则返回 null，不增加引用
 
@@ -230,7 +230,7 @@ Defined in: [src/asset/loaders/abstract-asset-loader.ts:115](https://github.com/
 
 > **recreate**(`asset`): `Promise`\<`void`\>
 
-Defined in: [src/asset/loaders/image-loader.ts:78](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/loaders/image-loader.ts#L78)
+Defined in: [src/asset/loaders/image-loader.ts:78](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/loaders/image-loader.ts#L78)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Enumeration: LIGHT\_TYPE
 
-Defined in: [src/constant.ts:269](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L269)
+Defined in: [src/constant.ts:269](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L269)
 
 灯光类型（数值写入灯光 UBO，供着色器分支）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:269](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **AMBIENT**: `0`
 
-Defined in: [src/constant.ts:271](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L271)
+Defined in: [src/constant.ts:271](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L271)
 
 环境光（无位置/方向，全局常亮）
 
@@ -26,7 +26,7 @@ Defined in: [src/constant.ts:271](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DIRECTIONAL**: `1`
 
-Defined in: [src/constant.ts:273](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L273)
+Defined in: [src/constant.ts:273](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L273)
 
 平行光（方向光，如太阳）
 
@@ -36,7 +36,7 @@ Defined in: [src/constant.ts:273](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **POINT**: `2`
 
-Defined in: [src/constant.ts:275](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L275)
+Defined in: [src/constant.ts:275](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L275)
 
 点光源（全向，按距离衰减）
 
@@ -46,6 +46,6 @@ Defined in: [src/constant.ts:275](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SPOT**: `3`
 
-Defined in: [src/constant.ts:277](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L277)
+Defined in: [src/constant.ts:277](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L277)
 
 聚光灯（带内外锥角）

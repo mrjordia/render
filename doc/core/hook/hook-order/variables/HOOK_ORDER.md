@@ -8,7 +8,7 @@
 
 > `const` **HOOK\_ORDER**: `object`
 
-Defined in: src/core/hook/hook-order.ts:15
+Defined in: [src/core/hook/hook-order.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-order.ts#L15)
 
 `UPDATE` 相位内与系统优先级同轴的建议锚点。
 

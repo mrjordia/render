@@ -6,7 +6,7 @@
 
 # Class: BloomEffect
 
-Defined in: [src/effect/bloom-effect.ts:23](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L23)
+Defined in: [src/effect/bloom-effect.ts:23](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L23)
 
 金字塔 Bloom。
 
@@ -44,7 +44,7 @@ scene + up0 ──composite──▶ out
 
 > **compositeMix**: `number` = `0.0`
 
-Defined in: [src/effect/bloom-effect.ts:38](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L38)
+Defined in: [src/effect/bloom-effect.ts:38](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L38)
 
 合成时以 bloom 为主的比例（0 = 纯叠加，1 = 以 bloom 为主）。
 
@@ -54,7 +54,7 @@ Defined in: [src/effect/bloom-effect.ts:38](https://github.com/mrjordia/luli.js/
 
 > **enabled**: `boolean` = `true`
 
-Defined in: [src/effect/bloom-effect.ts:27](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L27)
+Defined in: [src/effect/bloom-effect.ts:27](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L27)
 
 是否启用（关闭时不产生任何资源与 Pass）。
 
@@ -68,7 +68,7 @@ Defined in: [src/effect/bloom-effect.ts:27](https://github.com/mrjordia/luli.js/
 
 > **intensity**: `number` = `0.8`
 
-Defined in: [src/effect/bloom-effect.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L34)
+Defined in: [src/effect/bloom-effect.ts:34](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L34)
 
 叠加强度。
 
@@ -78,7 +78,7 @@ Defined in: [src/effect/bloom-effect.ts:34](https://github.com/mrjordia/luli.js/
 
 > **knee**: `number` = `0.5`
 
-Defined in: [src/effect/bloom-effect.ts:32](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L32)
+Defined in: [src/effect/bloom-effect.ts:32](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L32)
 
 软膝宽度。
 
@@ -88,7 +88,7 @@ Defined in: [src/effect/bloom-effect.ts:32](https://github.com/mrjordia/luli.js/
 
 > **levels**: `number` = `5`
 
-Defined in: [src/effect/bloom-effect.ts:40](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L40)
+Defined in: [src/effect/bloom-effect.ts:40](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L40)
 
 mip 级数（1..6）。
 
@@ -98,7 +98,7 @@ mip 级数（1..6）。
 
 > `readonly` **name**: `"BloomEffect"` = `'BloomEffect'`
 
-Defined in: [src/effect/bloom-effect.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L25)
+Defined in: [src/effect/bloom-effect.ts:25](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L25)
 
 效果名称（用于 Pass 前缀与诊断）。
 
@@ -112,7 +112,7 @@ Defined in: [src/effect/bloom-effect.ts:25](https://github.com/mrjordia/luli.js/
 
 > **scatter**: `number` = `0.7`
 
-Defined in: [src/effect/bloom-effect.ts:36](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L36)
+Defined in: [src/effect/bloom-effect.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L36)
 
 升采样散射系数（越大越向外扩）。
 
@@ -122,7 +122,7 @@ Defined in: [src/effect/bloom-effect.ts:36](https://github.com/mrjordia/luli.js/
 
 > **threshold**: `number` = `1.0`
 
-Defined in: [src/effect/bloom-effect.ts:30](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L30)
+Defined in: [src/effect/bloom-effect.ts:30](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L30)
 
 亮度阈值（软膝中心）。HDR 场景建议 ≥1.0。
 
@@ -132,7 +132,7 @@ Defined in: [src/effect/bloom-effect.ts:30](https://github.com/mrjordia/luli.js/
 
 > **declare**(`ctx`): `void`
 
-Defined in: [src/effect/bloom-effect.ts:59](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L59)
+Defined in: [src/effect/bloom-effect.ts:59](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L59)
 
 声明 Bloom 的资源与 Pass（前置 prefilter、降采样金字塔、升采样累加、合成）。
 
@@ -158,7 +158,7 @@ effect 声明上下文
 
 > **destroy**(): `void`
 
-Defined in: [src/effect/bloom-effect.ts:188](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L188)
+Defined in: [src/effect/bloom-effect.ts:188](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L188)
 
 释放各 Pass 的 uniform 资源。
 
@@ -176,7 +176,7 @@ Defined in: [src/effect/bloom-effect.ts:188](https://github.com/mrjordia/luli.js
 
 > **resourceKey**(): `string`
 
-Defined in: [src/effect/bloom-effect.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/effect/bloom-effect.ts#L46)
+Defined in: [src/effect/bloom-effect.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/effect/bloom-effect.ts#L46)
 
 影响资源结构的参数签名（此处为 mip 级数）；变化时后处理链会重建资源。
 

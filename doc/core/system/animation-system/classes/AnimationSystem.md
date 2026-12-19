@@ -6,7 +6,7 @@
 
 # Class: AnimationSystem
 
-Defined in: [src/core/system/animation-system.ts:46](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L46)
+Defined in: [src/core/system/animation-system.ts:46](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L46)
 
 动画系统：推进动画组件（采样、混合、写入 Transform / 骨骼）。
 
@@ -20,7 +20,7 @@ Defined in: [src/core/system/animation-system.ts:46](https://github.com/mrjordia
 
 > **new AnimationSystem**(): `AnimationSystem`
 
-Defined in: [src/core/system/animation-system.ts:83](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L83)
+Defined in: [src/core/system/animation-system.ts:83](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L83)
 
 #### Returns
 
@@ -36,7 +36,7 @@ Defined in: [src/core/system/animation-system.ts:83](https://github.com/mrjordia
 
 > `readonly` **id**: `string`
 
-Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L12)
+Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L12)
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/core/system/abstract-system.ts:12](https://github.com/mrjordia/
 
 > `readonly` **priority**: [`ANIMATION`](../../../../constant/enumerations/SYSTEM_PRIORITY.md#animation) = `SYSTEM_PRIORITY.ANIMATION`
 
-Defined in: [src/core/system/animation-system.ts:48](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L48)
+Defined in: [src/core/system/animation-system.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L48)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Defined in: [src/core/system/animation-system.ts:48](https://github.com/mrjordia
 
 > `readonly` **type**: [`ANIMATION`](../../../../constant/enumerations/SYSTEM_TYPE.md#animation) = `SYSTEM_TYPE.ANIMATION`
 
-Defined in: [src/core/system/animation-system.ts:47](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L47)
+Defined in: [src/core/system/animation-system.ts:47](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L47)
 
 #### Overrides
 
@@ -72,7 +72,7 @@ Defined in: [src/core/system/animation-system.ts:47](https://github.com/mrjordia
 
 > **destroy**(): `void`
 
-Defined in: [src/core/system/animation-system.ts:736](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L736)
+Defined in: [src/core/system/animation-system.ts:736](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L736)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/core/system/animation-system.ts:736](https://github.com/mrjordi
 
 > `optional` **render**(`entities`, `viewport?`): `void`
 
-Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/abstract-system.ts#L29)
+Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/abstract-system.ts#L29)
 
 #### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [src/core/system/abstract-system.ts:29](https://github.com/mrjordia/
 
 > **update**(`delta`, `entities`, `frameId?`): `void`
 
-Defined in: [src/core/system/animation-system.ts:92](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/system/animation-system.ts#L92)
+Defined in: [src/core/system/animation-system.ts:92](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/system/animation-system.ts#L92)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Interface: AssetOptionsMap
 
-Defined in: [src/asset/asset-types.ts:159](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L159)
+Defined in: [src/asset/asset-types.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L159)
 
 ASSET_TYPE → 加载选项
 
@@ -16,7 +16,7 @@ ASSET_TYPE → 加载选项
 
 > **audio**: [`AudioAssetOptions`](AudioAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:164](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L164)
+Defined in: [src/asset/asset-types.ts:164](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L164)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/asset-types.ts:164](https://github.com/mrjordia/luli.js/b
 
 > **binary**: [`BinaryAssetOptions`](../type-aliases/BinaryAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:167](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L167)
+Defined in: [src/asset/asset-types.ts:167](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L167)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/asset-types.ts:167](https://github.com/mrjordia/luli.js/b
 
 > **hdr**: [`HdrAssetOptions`](HdrAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:162](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L162)
+Defined in: [src/asset/asset-types.ts:162](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L162)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/asset-types.ts:162](https://github.com/mrjordia/luli.js/b
 
 > **image**: [`ImageAssetOptions`](ImageAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:161](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L161)
+Defined in: [src/asset/asset-types.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L161)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/asset-types.ts:161](https://github.com/mrjordia/luli.js/b
 
 > **json**: [`JsonAssetOptions`](JsonAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:165](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L165)
+Defined in: [src/asset/asset-types.ts:165](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L165)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/asset/asset-types.ts:165](https://github.com/mrjordia/luli.js/b
 
 > **model**: [`ModelAssetOptions`](ModelAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:160](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L160)
+Defined in: [src/asset/asset-types.ts:160](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L160)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/asset/asset-types.ts:160](https://github.com/mrjordia/luli.js/b
 
 > **text**: [`TextAssetOptions`](TextAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:166](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L166)
+Defined in: [src/asset/asset-types.ts:166](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L166)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [src/asset/asset-types.ts:166](https://github.com/mrjordia/luli.js/b
 
 > **video**: [`VideoAssetOptions`](VideoAssetOptions.md)
 
-Defined in: [src/asset/asset-types.ts:163](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-types.ts#L163)
+Defined in: [src/asset/asset-types.ts:163](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-types.ts#L163)

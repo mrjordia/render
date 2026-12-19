@@ -6,7 +6,7 @@
 
 # Enumeration: GLTF\_TEXTURE\_FILTER
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:50](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L50)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:50](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L50)
 
 glTF sampler 过滤模式
 
@@ -16,7 +16,7 @@ glTF sampler 过滤模式
 
 > **LINEAR**: `9729`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:52](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L52)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:52](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L52)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:52](https://github.com/mrjordi
 
 > **LINEAR\_MIPMAP\_LINEAR**: `9987`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:56](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L56)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:56](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L56)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:56](https://github.com/mrjordi
 
 > **LINEAR\_MIPMAP\_NEAREST**: `9985`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:54](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L54)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:54](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L54)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:54](https://github.com/mrjordi
 
 > **NEAREST**: `9728`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:51](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L51)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:51](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L51)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:51](https://github.com/mrjordi
 
 > **NEAREST\_MIPMAP\_LINEAR**: `9986`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:55](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L55)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:55](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L55)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [src/asset/formats/gltf/gltf-types.ts:55](https://github.com/mrjordi
 
 > **NEAREST\_MIPMAP\_NEAREST**: `9984`
 
-Defined in: [src/asset/formats/gltf/gltf-types.ts:53](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/formats/gltf/gltf-types.ts#L53)
+Defined in: [src/asset/formats/gltf/gltf-types.ts:53](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/formats/gltf/gltf-types.ts#L53)

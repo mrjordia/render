@@ -6,7 +6,7 @@
 
 # Interface: IAssetSystem
 
-Defined in: [src/asset/asset-system.ts:96](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L96)
+Defined in: [src/asset/asset-system.ts:96](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L96)
 
 实现原则：
 - 不重复实现加载逻辑，全部委托给注册的 AssetLoader；
@@ -19,7 +19,7 @@ Defined in: [src/asset/asset-system.ts:96](https://github.com/mrjordia/luli.js/b
 
 > **configure**(`config`): `void`
 
-Defined in: [src/asset/asset-system.ts:97](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L97)
+Defined in: [src/asset/asset-system.ts:97](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L97)
 
 #### Parameters
 
@@ -37,7 +37,7 @@ Defined in: [src/asset/asset-system.ts:97](https://github.com/mrjordia/luli.js/b
 
 > **createScope**(`name`): [`AssetScope`](../../asset-scope/interfaces/AssetScope.md)
 
-Defined in: [src/asset/asset-system.ts:164](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L164)
+Defined in: [src/asset/asset-system.ts:164](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L164)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/asset/asset-system.ts:164](https://github.com/mrjordia/luli.js/
 
 > **destroy**(): `void`
 
-Defined in: [src/asset/asset-system.ts:172](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L172)
+Defined in: [src/asset/asset-system.ts:172](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L172)
 
 释放全部资产与作用域；不重置配置与已注册 Loader
 
@@ -69,7 +69,7 @@ Defined in: [src/asset/asset-system.ts:172](https://github.com/mrjordia/luli.js/
 
 > **get**\<`K`\>(`key`): [`AssetValueMap`](../../assets/interfaces/AssetValueMap.md)\[`K`\] \| `null`
 
-Defined in: [src/asset/asset-system.ts:155](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L155)
+Defined in: [src/asset/asset-system.ts:155](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L155)
 
 查看已缓存资产，不增加引用；不存在返回 null
 
@@ -95,7 +95,7 @@ Defined in: [src/asset/asset-system.ts:155](https://github.com/mrjordia/luli.js/
 
 > **load**\<`K`\>(`descriptor`, `options?`): `Promise`\<[`AssetValueMap`](../../assets/interfaces/AssetValueMap.md)\[`K`\]\>
 
-Defined in: [src/asset/asset-system.ts:108](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L108)
+Defined in: [src/asset/asset-system.ts:108](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L108)
 
 类型化通用加载
 
@@ -125,7 +125,7 @@ Defined in: [src/asset/asset-system.ts:108](https://github.com/mrjordia/luli.js/
 
 > **loadAudio**(`url`, `options?`, `request?`): `Promise`\<[`AudioAsset`](../../assets/audio-asset/interfaces/AudioAsset.md)\>
 
-Defined in: [src/asset/asset-system.ts:138](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L138)
+Defined in: [src/asset/asset-system.ts:138](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L138)
 
 #### Parameters
 
@@ -151,7 +151,7 @@ Defined in: [src/asset/asset-system.ts:138](https://github.com/mrjordia/luli.js/
 
 > **loadHdr**(`url`, `options?`, `request?`): `Promise`\<[`HdrAsset`](../../assets/hdr-asset/type-aliases/HdrAsset.md)\>
 
-Defined in: [src/asset/asset-system.ts:126](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L126)
+Defined in: [src/asset/asset-system.ts:126](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L126)
 
 HDR 环境贴图（.hdr / RGBE）
 
@@ -179,7 +179,7 @@ HDR 环境贴图（.hdr / RGBE）
 
 > **loadImage**(`url`, `options?`, `request?`): `Promise`\<[`ImageAsset`](../../assets/image-asset/type-aliases/ImageAsset.md)\>
 
-Defined in: [src/asset/asset-system.ts:119](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L119)
+Defined in: [src/asset/asset-system.ts:119](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L119)
 
 #### Parameters
 
@@ -205,7 +205,7 @@ Defined in: [src/asset/asset-system.ts:119](https://github.com/mrjordia/luli.js/
 
 > **loadModel**(`url`, `options?`, `request?`): `Promise`\<[`ModelAsset`](../../assets/model-asset/type-aliases/ModelAsset.md)\>
 
-Defined in: [src/asset/asset-system.ts:113](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L113)
+Defined in: [src/asset/asset-system.ts:113](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L113)
 
 #### Parameters
 
@@ -231,7 +231,7 @@ Defined in: [src/asset/asset-system.ts:113](https://github.com/mrjordia/luli.js/
 
 > **loadVideo**(`url`, `options?`, `request?`): `Promise`\<[`VideoAsset`](../../assets/video-asset/interfaces/VideoAsset.md)\>
 
-Defined in: [src/asset/asset-system.ts:132](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L132)
+Defined in: [src/asset/asset-system.ts:132](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L132)
 
 #### Parameters
 
@@ -257,7 +257,7 @@ Defined in: [src/asset/asset-system.ts:132](https://github.com/mrjordia/luli.js/
 
 > **preload**(`descriptors`, `options?`): `Promise`\<readonly [`Asset`](../../asset-types/interfaces/Asset.md)[]\>
 
-Defined in: [src/asset/asset-system.ts:149](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L149)
+Defined in: [src/asset/asset-system.ts:149](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L149)
 
 批量预载。
 - 提供 scope：引用由 scope 持有，返回值为借用引用；
@@ -283,7 +283,7 @@ readonly [`AssetDescriptor`](../../asset-types/interfaces/AssetDescriptor.md)\<[
 
 > **registerLoader**\<`K`, `V`\>(`loader`): () => `void`
 
-Defined in: [src/asset/asset-system.ts:103](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L103)
+Defined in: [src/asset/asset-system.ts:103](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L103)
 
 注册/覆盖某类型的 Loader。
 返回注销函数；注销不会销毁已加载资产，只影响后续 load 解析。
@@ -314,7 +314,7 @@ Defined in: [src/asset/asset-system.ts:103](https://github.com/mrjordia/luli.js/
 
 > **release**(`asset`): `void`
 
-Defined in: [src/asset/asset-system.ts:159](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L159)
+Defined in: [src/asset/asset-system.ts:159](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L159)
 
 #### Parameters
 
@@ -332,7 +332,7 @@ Defined in: [src/asset/asset-system.ts:159](https://github.com/mrjordia/luli.js/
 
 > **releaseByKey**(`key`): `void`
 
-Defined in: [src/asset/asset-system.ts:162](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L162)
+Defined in: [src/asset/asset-system.ts:162](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L162)
 
 按缓存 key 释放；引用未归零时按 idle 策略处理
 
@@ -352,7 +352,7 @@ Defined in: [src/asset/asset-system.ts:162](https://github.com/mrjordia/luli.js/
 
 > **releaseScope**(`scope`): `void`
 
-Defined in: [src/asset/asset-system.ts:167](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L167)
+Defined in: [src/asset/asset-system.ts:167](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L167)
 
 支持按实例或名称释放
 
@@ -372,7 +372,7 @@ Defined in: [src/asset/asset-system.ts:167](https://github.com/mrjordia/luli.js/
 
 > **retain**\<`T`\>(`asset`): `T`
 
-Defined in: [src/asset/asset-system.ts:157](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L157)
+Defined in: [src/asset/asset-system.ts:157](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L157)
 
 #### Type Parameters
 
@@ -396,7 +396,7 @@ Defined in: [src/asset/asset-system.ts:157](https://github.com/mrjordia/luli.js/
 
 > **stats**(): [`AssetSystemStats`](../../asset-types/interfaces/AssetSystemStats.md)
 
-Defined in: [src/asset/asset-system.ts:169](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/asset/asset-system.ts#L169)
+Defined in: [src/asset/asset-system.ts:169](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/asset/asset-system.ts#L169)
 
 #### Returns
 

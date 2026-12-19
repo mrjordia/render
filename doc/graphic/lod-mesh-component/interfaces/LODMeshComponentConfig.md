@@ -6,7 +6,7 @@
 
 # Interface: LODMeshComponentConfig
 
-Defined in: [src/graphic/lod-mesh-component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/lod-mesh-component.ts#L25)
+Defined in: [src/graphic/lod-mesh-component.ts:35](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/lod-mesh-component.ts#L35)
 
 LOD 网格组件配置。
 
@@ -20,7 +20,7 @@ LOD 网格组件配置。
 
 > **castShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:14](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L14)
+Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L18)
 
 #### Inherited from
 
@@ -32,7 +32,7 @@ Defined in: [src/graphic/graphic-component.ts:14](https://github.com/mrjordia/lu
 
 > `optional` **hysteresis?**: `number`
 
-Defined in: [src/graphic/lod-mesh-component.ts:33](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/lod-mesh-component.ts#L33)
+Defined in: [src/graphic/lod-mesh-component.ts:43](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/lod-mesh-component.ts#L43)
 
 滞回系数（0 ~ 0.9，默认 0.1）。
 
@@ -41,11 +41,32 @@ Defined in: [src/graphic/lod-mesh-component.ts:33](https://github.com/mrjordia/l
 
 ***
 
+### layerMask?
+
+> `optional` **layerMask?**: `number`
+
+Defined in: [src/graphic/graphic-component.ts:39](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L39)
+
+渲染层掩码（32 位）。
+
+#### Remarks
+
+省略时**继承** `Entity.layerMask`（实体默认第 0 层）；
+显式提供时覆盖实体层，适用于同一实体上的不同图形组件需要不同可见性的场景。
+相机通过 `AbstractCameraComponent.layerMask` 选择可见层，
+判定条件为 `(component.layerMask & camera.layerMask) !== 0`。
+
+#### Inherited from
+
+[`GraphicComponentConfig`](../../graphic-component/interfaces/GraphicComponentConfig.md).[`layerMask`](../../graphic-component/interfaces/GraphicComponentConfig.md#layermask)
+
+***
+
 ### levels
 
 > **levels**: readonly [`LODLevel`](LODLevel.md)[]
 
-Defined in: [src/graphic/lod-mesh-component.ts:26](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/lod-mesh-component.ts#L26)
+Defined in: [src/graphic/lod-mesh-component.ts:36](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/lod-mesh-component.ts#L36)
 
 ***
 
@@ -53,7 +74,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:26](https://github.com/mrjordia/l
 
 > `optional` **name?**: `string`
 
-Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/core/component.ts#L11)
+Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/component.ts#L11)
 
 组件名称（可选，便于调试与日志）。
 
@@ -67,7 +88,7 @@ Defined in: [src/core/component.ts:11](https://github.com/mrjordia/luli.js/blob/
 
 > `optional` **onLevelChanged?**: (`level`) => `void`
 
-Defined in: [src/graphic/lod-mesh-component.ts:35](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/lod-mesh-component.ts#L35)
+Defined in: [src/graphic/lod-mesh-component.ts:45](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/lod-mesh-component.ts#L45)
 
 级别变化回调（用于动画节流等）；同一级别不会重复触发
 
@@ -87,7 +108,7 @@ Defined in: [src/graphic/lod-mesh-component.ts:35](https://github.com/mrjordia/l
 
 > `optional` **ownsGeometry?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L16)
+Defined in: [src/graphic/graphic-component.ts:20](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L20)
 
 是否由组件负责销毁 geometry（默认 false，共享资源由资产/调用方管理）
 
@@ -101,7 +122,7 @@ Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/lu
 
 > `optional` **ownsMaterial?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L18)
+Defined in: [src/graphic/graphic-component.ts:22](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L22)
 
 是否由组件负责销毁 material（默认 false）
 
@@ -115,7 +136,7 @@ Defined in: [src/graphic/graphic-component.ts:18](https://github.com/mrjordia/lu
 
 > `optional` **passMaterials?**: [`AbstractMaterial`](../../../material/abstract-material/classes/AbstractMaterial.md)[]
 
-Defined in: [src/graphic/graphic-component.ts:34](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L34)
+Defined in: [src/graphic/graphic-component.ts:48](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L48)
 
 额外的绘制趟材质：同一几何体 / 同一世界变换再画 N 次。
 
@@ -134,7 +155,7 @@ Defined in: [src/graphic/graphic-component.ts:34](https://github.com/mrjordia/lu
 
 > `optional` **pickable?**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:25](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L25)
+Defined in: [src/graphic/graphic-component.ts:29](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L29)
 
 是否参与射线 / 交互查询（默认 `true`）。
 
@@ -151,7 +172,7 @@ Defined in: [src/graphic/graphic-component.ts:25](https://github.com/mrjordia/lu
 
 > **receiveShadow**: `boolean`
 
-Defined in: [src/graphic/graphic-component.ts:13](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L13)
+Defined in: [src/graphic/graphic-component.ts:17](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L17)
 
 #### Inherited from
 
@@ -163,7 +184,7 @@ Defined in: [src/graphic/graphic-component.ts:13](https://github.com/mrjordia/lu
 
 > **renderingGroupId**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:12](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L12)
+Defined in: [src/graphic/graphic-component.ts:16](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L16)
 
 #### Inherited from
 
@@ -175,7 +196,7 @@ Defined in: [src/graphic/graphic-component.ts:12](https://github.com/mrjordia/lu
 
 > **renderOrder**: `number`
 
-Defined in: [src/graphic/graphic-component.ts:11](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/graphic/graphic-component.ts#L11)
+Defined in: [src/graphic/graphic-component.ts:15](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/graphic/graphic-component.ts#L15)
 
 #### Inherited from
 

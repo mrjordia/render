@@ -7,6 +7,8 @@
 export enum RENDER_STATS_TYPE {
     /** 被视锥剔除的渲染项数量（每帧累加） */
     CULLED_BY_FRUSTUM = 'culled_by_frustum',
+    /** 被相机 `layerMask` 剔除的渲染项数量（每帧累加） */
+    CULLED_BY_LAYER = 'culled_by_layer',
     /** LOD 级别切换次数（每物体每次切换计 1） */
     LOD_LEVEL_SWITCHES = 'lod_level_switches',
     /** LOD 级别选择次数（每帧每物体 1 次，用于确认 LOD 确实在跑） */

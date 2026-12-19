@@ -6,7 +6,7 @@
 
 # Enumeration: TRANSFORM\_BINDING\_INDEX
 
-Defined in: [src/constant.ts:368](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L368)
+Defined in: [src/constant.ts:421](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L421)
 
 Transform BindGroup 内的 binding 索引。
 
@@ -16,7 +16,7 @@ Transform BindGroup 内的 binding 索引。
 
 > **SKELETON\_BONES**: `1`
 
-Defined in: [src/constant.ts:370](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L370)
+Defined in: [src/constant.ts:423](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L423)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/constant.ts:370](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **TRANSFORM\_MATRIX**: `0`
 
-Defined in: [src/constant.ts:369](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L369)
+Defined in: [src/constant.ts:422](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L422)

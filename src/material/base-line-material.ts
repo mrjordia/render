@@ -3,6 +3,7 @@ import { TOPOLOGY } from "../constant";
 import { ShaderManager } from "../shader/shader-manager";
 import { AbstractMeshGeometry } from "../geometry/abstract-mesh-geometry";
 import { BaseLineGeometry } from "../geometry/base-line-geometry";
+import type { RenderableGeometry } from '../geometry/renderable-geometry';
 import type { MaterialShaderContext } from './material-shader-context';
 
 /**
@@ -33,14 +34,23 @@ export class BaseLineMaterial extends AbstractMaterial {
         return this._drawMode;
     }
 
-    public getShaderCode(geometry: BaseLineGeometry, context?: MaterialShaderContext): string {
-        this._shaderPublic.set(BaseLineGeometry.COLOR_LOCATION_KEY, BaseLineGeometry.COLOR_LOCATION);
-        this._shaderPublic.set(BaseLineMaterial.BINDING_TEXTURE_ALBEDO_KEY, BaseLineMaterial.BINDING_TEXTURE_ALBEDO);
-
+    private _collectDefines(geometry: BaseLineGeometry, context?: MaterialShaderContext): string[] {
         const def: string[] = [];
         if (this.fogEnabled) def.push('USE_FOG');
         this.collectVertexColorSrgbDefines(def, context, true, geometry.colorsColorSpace);
         this.collectOutputDefines(def, context);
+        return def;
+    }
+
+    public getShaderDefines(geometry: RenderableGeometry, context?: MaterialShaderContext): string[] {
+        return this._collectDefines(geometry as BaseLineGeometry, context);
+    }
+
+    public getShaderCode(geometry: BaseLineGeometry, context?: MaterialShaderContext): string {
+        this._shaderPublic.set(BaseLineGeometry.COLOR_LOCATION_KEY, BaseLineGeometry.COLOR_LOCATION);
+        this._shaderPublic.set(BaseLineMaterial.BINDING_TEXTURE_ALBEDO_KEY, BaseLineMaterial.BINDING_TEXTURE_ALBEDO);
+
+        const def = this._collectDefines(geometry, context);
         return ShaderManager.get(['base-line/vertex', 'base-line/fragment'], def, this._shaderPublic);
     }
 

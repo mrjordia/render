@@ -6,7 +6,7 @@
 
 # Enumeration: RENDER\_COMMAND\_TYPE
 
-Defined in: [src/constant.ts:464](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L464)
+Defined in: [src/constant.ts:526](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L526)
 
 渲染命令类型（命令队列中的操作码）。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:464](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BEGIN\_RENDER\_PASS**: `1`
 
-Defined in: [src/constant.ts:465](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L465)
+Defined in: [src/constant.ts:527](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L527)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:465](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_GROUP**: `9`
 
-Defined in: [src/constant.ts:473](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L473)
+Defined in: [src/constant.ts:535](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L535)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/constant.ts:473](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BIND\_PIPELINE**: `8`
 
-Defined in: [src/constant.ts:472](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L472)
+Defined in: [src/constant.ts:534](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L534)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/constant.ts:472](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **BUFFER\_COPY**: `16`
 
-Defined in: [src/constant.ts:482](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L482)
+Defined in: [src/constant.ts:544](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L544)
 
 缓冲拷贝（回读暂存等；与 compute 一同先于渲染编码）
 
@@ -50,7 +50,7 @@ Defined in: [src/constant.ts:482](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CLEAR\_DEPTH**: `3`
 
-Defined in: [src/constant.ts:467](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L467)
+Defined in: [src/constant.ts:529](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L529)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/constant.ts:467](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **COMPUTE\_DISPATCH**: `15`
 
-Defined in: [src/constant.ts:480](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L480)
+Defined in: [src/constant.ts:542](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L542)
 
 GPU 计算分发（在所有 RenderPass 之前提交）
 
@@ -68,7 +68,7 @@ GPU 计算分发（在所有 RenderPass 之前提交）
 
 > **COPY\_SCREEN**: `7`
 
-Defined in: [src/constant.ts:471](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L471)
+Defined in: [src/constant.ts:533](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L533)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/constant.ts:471](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DRAW**: `4`
 
-Defined in: [src/constant.ts:468](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L468)
+Defined in: [src/constant.ts:530](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L530)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/constant.ts:468](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DRAW\_INDEXED**: `5`
 
-Defined in: [src/constant.ts:469](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L469)
+Defined in: [src/constant.ts:531](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L531)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/constant.ts:469](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DRAW\_INDEXED\_RAW**: `13`
 
-Defined in: [src/constant.ts:477](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L477)
+Defined in: [src/constant.ts:539](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L539)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [src/constant.ts:477](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **DRAW\_RAW**: `12`
 
-Defined in: [src/constant.ts:476](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L476)
+Defined in: [src/constant.ts:538](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L538)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [src/constant.ts:476](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **END\_RENDER\_PASS**: `2`
 
-Defined in: [src/constant.ts:466](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L466)
+Defined in: [src/constant.ts:528](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L528)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [src/constant.ts:466](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **FULLSCREEN\_DRAW**: `17`
 
-Defined in: [src/constant.ts:489](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L489)
+Defined in: [src/constant.ts:551](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L551)
 
 在当前 RenderPass **内部**画一个全屏三角形。
 
@@ -129,7 +129,7 @@ Defined in: [src/constant.ts:489](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **POST\_BLIT**: `6`
 
-Defined in: [src/constant.ts:470](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L470)
+Defined in: [src/constant.ts:532](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L532)
 
 ***
 
@@ -137,7 +137,7 @@ Defined in: [src/constant.ts:470](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SET\_INDEX\_BUFFER**: `11`
 
-Defined in: [src/constant.ts:475](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L475)
+Defined in: [src/constant.ts:537](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L537)
 
 ***
 
@@ -145,7 +145,7 @@ Defined in: [src/constant.ts:475](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SET\_VERTEX\_BUFFER**: `10`
 
-Defined in: [src/constant.ts:474](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L474)
+Defined in: [src/constant.ts:536](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L536)
 
 ***
 
@@ -153,4 +153,4 @@ Defined in: [src/constant.ts:474](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **SHADOW\_DRAW**: `14`
 
-Defined in: [src/constant.ts:478](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L478)
+Defined in: [src/constant.ts:540](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L540)

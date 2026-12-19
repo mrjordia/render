@@ -6,7 +6,7 @@
 
 # Interface: DestroyableResource
 
-Defined in: [src/util/destroyable.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/util/destroyable.ts#L9)
+Defined in: [src/util/destroyable.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/destroyable.ts#L9)
 
 可销毁资源的最小契约：具备无参 `destroy()` 方法。
 
@@ -21,7 +21,7 @@ Defined in: [src/util/destroyable.ts:9](https://github.com/mrjordia/luli.js/blob
 
 > **destroy**(): `void`
 
-Defined in: [src/util/destroyable.ts:9](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/util/destroyable.ts#L9)
+Defined in: [src/util/destroyable.ts:9](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/util/destroyable.ts#L9)
 
 #### Returns
 

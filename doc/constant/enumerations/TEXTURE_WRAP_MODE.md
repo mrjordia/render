@@ -6,7 +6,7 @@
 
 # Enumeration: TEXTURE\_WRAP\_MODE
 
-Defined in: [src/constant.ts:496](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L496)
+Defined in: [src/constant.ts:558](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L558)
 
 纹理环绕（寻址）模式。
 
@@ -16,7 +16,7 @@ Defined in: [src/constant.ts:496](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **CLAMP\_TO\_EDGE**: `"clamp-to-edge"`
 
-Defined in: [src/constant.ts:497](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L497)
+Defined in: [src/constant.ts:559](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L559)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/constant.ts:497](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **MIRROR\_REPEAT**: `"mirror-repeat"`
 
-Defined in: [src/constant.ts:499](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L499)
+Defined in: [src/constant.ts:561](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L561)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/constant.ts:499](https://github.com/mrjordia/luli.js/blob/2775e
 
 > **REPEAT**: `"repeat"`
 
-Defined in: [src/constant.ts:498](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/constant.ts#L498)
+Defined in: [src/constant.ts:560](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/constant.ts#L560)

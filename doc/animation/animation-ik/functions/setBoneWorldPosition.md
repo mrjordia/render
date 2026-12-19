@@ -8,7 +8,7 @@
 
 > **setBoneWorldPosition**(`context`, `boneIndex`, `target`, `influence?`): `void`
 
-Defined in: [src/animation/animation-ik.ts:117](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/animation/animation-ik.ts#L117)
+Defined in: [src/animation/animation-ik.ts:117](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/animation/animation-ik.ts#L117)
 
 将世界空间目标点转换为骨骼本地位置并写回 pose
 

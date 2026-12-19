@@ -11,6 +11,11 @@ import { Vector3 } from '../../math/vector3';
  *
  * `approximate` 是可信度标记：为 `true` 表示命中位置并非几何级精确，来源包括
  * 包围体兜底、蒙皮 bind-pose 姿态、morph 目标、GPU 粒子聚合包围球。
+ *
+ * **多材质子网格**：`subMeshIndex?` 为命中的 `GeometrySubMesh` 下标；`materialIndex?` 为
+ * 解析后的组件材质槽位（越界已回退到 `0` 主材质）。包围体近似命中或自定义相交器未提供
+ * 子网格信息时：`subMeshIndex` 为 `undefined`、`materialIndex` 为 `0`。`primitiveIndex`
+ * 保持几何体内的全局图元序号语义，不随子网格范围重新从 0 计数。
  * @group 空间
  */
 export interface RayHit {
@@ -33,6 +38,10 @@ export interface RayHit {
     instanceIndex?: number;
     /** 图元下标：三角序号 / 线段序号 / 顶点序号，含义由相交器定义 */
     primitiveIndex?: number;
+    /** 命中的子网格下标（`geometry.subMeshes` 下标）；整几何体 / 近似 / 自定义未提供时为 `undefined` */
+    subMeshIndex?: number;
+    /** 解析后的组件材质槽位（`materials` 下标；越界回退主材质时为 `0`） */
+    materialIndex?: number;
     /** 近似命中（包围体兜底 / 蒙皮 bind-pose / morph / GPU 粒子聚合） */
     approximate?: boolean;
     /** 相交器自定义负载（重心坐标、UV 等），生命周期同 `point` */
@@ -54,6 +63,7 @@ export function createRayHit(): RayHit {
         component: null as unknown as GraphicComponent,
         distance: -1,
         point: new Vector3(),
+        materialIndex: 0,
     };
 }
 
@@ -84,6 +94,8 @@ export function copyRayHit(source: RayHit, target: RayHit): RayHit {
 
     target.instanceIndex = source.instanceIndex;
     target.primitiveIndex = source.primitiveIndex;
+    target.subMeshIndex = source.subMeshIndex;
+    target.materialIndex = source.materialIndex ?? 0;
     target.approximate = source.approximate;
     target.data = source.data;
     return target;

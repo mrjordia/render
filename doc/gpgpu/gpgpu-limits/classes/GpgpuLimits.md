@@ -6,7 +6,7 @@
 
 # Class: GpgpuLimits
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:133](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L133)
+Defined in: [src/gpgpu/gpgpu-limits.ts:133](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L133)
 
 GPGPU 能力校验入口。
 
@@ -23,7 +23,7 @@ GPGPU 能力校验入口。
 
 > **get** **values**(): `Readonly`\<[`GpgpuLimitsSnapshot`](../interfaces/GpgpuLimitsSnapshot.md)\>
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:161](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L161)
+Defined in: [src/gpgpu/gpgpu-limits.ts:161](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L161)
 
 当前生效的限额快照（只读）
 
@@ -37,7 +37,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:161](https://github.com/mrjordia/luli.js/
 
 > **toJSON**(): [`GpgpuLimitsSnapshot`](../interfaces/GpgpuLimitsSnapshot.md)
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:336](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L336)
+Defined in: [src/gpgpu/gpgpu-limits.ts:336](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L336)
 
 导出可序列化快照（用于日志与设备基线采集）。
 
@@ -53,7 +53,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:336](https://github.com/mrjordia/luli.js/
 
 > **validateDispatchSize**(`size`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:220](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L220)
+Defined in: [src/gpgpu/gpgpu-limits.ts:220](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L220)
 
 校验 dispatch 的线程组数量。
 
@@ -83,7 +83,7 @@ dispatch 组数（固定或间接）
 
 > **validateStorageBufferBinding**(`byteSize`, `dynamicOffset?`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:243](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L243)
+Defined in: [src/gpgpu/gpgpu-limits.ts:243](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L243)
 
 校验单个 storage 缓冲绑定。
 
@@ -111,7 +111,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:243](https://github.com/mrjordia/luli.js/
 
 > **validateStorageBufferCount**(`count`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:278](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L278)
+Defined in: [src/gpgpu/gpgpu-limits.ts:278](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L278)
 
 校验单个 ShaderStage 的 storage 缓冲绑定数量。
 
@@ -137,7 +137,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:278](https://github.com/mrjordia/luli.js/
 
 > **validateStorageTextureCount**(`count`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:291](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L291)
+Defined in: [src/gpgpu/gpgpu-limits.ts:291](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L291)
 
 校验单个 ShaderStage 的 storage 纹理绑定数量。
 
@@ -163,7 +163,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:291](https://github.com/mrjordia/luli.js/
 
 > **validateStorageTextureFormat**(`format`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:324](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L324)
+Defined in: [src/gpgpu/gpgpu-limits.ts:324](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L324)
 
 校验 storage 纹理格式（核心规范白名单）。
 
@@ -189,7 +189,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:324](https://github.com/mrjordia/luli.js/
 
 > **validateUniformBufferBinding**(`byteSize`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:304](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L304)
+Defined in: [src/gpgpu/gpgpu-limits.ts:304](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L304)
 
 校验 uniform 缓冲绑定大小（> 0、4 字节对齐、≤ 单绑定上限）。
 
@@ -215,7 +215,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:304](https://github.com/mrjordia/luli.js/
 
 > **validateWorkgroupSize**(`x`, `y?`, `z?`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:175](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L175)
+Defined in: [src/gpgpu/gpgpu-limits.ts:175](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L175)
 
 校验 workgroup 规模（三轴线程数）。
 
@@ -257,7 +257,7 @@ workgroup 规模无法从 `GPUComputePipeline` 反查，调用方必须与着色
 
 > **validateWorkgroupStorage**(`bytes`): `void`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:204](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L204)
+Defined in: [src/gpgpu/gpgpu-limits.ts:204](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L204)
 
 校验 workgroup 共享内存占用（字节）。
 
@@ -283,7 +283,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:204](https://github.com/mrjordia/luli.js/
 
 > `static` **fromDevice**(`device?`): `GpgpuLimits`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:154](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L154)
+Defined in: [src/gpgpu/gpgpu-limits.ts:154](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L154)
 
 读取真实设备限额；设备缺失或字段缺失时回退规范默认值。
 
@@ -307,7 +307,7 @@ Defined in: [src/gpgpu/gpgpu-limits.ts:154](https://github.com/mrjordia/luli.js/
 
 > `static` **resolve**(`overrides?`): `GpgpuLimits`
 
-Defined in: [src/gpgpu/gpgpu-limits.ts:145](https://github.com/mrjordia/luli.js/blob/2775e3e14980111032421fbead3f623bc8785713/src/gpgpu/gpgpu-limits.ts#L145)
+Defined in: [src/gpgpu/gpgpu-limits.ts:145](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/gpgpu/gpgpu-limits.ts#L145)
 
 以规范默认值为底，叠加显式覆盖（非法覆盖会被忽略）。
 

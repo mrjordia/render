@@ -8,7 +8,7 @@
 
 > **isViewportHookPhase**(`phase`): `boolean`
 
-Defined in: src/core/hook/hook-phase.ts:90
+Defined in: [src/core/hook/hook-phase.ts:90](https://github.com/mrjordia/luli.js/blob/bef0edde8a9bb4a1225ae6f174c6bb5b02fd5c2c/src/core/hook/hook-phase.ts#L90)
 
 判断相位是否只能在视口级注册。
 
