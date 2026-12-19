@@ -126,7 +126,7 @@ engine.start();
 
 | 文档 | 内容 |
 |---|---|
-| [API 文档](_media/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
+| [API 文档](doc/_media/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
 
 
 ## 说明
