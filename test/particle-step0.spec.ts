@@ -73,13 +73,13 @@ const {
     sampleParticleShapePosition,
     warnUnsupportedParticleConfig,
     writeParticleGpuParams,
-} = require('../particle') as typeof import('../particle');
-const { InstanceBuffer } = require('../geometry/instance-buffer') as typeof import('../geometry/instance-buffer');
-const { Matrix44 } = require('../math/matrix44') as typeof import('../math/matrix44');
-const { Color4 } = require('../math/color4') as typeof import('../math/color4');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { Stats } = require('../util/stats') as typeof import('../util/stats');
+} = require('../src/particle') as typeof import('../src/particle');
+const { InstanceBuffer } = require('../src/geometry/instance-buffer') as typeof import('../src/geometry/instance-buffer');
+const { Matrix44 } = require('../src/math/matrix44') as typeof import('../src/math/matrix44');
+const { Color4 } = require('../src/math/color4') as typeof import('../src/math/color4');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { Stats } = require('../src/util/stats') as typeof import('../src/util/stats');
 
 type ParticleEmitterInstance = InstanceType<typeof ParticleEmitter>;
 type ParticleMeshEmitterInstance = InstanceType<typeof ParticleMeshEmitter>;

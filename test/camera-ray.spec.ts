@@ -3,14 +3,14 @@
  * 相机射线 / 投影 / layerMask 测试。
  */
 import { strict as assert } from 'node:assert';
-import { PerspectiveCameraComponent } from '../camera/perspective-camera-component';
-import { OrthographicCameraComponent } from '../camera/orthographic-camera-component';
-import { Entity } from '../core/entity';
-import { Scene } from '../core/scene';
-import { updateWorldMatrices } from '../core/system/transform-system';
-import { LAYER_ALL, hasLayer, isLayerVisible, layerBit } from '../layer';
-import { Ray } from '../math/ray';
-import { Vector3 } from '../math/vector3';
+import { PerspectiveCameraComponent } from '../src/camera/perspective-camera-component';
+import { OrthographicCameraComponent } from '../src/camera/orthographic-camera-component';
+import { Entity } from '../src/core/entity';
+import { Scene } from '../src/core/scene';
+import { updateWorldMatrices } from '../src/core/system/transform-system';
+import { LAYER_ALL, hasLayer, isLayerVisible, layerBit } from '../src/layer';
+import { Ray } from '../src/math/ray';
+import { Vector3 } from '../src/math/vector3';
 
 function close(actual: number, expected: number, message: string, epsilon = 1e-4): void {
     assert.ok(

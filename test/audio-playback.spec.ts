@@ -6,10 +6,10 @@
  * 流式播放的 AudioContext 路由与独立元素并发、流式直接播放回退。
  */
 import { strict as assert } from 'node:assert';
-import { AudioBufferPlayback, MediaElementPlayback } from '../audio/audio-playback';
-import { AudioAssetImpl } from '../asset/assets/audio-asset';
-import { AudioSystem } from '../audio/audio-system';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
+import { AudioBufferPlayback, MediaElementPlayback } from '../src/audio/audio-playback';
+import { AudioAssetImpl } from '../src/asset/assets/audio-asset';
+import { AudioSystem } from '../src/audio/audio-system';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
 import {
     FakeAudioBuffer,
     FakeAudioContext,

@@ -9,7 +9,7 @@ import {
     GLTF_ACCESSOR_TYPE,
     GLTF_COMPONENT_TYPE,
     GLTF_PRIMITIVE_MODE,
-} from '../asset/formats/gltf/gltf-types';
+} from '../src/asset/formats/gltf/gltf-types';
 
 const g = globalThis as unknown as Record<string, unknown>;
 g.GPUBufferUsage = {
@@ -25,19 +25,19 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
 import type {
     GltfAccessor,
     GltfBufferView,
     GltfPrimitive,
     GltfRoot,
-} from '../asset/formats/gltf/gltf-types';
+} from '../src/asset/formats/gltf/gltf-types';
 
-const { GltfGeometryBuilder } = require('../asset/formats/gltf/gltf-geometry-builder') as typeof import('../asset/formats/gltf/gltf-geometry-builder');
+const { GltfGeometryBuilder } = require('../src/asset/formats/gltf/gltf-geometry-builder') as typeof import('../src/asset/formats/gltf/gltf-geometry-builder');
 const {
     GltfMeshGeometry,
     GltfSkinnedMeshGeometry,
-} = require('../asset/formats/gltf/gltf-geometry') as typeof import('../asset/formats/gltf/gltf-geometry');
+} = require('../src/asset/formats/gltf/gltf-geometry') as typeof import('../src/asset/formats/gltf/gltf-geometry');
 
 class TestBuffer {
     public readonly views: GltfBufferView[] = [];

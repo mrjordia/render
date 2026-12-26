@@ -51,11 +51,11 @@ const {
     ParticleBuffer,
     ParticleEmitter,
     ParticleEmitterComponent,
-} = require('../particle') as typeof import('../particle');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
-const { Stats } = require('../util/stats') as typeof import('../util/stats');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
+} = require('../src/particle') as typeof import('../src/particle');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
+const { Stats } = require('../src/util/stats') as typeof import('../src/util/stats');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
 
 type ParticleSpritePixels = ReturnType<typeof generateParticleSpritePixels>;
 type ParticleEmitterInstance = InstanceType<typeof ParticleEmitter>;

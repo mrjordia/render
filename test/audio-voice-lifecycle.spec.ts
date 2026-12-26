@@ -10,21 +10,21 @@ import {
     AudioSystem,
     AudioSourceComponent,
     AudioLifecycleBinding,
-} from '../audio';
+} from '../src/audio';
 import type {
     AudioPlaybackState,
     AudioVisibilityDocument,
     AudioVoiceHandle,
     EngineAudioConfig,
-} from '../audio';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
+} from '../src/audio';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
 import {
     DEFAULT_AUDIO_ENGINE_DESTROY_ON_DESTROY,
     DEFAULT_AUDIO_ENGINE_SUSPEND_ON_HIDDEN,
     DEFAULT_AUDIO_ENGINE_SUSPEND_ON_STOP,
-} from '../audio/audio-types';
-import { AudioAssetImpl } from '../asset/assets/audio-asset';
-import { Entity } from '../core/entity';
+} from '../src/audio/audio-types';
+import { AudioAssetImpl } from '../src/asset/assets/audio-asset';
+import { Entity } from '../src/core/entity';
 import { FakeAudioBuffer, createFakeAudioContextFactory } from './helpers/fake-audio-context';
 
 const tests: Array<[string, () => void | Promise<void>]> = [];

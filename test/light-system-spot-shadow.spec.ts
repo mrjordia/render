@@ -3,7 +3,7 @@
  * LightSystem 聚光灯阴影条目映射测试：shadowLightIndex / cascadeCount / 阴影 UBO 写入。
  */
 import { strict as assert } from 'node:assert';
-import type { Matrix44 as Matrix44Type } from '../math/matrix44';
+import type { Matrix44 as Matrix44Type } from '../src/math/matrix44';
 
 const g = globalThis as unknown as Record<string, unknown>;
 g.GPUShaderStage = { VERTEX: 1, FRAGMENT: 2, COMPUTE: 4 };
@@ -27,14 +27,14 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { Entity } = require('../core/entity') as typeof import('../core/entity');
-const { LightSystem } = require('../core/system/light-system') as typeof import('../core/system/light-system');
-const { updateWorldMatrices } = require('../core/system/transform-system') as typeof import('../core/system/transform-system');
-const { SpotLightComponent } = require('../light/spot-light-component') as typeof import('../light/spot-light-component');
-const { Matrix44 } = require('../math/matrix44') as typeof import('../math/matrix44');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { Entity } = require('../src/core/entity') as typeof import('../src/core/entity');
+const { LightSystem } = require('../src/core/system/light-system') as typeof import('../src/core/system/light-system');
+const { updateWorldMatrices } = require('../src/core/system/transform-system') as typeof import('../src/core/system/transform-system');
+const { SpotLightComponent } = require('../src/light/spot-light-component') as typeof import('../src/light/spot-light-component');
+const { Matrix44 } = require('../src/math/matrix44') as typeof import('../src/math/matrix44');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
 
 let nextMockId = 1;
 

@@ -7,12 +7,12 @@
  */
 import { strict as assert } from 'node:assert';
 import { readFileSync } from 'node:fs';
-import { TEXTURE_FILTER_MODE, TEXTURE_WRAP_MODE } from '../constant';
-import { COLOR_SPACE } from '../color/color-space';
+import { TEXTURE_FILTER_MODE, TEXTURE_WRAP_MODE } from '../src/constant';
+import { COLOR_SPACE } from '../src/color/color-space';
 import {
     GLTF_TEXTURE_FILTER,
     GLTF_TEXTURE_WRAP,
-} from '../asset/formats/gltf/gltf-types';
+} from '../src/asset/formats/gltf/gltf-types';
 import type {
     GltfMaterial,
     GltfRoot,
@@ -20,18 +20,18 @@ import type {
     GltfTexture,
     GltfTextureInfo,
     GltfTextureTransform,
-} from '../asset/formats/gltf/gltf-types';
+} from '../src/asset/formats/gltf/gltf-types';
 import type {
     GltfContainer,
     GltfImageSource,
-} from '../asset/formats/gltf/gltf-container';
+} from '../src/asset/formats/gltf/gltf-container';
 import type {
     GltfMaterialBuildOptions,
     GltfTextureResolver,
-} from '../asset/formats/gltf/gltf-material-builder';
-import type { AbstractTexture } from '../texture/abstract-texture';
-import type { TextureCreateOptions } from '../texture/texture-options';
-import { TEXTURE_UV_SET } from '../material/texture-transform';
+} from '../src/asset/formats/gltf/gltf-material-builder';
+import type { AbstractTexture } from '../src/texture/abstract-texture';
+import type { TextureCreateOptions } from '../src/texture/texture-options';
+import { TEXTURE_UV_SET } from '../src/material/texture-transform';
 
 // ts-node 不经过 webpack 的 .wgsl raw loader，先安装最小 require hook
 const requireExtensions = require.extensions as unknown as Record<
@@ -45,9 +45,9 @@ requireExtensions['.wgsl'] = (module, filename) => {
 const {
     GltfMaterialBuilder,
     buildTextureCreateOptions,
-} = require('../asset/formats/gltf/gltf-material-builder') as typeof import('../asset/formats/gltf/gltf-material-builder');
-const { MeshBasicMaterial } = require('../material/mesh-basic-material') as typeof import('../material/mesh-basic-material');
-const { MeshStandardMaterial } = require('../material/mesh-standard-material') as typeof import('../material/mesh-standard-material');
+} = require('../src/asset/formats/gltf/gltf-material-builder') as typeof import('../src/asset/formats/gltf/gltf-material-builder');
+const { MeshBasicMaterial } = require('../src/material/mesh-basic-material') as typeof import('../src/material/mesh-basic-material');
+const { MeshStandardMaterial } = require('../src/material/mesh-standard-material') as typeof import('../src/material/mesh-standard-material');
 
 interface ResolveCall {
     readonly options: Partial<TextureCreateOptions>;

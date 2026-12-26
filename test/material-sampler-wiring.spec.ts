@@ -40,23 +40,23 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { COLOR_SPACE } = require('../color/color-space') as typeof import('../color/color-space');
-const { MATERIAL_BINDING_SLOT } = require('../constant') as typeof import('../constant');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { DefaultValue } = require('../default-value') as typeof import('../default-value');
-const { TextureManager } = require('../texture/texture-manager') as typeof import('../texture/texture-manager');
-const { TextureSamplerCache } = require('../texture/sampler-cache') as typeof import('../texture/sampler-cache');
-const { AbstractMeshMaterial } = require('../material/abstract-mesh-material') as typeof import('../material/abstract-mesh-material');
-const { MeshBasicMaterial } = require('../material/mesh-basic-material') as typeof import('../material/mesh-basic-material');
-const { MeshLambertMaterial } = require('../material/mesh-lambert-material') as typeof import('../material/mesh-lambert-material');
-const { MeshStandardMaterial } = require('../material/mesh-standard-material') as typeof import('../material/mesh-standard-material');
-const { PointsMaterial } = require('../material/points-material') as typeof import('../material/points-material');
-const { ShaderMaterial } = require('../material/shader-material') as typeof import('../material/shader-material');
-const { ParticleMaterial } = require('../particle/particle-material') as typeof import('../particle/particle-material');
+const { COLOR_SPACE } = require('../src/color/color-space') as typeof import('../src/color/color-space');
+const { MATERIAL_BINDING_SLOT } = require('../src/constant') as typeof import('../src/constant');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { DefaultValue } = require('../src/default-value') as typeof import('../src/default-value');
+const { TextureManager } = require('../src/texture/texture-manager') as typeof import('../src/texture/texture-manager');
+const { TextureSamplerCache } = require('../src/texture/sampler-cache') as typeof import('../src/texture/sampler-cache');
+const { AbstractMeshMaterial } = require('../src/material/abstract-mesh-material') as typeof import('../src/material/abstract-mesh-material');
+const { MeshBasicMaterial } = require('../src/material/mesh-basic-material') as typeof import('../src/material/mesh-basic-material');
+const { MeshLambertMaterial } = require('../src/material/mesh-lambert-material') as typeof import('../src/material/mesh-lambert-material');
+const { MeshStandardMaterial } = require('../src/material/mesh-standard-material') as typeof import('../src/material/mesh-standard-material');
+const { PointsMaterial } = require('../src/material/points-material') as typeof import('../src/material/points-material');
+const { ShaderMaterial } = require('../src/material/shader-material') as typeof import('../src/material/shader-material');
+const { ParticleMaterial } = require('../src/particle/particle-material') as typeof import('../src/particle/particle-material');
 
-import type { AbstractTexture } from '../texture/abstract-texture';
-import type { RenderableGeometry } from '../geometry/renderable-geometry';
+import type { AbstractTexture } from '../src/texture/abstract-texture';
+import type { RenderableGeometry } from '../src/geometry/renderable-geometry';
 
 const createdLayouts: GPUBindGroupLayoutDescriptor[] = [];
 const createdBindGroups: GPUBindGroupDescriptor[] = [];

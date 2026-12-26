@@ -10,17 +10,17 @@ import {
     TEXTURE_FILTER_MODE,
     TEXTURE_FORMAT,
     TEXTURE_WRAP_MODE,
-} from '../constant';
-import { COLOR_SPACE } from '../color/color-space';
-import { setGPUDeviceProvider } from '../core/gpu-device-provider';
-import { TextureSamplerCache } from '../texture/sampler-cache';
+} from '../src/constant';
+import { COLOR_SPACE } from '../src/color/color-space';
+import { setGPUDeviceProvider } from '../src/core/gpu-device-provider';
+import { TextureSamplerCache } from '../src/texture/sampler-cache';
 import {
     normalizeTextureSamplerOptions,
-} from '../texture/texture-sampler';
-import type { TextureSamplerOptions } from '../texture/texture-sampler';
-import { TextureCreateOptions } from '../texture/texture-options';
-import { AbstractTexture } from '../texture/abstract-texture';
-import type { GPUTextureResource } from '../core/resource/gpu-texture-resource';
+} from '../src/texture/texture-sampler';
+import type { TextureSamplerOptions } from '../src/texture/texture-sampler';
+import { TextureCreateOptions } from '../src/texture/texture-options';
+import { AbstractTexture } from '../src/texture/abstract-texture';
+import type { GPUTextureResource } from '../src/core/resource/gpu-texture-resource';
 
 const createdDescriptors: GPUSamplerDescriptor[] = [];
 let nextSamplerId = 1;

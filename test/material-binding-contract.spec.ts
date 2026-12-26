@@ -21,13 +21,13 @@ const {
     MATERIAL_BINDING_SLOT,
     MATERIAL_BIND_RESOURCE_KIND,
     SHADER_PUBLIC_RESERVE_KEY,
-} = require('../constant') as typeof import('../constant');
+} = require('../src/constant') as typeof import('../src/constant');
 const {
     MaterialBindGroupLayout,
     MaterialBindGroupLayoutBuilder,
-} = require('../material/material-layout') as typeof import('../material/material-layout');
-const { ShaderPublic } = require('../shader/shader-public') as typeof import('../shader/shader-public');
-const { ShaderPreprocessor } = require('../shader/shader-preprocessor') as typeof import('../shader/shader-preprocessor');
+} = require('../src/material/material-layout') as typeof import('../src/material/material-layout');
+const { ShaderPublic } = require('../src/shader/shader-public') as typeof import('../src/shader/shader-public');
+const { ShaderPreprocessor } = require('../src/shader/shader-preprocessor') as typeof import('../src/shader/shader-preprocessor');
 
 const FRAGMENT_VISIBILITY = 2; // GPUShaderStage.FRAGMENT
 

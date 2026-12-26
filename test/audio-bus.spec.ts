@@ -6,10 +6,10 @@
  * 移除 / 重建与播放句柄按 bus 路由。
  */
 import { strict as assert } from 'node:assert';
-import { AudioBus } from '../audio/audio-bus';
-import { AudioSystem } from '../audio/audio-system';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
-import { AudioAssetImpl } from '../asset/assets/audio-asset';
+import { AudioBus } from '../src/audio/audio-bus';
+import { AudioSystem } from '../src/audio/audio-system';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
+import { AudioAssetImpl } from '../src/asset/assets/audio-asset';
 import {
     FakeAudioBuffer,
     FakeAudioContext,

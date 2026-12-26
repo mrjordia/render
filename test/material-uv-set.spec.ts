@@ -39,24 +39,24 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { COLOR_SPACE } = require('../color/color-space') as typeof import('../color/color-space');
-const { MESH_MATERIAL_SIDE } = require('../constant') as typeof import('../constant');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { DefaultValue } = require('../default-value') as typeof import('../default-value');
-const { TextureManager } = require('../texture/texture-manager') as typeof import('../texture/texture-manager');
-const { TextureSamplerCache } = require('../texture/sampler-cache') as typeof import('../texture/sampler-cache');
-const { MeshStandardMaterial } = require('../material/mesh-standard-material') as typeof import('../material/mesh-standard-material');
-const { MeshBasicMaterial } = require('../material/mesh-basic-material') as typeof import('../material/mesh-basic-material');
-const { MeshLambertMaterial } = require('../material/mesh-lambert-material') as typeof import('../material/mesh-lambert-material');
+const { COLOR_SPACE } = require('../src/color/color-space') as typeof import('../src/color/color-space');
+const { MESH_MATERIAL_SIDE } = require('../src/constant') as typeof import('../src/constant');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { DefaultValue } = require('../src/default-value') as typeof import('../src/default-value');
+const { TextureManager } = require('../src/texture/texture-manager') as typeof import('../src/texture/texture-manager');
+const { TextureSamplerCache } = require('../src/texture/sampler-cache') as typeof import('../src/texture/sampler-cache');
+const { MeshStandardMaterial } = require('../src/material/mesh-standard-material') as typeof import('../src/material/mesh-standard-material');
+const { MeshBasicMaterial } = require('../src/material/mesh-basic-material') as typeof import('../src/material/mesh-basic-material');
+const { MeshLambertMaterial } = require('../src/material/mesh-lambert-material') as typeof import('../src/material/mesh-lambert-material');
 const {
     TEXTURE_UBO_UV_SET_MASK_FLOAT_OFFSET,
     buildTextureUvSetMask,
     normalizeTextureUvSet,
     writeTextureUvSetMask,
-} = require('../material/texture-transform') as typeof import('../material/texture-transform');
+} = require('../src/material/texture-transform') as typeof import('../src/material/texture-transform');
 
-import type { RenderableGeometry } from '../geometry/renderable-geometry';
+import type { RenderableGeometry } from '../src/geometry/renderable-geometry';
 
 let nextMockId = 1;
 

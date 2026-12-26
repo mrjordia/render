@@ -2,7 +2,7 @@
 /**
  * ShaderPreprocessor 回归测试。
  *
- * 运行：`npx ts-node --files custom-lib/render/__tests__/shader-preprocessor.spec.ts`
+ * 运行：`npm test`（或 `node test/run-tests.cjs`）
  * 覆盖：`#ifdef` / `#ifndef` / `#else` 条件分支、条件 include / 条件占位符只处理激活分支、
  * 占位符注入多行内容的条件处理、既有条件指令告警行为，以及顶点/片元拼接时的共享 chunk 去重。
  */
@@ -18,9 +18,9 @@ requireExtensions['.wgsl'] = (module, filename) => {
     module.exports = readFileSync(filename, 'utf8');
 };
 
-const { ShaderManager } = require('../shader/shader-manager') as typeof import('../shader/shader-manager');
-const { ShaderPreprocessor } = require('../shader/shader-preprocessor') as typeof import('../shader/shader-preprocessor');
-const { ShaderPublic } = require('../shader/shader-public') as typeof import('../shader/shader-public');
+const { ShaderManager } = require('../src/shader/shader-manager') as typeof import('../src/shader/shader-manager');
+const { ShaderPreprocessor } = require('../src/shader/shader-preprocessor') as typeof import('../src/shader/shader-preprocessor');
+const { ShaderPublic } = require('../src/shader/shader-public') as typeof import('../src/shader/shader-public');
 type ShaderPublicInstance = InstanceType<typeof ShaderPublic>;
 
 ShaderManager.initialize();

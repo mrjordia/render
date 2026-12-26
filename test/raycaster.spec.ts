@@ -9,16 +9,16 @@
  *  - 空间索引路径与线性遍历路径结果一致。
  */
 import { strict as assert } from 'node:assert';
-import { COMPONENT_TYPE } from '../constant';
-import { Entity } from '../core/entity';
-import { Scene } from '../core/scene';
-import { updateWorldMatrices } from '../core/system/transform-system';
-import { GraphicComponent } from '../graphic/graphic-component';
-import { layerBit } from '../layer';
-import { Aabb } from '../math/aabb';
-import { Ray } from '../math/ray';
-import { Sphere } from '../math/sphere';
-import { Vector3 } from '../math/vector3';
+import { COMPONENT_TYPE } from '../src/constant';
+import { Entity } from '../src/core/entity';
+import { Scene } from '../src/core/scene';
+import { updateWorldMatrices } from '../src/core/system/transform-system';
+import { GraphicComponent } from '../src/graphic/graphic-component';
+import { layerBit } from '../src/layer';
+import { Aabb } from '../src/math/aabb';
+import { Ray } from '../src/math/ray';
+import { Sphere } from '../src/math/sphere';
+import { Vector3 } from '../src/math/vector3';
 
 function fakeGeometry(radius: number): any {
     return {

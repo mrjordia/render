@@ -63,20 +63,20 @@ const {
     ParticleMaterial,
     resolveParticleEmitterConfig,
     warnUnsupportedParticleConfig,
-} = require('../particle') as typeof import('../particle');
-const { Aabb } = require('../math/aabb') as typeof import('../math/aabb');
-const { Sphere } = require('../math/sphere') as typeof import('../math/sphere');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
-const { Entity } = require('../core/entity') as typeof import('../core/entity');
-const { Scene } = require('../core/scene') as typeof import('../core/scene');
-const { ParticleSystem } = require('../core/system/particle-system') as typeof import('../core/system/particle-system');
-const { PerspectiveCameraComponent } = require('../camera/perspective-camera-component') as typeof import('../camera/perspective-camera-component');
-const { updateWorldMatrices } = require('../core/system/transform-system') as typeof import('../core/system/transform-system');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { DefaultValue } = require('../default-value') as typeof import('../default-value');
-const { TextureManager } = require('../texture/texture-manager') as typeof import('../texture/texture-manager');
-const { TextureSamplerCache } = require('../texture/sampler-cache') as typeof import('../texture/sampler-cache');
+} = require('../src/particle') as typeof import('../src/particle');
+const { Aabb } = require('../src/math/aabb') as typeof import('../src/math/aabb');
+const { Sphere } = require('../src/math/sphere') as typeof import('../src/math/sphere');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
+const { Entity } = require('../src/core/entity') as typeof import('../src/core/entity');
+const { Scene } = require('../src/core/scene') as typeof import('../src/core/scene');
+const { ParticleSystem } = require('../src/core/system/particle-system') as typeof import('../src/core/system/particle-system');
+const { PerspectiveCameraComponent } = require('../src/camera/perspective-camera-component') as typeof import('../src/camera/perspective-camera-component');
+const { updateWorldMatrices } = require('../src/core/system/transform-system') as typeof import('../src/core/system/transform-system');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { DefaultValue } = require('../src/default-value') as typeof import('../src/default-value');
+const { TextureManager } = require('../src/texture/texture-manager') as typeof import('../src/texture/texture-manager');
+const { TextureSamplerCache } = require('../src/texture/sampler-cache') as typeof import('../src/texture/sampler-cache');
 
 type ParticleEmitterInstance = InstanceType<typeof ParticleEmitter>;
 type ParticleMaterialInstance = InstanceType<typeof ParticleMaterial>;

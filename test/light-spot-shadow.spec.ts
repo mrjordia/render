@@ -7,15 +7,15 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const source = readFileSync(
-    join(__dirname, '../shader/common/method/calculate-shadow.wgsl'),
+    join(__dirname, '../src/shader/common/method/calculate-shadow.wgsl'),
     'utf8'
 );
 const standardFragment = readFileSync(
-    join(__dirname, '../shader/standard/fragment.wgsl'),
+    join(__dirname, '../src/shader/standard/fragment.wgsl'),
     'utf8'
 );
 const lambertFragment = readFileSync(
-    join(__dirname, '../shader/lambert/fragment.wgsl'),
+    join(__dirname, '../src/shader/lambert/fragment.wgsl'),
     'utf8'
 );
 

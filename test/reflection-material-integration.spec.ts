@@ -38,18 +38,18 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { GPUTexturePool } = require('../core/render/gpu-texture-pool') as typeof import('../core/render/gpu-texture-pool');
-const { DefaultValue } = require('../default-value') as typeof import('../default-value');
-const { TextureManager } = require('../texture/texture-manager') as typeof import('../texture/texture-manager');
-const { TextureSamplerCache } = require('../texture/sampler-cache') as typeof import('../texture/sampler-cache');
-const { ReflectionProbeComponent } = require('../reflection/reflection-probe-component') as typeof import('../reflection/reflection-probe-component');
-const { MeshStandardMaterial } = require('../material/mesh-standard-material') as typeof import('../material/mesh-standard-material');
-const { COLOR_SPACE } = require('../color/color-space') as typeof import('../color/color-space');
-const { TEXTURE_FORMAT } = require('../constant') as typeof import('../constant');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { GPUTexturePool } = require('../src/core/render/gpu-texture-pool') as typeof import('../src/core/render/gpu-texture-pool');
+const { DefaultValue } = require('../src/default-value') as typeof import('../src/default-value');
+const { TextureManager } = require('../src/texture/texture-manager') as typeof import('../src/texture/texture-manager');
+const { TextureSamplerCache } = require('../src/texture/sampler-cache') as typeof import('../src/texture/sampler-cache');
+const { ReflectionProbeComponent } = require('../src/reflection/reflection-probe-component') as typeof import('../src/reflection/reflection-probe-component');
+const { MeshStandardMaterial } = require('../src/material/mesh-standard-material') as typeof import('../src/material/mesh-standard-material');
+const { COLOR_SPACE } = require('../src/color/color-space') as typeof import('../src/color/color-space');
+const { TEXTURE_FORMAT } = require('../src/constant') as typeof import('../src/constant');
 
-import type { RenderableGeometry } from '../geometry/renderable-geometry';
+import type { RenderableGeometry } from '../src/geometry/renderable-geometry';
 
 let nextMockId = 1;
 const createdBindGroups: GPUBindGroupDescriptor[] = [];

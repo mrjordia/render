@@ -6,13 +6,13 @@
  * 缓存键去重（label 不参与）以及 WebGPU 默认值等价性。
  */
 import { strict as assert } from 'node:assert';
-import { TEXTURE_FILTER_MODE, TEXTURE_WRAP_MODE } from '../constant';
+import { TEXTURE_FILTER_MODE, TEXTURE_WRAP_MODE } from '../src/constant';
 import {
     MAX_TEXTURE_ANISOTROPY,
     createTextureSamplerCacheKey,
     normalizeTextureSamplerOptions,
-} from '../texture/texture-sampler';
-import type { TextureSamplerOptions } from '../texture/texture-sampler';
+} from '../src/texture/texture-sampler';
+import type { TextureSamplerOptions } from '../src/texture/texture-sampler';
 
 function makeSamplerOptions(overrides: Partial<TextureSamplerOptions> = {}): TextureSamplerOptions {
     return {

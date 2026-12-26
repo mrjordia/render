@@ -10,8 +10,8 @@ import {
     AudioAnalyser,
     AudioSystem,
     normalizeAudioFftSize,
-} from '../audio';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
+} from '../src/audio';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
 import {
     FakeAudioNode,
     FakeGainNode,

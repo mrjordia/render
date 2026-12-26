@@ -7,8 +7,8 @@
  * （监听器优先级、实体级联、自动播放、无上下文不隐式创建）。
  */
 import { strict as assert } from 'node:assert';
-import { AudioSystem } from '../audio/audio-system';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
+import { AudioSystem } from '../src/audio/audio-system';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
 import {
     AudioListenerComponent,
     AudioSourceComponent,
@@ -19,12 +19,12 @@ import {
     computeAudioSpatialPose,
     createAudioSpatialPose,
     resolveAudioSpatialConfig,
-} from '../audio';
-import { AudioAssetImpl } from '../asset/assets/audio-asset';
-import { COMPONENT_TYPE, SYSTEM_PRIORITY, SYSTEM_TYPE } from '../constant';
-import { Entity } from '../core/entity';
-import { AudioSourceSystem } from '../core/system/audio-source-system';
-import { Algebra, Matrix44, Quaternion, UP, Vector3 } from '../math';
+} from '../src/audio';
+import { AudioAssetImpl } from '../src/asset/assets/audio-asset';
+import { COMPONENT_TYPE, SYSTEM_PRIORITY, SYSTEM_TYPE } from '../src/constant';
+import { Entity } from '../src/core/entity';
+import { AudioSourceSystem } from '../src/core/system/audio-source-system';
+import { Algebra, Matrix44, Quaternion, UP, Vector3 } from '../src/math';
 import {
     FakeAudioBuffer,
     FakeAudioContext,

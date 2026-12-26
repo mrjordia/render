@@ -6,9 +6,9 @@
  * 离线 pass 自定义颜色 / 深度附件描述符，以及离线块排序优先级。
  */
 import { strict as assert } from 'node:assert';
-import type { AbstractMaterial } from '../material/abstract-material';
-import type { AbstractCameraComponent } from '../camera/abstract-camera-component';
-import type { RenderPassDesc } from '../core/render/render-command';
+import type { AbstractMaterial } from '../src/material/abstract-material';
+import type { AbstractCameraComponent } from '../src/camera/abstract-camera-component';
+import type { RenderPassDesc } from '../src/core/render/render-command';
 
 const g = globalThis as unknown as Record<string, unknown>;
 g.GPUShaderStage = { VERTEX: 1, FRAGMENT: 2, COMPUTE: 4 };
@@ -32,11 +32,11 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { CameraSystem } = require('../core/system/camera-system') as typeof import('../core/system/camera-system');
-const { resolveDepthStencilState } = require('../core/render/pipeline-manager') as typeof import('../core/render/pipeline-manager');
-const { RenderCommandQueue } = require('../core/render/render-command-queue') as typeof import('../core/render/render-command-queue');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { CameraSystem } = require('../src/core/system/camera-system') as typeof import('../src/core/system/camera-system');
+const { resolveDepthStencilState } = require('../src/core/render/pipeline-manager') as typeof import('../src/core/render/pipeline-manager');
+const { RenderCommandQueue } = require('../src/core/render/render-command-queue') as typeof import('../src/core/render/render-command-queue');
 const {
     ATTACHMENT_LOAD_OP,
     ATTACHMENT_STORE_OP,
@@ -45,9 +45,9 @@ const {
     PASS_PRIORITY,
     RENDER_COMMAND_TYPE,
     TEXTURE_FORMAT,
-} = require('../constant') as typeof import('../constant');
-const { Matrix44 } = require('../math/matrix44') as typeof import('../math/matrix44');
-const { DEFAULT_COLOR_MANAGEMENT } = require('../color') as typeof import('../color');
+} = require('../src/constant') as typeof import('../src/constant');
+const { Matrix44 } = require('../src/math/matrix44') as typeof import('../src/math/matrix44');
+const { DEFAULT_COLOR_MANAGEMENT } = require('../src/color') as typeof import('../src/color');
 
 let nextId = 1;
 const writeCalls: Array<{ buffer: GPUBuffer; offset: number; values: Float32Array }> = [];

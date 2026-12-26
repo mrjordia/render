@@ -1,7 +1,7 @@
 import type {
     AudioContextFactory,
     AudioContextFactoryConfig,
-} from '../../audio/audio-types';
+} from '../../src/audio/audio-types';
 
 /**
  * 测试用 AudioParam 替身。

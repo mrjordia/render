@@ -7,7 +7,7 @@
  */
 import { strict as assert } from 'node:assert';
 import { readFileSync } from 'node:fs';
-import type { AbstractMaterial } from '../material/abstract-material';
+import type { AbstractMaterial } from '../src/material/abstract-material';
 
 const requireExtensions = require.extensions as unknown as Record<
     string,
@@ -35,17 +35,17 @@ g.GPUBufferUsage = {
     STORAGE: 128,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { ResourceManager } = require('../core/resource/resource-manager') as typeof import('../core/resource/resource-manager');
-const { GPUTexturePool } = require('../core/render/gpu-texture-pool') as typeof import('../core/render/gpu-texture-pool');
-const { Entity } = require('../core/entity') as typeof import('../core/entity');
-const { ReflectionProbeComponent } = require('../reflection/reflection-probe-component') as typeof import('../reflection/reflection-probe-component');
-const { ReflectionFaceCamera, computeReflectionFaceViewMatrix } = require('../reflection/reflection-face-camera') as typeof import('../reflection/reflection-face-camera');
-const { selectReflectionProbesForCapture } = require('../reflection/reflection-probe-selection') as typeof import('../reflection/reflection-probe-selection');
-const { ReflectionProbePass, resolveReflectionCaptureColorManagement } = require('../core/pass/reflection-probe-pass') as typeof import('../core/pass/reflection-probe-pass');
-const { CameraSystem } = require('../core/system/camera-system') as typeof import('../core/system/camera-system');
-const { resolveCullMode } = require('../core/render/pipeline-manager') as typeof import('../core/render/pipeline-manager');
-const { ShaderManager } = require('../shader/shader-manager') as typeof import('../shader/shader-manager');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { ResourceManager } = require('../src/core/resource/resource-manager') as typeof import('../src/core/resource/resource-manager');
+const { GPUTexturePool } = require('../src/core/render/gpu-texture-pool') as typeof import('../src/core/render/gpu-texture-pool');
+const { Entity } = require('../src/core/entity') as typeof import('../src/core/entity');
+const { ReflectionProbeComponent } = require('../src/reflection/reflection-probe-component') as typeof import('../src/reflection/reflection-probe-component');
+const { ReflectionFaceCamera, computeReflectionFaceViewMatrix } = require('../src/reflection/reflection-face-camera') as typeof import('../src/reflection/reflection-face-camera');
+const { selectReflectionProbesForCapture } = require('../src/reflection/reflection-probe-selection') as typeof import('../src/reflection/reflection-probe-selection');
+const { ReflectionProbePass, resolveReflectionCaptureColorManagement } = require('../src/core/pass/reflection-probe-pass') as typeof import('../src/core/pass/reflection-probe-pass');
+const { CameraSystem } = require('../src/core/system/camera-system') as typeof import('../src/core/system/camera-system');
+const { resolveCullMode } = require('../src/core/render/pipeline-manager') as typeof import('../src/core/render/pipeline-manager');
+const { ShaderManager } = require('../src/shader/shader-manager') as typeof import('../src/shader/shader-manager');
 const {
     CUBE_FACE,
     CUBE_FACE_COUNT,
@@ -53,14 +53,14 @@ const {
     CULL_MODE,
     DEPTH_COMPARE_MODE,
     TEXTURE_FORMAT,
-} = require('../constant') as typeof import('../constant');
-const { cubeFaceDirection } = require('../environment/pmrem') as typeof import('../environment/pmrem');
-const { Matrix44 } = require('../math/matrix44') as typeof import('../math/matrix44');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
-const Algebra = require('../math/algebra') as typeof import('../math/algebra');
-const { DEFAULT_COLOR_MANAGEMENT, COLOR_PIPELINE_MODE } = require('../color/color-management') as typeof import('../color/color-management');
-const { Stats } = require('../util/stats') as typeof import('../util/stats');
-const { RENDER_STATS_TYPE } = require('../core/render/render-stats') as typeof import('../core/render/render-stats');
+} = require('../src/constant') as typeof import('../src/constant');
+const { cubeFaceDirection } = require('../src/environment/pmrem') as typeof import('../src/environment/pmrem');
+const { Matrix44 } = require('../src/math/matrix44') as typeof import('../src/math/matrix44');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
+const Algebra = require('../src/math/algebra') as typeof import('../src/math/algebra');
+const { DEFAULT_COLOR_MANAGEMENT, COLOR_PIPELINE_MODE } = require('../src/color/color-management') as typeof import('../src/color/color-management');
+const { Stats } = require('../src/util/stats') as typeof import('../src/util/stats');
+const { RENDER_STATS_TYPE } = require('../src/core/render/render-stats') as typeof import('../src/core/render/render-stats');
 type CubeFace = 0 | 1 | 2 | 3 | 4 | 5;
 type ProbeComponent = InstanceType<typeof ReflectionProbeComponent>;
 
@@ -150,7 +150,7 @@ function test(name: string, run: () => void): void {
 
 test('ReflectionProbeComponent 默认配置、更新策略与世界坐标', () => {
     const probe = new ReflectionProbeComponent();
-    assert.equal(probe.type, require('../constant').COMPONENT_TYPE.REFLECTION_PROBE);
+    assert.equal(probe.type, require('../src/constant').COMPONENT_TYPE.REFLECTION_PROBE);
     assert.equal(probe.resolution, 64);
     assert.equal(probe.near, 0.1);
     assert.equal(probe.far, 100);

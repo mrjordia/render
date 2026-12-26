@@ -5,7 +5,7 @@
  * 约定：未命中返回 -1，命中返回 t（单位方向下即世界距离）。
  */
 import { strict as assert } from 'node:assert';
-import { Ray } from '../math/ray';
+import { Ray } from '../src/math/ray';
 import {
     rayAabb,
     rayAabbRange,
@@ -13,8 +13,8 @@ import {
     raySphereAt,
     rayTriangle,
     rayTriangleAt,
-} from '../math/ray-intersect';
-import { Vector3 } from '../math/vector3';
+} from '../src/math/ray-intersect';
+import { Vector3 } from '../src/math/vector3';
 
 function close(actual: number, expected: number, message: string): void {
     assert.ok(Math.abs(actual - expected) < 1e-5, `${message}：期望 ${expected}，实际 ${actual}`);

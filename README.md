@@ -152,6 +152,14 @@ engine.start();
 - **粒子与 GPGPU**：粒子模拟产出实例数据；GPGPU 以 compute 驱动通用并行计算并可回读结果。
 - **颜色管理与后处理**：材质按颜色空间解码，`OutputPass` 统一 tone map / 编
 
+## 测试
+
+```bash
+npm test
+```
+
+测试脚本位于 `test/`，基于 `node:assert`，由 `test/run-tests.cjs` 逐个在独立进程中运行 `*.spec.ts`。
+
 ## 文档导航
 
 | 文档 | 内容 |

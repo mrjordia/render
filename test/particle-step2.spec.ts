@@ -53,10 +53,10 @@ const {
     resolveParticleCollision,
     resolveParticleEmitterConfig,
     writeParticleGpuParams,
-} = require('../particle') as typeof import('../particle');
-const { InstanceBuffer } = require('../geometry/instance-buffer') as typeof import('../geometry/instance-buffer');
-const { Vector3 } = require('../math/vector3') as typeof import('../math/vector3');
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
+} = require('../src/particle') as typeof import('../src/particle');
+const { InstanceBuffer } = require('../src/geometry/instance-buffer') as typeof import('../src/geometry/instance-buffer');
+const { Vector3 } = require('../src/math/vector3') as typeof import('../src/math/vector3');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
 
 type ParticleEmitterInstance = InstanceType<typeof ParticleEmitter>;
 type ParticleMeshEmitterInstance = InstanceType<typeof ParticleMeshEmitter>;

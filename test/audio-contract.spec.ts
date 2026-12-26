@@ -38,7 +38,7 @@ import {
     resolveAudioOutputGain,
     selectAudioVoices,
     setAudioContextFactory,
-} from '../audio';
+} from '../src/audio';
 import type {
     AudioDistanceModel,
     AudioPanningModel,
@@ -46,8 +46,8 @@ import type {
     AudioSpatialMode,
     AudioSystemConfig,
     AudioSystemEventListener,
-} from '../audio';
-import { COMPONENT_TYPE, SYSTEM_PRIORITY, SYSTEM_TYPE } from '../constant';
+} from '../src/audio';
+import { COMPONENT_TYPE, SYSTEM_PRIORITY, SYSTEM_TYPE } from '../src/constant';
 import { createFakeAudioContextFactory } from './helpers/fake-audio-context';
 
 const tests: Array<[string, () => void | Promise<void>]> = [];

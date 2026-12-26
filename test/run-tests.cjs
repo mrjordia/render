@@ -1,16 +1,14 @@
 /**
- * 渲染库测试入口（无框架，ts-node + node:assert）。
+ * 渲染库测试入口（无框架，node:assert）。
  *
- * 自动发现 `__tests__` 下的 `*.spec.ts`，逐个在独立进程中运行，避免模块状态/全局 mock 互相污染。
- * 所有引擎测试脚本统一放在本目录（`custom-lib/render/__tests__`）。
+ * 自动发现 `test` 目录下的 `*.spec.ts`，逐个在独立进程中运行，避免模块状态/全局 mock 互相污染。
  */
 const { spawnSync } = require('node:child_process');
 const { readdirSync } = require('node:fs');
 const path = require('node:path');
 
-const repoRoot = path.resolve(__dirname, '../../..');
-const tsNodeBin = path.join(repoRoot, 'node_modules', 'ts-node', 'dist', 'bin.js');
-const customLibDir = path.join(repoRoot, 'custom-lib');
+const repoRoot = path.resolve(__dirname, '..');
+const registerTsPath = path.join(__dirname, 'register-ts.cjs');
 
 function collectSpecs(dir) {
     const result = [];
@@ -27,26 +25,9 @@ function collectSpecs(dir) {
 
 const specs = collectSpecs(__dirname).sort();
 if (specs.length === 0) {
-    console.error('[test:render] 未找到 __tests__ 下的 *.spec.ts');
+    console.error('[test:render] 未找到 test 目录下的 *.spec.ts');
     process.exit(1);
 }
-
-const compilerOptions = JSON.stringify({
-    module: 'commonjs',
-    moduleResolution: 'node',
-    // 与 webpack 的 @babel/preset-typescript 保持一致的赋值语义；
-    // target >= ES2022 时默认 define 语义会把仅声明字段覆盖为 undefined。
-    useDefineForClassFields: false,
-});
-
-const env = {
-    ...process.env,
-    TS_NODE_TRANSPILE_ONLY: 'true',
-    TS_NODE_COMPILER_OPTIONS: compilerOptions,
-    NODE_PATH: process.env.NODE_PATH
-        ? `${customLibDir}${path.delimiter}${process.env.NODE_PATH}`
-        : customLibDir,
-};
 
 let failed = 0;
 for (const file of specs) {
@@ -54,8 +35,8 @@ for (const file of specs) {
     console.log(`\n[test:render] ${relative}`);
     const result = spawnSync(
         process.execPath,
-        [tsNodeBin, '--files', file],
-        { cwd: repoRoot, env, stdio: 'inherit' }
+        ['--require', registerTsPath, file],
+        { cwd: repoRoot, env: process.env, stdio: 'inherit' }
     );
     if (result.error) {
         failed++;

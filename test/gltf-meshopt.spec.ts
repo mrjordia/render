@@ -40,23 +40,23 @@ g.GPUBufferUsage = {
     QUERY_RESOLVE: 512,
 };
 
-import type { GltfRoot } from '../asset/formats/gltf/gltf-types';
+import type { GltfRoot } from '../src/asset/formats/gltf/gltf-types';
 import {
     GLTF_ACCESSOR_TYPE,
     GLTF_COMPONENT_TYPE,
     GLTF_PRIMITIVE_MODE,
-} from '../asset/formats/gltf/gltf-types';
-import type { GltfMeshoptDecoder } from '../asset/formats/gltf/gltf-meshopt';
-import type { GltfParser } from '../asset/formats/gltf/gltf-parser';
-import type { GltfAssetResource } from '../asset/formats/gltf/gltf-asset';
-import type { AssetCreateContext } from '../asset/asset-loader';
-import type { AssetDescriptor } from '../asset/asset-types';
-import { ASSET_TYPE } from '../asset/asset-types';
+} from '../src/asset/formats/gltf/gltf-types';
+import type { GltfMeshoptDecoder } from '../src/asset/formats/gltf/gltf-meshopt';
+import type { GltfParser } from '../src/asset/formats/gltf/gltf-parser';
+import type { GltfAssetResource } from '../src/asset/formats/gltf/gltf-asset';
+import type { AssetCreateContext } from '../src/asset/asset-loader';
+import type { AssetDescriptor } from '../src/asset/asset-types';
+import { ASSET_TYPE } from '../src/asset/asset-types';
 
-const { parseGltfContainer } = require('../asset/formats/gltf/gltf-container') as typeof import('../asset/formats/gltf/gltf-container');
-const { GltfParser: GltfParserClass } = require('../asset/formats/gltf/gltf-parser') as typeof import('../asset/formats/gltf/gltf-parser');
-const { GltfLoader } = require('../asset/loaders/gltf-loader') as typeof import('../asset/loaders/gltf-loader');
-const { GltfModelLoader } = require('../asset/loaders/gltf-model-loader') as typeof import('../asset/loaders/gltf-model-loader');
+const { parseGltfContainer } = require('../src/asset/formats/gltf/gltf-container') as typeof import('../src/asset/formats/gltf/gltf-container');
+const { GltfParser: GltfParserClass } = require('../src/asset/formats/gltf/gltf-parser') as typeof import('../src/asset/formats/gltf/gltf-parser');
+const { GltfLoader } = require('../src/asset/loaders/gltf-loader') as typeof import('../src/asset/loaders/gltf-loader');
+const { GltfModelLoader } = require('../src/asset/loaders/gltf-model-loader') as typeof import('../src/asset/loaders/gltf-model-loader');
 
 interface DecodeCall {
     readonly count: number;

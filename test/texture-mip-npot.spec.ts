@@ -10,9 +10,9 @@ import {
     TEXTURE_FILTER_MODE,
     TEXTURE_FORMAT,
     TEXTURE_WRAP_MODE,
-} from '../constant';
-import { COLOR_SPACE } from '../color/color-space';
-import type { TextureCreateOptions } from '../texture/texture-options';
+} from '../src/constant';
+import { COLOR_SPACE } from '../src/color/color-space';
+import type { TextureCreateOptions } from '../src/texture/texture-options';
 
 const g = globalThis as unknown as Record<string, unknown>;
 g.GPUShaderStage = { VERTEX: 1, FRAGMENT: 2, COMPUTE: 4 };
@@ -24,18 +24,18 @@ g.GPUTextureUsage = {
     RENDER_ATTACHMENT: 16,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { GPUTexturePool } = require('../core/render/gpu-texture-pool') as typeof import('../core/render/gpu-texture-pool');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { GPUTexturePool } = require('../src/core/render/gpu-texture-pool') as typeof import('../src/core/render/gpu-texture-pool');
 const {
     calcMaxMipLevel,
     configureMipmapGeneration,
     supportsMipComputeFormat,
-} = require('../texture/texture-options') as typeof import('../texture/texture-options');
-const { resetMipComputePipelines } = require('../texture/mip-compute') as typeof import('../texture/mip-compute');
-const { BaseTexture } = require('../texture/base-texture') as typeof import('../texture/base-texture');
-const { ImageTexture } = require('../texture/image-texture') as typeof import('../texture/image-texture');
-const { CanvasTexture } = require('../texture/canvas-texture') as typeof import('../texture/canvas-texture');
-const { VideoTexture } = require('../texture/video-texture') as typeof import('../texture/video-texture');
+} = require('../src/texture/texture-options') as typeof import('../src/texture/texture-options');
+const { resetMipComputePipelines } = require('../src/texture/mip-compute') as typeof import('../src/texture/mip-compute');
+const { BaseTexture } = require('../src/texture/base-texture') as typeof import('../src/texture/base-texture');
+const { ImageTexture } = require('../src/texture/image-texture') as typeof import('../src/texture/image-texture');
+const { CanvasTexture } = require('../src/texture/canvas-texture') as typeof import('../src/texture/canvas-texture');
+const { VideoTexture } = require('../src/texture/video-texture') as typeof import('../src/texture/video-texture');
 
 interface DispatchRecord {
     readonly x: number;

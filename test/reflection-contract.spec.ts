@@ -5,9 +5,9 @@
  * 覆盖组件类型、Pass 优先级 / 名称、默认限制与统计键。
  */
 import { strict as assert } from 'node:assert';
-import { COMPONENT_TYPE, PASS_NAME, PASS_PRIORITY } from '../constant';
-import { RENDER_STATS_TYPE } from '../core/render/render-stats';
-import { LAYER_ALL } from '../layer';
+import { COMPONENT_TYPE, PASS_NAME, PASS_PRIORITY } from '../src/constant';
+import { RENDER_STATS_TYPE } from '../src/core/render/render-stats';
+import { LAYER_ALL } from '../src/layer';
 import {
     DEFAULT_REFLECTION_PROBE_INCLUDE_SKYBOX,
     DEFAULT_REFLECTION_PROBE_LAYER_MASK,
@@ -18,11 +18,11 @@ import {
     DEFAULT_REFLECTION_PROBE_UPDATE_INTERVAL_FRAMES,
     DEFAULT_REFLECTION_PROBE_UPDATE_MODE,
     MAX_REFLECTION_PROBES,
-} from '../reflection';
+} from '../src/reflection';
 import type {
     ReflectionProbeComponentConfig,
     ReflectionProbeUpdateMode,
-} from '../reflection';
+} from '../src/reflection';
 
 const tests: Array<[string, () => void]> = [];
 function test(name: string, run: () => void): void {

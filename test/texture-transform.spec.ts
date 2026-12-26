@@ -9,7 +9,7 @@ import { strict as assert } from 'node:assert';
 import {
     MATERIAL_UBO_FLOATS,
     MATERIAL_UBO_RESERVED_FLOAT_OFFSET,
-} from '../material/clip-plane';
+} from '../src/material/clip-plane';
 import {
     TEXTURE_UBO_EMISSIVE_TRANSFORM_A_FLOAT_OFFSET,
     TEXTURE_UBO_EMISSIVE_TRANSFORM_B_FLOAT_OFFSET,
@@ -26,7 +26,7 @@ import {
     resolveTextureUvTransform,
     writeTextureUvTransform,
     writeTextureUvTransforms,
-} from '../material/texture-transform';
+} from '../src/material/texture-transform';
 
 function close(actual: number, expected: number, message: string, epsilon = 1e-6): void {
     assert.ok(

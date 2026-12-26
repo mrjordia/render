@@ -6,7 +6,7 @@
  * faceSize 重建、颜色格式回退、深度附件与设备恢复。
  */
 import { strict as assert } from 'node:assert';
-import { CUBE_FACE, TEXTURE_FORMAT } from '../constant';
+import { CUBE_FACE, TEXTURE_FORMAT } from '../src/constant';
 
 const g = globalThis as unknown as Record<string, unknown>;
 g.GPUTextureUsage = {
@@ -17,13 +17,13 @@ g.GPUTextureUsage = {
     RENDER_ATTACHMENT: 16,
 };
 
-const { setGPUDeviceProvider } = require('../core/gpu-device-provider') as typeof import('../core/gpu-device-provider');
-const { GPUTexturePool } = require('../core/render/gpu-texture-pool') as typeof import('../core/render/gpu-texture-pool');
-const { ReflectionCubeTexture } = require('../texture/reflection-cube-texture') as typeof import('../texture/reflection-cube-texture');
+const { setGPUDeviceProvider } = require('../src/core/gpu-device-provider') as typeof import('../src/core/gpu-device-provider');
+const { GPUTexturePool } = require('../src/core/render/gpu-texture-pool') as typeof import('../src/core/render/gpu-texture-pool');
+const { ReflectionCubeTexture } = require('../src/texture/reflection-cube-texture') as typeof import('../src/texture/reflection-cube-texture');
 const {
     ReflectionProbeTarget,
     resolveReflectionProbeColorFormat,
-} = require('../core/render/reflection-probe-target') as typeof import('../core/render/reflection-probe-target');
+} = require('../src/core/render/reflection-probe-target') as typeof import('../src/core/render/reflection-probe-target');
 
 const createdTextures: GPUTextureDescriptor[] = [];
 const viewDescriptors: Array<GPUTextureViewDescriptor | undefined> = [];

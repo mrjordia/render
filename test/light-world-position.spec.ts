@@ -3,12 +3,12 @@
  * 灯光世界位置测试：点光 / 聚光 UBO 与 getWorldPosition 应使用实体世界坐标。
  */
 import { strict as assert } from 'node:assert';
-import { Entity } from '../core/entity';
-import { updateWorldMatrices } from '../core/system/transform-system';
-import { PointLightComponent } from '../light/point-light-component';
-import { SpotLightComponent } from '../light/spot-light-component';
-import { Quaternion } from '../math/quaternion';
-import { Vector3 } from '../math/vector3';
+import { Entity } from '../src/core/entity';
+import { updateWorldMatrices } from '../src/core/system/transform-system';
+import { PointLightComponent } from '../src/light/point-light-component';
+import { SpotLightComponent } from '../src/light/spot-light-component';
+import { Quaternion } from '../src/math/quaternion';
+import { Vector3 } from '../src/math/vector3';
 
 function close(actual: number, expected: number, message: string, epsilon = 1e-4): void {
     assert.ok(

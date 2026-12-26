@@ -3,12 +3,12 @@
  * SpotLightComponent 测试：castShadow、世界方向、有效锥角与 UBO 写入。
  */
 import { strict as assert } from 'node:assert';
-import { Entity } from '../core/entity';
-import { updateWorldMatrices } from '../core/system/transform-system';
-import { SpotLightComponent } from '../light/spot-light-component';
-import * as Algebra from '../math/algebra';
-import { Quaternion } from '../math/quaternion';
-import { Vector3 } from '../math/vector3';
+import { Entity } from '../src/core/entity';
+import { updateWorldMatrices } from '../src/core/system/transform-system';
+import { SpotLightComponent } from '../src/light/spot-light-component';
+import * as Algebra from '../src/math/algebra';
+import { Quaternion } from '../src/math/quaternion';
+import { Vector3 } from '../src/math/vector3';
 
 function close(actual: number, expected: number, message: string, epsilon = 1e-5): void {
     assert.ok(

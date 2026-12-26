@@ -15,9 +15,9 @@ import {
     resolveAudioPlayTime,
     synthesizeAudioNoise,
     synthesizeAudioTone,
-} from '../audio';
-import { setAudioContextFactory } from '../audio/audio-context-provider';
-import { AudioAssetImpl } from '../asset/assets/audio-asset';
+} from '../src/audio';
+import { setAudioContextFactory } from '../src/audio/audio-context-provider';
+import { AudioAssetImpl } from '../src/asset/assets/audio-asset';
 import {
     FakeAudioBuffer,
     createFakeAudioContextFactory,
