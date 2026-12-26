@@ -1,7 +1,7 @@
 import { AbstractMaterial } from "../../material/abstract-material";
 import { AbstractMeshMaterial } from "../../material/abstract-mesh-material";
 import { ViewportDepthOptions } from "../viewport";
-import { BLEND_MODE, CULL_MODE, MESH_MATERIAL_SIDE, TOPOLOGY } from "../../constant";
+import { BLEND_MODE, CULL_MODE, MESH_MATERIAL_SIDE, TEXTURE_FORMAT, TOPOLOGY } from "../../constant";
 import { GPURenderPipelineResource } from "../resource/gpu-render-pipeline-resource";
 import { ResourceManager } from "../resource/resource-manager";
 import { GPUPipelineLayoutResource } from "../resource/gpu-pipeline-layout-resource";
@@ -43,26 +43,56 @@ export function resolveColorWriteMask(material: AbstractMaterial): number {
 }
 
 /**
+ * 解析材质面剔除模式；`flipWinding = true` 时交换前 / 背面剔除方向。
+ *
+ * @param material 材质（读取 `side`）
+ * @param flipWinding 是否翻转裁剪方向（镜像捕获视图使用）
+ * @returns WebGPU 剔除模式
+ * @group 渲染管
+ */
+export function resolveCullMode(material: AbstractMaterial, flipWinding = false): GPUCullMode {
+    const mat = material as AbstractMeshMaterial;
+    let cullMode: GPUCullMode = mat.side === MESH_MATERIAL_SIDE.FRONT
+        ? CULL_MODE.BACK
+        : mat.side === MESH_MATERIAL_SIDE.BACK
+            ? CULL_MODE.FRONT
+            : CULL_MODE.NONE;
+    if (flipWinding) {
+        if (cullMode === CULL_MODE.BACK) cullMode = CULL_MODE.FRONT;
+        else if (cullMode === CULL_MODE.FRONT) cullMode = CULL_MODE.BACK;
+    }
+    return cullMode;
+}
+
+/**
  * 深度/模板状态：把材质级覆盖与视口默认值合成为管线 `depthStencil` 状态。
  *
  * - `depthWriteEnabled` / `depthCompare`：材质覆盖优先，否则沿用视口；
  * - 模板：由 `material.stencilMode` 解析（语义化，变体数量有界）；
  * - 模板参考值是动态状态（`RenderPassEncoder.setStencilReference`），不在管线里。
+ * @param material 材质
+ * @param depthOpts 深度状态默认值
+ * @param depthFormat 深度附件格式，默认同主视口 `depth24plus-stencil8`
+ * @returns 管线深度 / 模板状态
  */
 export function resolveDepthStencilState(
     material: AbstractMaterial,
-    depthOpts: ViewportDepthOptions
+    depthOpts: ViewportDepthOptions,
+    depthFormat: GPUTextureFormat = TEXTURE_FORMAT.DEPTH_24_PLUS_STENCIL_18
 ): GPUDepthStencilState {
-    const stencil = resolveStencilState(material.stencilMode);
-    return {
-        format: 'depth24plus-stencil8',
+    const state: GPUDepthStencilState = {
+        format: depthFormat,
         depthWriteEnabled: material.depthWriteEnabled ?? depthOpts.depthWriteEnabled,
         depthCompare: (material.depthCompare ?? depthOpts.depthCompare) as unknown as GPUCompareFunction,
-        stencilFront: toGPUStencilFace(stencil.front),
-        stencilBack: toGPUStencilFace(stencil.back),
-        stencilReadMask: stencil.readMask,
-        stencilWriteMask: stencil.writeMask,
     };
+    if (depthFormat.includes('stencil')) {
+        const stencil = resolveStencilState(material.stencilMode);
+        state.stencilFront = toGPUStencilFace(stencil.front);
+        state.stencilBack = toGPUStencilFace(stencil.back);
+        state.stencilReadMask = stencil.readMask;
+        state.stencilWriteMask = stencil.writeMask;
+    }
+    return state;
 }
 
 /**
@@ -104,7 +134,7 @@ export interface PipelineCreationDiagnostic {
  * 管线管理器：按描述符缓存并按需创建 `GPURenderPipeline` / `GPUComputePipeline`。
  *
  * @remarks
- * 缓存键包含几何布局签名、材质 id / `featureKey`、混合 / 深度状态、颜色格式、采样数、
+ * 缓存键包含几何布局签名、材质 id / `featureKey`、混合 / 深度状态（含深度附件格式）、颜色格式、采样数、
  * 颜色管理上下文与各 bind group layout 标识。材质作者契约：任何影响 WGSL 变体、顶点布局需求
  * 或管线状态的变化都必须进入 `featureKey`（或通过材质修订号进入缓存键）并能在变化后重建管线；
  * 仅写入 uniform 的数值不得进入 `featureKey`。
@@ -171,7 +201,9 @@ export class PipelineManager {
     cameraLayout: GPUBindGroupLayout,
     lightLayout: GPUBindGroupLayout,
     objectLayout: GPUBindGroupLayout,
-    shaderContext: MaterialShaderContext = DEFAULT_MATERIAL_SHADER_CONTEXT
+    shaderContext: MaterialShaderContext = DEFAULT_MATERIAL_SHADER_CONTEXT,
+    depthFormat: GPUTextureFormat = TEXTURE_FORMAT.DEPTH_24_PLUS_STENCIL_18,
+    flipWinding = false
   ): GPURenderPipeline | null {
     const materialLayout = material.bindGroupLayout;
     if (!materialLayout) {
@@ -208,7 +240,7 @@ export class PipelineManager {
     const layoutKeyPart = sharedLayoutSignature !== null
       ? `l_${sharedLayoutSignature}`
       : `lid_${materialLayoutId}`;
-    const key = `${geometry.getPipelineSignature()}_${geometry.isSkinned ? 1 : 0}_${geometry.isInstanced ? 1 : 0}_${materialKeyPart}_${featureKey}_${material.blend ? 1 : 0}_${format}_${sampleCount}_${depthWriteEnabled}_${depthCompare}_${cameraLayoutId}_${lightLayoutId}_${objectLayoutId}_${layoutKeyPart}_cm_${shaderContext.colorManagement.mode}_enc_${shaderContext.encodeOutput ? 1 : 0}`;
+    const key = `${geometry.getPipelineSignature()}_${geometry.isSkinned ? 1 : 0}_${geometry.isInstanced ? 1 : 0}_${materialKeyPart}_${featureKey}_${material.blend ? 1 : 0}_${format}_${sampleCount}_${depthWriteEnabled}_${depthCompare}_df_${depthFormat}_fw_${flipWinding ? 1 : 0}_${cameraLayoutId}_${lightLayoutId}_${objectLayoutId}_${layoutKeyPart}_cm_${shaderContext.colorManagement.mode}_enc_${shaderContext.encodeOutput ? 1 : 0}`;
     if (this._failedKeys.has(key)) {
       return null;
     }
@@ -218,11 +250,7 @@ export class PipelineManager {
     }
 
     const mat = material as AbstractMeshMaterial;
-    const cullMode = mat.side === MESH_MATERIAL_SIDE.FRONT
-      ? CULL_MODE.BACK
-      : mat.side === MESH_MATERIAL_SIDE.BACK
-        ? CULL_MODE.FRONT
-        : CULL_MODE.NONE;
+    const cullMode = resolveCullMode(mat, flipWinding);
 
     const layoutKey = `${cameraLayoutId}_${lightLayoutId}_${objectLayoutId}_${materialLayoutId}`;
     let pipelineLayoutRes = this._layoutCache.get(layoutKey);
@@ -280,7 +308,7 @@ export class PipelineManager {
             writeMask: resolveColorWriteMask(material)
           }]
         },
-        depthStencil: resolveDepthStencilState(material, depthOpts),
+        depthStencil: resolveDepthStencilState(material, depthOpts, depthFormat),
         primitive: primitive,
         multisample: { count: sampleCount }
       };

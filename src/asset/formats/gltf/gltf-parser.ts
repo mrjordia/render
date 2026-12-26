@@ -5,6 +5,7 @@ import { AbstractMaterial } from '../../../material/abstract-material';
 import type { AbstractTexture } from '../../../texture/abstract-texture';
 import { loadGltfContainer } from './gltf-container';
 import type { GltfFetch } from './gltf-container';
+import type { GltfMeshoptDecoder } from './gltf-meshopt';
 import { GltfGeometryBuilder } from './gltf-geometry-builder';
 import { GltfSkeletonBuilder } from './gltf-skeleton-builder';
 import { GltfAnimationBuilder } from './gltf-animation-builder';
@@ -39,6 +40,8 @@ export interface GltfParserOptions {
     textureResolver?: GltfTextureResolver;
     /** 延迟 GPU 初始化，仅供测试或自行控制上传时机 */
     deferWebGPUInit?: boolean;
+    /** 可选的 `EXT_meshopt_compression` 外部解码器；不提供时核心不会自动加载 WASM */
+    meshoptDecoder?: GltfMeshoptDecoder;
     /** 贴图依赖计数；默认解析器写入，模型销毁时释放 */
     textureAssets?: Map<AbstractTexture, number>;
 }
@@ -57,6 +60,7 @@ export class GltfParser {
         const container = await loadGltfContainer(sourceUrl, {
             fetch: options.fetch,
             baseUrl: options.baseUrl,
+            meshoptDecoder: options.meshoptDecoder,
         });
 
         const skeletonBuilder = new GltfSkeletonBuilder(

@@ -1,1 +1,2 @@
 @group(#{bindGroupMaterial}) @binding(#{bindingMaterialTextureReflection}) var textureReflection: texture_cube<f32>;
+@group(#{bindGroupMaterial}) @binding(#{bindingMaterialSamplerReflection}) var samplerReflection: sampler;

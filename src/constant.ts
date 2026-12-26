@@ -55,6 +55,21 @@ export enum COMPONENT_TYPE {
      * 级别是**每视口派生值**：`selectLOD(viewZ)` 与随后的 getter 读取必须成对发生。
      */
     LOD_MESH,
+    /**
+     * 动态反射探针：组件位置作为捕获点，运行时将所在场景渲染到可渲染 cube 纹理。
+     */
+    REFLECTION_PROBE,
+    /**
+     * 音频声源：挂在实体上，按实体世界坐标播放 2D / 3D 音频。
+     */
+    AUDIO_SOURCE,
+    /**
+     * 音频监听器：通常挂在相机实体上，把实体世界位姿同步到 `AudioContext.listener`。
+     *
+     * @remarks
+     * 单个 AudioContext 只有全局唯一的监听器，多监听器场景只允许一个生效。
+     */
+    AUDIO_LISTENER,
 }
 
 /**
@@ -139,6 +154,8 @@ export enum SYSTEM_PRIORITY {
     GPGPU = 4900,
     /** 在 Transform 之后、Render 之前：同步裁剪封口面片（依赖世界矩阵与目标包围体） */
     CLIP_CAP = 4800,
+    /** 在 Transform / Camera 之后、Render 之前：同步音频监听器与空间声源，推进音频播放 */
+    AUDIO = 4600,
 }
 
 /**
@@ -155,6 +172,7 @@ export enum SYSTEM_TYPE {
     PARTICLE = 'particle',
     GPGPU = 'gpgpu',
     CLIP_CAP = 'clip-cap',
+    AUDIO = 'audio',
 }
 
 /**
@@ -290,6 +308,11 @@ export enum PASS_PRIORITY {
     SHADOW = 50,
     /** 天空盒：清屏之后、几何之前（`depthWrite = false`，几何随后覆盖） */
     SKYBOX = 60,
+    /**
+     * 动态反射探针捕获：早于主几何，复用阴影与环境数据；
+     * 捕获与 mip 链均作为离线块先于普通视口绘制提交。
+     */
+    REFLECTION = 70,
     GEOMETRY = 100,
     LIGHTING = 200,
     POST_PROCESS = 300,
@@ -339,6 +362,7 @@ export enum PASS_NAME {
     COMPUTE = 'ComputePass',
     SHADOW = 'ShadowPass',
     SKYBOX = 'SkyboxPass',
+    REFLECTION = 'ReflectionProbePass',
     GEOMETRY = 'GeometryPass',
     POST_PROCESS = 'PostProcessPass',
     COPY_TO_SCREEN = 'CopyToScreenPass',
@@ -359,15 +383,19 @@ export const SAFE_LOOP = 500;
  * `MaterialExtension`、`ShaderMaterial` 与低层自定义材质均**不得**新增 bind group。
  *
  * group 3 内的 binding 槽位契约（冻结；扩展 / 自定义材质须遵守）：
- * - `0`：材质 UBO（512B，布局见 {@link UNIFORM_BUFFER_SIZE} 与 `material/clip-plane.ts`）；
+ * - `0`：材质 UBO（544B，布局见 {@link UNIFORM_BUFFER_SIZE} 与 `material/clip-plane.ts`）；
  * - `1`：默认共享采样器；
  * - `2..7`：引擎内置贴图槽（albedo=2、normal=3、metallicRoughness=4、ao=5、reflection cube=6、lightmap=7）；
  *   各内置材质只声明实际使用的槽位；
- * - `8`：扩展 / 自定义材质参数 UBO（独立绑定，不占用 512B 材质 UBO 的预留区）；
+ * - `8`：扩展 / 自定义材质参数 UBO（独立绑定，不占用 544B 材质 UBO 的预留区）；
  * - `9..12`：自定义贴图槽（最多 4 个，2D / cube，按声明顺序分配）；未声明槽位不进入布局，
  *   缺失贴图回退默认空纹理；
  * - `13..16`：自定义采样器槽（最多 4 个，与自定义贴图槽一一对应）；省略时回退 binding 1 的默认采样器；
- * - `17+`：预留给引擎，材质作者不得占用。
+ * - `17..22`：内置贴图采样器槽（引擎内部使用：albedo / normal / metallicRoughness / ao / reflection / lightmap）；
+ *   材质作者不得占用；
+ * - `23`：内置 emissive 2D 贴图槽（引擎内部使用，材质作者不得占用）；
+ * - `24`：内置 emissive 采样器槽（引擎内部使用，材质作者不得占用）；
+ * - `25+`：预留给引擎，材质作者不得占用。
  *
  * 槽位数量按 WebGPU 默认限制（每阶段 uniform buffer 12、采样纹理 16、采样器 16）核算；
  * 新增槽位前必须重新核算各 shader 阶段的资源总数。
@@ -388,9 +416,12 @@ export enum MATERIAL_BIND_GROUP_INDEX {
  * - `MATERIAL_UBO`：内置材质 UBO；
  * - `DEFAULT_SAMPLER`：默认共享采样器；
  * - `BUILTIN_TEXTURE_START`..`BUILTIN_TEXTURE_END`：内置贴图槽（albedo=2 .. lightmap=7）；
- * - `EXTENSION_UBO`：扩展 / 自定义材质参数 UBO（独立于内置 512B 材质 UBO）；
+ * - `EXTENSION_UBO`：扩展 / 自定义材质参数 UBO（独立于内置 544B 材质 UBO）；
  * - `CUSTOM_TEXTURE_START`：自定义贴图槽起始，最多 {@link MAX_CUSTOM_MATERIAL_TEXTURES} 个；
  * - `CUSTOM_SAMPLER_START`：自定义采样器槽起始，最多 {@link MAX_CUSTOM_MATERIAL_SAMPLERS} 个；
+ * - `BUILTIN_SAMPLER_START`..`BUILTIN_SAMPLER_END`：内置贴图采样器槽（引擎内部使用，材质作者不得占用）；
+ * - `BUILTIN_TEXTURE_EMISSIVE`：内置 emissive 贴图槽（引擎内部使用，材质作者不得占用）；
+ * - `BUILTIN_SAMPLER_EMISSIVE`：内置 emissive 采样器槽（引擎内部使用，材质作者不得占用）；
  * - `RESERVED_START` 及以后：引擎保留，材质作者不得占用。
  * @group 常量
  */
@@ -402,7 +433,11 @@ export enum MATERIAL_BINDING_SLOT {
     EXTENSION_UBO = 8,
     CUSTOM_TEXTURE_START = 9,
     CUSTOM_SAMPLER_START = 13,
-    RESERVED_START = 17,
+    BUILTIN_SAMPLER_START = 17,
+    BUILTIN_SAMPLER_END = 22,
+    BUILTIN_TEXTURE_EMISSIVE = 23,
+    BUILTIN_SAMPLER_EMISSIVE = 24,
+    RESERVED_START = 25,
 }
 
 /** 材质自定义贴图槽最大数量（group 3 binding 9..12）。 */
@@ -491,18 +526,23 @@ export const ENVIRONMENT_UNIFORM_BYTES = 160;
 /**
  * 材质 UBO 分配字节数。
  *
- * 512B 布局（与 `material/clip-plane.ts` 中的常量必须严格一致）：
+ * 544B 布局（136 floats，与 `material/clip-plane.ts` 中的常量必须严格一致）：
  *   0..15     albedo + opacity
  *   16..31    PBR 参数（metallic / roughness / reflection；basic、lambert 用 pad 占位）
  *   32..47    clipParams（世界平面数 / 本地平面数 / clipIntersection 标志 / epsilon）
  *   48..175   worldClipPlanes[8]（世界空间裁剪平面，xyz 法线 + w 常数项）
  *   176..303  localClipPlanes[8]（对象/实例批本地空间裁剪平面）
- *   304..511  预留区（新字段必须从 304 起追加并登记，避免偏移漂移）
+ *   304..319  lightmapIntensity / envMapIntensity / alphaTest / normalScale（float 76..79；
+ *             basic、lambert 的 76、77 为保留，78 为 alphaTest，79 为保留）
+ *   320..479  内置贴图 UV 变换：uvTransformA[5] + uvTransformB[5]（每槽 2×vec4f，见 `material/texture-transform.ts`）
+ *   480..495  occlusionStrength（float 120）+ uvSetMask（float 121，bit0..5 贴图槽 UV 集）+ 2 个保留 float
+ *   496..511  emissive：vec4f（rgb=线性 emissiveColor，a=emissiveIntensity；float 124..127）
+ *   512..543  emissive 贴图 UV 变换：emissiveUvTransformA / emissiveUvTransformB（float 128..135）
  *
  * 扩展 / 自定义材质参数必须使用 group 3 的 binding 8 独立 UBO，
  * 不向本 UBO 的预留区追加字段。
  */
-export const UNIFORM_BUFFER_SIZE = 512;
+export const UNIFORM_BUFFER_SIZE = 544;
 
 /** 世界空间裁剪平面配额（材质级） */
 export const MAX_WORLD_CLIP_PLANES = 8;
@@ -614,6 +654,14 @@ export enum SHADER_PUBLIC_RESERVE_KEY {
     BINDING_LIGHT_ENV_SAMPLER = 'bindingLightEnvSampler',
     /** 本帧灯数 UBO（binding 8） */
     BINDING_LIGHT_LIGHT_PARAMS = 'bindingLightParams',
+    /** 内置贴图采样器绑定（group 3 binding 17..22、24） */
+    BINDING_MATERIAL_SAMPLER_ALBEDO = 'bindingMaterialSamplerAlbedo',
+    BINDING_MATERIAL_SAMPLER_NORMAL = 'bindingMaterialSamplerNormal',
+    BINDING_MATERIAL_SAMPLER_METALLIC_ROUGHNESS = 'bindingMaterialSamplerMetallicRoughness',
+    BINDING_MATERIAL_SAMPLER_AO = 'bindingMaterialSamplerAO',
+    BINDING_MATERIAL_SAMPLER_REFLECTION = 'bindingMaterialSamplerReflection',
+    BINDING_MATERIAL_SAMPLER_LIGHTMAP = 'bindingMaterialSamplerLightmap',
+    BINDING_MATERIAL_SAMPLER_EMISSIVE = 'bindingMaterialSamplerEmissive',
     /** 裁剪平面数组长度占位符（世界空间 / 对象本地空间） */
     MAX_WORLD_CLIP_PLANE_COUNT = 'maxWorldClipPlaneCount',
     MAX_LOCAL_CLIP_PLANE_COUNT = 'maxLocalClipPlaneCount',

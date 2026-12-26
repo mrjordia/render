@@ -11,6 +11,8 @@ export interface GltfMeshGeometryConfig extends AbstractMeshGeometryConfig {
     positions: Float32Array;
     normals: Float32Array;
     uvs: Float32Array;
+    /** 每顶点第二套 UV（TEXCOORD_1）；无属性时为 null */
+    uv2s?: Float32Array | null;
     indices: Uint16Array | Uint32Array;
     tangents?: Float32Array | null;
     morphTargets?: MorphTargetData[];
@@ -96,6 +98,9 @@ export class GltfMeshGeometry extends AbstractMeshGeometry {
         this._normals = config.normals;
         this._uvs = config.uvs;
         this._indices = config.indices;
+        if (config.uv2s) {
+            this.commitUv2Attribute(config.uv2s);
+        }
         if (config.tangents) {
             this._tangents = config.tangents;
         }
@@ -115,6 +120,7 @@ export class GltfMeshGeometry extends AbstractMeshGeometry {
             positions: config.positions.slice(),
             normals: config.normals.slice(),
             uvs: config.uvs.slice(),
+            uv2s: config.uv2s ? config.uv2s.slice() : null,
             indices: config.indices.slice() as Uint16Array | Uint32Array,
             tangents: config.tangents ? config.tangents.slice() : null,
             colors: config.colors ? config.colors.slice() : null,
@@ -142,6 +148,9 @@ export class GltfSkinnedMeshGeometry extends SkinnedMeshGeometry {
         this._normals = config.normals;
         this._uvs = config.uvs;
         this._indices = config.indices;
+        if (config.uv2s) {
+            this.commitUv2Attribute(config.uv2s);
+        }
         if (config.tangents) {
             this._tangents = config.tangents;
         }
@@ -167,6 +176,7 @@ export class GltfSkinnedMeshGeometry extends SkinnedMeshGeometry {
             positions: config.positions.slice(),
             normals: config.normals.slice(),
             uvs: config.uvs.slice(),
+            uv2s: config.uv2s ? config.uv2s.slice() : null,
             indices: config.indices.slice() as Uint16Array | Uint32Array,
             tangents: config.tangents ? config.tangents.slice() : null,
             colors: config.colors ? config.colors.slice() : null,

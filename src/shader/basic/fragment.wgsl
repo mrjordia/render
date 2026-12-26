@@ -2,6 +2,7 @@
 #include "common/binding/basic-ubo"
 // 裁剪平面判定函数依赖上面的材质 UBO（ubo.clipParams / ubo.*ClipPlanes），必须在之后 include
 #include "common/method/clip-planes"
+#include "common/method/uv-transform"
 #include "common/method/color"
 #include "common/method/tonemap"
 #include "common/binding/texture-albedo"
@@ -24,7 +25,13 @@ fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
     discard;
   }
 #endif
-  let texSample = textureSample(textureAlbedo, textureSampler, input.uv);
+#ifdef USE_UV2
+  let albedoBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 0u);
+#else
+  let albedoBaseUv = input.uv;
+#endif
+  let albedoUv = applyUvTransform(albedoBaseUv, ubo.uvTransformA[0], ubo.uvTransformB[0]);
+  let texSample = textureSample(textureAlbedo, samplerAlbedo, albedoUv);
   var texColor = texSample.rgb;
 #ifdef DECODE_ALBEDO_SRGB
   texColor = srgbToLinear3(texColor);
@@ -48,6 +55,9 @@ fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
   finalColor = materialHookFragmentAlbedo(finalColor);
 #endif
   var finalAlpha = ubo.opacity;
+#ifdef USE_ALBEDO_ALPHA
+  finalAlpha *= texSample.a;
+#endif
 #ifdef USE_INSTANCE_COLOR_ALPHA
   finalAlpha *= input.instanceColor.a;
   if (finalAlpha < 0.001) {
@@ -60,6 +70,14 @@ fn fragmentMain(input: VertexOutMeshBasic) -> @location(0) vec4f {
   if (finalAlpha < 0.001) {
     discard;
   }
+#endif
+#endif
+#ifdef USE_ALPHA_TEST
+  if (finalAlpha < ubo.alphaTest) {
+    discard;
+  }
+#ifdef ALPHA_TEST_OPAQUE_OUTPUT
+  finalAlpha = 1.0;
 #endif
 #endif
 #ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT

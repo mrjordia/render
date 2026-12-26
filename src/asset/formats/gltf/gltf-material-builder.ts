@@ -7,6 +7,8 @@ import type { TextureCreateOptions } from '../../../texture/texture-options';
 import { Color3 } from '../../../math/color3';
 import { MESH_MATERIAL_SIDE, TEXTURE_FILTER_MODE, TEXTURE_WRAP_MODE } from '../../../constant';
 import { COLOR_SPACE } from '../../../color/color-space';
+import { TEXTURE_UV_SET } from '../../../material/texture-transform';
+import type { TextureUvSet, TextureUvTransform } from '../../../material/texture-transform';
 import { GltfContainer, GltfImageSource } from './gltf-container';
 import {
     GLTF_TEXTURE_FILTER,
@@ -15,6 +17,7 @@ import {
     GltfRoot,
     GltfSampler,
     GltfTextureInfo,
+    GltfTextureTransform,
 } from './gltf-types';
 
 /** glTF 纹理解析函数：按 image / 选项创建或复用纹理。 */
@@ -28,7 +31,12 @@ export type GltfTextureResolver = (
 
 /** glTF 材质构建选项。 */
 export interface GltfMaterialBuildOptions {
-    /** alphaMode=MASK 的降级方式，默认 opaque */
+    /**
+     * alphaMode=MASK 的旧版降级方式。
+     *
+     * @deprecated `alphaMode=MASK` 现已默认映射为材质 `alphaTest`（使用 `alphaCutoff`，默认 0.5）。
+     * 仅在显式传入 `'opaque'` / `'blend'` 时保留旧降级行为；不传时启用原生 alpha 测试。
+     */
     alphaMaskFallback?: 'opaque' | 'blend';
     /** 是否将 KHR_materials_unlit 映射为 MeshBasicMaterial，默认 true */
     useUnlitBasicMaterial?: boolean;
@@ -38,6 +46,12 @@ interface MinFilterInfo {
     minFilter: TEXTURE_FILTER_MODE;
     mipFilter: TEXTURE_FILTER_MODE;
     generateMipmap: boolean;
+}
+
+interface LoadedGltfTextureInfo {
+    readonly texture: AbstractTexture | null;
+    readonly uvTransform: TextureUvTransform | null;
+    readonly uvSet: TextureUvSet;
 }
 
 /** glTF 颜色类贴图槽位；baseColor/emissive 为 sRGB，其余为线性数据。 */
@@ -62,6 +76,17 @@ export function resolveGltfTextureColorSpace(slot: GltfColorTextureSlot): COLOR_
 
 function clamp01(value: number): number {
     return Math.max(0, Math.min(1, value));
+}
+
+function isFiniteNumber(value: unknown): value is number {
+    return typeof value === 'number' && Number.isFinite(value);
+}
+
+function isFiniteVec2(value: unknown): value is [number, number] {
+    return Array.isArray(value)
+        && value.length === 2
+        && isFiniteNumber(value[0])
+        && isFiniteNumber(value[1]);
 }
 
 function mapMagFilter(value?: GLTF_TEXTURE_FILTER): TEXTURE_FILTER_MODE {
@@ -181,7 +206,12 @@ export async function defaultTextureResolver(
 
 /**
  * glTF material/texture -> 现有 MeshStandardMaterial / MeshBasicMaterial。
+ *
+ * @remarks
  * 纹理解析默认接入 TextureManager；测试或自定义资源系统可注入 resolver。
+ * 支持 glTF sampler 与 `KHR_texture_transform`（baseColor / normal / metallicRoughness / occlusion / emissive）；
+ * 支持 `normalTexture.scale`、`occlusionTexture.strength`、`emissiveFactor` / `emissiveTexture`、
+ * `alphaMode=OPAQUE/BLEND/MASK`（MASK 映射为材质 `alphaTest`），以及 `KHR_materials_unlit`。
  */
 export class GltfMaterialBuilder {
     private readonly _container: GltfContainer;
@@ -264,59 +294,75 @@ export class GltfMaterialBuilder {
         );
         const baseAlpha = clamp01(baseColorFactor[3] ?? 1);
         const alphaMode = definition?.alphaMode ?? 'OPAQUE';
+        const unlit = !!definition?.extensions?.['KHR_materials_unlit'];
+        const useUnlitBasicMaterial = unlit && this._options.useUnlitBasicMaterial !== false;
         let opacity = baseAlpha;
         let transparent = alphaMode === 'BLEND';
+        let alphaTest = 0;
 
         if (alphaMode === 'OPAQUE') {
             opacity = 1;
             transparent = false;
         } else if (alphaMode === 'MASK') {
-            const fallback = this._options.alphaMaskFallback ?? 'opaque';
-            if (fallback === 'blend') {
-                transparent = true;
+            const fallback = this._options.alphaMaskFallback;
+            if (fallback === 'opaque') {
+                opacity = 1;
+                transparent = false;
+            } else if (fallback === 'blend') {
                 opacity = baseAlpha;
+                transparent = true;
             } else {
                 transparent = false;
-                opacity = 1;
+                const cutoff = this._parseAlphaCutoff(definition?.alphaCutoff, label);
+                if (cutoff > 0) {
+                    opacity = baseAlpha;
+                    alphaTest = cutoff;
+                } else {
+                    // cutoff=0 时 `alpha < 0` 永不触发 discard，MASK 等价不透明
+                    opacity = 1;
+                    alphaTest = 0;
+                }
             }
-            this._warn(
-                `${label} 使用 alphaMode=MASK，现有材质无 alphaTest，按 ${fallback} 处理`
-            );
         }
 
-        const albedoTexture = await this._loadTextureInfo(
+        const emptyTextureInfo: LoadedGltfTextureInfo = {
+            texture: null,
+            uvTransform: null,
+            uvSet: TEXTURE_UV_SET.UV0,
+        };
+        const albedoInfo = await this._loadTextureInfo(
             pbr?.baseColorTexture,
             `${label}.baseColorTexture`,
             'baseColor'
         );
-        const normalTexture = await this._loadTextureInfo(
-            definition?.normalTexture,
-            `${label}.normalTexture`,
-            'normal'
-        );
-        const metallicRoughnessTexture = await this._loadTextureInfo(
-            pbr?.metallicRoughnessTexture,
-            `${label}.metallicRoughnessTexture`,
-            'metallicRoughness'
-        );
-        const aoTexture = await this._loadTextureInfo(
-            definition?.occlusionTexture,
-            `${label}.occlusionTexture`,
-            'occlusion'
-        );
-
-        if (definition?.normalTexture?.scale !== undefined
-            && definition.normalTexture.scale !== 1) {
-            this._warn(`${label} normalTexture.scale 暂不支持，将忽略`);
-        }
-        if (definition?.occlusionTexture?.strength !== undefined
-            && definition.occlusionTexture.strength !== 1) {
-            this._warn(`${label} occlusionTexture.strength 暂不支持，将忽略`);
-        }
-        if ((definition?.emissiveFactor?.some(value => value !== 0) ?? false)
-            || definition?.emissiveTexture) {
-            this._warn(`${label} emissive 材质通路暂不支持，将忽略`);
-        }
+        const normalInfo = useUnlitBasicMaterial
+            ? emptyTextureInfo
+            : await this._loadTextureInfo(
+                definition?.normalTexture,
+                `${label}.normalTexture`,
+                'normal'
+            );
+        const metallicRoughnessInfo = useUnlitBasicMaterial
+            ? emptyTextureInfo
+            : await this._loadTextureInfo(
+                pbr?.metallicRoughnessTexture,
+                `${label}.metallicRoughnessTexture`,
+                'metallicRoughness'
+            );
+        const aoInfo = useUnlitBasicMaterial
+            ? emptyTextureInfo
+            : await this._loadTextureInfo(
+                definition?.occlusionTexture,
+                `${label}.occlusionTexture`,
+                'occlusion'
+            );
+        const emissiveInfo = useUnlitBasicMaterial
+            ? emptyTextureInfo
+            : await this._loadTextureInfo(
+                definition?.emissiveTexture,
+                `${label}.emissiveTexture`,
+                'emissive'
+            );
 
         const extensionNames = Object.keys(definition?.extensions ?? {});
         for (const extensionName of extensionNames) {
@@ -330,11 +376,10 @@ export class GltfMaterialBuilder {
             : MESH_MATERIAL_SIDE.FRONT;
         const name = definition?.name
             ?? (materialIndex !== undefined ? `material_${materialIndex}` : 'gltf_default');
-        const unlit = !!definition?.extensions?.['KHR_materials_unlit'];
 
         if (unlit) {
             this._warn(`${label} 使用 KHR_materials_unlit，映射为 MeshBasicMaterial`);
-            if (this._options.useUnlitBasicMaterial !== false) {
+            if (useUnlitBasicMaterial) {
                 const config: Partial<MeshBasicMaterialConfig> = {
                     name,
                     albedoColor: baseColor,
@@ -344,10 +389,17 @@ export class GltfMaterialBuilder {
                     transparent,
                     side,
                 };
-                if (albedoTexture) config.albedoTexture = albedoTexture;
+                if (alphaTest > 0) config.alphaTest = alphaTest;
+                if (albedoInfo.texture) config.albedoTexture = albedoInfo.texture;
+                if (albedoInfo.uvTransform) config.albedoUvTransform = albedoInfo.uvTransform;
+                config.albedoUvSet = albedoInfo.uvSet;
                 return new MeshBasicMaterial(config);
             }
         }
+
+        const normalScale = this._parseNormalScale(definition?.normalTexture?.scale, label);
+        const occlusionStrength = this._parseOcclusionStrength(definition?.occlusionTexture?.strength, label);
+        const emissiveColor = this._parseEmissiveFactor(definition?.emissiveFactor, label);
 
         const config: Partial<MeshStandardMaterialConfig> = {
             name,
@@ -357,12 +409,28 @@ export class GltfMaterialBuilder {
             opacity,
             transparent,
             side,
-            albedoTexture,
-            normalTexture,
-            metallicRoughnessTexture,
-            aoTexture,
+            alphaTest,
+            albedoTexture: albedoInfo.texture,
+            normalTexture: normalInfo.texture,
+            metallicRoughnessTexture: metallicRoughnessInfo.texture,
+            aoTexture: aoInfo.texture,
+            albedoUvTransform: albedoInfo.uvTransform,
+            normalUvTransform: normalInfo.uvTransform,
+            metallicRoughnessUvTransform: metallicRoughnessInfo.uvTransform,
+            aoUvTransform: aoInfo.uvTransform,
+            albedoUvSet: albedoInfo.uvSet,
+            normalUvSet: normalInfo.uvSet,
+            metallicRoughnessUvSet: metallicRoughnessInfo.uvSet,
+            aoUvSet: aoInfo.uvSet,
+            emissiveUvSet: emissiveInfo.uvSet,
             metallic: clamp01(pbr?.metallicFactor ?? 1),
             roughness: clamp01(pbr?.roughnessFactor ?? 1),
+            normalScale,
+            occlusionStrength,
+            emissiveTexture: emissiveInfo.texture,
+            emissiveColor,
+            emissiveIntensity: 1,
+            emissiveUvTransform: emissiveInfo.uvTransform,
             reflectionTexture: null,
             reflectionIntensity: 1,
         };
@@ -370,38 +438,73 @@ export class GltfMaterialBuilder {
     }
 
 
-    private _loadTextureInfo(
+    private _parseAlphaCutoff(value: number | undefined, label: string): number {
+        if (value === undefined) return 0.5;
+        if (!isFiniteNumber(value)) {
+            this._warn(`${label}.alphaCutoff 非法，使用 0.5`);
+            return 0.5;
+        }
+        return clamp01(value);
+    }
+
+    private _parseNormalScale(value: number | undefined, label: string): number {
+        if (value === undefined) return 1;
+        if (!isFiniteNumber(value)) {
+            this._warn(`${label}.normalTexture.scale 非法，使用 1`);
+            return 1;
+        }
+        return value;
+    }
+
+    private _parseOcclusionStrength(value: number | undefined, label: string): number {
+        if (value === undefined) return 1;
+        if (!isFiniteNumber(value)) {
+            this._warn(`${label}.occlusionTexture.strength 非法，使用 1`);
+            return 1;
+        }
+        return clamp01(value);
+    }
+
+    private _parseEmissiveFactor(value: number[] | undefined, label: string): Color3 {
+        if (value === undefined) return new Color3(0, 0, 0);
+        if (!Array.isArray(value)
+            || value.length !== 3
+            || !value.every(isFiniteNumber)) {
+            this._warn(`${label}.emissiveFactor 非法，将忽略`);
+            return new Color3(0, 0, 0);
+        }
+        return new Color3(clamp01(value[0]), clamp01(value[1]), clamp01(value[2]));
+    }
+
+
+    private async _loadTextureInfo(
         info: GltfTextureInfo | undefined,
         label: string,
         slot: GltfColorTextureSlot
-    ): Promise<AbstractTexture | null> {
-        if (!info) return Promise.resolve(null);
-
-        if ((info.texCoord ?? 0) !== 0) {
-            this._warn(
-                `${label} 使用 TEXCOORD_${info.texCoord}，现有材质仅支持 TEXCOORD_0`
-            );
-        }
-        if (info.extensions?.['KHR_texture_transform']) {
-            this._warn(`${label} 使用 KHR_texture_transform，暂不支持`);
+    ): Promise<LoadedGltfTextureInfo> {
+        if (!info) {
+            return { texture: null, uvTransform: null, uvSet: TEXTURE_UV_SET.UV0 };
         }
 
+        const uvSet = this._resolveTextureUvSet(info, label);
         const textureIndex = info.index;
         const colorSpace = resolveGltfTextureColorSpace(slot);
         const texture = this._json.textures?.[textureIndex];
         if (!texture) {
             this._warn(`${label} 引用了不存在的 textures[${textureIndex}]`);
-            return Promise.resolve(null);
+            return { texture: null, uvTransform: null, uvSet };
         }
+
+        const uvTransform = this._parseTextureTransform(info, label);
 
         // 同一 image 在不同语义槽位（baseColor vs normal）需要不同 colorSpace 的纹理实例
         const cacheSlotKey = `${textureIndex}|${colorSpace}`;
         const cached = this._textureCache.get(cacheSlotKey);
-        if (cached) return cached;
+        if (cached) return { texture: await cached, uvTransform, uvSet };
 
         if (texture.source === undefined) {
             this._warn(`textures[${textureIndex}] 缺少 source，跳过纹理`);
-            return Promise.resolve(null);
+            return { texture: null, uvTransform, uvSet };
         }
 
         const image = this._container.images[texture.source] ?? null;
@@ -409,7 +512,7 @@ export class GltfMaterialBuilder {
             this._warn(
                 `textures[${textureIndex}] 引用了不存在的 images[${texture.source}]`
             );
-            return Promise.resolve(null);
+            return { texture: null, uvTransform, uvSet };
         }
 
         const sampler = texture.sampler !== undefined
@@ -442,7 +545,89 @@ export class GltfMaterialBuilder {
         });
 
         this._textureCache.set(cacheSlotKey, promise);
-        return promise;
+        return { texture: await promise, uvTransform, uvSet };
+    }
+
+    /**
+     * 解析 textureInfo 使用的 UV 集。
+     *
+     * @remarks
+     * `KHR_texture_transform.texCoord` 优先于 `textureInfo.texCoord`；
+     * 当前仅支持 TEXCOORD_0 / TEXCOORD_1，其他值告警并回退 TEXCOORD_0。
+     */
+    private _resolveTextureUvSet(info: GltfTextureInfo, label: string): TextureUvSet {
+        let texCoord: unknown = info.texCoord;
+        const rawTransform = info.extensions?.['KHR_texture_transform'];
+        if (rawTransform && typeof rawTransform === 'object' && !Array.isArray(rawTransform)) {
+            const transform = rawTransform as GltfTextureTransform;
+            if (transform.texCoord !== undefined) {
+                texCoord = transform.texCoord;
+            }
+        }
+
+        if (texCoord === undefined || texCoord === 0) return TEXTURE_UV_SET.UV0;
+        if (texCoord === 1) return TEXTURE_UV_SET.UV1;
+
+        this._warn(
+            `${label} 使用 TEXCOORD_${String(texCoord)}，当前仅支持 TEXCOORD_0 / TEXCOORD_1，` +
+            '已回退 TEXCOORD_0'
+        );
+        return TEXTURE_UV_SET.UV0;
+    }
+
+    /**
+     * 解析 textureInfo 上的 `KHR_texture_transform`。
+     *
+     * @remarks
+     * - 仅转换 offset / rotation / scale；UV 集由 {@link _resolveTextureUvSet} 统一解析；
+     * - 非法字段会告警并忽略对应字段，不影响共享纹理缓存键。
+     */
+    private _parseTextureTransform(
+        info: GltfTextureInfo,
+        label: string
+    ): TextureUvTransform | null {
+        const raw = info.extensions?.['KHR_texture_transform'];
+        if (raw === undefined) return null;
+        if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
+            this._warn(`${label} 的 KHR_texture_transform 结构非法，将忽略`);
+            return null;
+        }
+
+        const transform = raw as GltfTextureTransform;
+
+        const result: {
+            offset?: [number, number];
+            scale?: [number, number];
+            rotation?: number;
+        } = {};
+        let hasTransform = false;
+
+        if (transform.offset !== undefined) {
+            if (isFiniteVec2(transform.offset)) {
+                result.offset = [transform.offset[0], transform.offset[1]];
+                hasTransform = true;
+            } else {
+                this._warn(`${label} 的 KHR_texture_transform.offset 非法，将忽略`);
+            }
+        }
+        if (transform.scale !== undefined) {
+            if (isFiniteVec2(transform.scale)) {
+                result.scale = [transform.scale[0], transform.scale[1]];
+                hasTransform = true;
+            } else {
+                this._warn(`${label} 的 KHR_texture_transform.scale 非法，将忽略`);
+            }
+        }
+        if (transform.rotation !== undefined) {
+            if (typeof transform.rotation === 'number' && Number.isFinite(transform.rotation)) {
+                result.rotation = transform.rotation;
+                hasTransform = true;
+            } else {
+                this._warn(`${label} 的 KHR_texture_transform.rotation 非法，将忽略`);
+            }
+        }
+
+        return hasTransform ? result : null;
     }
 
     private _textureCacheKey(

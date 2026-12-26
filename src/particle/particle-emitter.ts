@@ -1,10 +1,9 @@
 import * as Algebra from '../math/algebra';
-import { EPSILON } from '../math/algebra';
 import { Aabb } from '../math/aabb';
 import { Matrix44 } from '../math/matrix44';
+import { Color4 } from '../math/color4';
 import { Sphere } from '../math/sphere';
 import { Vector3 } from '../math/vector3';
-import { Stats } from '../util/stats';
 import {
     PARTICLE_FLOAT_OFFSET,
     PARTICLE_INSTANCE_FLOATS,
@@ -13,22 +12,24 @@ import {
 import {
     computeParticleFixedBounds,
     evaluateParticleCurve,
+    PARTICLE_BILLBOARD_MODE,
     PARTICLE_BOUNDS_MODE,
-    PARTICLE_EMITTER_SHAPE,
     PARTICLE_SIMULATION_SPACE,
+    PARTICLE_SORT_MODE,
     ParticleEmitterConfig,
     resolveParticleEmitterConfig,
 } from './particle-config';
-import { PARTICLE_STATS_TYPE } from './particle-stats';
-
-/** 可复现的伪随机数（LCG，与单测约定一致） */
-function createRandom(seed: number): () => number {
-    let state = (seed >>> 0) || 1;
-    return () => {
-        state = (state * 1664525 + 1013904223) >>> 0;
-        return state / 0xffffffff;
-    };
-}
+import {
+    computeParticleForcesAcceleration,
+    createParticleRandom,
+    evaluateParticleColorStops,
+    prepareParticleDirectionBasis,
+    randomParticleRange,
+    resolveParticleCollision,
+    sampleParticleConeDirection,
+    sampleParticleShapePosition,
+} from './particle-math';
+import type { ParticleLiveData } from './particle-live-data';
 
 /** 分配更大的 Float32Array 并拷贝旧数据。 */
 function growFloatArray(source: Float32Array, length: number): Float32Array {
@@ -42,6 +43,11 @@ function growFloatArray(source: Float32Array, length: number): Float32Array {
  *
  * 该对象不直接访问 GPU：`update()` 只写 CPU 后备数组，上传由组件调用
  * `buffer.flush()` 完成，因此可以完全脱离 WebGPU 做单元测试。
+ * 支持 `timeScale`、`manualStep()`（逐帧调试 / 确定性测试）与 `sampleLiveParticles()`
+ * 活跃状态快照；支持 `CONE / RING / HEMISPHERE / LINE` 发射形状与 `colorStops` 多段颜色渐变
+ * （`colorCurve` 先作用于寿命进度再按关键帧插值）；支持写入实例速度通道（供 billboard 速度拉伸）
+ * 与 `sortMode: CAMERA` 的实例打包排序；统计累计由组件层统一负责，emitter
+ * 只维护 `lastSpawned / lastRemoved / lastOverflow` 字段。
  * @group 粒子
  */
 export class ParticleEmitter {
@@ -53,6 +59,8 @@ export class ParticleEmitter {
     public lastRemoved = 0;
     /** 最近一次 update/burst 因上限被拒绝的粒子数 */
     public lastOverflow = 0;
+    /** 最近一次打包中透明排序耗时（毫秒）；未启用 `sortMode: CAMERA` 或无相机位置时为 0 */
+    public lastSortMs = 0;
 
     private readonly _config: ParticleEmitterConfig;
     private readonly _random: () => number;
@@ -62,6 +70,8 @@ export class ParticleEmitter {
     private readonly _directionUp = new Vector3();
     private readonly _tmpPosition = new Vector3();
     private readonly _tmpDirection = new Vector3();
+    private readonly _tmpForceAcceleration = new Vector3();
+    private readonly _tmpColor = new Color4();
     private readonly _boundsSphere = new Sphere(0, 0, 0, 0);
     private readonly _boundsAabb = new Aabb(0, 0, 0, 0, 0, 0);
     /** FIXED 模式的基准包围体（发射器本地空间，构造时计算一次） */
@@ -84,6 +94,10 @@ export class ParticleEmitter {
     private _uvOffsets!: Float32Array;
     private _rotation!: Float32Array;
     private _angularSpeeds!: Float32Array;
+    private _sortDepths!: Float32Array;
+    private readonly _sortOrder: number[] = [];
+    private readonly _sortCamera = new Vector3();
+    private _hasSortCamera = false;
 
     private _time = 0;
     private _emitTime = 0;
@@ -91,6 +105,7 @@ export class ParticleEmitter {
     private _emitAccumulator = 0;
     private _uvScaleX = 1;
     private _uvScaleY = 1;
+    private _timeScale = 1;
     private _paused = false;
     private _emitting = true;
     private _destroyed = false;
@@ -102,7 +117,7 @@ export class ParticleEmitter {
     constructor(buffer: ParticleBuffer, config: Partial<ParticleEmitterConfig> = {}) {
         this.buffer = buffer;
         this._config = resolveParticleEmitterConfig(config);
-        this._random = createRandom(this._config.seed);
+        this._random = createParticleRandom(this._config.seed);
         this._capacity = buffer.capacity;
         this._allocate(this._capacity);
 
@@ -142,6 +157,22 @@ export class ParticleEmitter {
     /** 是否已暂停。 */
     public get isPaused(): boolean {
         return this._paused;
+    }
+
+    /**
+     * 模拟时间缩放系数。
+     *
+     * @remarks
+     * 默认 `1`；`0` 表示冻结模拟（`update()` 不再推进）；非有限值保留当前值；
+     * 负数会被钳制为 `0`。`manualStep()` 同样应用该缩放，`prewarm()` 不受影响。
+     */
+    public get timeScale(): number {
+        return this._timeScale;
+    }
+
+    public set timeScale(value: number) {
+        if (!Number.isFinite(value)) return;
+        this._timeScale = Math.max(0, value);
     }
 
     /** 剔除用包围球（LOCAL：发射器本地空间；WORLD+FIXED：世界空间） */
@@ -253,6 +284,7 @@ export class ParticleEmitter {
      * 推进模拟。
      * - 固定步长 + 单帧子步上限，掉帧时不会追帧爆炸；
      * - 发射停止后仍继续推进已有粒子，直到全部消亡。
+     * @param delta 本帧时间步（秒），会乘以 `timeScale` 并受 `maxDelta` 限制
      */
     public update(delta: number): void {
         if (this._destroyed) return;
@@ -264,10 +296,82 @@ export class ParticleEmitter {
         if (this._paused) return;
         if (!this._emitting && this._count === 0) return;
 
-        let dt = Number.isFinite(delta) && delta > 0 ? delta : 0;
-        dt = Math.min(dt, this._config.maxDelta);
+        const dt = this._resolveStepDelta(delta);
         if (dt <= 0) return;
 
+        this._advance(dt);
+        this._pack();
+    }
+
+    /**
+     * 手动推进模拟（不依赖帧循环，适合逐帧调试 / 确定性测试）。
+     *
+     * @remarks
+     * 忽略 `paused` 状态（暂停后仍可手动推进已有粒子与发射），应用 `timeScale`，
+     * 并受 `maxDelta` / `fixedStep` / `maxSubSteps` 约束；推进后同步提交缓冲数据。
+     * 若同时被 `ParticleSystem` 自动更新且调用本方法，请先暂停发射器避免重复推进。
+     * @param delta 推进时长（秒）
+     */
+    public manualStep(delta: number): void {
+        if (this._destroyed) return;
+        this.lastSpawned = 0;
+        this.lastRemoved = 0;
+        this.lastOverflow = 0;
+        const dt = this._resolveStepDelta(delta);
+        if (dt <= 0) return;
+        this._advance(dt);
+        this._pack();
+    }
+
+    /**
+     * 设置透明排序使用的相机位置。
+     *
+     * @remarks
+     * 只有 `config.sortMode === PARTICLE_SORT_MODE.CAMERA` 时在打包阶段生效；位置需与粒子
+     * 模拟空间一致（LOCAL 传发射器本地空间坐标，WORLD 传世界空间坐标）。排序仅重排实例缓冲
+     * 的打包顺序（按距离从远到近），不改变模拟数组与 {@link sampleLiveParticles} 的顺序。
+     * 传入 `null` 清除相机位置并回退为不排序打包。
+     * @param position 相机位置或 `null`
+     */
+    public setSortCameraPosition(position: Vector3 | null): void {
+        if (!position) {
+            this._hasSortCamera = false;
+            return;
+        }
+        this._sortCamera.x = position.x;
+        this._sortCamera.y = position.y;
+        this._sortCamera.z = position.z;
+        this._hasSortCamera = true;
+    }
+
+    /**
+     * 拷贝当前存活粒子的状态快照。
+     *
+     * @remarks
+     * 返回的数组均为独立拷贝，修改不会影响模拟；空发射器返回 `count = 0` 且各数组为空。
+     * 仅 CPU billboard 后端提供，GPU 固定池后端不支持回读。
+     * @returns 活跃粒子快照
+     */
+    public sampleLiveParticles(): ParticleLiveData {
+        const count = this._count;
+        return {
+            count,
+            positions: this._positions.slice(0, count * 3),
+            velocities: this._velocities.slice(0, count * 3),
+            ages: this._age.slice(0, count),
+            lifetimes: this._life.slice(0, count),
+            rotations: this._rotation.slice(0, count),
+            quaternions: new Float32Array(0),
+        };
+    }
+
+    private _resolveStepDelta(delta: number): number {
+        let dt = Number.isFinite(delta) && delta > 0 ? delta : 0;
+        dt *= this._timeScale;
+        return Math.min(dt, this._config.maxDelta);
+    }
+
+    private _advance(dt: number): void {
         const step = this._config.fixedStep;
         if (step > 0) {
             this._accumulator += dt;
@@ -284,8 +388,6 @@ export class ParticleEmitter {
         } else {
             this._step(dt);
         }
-
-        this._pack();
     }
 
     /** 按容量分配全部 CPU 后备数组。 */
@@ -301,6 +403,7 @@ export class ParticleEmitter {
         this._uvOffsets = new Float32Array(capacity * 2);
         this._rotation = new Float32Array(capacity);
         this._angularSpeeds = new Float32Array(capacity);
+        this._sortDepths = new Float32Array(capacity);
     }
 
     /** 扩容到至少 `minCapacity`（按 2 倍增长），并同步底层粒子缓冲。 */
@@ -320,21 +423,18 @@ export class ParticleEmitter {
         this._uvOffsets = growFloatArray(this._uvOffsets, next * 2);
         this._rotation = growFloatArray(this._rotation, next);
         this._angularSpeeds = growFloatArray(this._angularSpeeds, next);
+        this._sortDepths = growFloatArray(this._sortDepths, next);
         this._capacity = next;
         this.buffer.reserve(next);
     }
 
     /** 由发射主方向构建正交基（right / up），用于锥形采样。 */
     private _prepareDirectionBasis(): void {
-        const dir = this._direction;
-        const fallbackUp = Math.abs(dir.y) > 0.99 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0);
-        Algebra.Cross(dir, fallbackUp, this._directionRight);
-        if (Algebra.LengthSq(this._directionRight) < EPSILON) {
-            Algebra.Set3(this._directionRight, 1, 0, 0);
-        }
-        Algebra.Normalize(this._directionRight, this._directionRight);
-        Algebra.Cross(this._directionRight, dir, this._directionUp);
-        Algebra.Normalize(this._directionUp, this._directionUp);
+        prepareParticleDirectionBasis(
+            this._direction,
+            this._directionRight,
+            this._directionUp
+        );
     }
 
     /** 计算图集 uv 缩放（无图集时归一化为 1）。 */
@@ -415,17 +515,43 @@ export class ParticleEmitter {
             this._rotation[i] += this._angularSpeeds[i] * dt;
 
             const v = i * 3;
+            const px = this._positions[v];
+            const py = this._positions[v + 1];
+            const pz = this._positions[v + 2];
+            let ax = this._gravity.x;
+            let ay = this._gravity.y;
+            let az = this._gravity.z;
+            if (cfg.forces.length > 0) {
+                computeParticleForcesAcceleration(
+                    cfg.forces, px, py, pz, this._tmpForceAcceleration
+                );
+                ax += this._tmpForceAcceleration.x;
+                ay += this._tmpForceAcceleration.y;
+                az += this._tmpForceAcceleration.z;
+            }
             const damp = 1 / (1 + cfg.drag * dt);
-            const vx = (this._velocities[v] + this._gravity.x * dt) * damp;
-            const vy = (this._velocities[v + 1] + this._gravity.y * dt) * damp;
-            const vz = (this._velocities[v + 2] + this._gravity.z * dt) * damp;
+            const vx = (this._velocities[v] + ax * dt) * damp;
+            const vy = (this._velocities[v + 1] + ay * dt) * damp;
+            const vz = (this._velocities[v + 2] + az * dt) * damp;
             this._velocities[v] = vx;
             this._velocities[v + 1] = vy;
             this._velocities[v + 2] = vz;
 
-            this._positions[v] += vx * dt;
-            this._positions[v + 1] += vy * dt;
-            this._positions[v + 2] += vz * dt;
+            this._positions[v] = px + vx * dt;
+            this._positions[v + 1] = py + vy * dt;
+            this._positions[v + 2] = pz + vz * dt;
+            if ((cfg.floorCollision || cfg.killBounds)
+                && resolveParticleCollision(
+                    this._positions,
+                    this._velocities,
+                    i,
+                    cfg.floorCollision,
+                    cfg.killBounds
+                )) {
+                this._removeAt(i);
+                this.lastRemoved++;
+                continue;
+            }
             i++;
         }
     }
@@ -487,65 +613,36 @@ export class ParticleEmitter {
         }
 
         this.lastSpawned += spawned;
-        if (this.lastOverflow > 0) {
-            Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_OVERFLOW, this.lastOverflow);
-        }
     }
 
-    /** 在 `[min, max)` 内取随机数（`max <= min` 时返回 `min`）。 */
+    /** 在 `[min, max)` 内取随机数（`max <= min` 时返回 `min` 且不消耗随机数）。 */
     private _randomRange(min: number, max: number): number {
-        if (!(max > min)) return min;
-        return min + (max - min) * this._random();
+        return randomParticleRange(this._random, min, max);
     }
 
     /** 按发射形状（球 / 盒 / 点）采样一个本地位移。 */
     private _sampleShapePosition(out: Vector3): void {
         const cfg = this._config;
-
-        if (cfg.shape === PARTICLE_EMITTER_SHAPE.SPHERE) {
-            const u = this._random() * 2 - 1;
-            const phi = this._random() * Math.PI * 2;
-            const r = cfg.shapeRadius * Math.cbrt(this._random());
-            const s = Math.sqrt(Math.max(0, 1 - u * u));
-            Algebra.Set3(out, r * s * Math.cos(phi), r * u, r * s * Math.sin(phi));
-            return;
-        }
-
-        if (cfg.shape === PARTICLE_EMITTER_SHAPE.BOX) {
-            const hx = cfg.shapeSize.x * 0.5;
-            const hy = cfg.shapeSize.y * 0.5;
-            const hz = cfg.shapeSize.z * 0.5;
-            Algebra.Set3(
-                out,
-                this._randomRange(-hx, hx),
-                this._randomRange(-hy, hy),
-                this._randomRange(-hz, hz)
-            );
-            return;
-        }
-
-        Algebra.Set3(out, 0, 0, 0);
+        sampleParticleShapePosition(
+            cfg.shape,
+            cfg.shapeRadius,
+            cfg.shapeSize,
+            this._random,
+            out,
+            { innerRadius: cfg.shapeInnerRadius, height: cfg.shapeHeight }
+        );
     }
 
-    /** 在主方向周围的球冠内均匀采样（spread 为半角） */
+    /** 在主方向周围的球冠内均匀采样（spread 为半角）。 */
     private _randomConeDirection(out: Vector3): void {
-        const spread = this._config.spread;
-        if (spread <= 0) {
-            Algebra.Copy(this._direction, out);
-            return;
-        }
-
-        const cosMax = Math.cos(Math.min(spread, Math.PI));
-        const cosTheta = 1 - this._random() * (1 - cosMax);
-        const sinTheta = Math.sqrt(Math.max(0, 1 - cosTheta * cosTheta));
-        const phi = this._random() * Math.PI * 2;
-        const x = Math.cos(phi) * sinTheta;
-        const y = Math.sin(phi) * sinTheta;
-
-        out.elements[0] = this._direction.x * cosTheta + this._directionRight.x * x + this._directionUp.x * y;
-        out.elements[1] = this._direction.y * cosTheta + this._directionRight.y * x + this._directionUp.y * y;
-        out.elements[2] = this._direction.z * cosTheta + this._directionRight.z * x + this._directionUp.z * y;
-        Algebra.Normalize(out, out);
+        sampleParticleConeDirection(
+            this._direction,
+            this._directionRight,
+            this._directionUp,
+            this._config.spread,
+            this._random,
+            out
+        );
     }
 
     /** 用发射世界矩阵的 3×3 部分旋转方向并归一化（WORLD 空间发射） */
@@ -622,12 +719,39 @@ export class ParticleEmitter {
         const floats = this.buffer.floats;
         const adaptive = cfg.boundsMode === PARTICLE_BOUNDS_MODE.ADAPTIVE;
         const atlas = cfg.atlas;
+        this.lastSortMs = 0;
+        const sortByCamera = cfg.sortMode === PARTICLE_SORT_MODE.CAMERA
+            && this._hasSortCamera
+            && this._count > 1;
+        if (sortByCamera) {
+            const sortStartedAt = typeof performance !== 'undefined' ? performance.now() : 0;
+            const order = this._sortOrder;
+            const depths = this._sortDepths;
+            const positions = this._positions;
+            const cx = this._sortCamera.x;
+            const cy = this._sortCamera.y;
+            const cz = this._sortCamera.z;
+            order.length = this._count;
+            for (let i = 0; i < this._count; i++) {
+                const p = i * 3;
+                const dx = positions[p] - cx;
+                const dy = positions[p + 1] - cy;
+                const dz = positions[p + 2] - cz;
+                depths[i] = dx * dx + dy * dy + dz * dz;
+                order[i] = i;
+            }
+            order.sort((a, b) => (depths[b] - depths[a]) || (a - b));
+            if (typeof performance !== 'undefined') {
+                this.lastSortMs = performance.now() - sortStartedAt;
+            }
+        }
 
         let minX = Infinity, minY = Infinity, minZ = Infinity;
         let maxX = -Infinity, maxY = -Infinity, maxZ = -Infinity;
 
-        for (let i = 0; i < this._count; i++) {
-            const o = i * PARTICLE_INSTANCE_FLOATS;
+        for (let slot = 0; slot < this._count; slot++) {
+            const i = sortByCamera ? this._sortOrder[slot] : slot;
+            const o = slot * PARTICLE_INSTANCE_FLOATS;
             const p = i * 3;
             const c = i * 4;
 
@@ -640,15 +764,26 @@ export class ParticleEmitter {
             const px = this._positions[p];
             const py = this._positions[p + 1];
             const pz = this._positions[p + 2];
+            const vx = this._velocities[p];
+            const vy = this._velocities[p + 1];
+            const vz = this._velocities[p + 2];
 
             floats[o + PARTICLE_FLOAT_OFFSET.POSITION] = px;
             floats[o + PARTICLE_FLOAT_OFFSET.POSITION + 1] = py;
             floats[o + PARTICLE_FLOAT_OFFSET.POSITION + 2] = pz;
 
             const colorBase = o + PARTICLE_FLOAT_OFFSET.COLOR;
-            for (let k = 0; k < 4; k++) {
-                const start = this._startColors[c + k];
-                floats[colorBase + k] = start + (this._endColors[c + k] - start) * colorT;
+            if (cfg.colorStops) {
+                evaluateParticleColorStops(cfg.colorStops, colorT, this._tmpColor);
+                floats[colorBase] = this._tmpColor.r;
+                floats[colorBase + 1] = this._tmpColor.g;
+                floats[colorBase + 2] = this._tmpColor.b;
+                floats[colorBase + 3] = this._tmpColor.a;
+            } else {
+                for (let k = 0; k < 4; k++) {
+                    const start = this._startColors[c + k];
+                    floats[colorBase + k] = start + (this._endColors[c + k] - start) * colorT;
+                }
             }
 
             floats[o + PARTICLE_FLOAT_OFFSET.SIZE] = size;
@@ -675,8 +810,17 @@ export class ParticleEmitter {
             floats[miscBase + 2] = 0;
             floats[miscBase + 3] = 0;
 
+            const velocityBase = o + PARTICLE_FLOAT_OFFSET.VELOCITY;
+            floats[velocityBase] = vx;
+            floats[velocityBase + 1] = vy;
+            floats[velocityBase + 2] = vz;
+            floats[velocityBase + 3] = 0;
+
             if (adaptive) {
-                const r = size * 0.5;
+                const stretch = cfg.billboardMode === PARTICLE_BILLBOARD_MODE.VELOCITY_STRETCH
+                    ? 1 + Math.hypot(vx, vy, vz) * cfg.velocityStretch
+                    : 1;
+                const r = size * 0.5 * stretch;
                 if (px - r < minX) minX = px - r;
                 if (py - r < minY) minY = py - r;
                 if (pz - r < minZ) minZ = pz - r;
@@ -718,6 +862,8 @@ export class ParticleEmitter {
         if (this._destroyed) return;
         this._destroyed = true;
         this._count = 0;
+        this._sortOrder.length = 0;
+        this._hasSortCamera = false;
         this.buffer.destroy();
         this._allocate(0);
         this._capacity = 0;

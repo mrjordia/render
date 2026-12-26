@@ -1,7 +1,7 @@
 import { InstanceBuffer } from '../geometry/instance-buffer';
 import * as Algebra from '../math/algebra';
-import { EPSILON } from '../math/algebra';
 import { Aabb } from '../math/aabb';
+import { Color4 } from '../math/color4';
 import { Matrix44 } from '../math/matrix44';
 import { Quaternion } from '../math/quaternion';
 import { Sphere } from '../math/sphere';
@@ -9,22 +9,27 @@ import { Vector3 } from '../math/vector3';
 import {
     computeParticleFixedBounds,
     evaluateParticleCurve,
+    PARTICLE_BILLBOARD_MODE,
     PARTICLE_BOUNDS_MODE,
-    PARTICLE_EMITTER_SHAPE,
     PARTICLE_MESH_ROTATION_MODE,
     PARTICLE_SIMULATION_SPACE,
+    PARTICLE_SORT_MODE,
     ParticleEmitterConfig,
     resolveParticleEmitterConfig,
 } from './particle-config';
-
-/** 可复现的伪随机数（LCG，与单测约定一致）。 */
-function createRandom(seed: number): () => number {
-    let state = (seed >>> 0) || 1;
-    return () => {
-        state = (state * 1664525 + 1013904223) >>> 0;
-        return state / 0xffffffff;
-    };
-}
+import {
+    computeParticleForcesAcceleration,
+    createParticleRandom,
+    evaluateParticleColorStops,
+    prepareParticleDirectionBasis,
+    randomParticleRange,
+    randomParticleUnitVector,
+    resolveParticleCollision,
+    sampleParticleConeDirection,
+    sampleParticleShapePosition,
+} from './particle-math';
+import { PARTICLE_BACKEND, warnUnsupportedParticleConfig } from './particle-backend';
+import type { ParticleLiveData } from './particle-live-data';
 
 /** 分配更大的 Float32Array 并拷贝旧数据。 */
 function growFloatArray(source: Float32Array, length: number): Float32Array {
@@ -42,7 +47,10 @@ function growFloatArray(source: Float32Array, length: number): Float32Array {
  *  - 朝向支持随机 3D 翻滚与“局部 +Y 对齐速度”；
  *  - 渲染数据写入 `InstanceBuffer`（mat4 + rgba），由 `InstanceBinding` 走实例化/阴影管线。
  *
- * 限制：仅 LOCAL 空间；仅 FIXED 包围体。
+ * 限制：仅 LOCAL 空间；仅 FIXED 包围体；不支持图集（`atlas` 会被忽略并告警）；
+ * 不支持的显式配置由 {@link warnUnsupportedParticleConfig} 在构造时告警，
+ * 能力矩阵见 `getParticleBackendCapabilities()`。支持 `timeScale`、`manualStep()` 与
+ * `sampleLiveParticles()` 快照。
  * @group 粒子
  */
 export class ParticleMeshEmitter {
@@ -65,6 +73,8 @@ export class ParticleMeshEmitter {
     private readonly _directionUp = new Vector3();
     private readonly _tmpPosition = new Vector3();
     private readonly _tmpDirection = new Vector3();
+    private readonly _tmpForceAcceleration = new Vector3();
+    private readonly _tmpColor = new Color4();
     private readonly _tmpAxis = new Vector3();
     private readonly _upAxis = new Vector3(0, 1, 0);
     private readonly _tmpPos = new Vector3();
@@ -94,6 +104,7 @@ export class ParticleMeshEmitter {
     private _emitTime = 0;
     private _accumulator = 0;
     private _emitAccumulator = 0;
+    private _timeScale = 1;
     private _paused = false;
     private _emitting = true;
     private _destroyed = false;
@@ -108,13 +119,16 @@ export class ParticleMeshEmitter {
         config: Partial<ParticleEmitterConfig> = {},
         sizeRadiusFactor: number = 1
     ) {
+        warnUnsupportedParticleConfig(PARTICLE_BACKEND.CPU_MESH, config, 'ParticleMeshEmitter');
         this.instanceBuffer = instanceBuffer;
         this._config = resolveParticleEmitterConfig({
             ...config,
             simulationSpace: PARTICLE_SIMULATION_SPACE.LOCAL,
             boundsMode: PARTICLE_BOUNDS_MODE.FIXED,
+            billboardMode: PARTICLE_BILLBOARD_MODE.SCREEN,
+            sortMode: PARTICLE_SORT_MODE.NONE,
         });
-        this._random = createRandom(this._config.seed);
+        this._random = createParticleRandom(this._config.seed);
         this._sizeRadiusFactor = Math.max(0.0001, sizeRadiusFactor);
         this._capacity = instanceBuffer.capacity;
         this._allocate(this._capacity);
@@ -154,6 +168,22 @@ export class ParticleMeshEmitter {
     /** 是否已暂停。 */
     public get isPaused(): boolean {
         return this._paused;
+    }
+
+    /**
+     * 模拟时间缩放系数。
+     *
+     * @remarks
+     * 默认 `1`；`0` 表示冻结模拟；非有限值保留当前值；负数钳制为 `0`。
+     * `manualStep()` 同样应用该缩放，`prewarm()` 不受影响。
+     */
+    public get timeScale(): number {
+        return this._timeScale;
+    }
+
+    public set timeScale(value: number) {
+        if (!Number.isFinite(value)) return;
+        this._timeScale = Math.max(0, value);
     }
 
     /** 剔除用包围球（本地空间 / 固定基准）。 */
@@ -242,7 +272,7 @@ export class ParticleMeshEmitter {
      *
      * @remarks
      * 固定步长 + 单帧子步上限，掉帧时不会追帧爆炸；发射停止后仍继续推进已有粒子直至消亡。
-     * @param delta 本帧时间步（秒）
+     * @param delta 本帧时间步（秒），会乘以 `timeScale` 并受 `maxDelta` 限制
      */
     public update(delta: number): void {
         if (this._destroyed) return;
@@ -254,10 +284,60 @@ export class ParticleMeshEmitter {
         if (this._paused) return;
         if (!this._emitting && this._count === 0) return;
 
-        let dt = Number.isFinite(delta) && delta > 0 ? delta : 0;
-        dt = Math.min(dt, this._config.maxDelta);
+        const dt = this._resolveStepDelta(delta);
         if (dt <= 0) return;
 
+        this._advance(dt);
+        this._pack();
+    }
+
+    /**
+     * 手动推进模拟（不依赖帧循环，适合逐帧调试 / 确定性测试）。
+     *
+     * @remarks
+     * 忽略 `paused` 状态，应用 `timeScale`，并受 `maxDelta` / `fixedStep` / `maxSubSteps` 约束；
+     * 推进后同步重写实例缓冲数据。若同时被 `ParticleSystem` 自动更新，请先暂停发射器。
+     * @param delta 推进时长（秒）
+     */
+    public manualStep(delta: number): void {
+        if (this._destroyed) return;
+        this.lastSpawned = 0;
+        this.lastRemoved = 0;
+        this.lastOverflow = 0;
+        const dt = this._resolveStepDelta(delta);
+        if (dt <= 0) return;
+        this._advance(dt);
+        this._pack();
+    }
+
+    /**
+     * 拷贝当前存活粒子的状态快照。
+     *
+     * @remarks
+     * 返回数组均为独立拷贝；`rotations` 为空数组，`quaternions` 为 `4 * count`。
+     * 仅 CPU 网格粒子后端提供。
+     * @returns 活跃粒子快照
+     */
+    public sampleLiveParticles(): ParticleLiveData {
+        const count = this._count;
+        return {
+            count,
+            positions: this._positions.slice(0, count * 3),
+            velocities: this._velocities.slice(0, count * 3),
+            ages: this._age.slice(0, count),
+            lifetimes: this._life.slice(0, count),
+            rotations: new Float32Array(0),
+            quaternions: this._quats.slice(0, count * 4),
+        };
+    }
+
+    private _resolveStepDelta(delta: number): number {
+        let dt = Number.isFinite(delta) && delta > 0 ? delta : 0;
+        dt *= this._timeScale;
+        return Math.min(dt, this._config.maxDelta);
+    }
+
+    private _advance(dt: number): void {
         const step = this._config.fixedStep;
         if (step > 0) {
             this._accumulator += dt;
@@ -271,8 +351,6 @@ export class ParticleMeshEmitter {
         } else {
             this._step(dt);
         }
-
-        this._pack();
     }
 
     /** 按容量分配全部 CPU 后备数组。 */
@@ -315,15 +393,11 @@ export class ParticleMeshEmitter {
 
     /** 由发射主方向构建正交基（right / up），用于锥形采样。 */
     private _prepareDirectionBasis(): void {
-        const dir = this._direction;
-        const fallbackUp = Math.abs(dir.y) > 0.99 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0);
-        Algebra.Cross(dir, fallbackUp, this._directionRight);
-        if (Algebra.LengthSq(this._directionRight) < EPSILON) {
-            Algebra.Set3(this._directionRight, 1, 0, 0);
-        }
-        Algebra.Normalize(this._directionRight, this._directionRight);
-        Algebra.Cross(this._directionRight, dir, this._directionUp);
-        Algebra.Normalize(this._directionUp, this._directionUp);
+        prepareParticleDirectionBasis(
+            this._direction,
+            this._directionRight,
+            this._directionUp
+        );
     }
 
     /** 重算固定包围体（形状范围 + 速度×寿命 + 尺寸，按 sizeRadiusFactor 换算）。 */
@@ -372,16 +446,42 @@ export class ParticleMeshEmitter {
             this._age[i] = age;
 
             const p = i * 3;
+            const px = this._positions[p];
+            const py = this._positions[p + 1];
+            const pz = this._positions[p + 2];
+            let ax = this._gravity.x;
+            let ay = this._gravity.y;
+            let az = this._gravity.z;
+            if (cfg.forces.length > 0) {
+                computeParticleForcesAcceleration(
+                    cfg.forces, px, py, pz, this._tmpForceAcceleration
+                );
+                ax += this._tmpForceAcceleration.x;
+                ay += this._tmpForceAcceleration.y;
+                az += this._tmpForceAcceleration.z;
+            }
             const damp = 1 / (1 + cfg.drag * dt);
-            const vx = (this._velocities[p] + this._gravity.x * dt) * damp;
-            const vy = (this._velocities[p + 1] + this._gravity.y * dt) * damp;
-            const vz = (this._velocities[p + 2] + this._gravity.z * dt) * damp;
+            const vx = (this._velocities[p] + ax * dt) * damp;
+            const vy = (this._velocities[p + 1] + ay * dt) * damp;
+            const vz = (this._velocities[p + 2] + az * dt) * damp;
             this._velocities[p] = vx;
             this._velocities[p + 1] = vy;
             this._velocities[p + 2] = vz;
-            this._positions[p] += vx * dt;
-            this._positions[p + 1] += vy * dt;
-            this._positions[p + 2] += vz * dt;
+            this._positions[p] = px + vx * dt;
+            this._positions[p + 1] = py + vy * dt;
+            this._positions[p + 2] = pz + vz * dt;
+            if ((cfg.floorCollision || cfg.killBounds)
+                && resolveParticleCollision(
+                    this._positions,
+                    this._velocities,
+                    i,
+                    cfg.floorCollision,
+                    cfg.killBounds
+                )) {
+                this._removeAt(i);
+                this.lastRemoved++;
+                continue;
+            }
 
             this._integrateRotation(i, dt);
             i++;
@@ -514,68 +614,39 @@ export class ParticleMeshEmitter {
         this._endColors[c + 3] = cfg.endColor.a;
     }
 
-    /** 在 `[min, max)` 内取随机数（`max <= min` 时返回 `min`）。 */
+    /** 在 `[min, max)` 内取随机数（`max <= min` 时返回 `min` 且不消耗随机数）。 */
     private _randomRange(min: number, max: number): number {
-        if (!(max > min)) return min;
-        return min + (max - min) * this._random();
+        return randomParticleRange(this._random, min, max);
     }
 
     /** 均匀采样单位球面上的随机方向。 */
     private _randomUnitVector(out: Vector3): void {
-        const z = this._random() * 2 - 1;
-        const phi = this._random() * Math.PI * 2;
-        const r = Math.sqrt(Math.max(0, 1 - z * z));
-        Algebra.Set3(out, r * Math.cos(phi), z, r * Math.sin(phi));
+        randomParticleUnitVector(this._random, out);
     }
 
     /** 按发射形状（球 / 盒 / 点）采样一个本地位移。 */
     private _sampleShapePosition(out: Vector3): void {
         const cfg = this._config;
-
-        if (cfg.shape === PARTICLE_EMITTER_SHAPE.SPHERE) {
-            const u = this._random() * 2 - 1;
-            const phi = this._random() * Math.PI * 2;
-            const r = cfg.shapeRadius * Math.cbrt(this._random());
-            const s = Math.sqrt(Math.max(0, 1 - u * u));
-            Algebra.Set3(out, r * s * Math.cos(phi), r * u, r * s * Math.sin(phi));
-            return;
-        }
-
-        if (cfg.shape === PARTICLE_EMITTER_SHAPE.BOX) {
-            const hx = cfg.shapeSize.x * 0.5;
-            const hy = cfg.shapeSize.y * 0.5;
-            const hz = cfg.shapeSize.z * 0.5;
-            Algebra.Set3(
-                out,
-                this._randomRange(-hx, hx),
-                this._randomRange(-hy, hy),
-                this._randomRange(-hz, hz)
-            );
-            return;
-        }
-
-        Algebra.Set3(out, 0, 0, 0);
+        sampleParticleShapePosition(
+            cfg.shape,
+            cfg.shapeRadius,
+            cfg.shapeSize,
+            this._random,
+            out,
+            { innerRadius: cfg.shapeInnerRadius, height: cfg.shapeHeight }
+        );
     }
 
     /** 在主方向周围的球冠内均匀采样（spread 为半角）。 */
     private _randomConeDirection(out: Vector3): void {
-        const spread = this._config.spread;
-        if (spread <= 0) {
-            Algebra.Copy(this._direction, out);
-            return;
-        }
-
-        const cosMax = Math.cos(Math.min(spread, Math.PI));
-        const cosTheta = 1 - this._random() * (1 - cosMax);
-        const sinTheta = Math.sqrt(Math.max(0, 1 - cosTheta * cosTheta));
-        const phi = this._random() * Math.PI * 2;
-        const x = Math.cos(phi) * sinTheta;
-        const y = Math.sin(phi) * sinTheta;
-
-        out.elements[0] = this._direction.x * cosTheta + this._directionRight.x * x + this._directionUp.x * y;
-        out.elements[1] = this._direction.y * cosTheta + this._directionRight.y * x + this._directionUp.y * y;
-        out.elements[2] = this._direction.z * cosTheta + this._directionRight.z * x + this._directionUp.z * y;
-        Algebra.Normalize(out, out);
+        sampleParticleConeDirection(
+            this._direction,
+            this._directionRight,
+            this._directionUp,
+            this._config.spread,
+            this._random,
+            out
+        );
     }
 
     /** 用末尾元素覆盖被移除元素（swap-remove，保持 `[0, count)` 连续）。 */
@@ -635,9 +706,17 @@ export class ParticleMeshEmitter {
             matrices.set(this._matrix.elements, i * 16);
 
             const c = i * 4;
-            for (let k = 0; k < 4; k++) {
-                const start = this._startColors[c + k];
-                colors[c + k] = start + (this._endColors[c + k] - start) * colorT;
+            if (cfg.colorStops) {
+                evaluateParticleColorStops(cfg.colorStops, colorT, this._tmpColor);
+                colors[c] = this._tmpColor.r;
+                colors[c + 1] = this._tmpColor.g;
+                colors[c + 2] = this._tmpColor.b;
+                colors[c + 3] = this._tmpColor.a;
+            } else {
+                for (let k = 0; k < 4; k++) {
+                    const start = this._startColors[c + k];
+                    colors[c + k] = start + (this._endColors[c + k] - start) * colorT;
+                }
             }
         }
 

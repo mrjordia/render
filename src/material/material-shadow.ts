@@ -57,7 +57,7 @@ export interface ShaderMaterialShadowConfig {
      * 省略时管线无片元阶段（仅写深度）。
      */
     readonly fragmentShader?: string;
-    /** 额外阴影 shader define（存在性开关，仅支持 `#ifdef` 集合语义）。 */
+    /** 额外阴影 shader define（存在性开关，支持 `#ifdef` / `#ifndef` 集合语义，不支持带值宏）。 */
     readonly defines?: readonly string[];
 }
 

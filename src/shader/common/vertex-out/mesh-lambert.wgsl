@@ -12,4 +12,7 @@ struct VertexOutMeshLambert {
 #ifdef USE_VERTEX_COLOR
     @location(5) vertexColor: vec4f,
 #endif
+#ifdef USE_UV2
+    @location(6) uv2: vec2f,
+#endif
 }

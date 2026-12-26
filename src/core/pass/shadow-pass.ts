@@ -23,6 +23,7 @@ import {
 import { RenderPass } from "./render-pass";
 import { DirectionalLightComponent } from "../../light/directional-light-component";
 import { PointLightComponent } from "../../light/point-light-component";
+import { SpotLightComponent } from "../../light/spot-light-component";
 import { Matrix44 } from "../../math/matrix44";
 import * as Algebra from "../../math/algebra";
 import { GraphicComponent } from "../../graphic/graphic-component";
@@ -98,10 +99,13 @@ function resolveShadowLights(lightSystem: LightSystem): AbstractLightComponent[]
 }
 
 /**
- * 阴影 Pass：为投射阴影的灯光渲染阴影贴图（方向光级联 / 点光 cube）。
+ * 阴影 Pass：为投射阴影的灯光渲染阴影贴图（方向光级联 / 点光 cube / 聚光灯透视）。
  *
  * @remarks
  * 早于几何 Pass 执行；阴影任务按视口隔离，避免多视口重复编译 / 覆盖阴影图。
+ *
+ * 阴影投射使用双面渲染（`cullMode = none`，深度测试保留最近表面）：若只渲染背面，
+ * 遮挡体与接收面接触处的存储深度余量趋近于 0，微小的 bias / 法线偏移就会导致接触阴影漏光（peter-panning）。
  *
  * 支持材质自定义阴影覆盖（`AbstractMaterial.getShadowShaderSource` / `ShaderMaterial.shadow`）：
  * 自定义阴影管线按材质阴影签名 + 几何顶点布局签名 + define 组合缓存，复用既有阴影绑定组
@@ -211,7 +215,7 @@ export class ShadowPass extends RenderPass {
                 ]
             },
             fragment: undefined,
-            primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.FRONT },
+            primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.NONE },
             depthStencil: {
                 depthWriteEnabled: true,
                 depthCompare: DEPTH_COMPARE_MODE.LESS,
@@ -262,7 +266,7 @@ export class ShadowPass extends RenderPass {
                     module: mod, entryPoint: ENTRY_POINT.VERTEX, buffers
                 },
                 fragment: undefined,
-                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.FRONT },
+                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.NONE },
                 depthStencil: {
                     depthWriteEnabled: true,
                     depthCompare: DEPTH_COMPARE_MODE.LESS,
@@ -324,7 +328,7 @@ export class ShadowPass extends RenderPass {
                     module: mod, entryPoint: ENTRY_POINT.VERTEX, buffers
                 },
                 fragment: undefined,
-                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.FRONT },
+                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.NONE },
                 depthStencil: {
                     depthWriteEnabled: true,
                     depthCompare: DEPTH_COMPARE_MODE.LESS,
@@ -452,7 +456,7 @@ export class ShadowPass extends RenderPass {
                 fragment: source.fragmentShader !== undefined
                     ? { module, entryPoint: ENTRY_POINT.FRAGMENT, targets: [] }
                     : undefined,
-                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.FRONT },
+                primitive: { topology: TOPOLOGY.TRIANGLE_LIST, cullMode: CULL_MODE.NONE },
                 depthStencil: {
                     depthWriteEnabled: true,
                     depthCompare: DEPTH_COMPARE_MODE.LESS,
@@ -506,6 +510,7 @@ export class ShadowPass extends RenderPass {
     private _mvp = new Matrix44();
     private _lightPos = new Vector3();
     private _lightTarget = new Vector3();
+    private _lightDirection = new Vector3();
     private _faceDirections = [RIGHT, LEFT, UP, DOWN, FRONT, BACK];
     private _faceUps = [DOWN, DOWN, FRONT, BACK, DOWN, DOWN];
     private _shadowViewProjects: Matrix44[] = [];
@@ -546,6 +551,8 @@ export class ShadowPass extends RenderPass {
                 estimatedLayers += (shadowLight as DirectionalLightComponent).cascadeCount;
             } else if (shadowLight.lightType === LIGHT_TYPE.POINT) {
                 estimatedLayers += MAX_SHADOW_CUBE_FACES;
+            } else if (shadowLight.lightType === LIGHT_TYPE.SPOT) {
+                estimatedLayers += 1;
             }
         }
         lightSystem.ensureShadowLayers(estimatedLayers);
@@ -594,7 +601,15 @@ export class ShadowPass extends RenderPass {
 
                             const layerIndex = nextLayer++;
                             const internalSplits = splitDistances.slice(1, effectiveCascadeCount);
-                            lightSystem.addShadowEntity(shadowViewProj, dirLight.shadowBias, dirLight, effectiveCascadeCount, internalSplits);
+                            const texelWorldSize = (orthoParam.maxX - orthoParam.minX) / lightSystem.shadowMapSize;
+                            lightSystem.addShadowEntity(
+                                shadowViewProj,
+                                dirLight.shadowBias,
+                                dirLight,
+                                effectiveCascadeCount,
+                                internalSplits,
+                                texelWorldSize
+                            );
 
                             const shadowTask = this.compileShadowCasterTask(lightSystem, light, layerIndex, shadowViewProj, casters, viewport.id);
                             ShadowTaskCollector.add(shadowTask);
@@ -606,11 +621,11 @@ export class ShadowPass extends RenderPass {
                         if (nextLayer + MAX_SHADOW_CUBE_FACES > MAX_SHADOW_TEXTURE_LAYERS) continue;
 
                         const pointLight = light as PointLightComponent;
-                        const lightPos = pointLight.entity!.transformComponent.position;
+                        const lightPos = pointLight.getWorldPosition(this._lightPos);
                         const faceDirections = this._faceDirections;
                         const faceUps = this._faceUps;
 
-                        const casters = this.filterCastersByPointLightRange(allCasters, lightPos, pointLight.range);
+                        const casters = this.filterCastersByLightRange(allCasters, lightPos, pointLight.range);
                         if (casters.length === 0) continue;
 
                         for (let faceIndex = 0; faceIndex < MAX_SHADOW_CUBE_FACES; faceIndex++) {
@@ -632,6 +647,48 @@ export class ShadowPass extends RenderPass {
                             const shadowTask = this.compileShadowCasterTask(lightSystem, pointLight, layerIndex, shadowViewProj, casters, viewport.id);
                             ShadowTaskCollector.add(shadowTask);
                         }
+                    }
+                    break;
+                case LIGHT_TYPE.SPOT:
+                    {
+                        if (nextLayer + 1 > MAX_SHADOW_TEXTURE_LAYERS) continue;
+
+                        const spotLight = light as SpotLightComponent;
+                        const lightPos = spotLight.getWorldPosition(this._lightPos);
+                        const direction = spotLight.getWorldDirection(this._lightDirection);
+                        const casters = this.filterCastersByLightRange(allCasters, lightPos, spotLight.range);
+                        if (casters.length === 0) continue;
+
+                        const lightView = this._lightView;
+                        const target = Algebra.Add(lightPos, direction, this._lightTarget);
+                        const up = Math.abs(direction.y) > 0.999 ? FRONT : UP;
+                        Algebra.LookAtMat44(lightPos, target, up, lightView);
+
+                        const lightProj = this._lightProj;
+                        // 聚光灯透视深度范围大（默认 range 12）时，固定 near=0.05 会把深度精度压在远平面附近，
+                        // 导致 shadowBias 吃掉大部分阴影；按最近投射者收紧 near 平面。
+                        const casterBounds = this.computeLightSpaceBounds(casters, lightView);
+                        let near = 0.05;
+                        if (casterBounds) {
+                            const depthPadding = Math.max((casterBounds.maxZ - casterBounds.minZ) * 0.05, 0.05);
+                            const nearest = -casterBounds.maxZ - depthPadding;
+                            if (Number.isFinite(nearest) && nearest > near) {
+                                near = nearest;
+                            }
+                        }
+                        const far = Math.max(spotLight.range, near + 0.01);
+                        const outerAngle = spotLight.effectiveOuterAngle;
+                        const fov = Math.min(outerAngle * 2, Math.PI - 1e-3);
+                        Algebra.MakePerspective(fov, 1, near, far, lightProj);
+                        this._shadowViewProjects[shadowViewProjIndex] = this._shadowViewProjects[shadowViewProjIndex] ?? new Matrix44();
+                        const shadowViewProj = this._shadowViewProjects[shadowViewProjIndex++];
+                        Algebra.MultiplyMat44(lightProj, lightView, shadowViewProj);
+
+                        const layerIndex = nextLayer++;
+                        lightSystem.addShadowEntity(shadowViewProj, spotLight.shadowBias, spotLight);
+
+                        const shadowTask = this.compileShadowCasterTask(lightSystem, spotLight, layerIndex, shadowViewProj, casters, viewport.id);
+                        ShadowTaskCollector.add(shadowTask);
                     }
                     break;
             }
@@ -944,7 +1001,7 @@ export class ShadowPass extends RenderPass {
         return item;
     }
 
-    private filterCastersByPointLightRange(allCasters: GraphicComponent[], lightPos: Vector3, range: number): GraphicComponent[] {
+    private filterCastersByLightRange(allCasters: GraphicComponent[], lightPos: Vector3, range: number): GraphicComponent[] {
         const out: GraphicComponent[] = [];
         const rangeSq = range * range;
 

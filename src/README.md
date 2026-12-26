@@ -1,86 +1,48 @@
-**@fubojiao/render API文档**
+# luli.js（WebGPU 渲染库）
 
-# @fubojiao/render（WebGPU 渲染库）
-
-`@fubojiao/render` 是一个基于 **原生 WebGPU** 的实时渲染引擎，采用
-**ECS（Entity / Component / System）** 架构，覆盖几何、PBR 材质、光照与阴影、动画、
-粒子、GPGPU、后处理与资产管理，并内置 HDR 颜色管理与帧图（Frame Graph）调度。
+`luli.js` 是一个基于 **原生 WebGPU** 的实时渲染引擎，采用 **ECS（Entity / Component / System）** 架构，覆盖几何、PBR 材质、光照与阴影、动画、粒子、GPGPU、后处理与资产管理，并内置 HDR 颜色管理与帧图（Frame Graph）调度。
 
 > 运行环境需支持 WebGPU（`navigator.gpu`）。
 > 本引擎尚处于早期阶段，请谨慎用于正式项目。
-
-> **变更说明**：本项目原名 `luli.js`（npm 包名 `@mrjordia/luli.js`），现已更名为 `@fubojiao/render`。
-> 旧包名、全局变量 `luli` 及 GitHub 仓库地址均已变更，请将导入路径更新为 `@fubojiao/render`
-> （CDN 全局变量为 `window.render`，仓库地址为 `https://github.com/mrjordia/render`）。
 
 ## 特性概览
 
 - **ECS 架构**：`Scene` → `Entity` → `Component`，系统（System）按优先级驱动更新与渲染。
 - **渲染管线**：多视口（Viewport）、HDR 场景目标、MSAA、深度/模板、多视口共享场景目标。
-- **相机层**：32 位 `layerMask` 按相机过滤几何、阴影与拾取；支持 `Entity.layer` 快捷设置、
-  Entity 继承与组件级覆盖，并提供 `CULLED_BY_LAYER` 统计。
+- **相机层**：32 位 `layerMask` 按相机过滤几何、阴影与拾取；支持 `Entity.layer` 快捷设置、Entity 继承与组件级覆盖，并提供 `CULLED_BY_LAYER` 统计。
 - **颜色管理**：sRGB / 线性空间、HDR（`rgba16float`）、色调映射、`OutputPass` 统一输出。
-- **PBR 材质**：metalness-roughness、法线 / AO / 金属粗糙度 / lightmap，支持 IBL。
+- **PBR 材质**：metalness-roughness、法线 / AO / 金属粗糙度 / emissive / lightmap，支持 alpha cutout（`alphaTest`）、`normalScale`、`occlusionStrength`、IBL、`ShaderMaterial` 与 `MaterialExtension`。
+- **纹理采样与 UV 变换**：纹理按 filter / wrap / mip / anisotropy 共享采样器，支持任意尺寸（NPOT / 奇数尺寸）完整 mip 生成；内置材质支持按贴图槽配置 UV 变换与 UV0/UV1 选择，glTF 支持 sampler、`TEXCOORD_1` 与 `KHR_texture_transform`。
 - **IBL 环境**：等距柱状 HDR → cube、PMREM 预过滤、SH9 漫反射、BRDF LUT。
-- **光照与阴影**：环境光 / 平行光 / 点光 / 聚光；级联阴影（CSM）与点光 cube 阴影。
-- **几何体**：基础体（Box/Sphere/Plane/Cylinder/Cone/Torus/Capsule/Circle）、线、点、
-  glTF 网格、蒙皮网格、实例化、LOD。
-- **单网格多材质**：索引几何体通过 `GeometrySubMesh` 声明子网格区间，组件材质数组按 `materialIndex`
-  映射；主渲染、阴影、拾取以及实例化 / LOD / `passMaterials` 全链路兼容。
+- **动态反射**：`ReflectionProbeComponent` 动态立方体反射探针，6 面离线捕获 + 完整 mip 链，可捕获天空 / 环境；支持 `manual` / `interval` / `every-frame` 更新、帧级探针预算与多视口去重、设备恢复自动重捕；`MeshStandardMaterial.reflectionTexture` 借用探针纹理并自动同步绑定与 mip。
+- **光照与阴影**：环境光 / 平行光 / 点光 / 聚光；支持级联阴影（CSM）、点光 cube 阴影与聚光单层透视阴影，支持阴影法线偏移（`shadowNormalBias`）；点光 / 聚光位置取实体世界坐标。
+- **几何体**：基础体（Box/Sphere/Plane/Cylinder/Cone/Torus/Capsule/Circle）、线、点、glTF 网格、蒙皮网格、实例化、LOD。
 - **动画**：骨骼/蒙皮、动画通道、混合树、状态图、过渡（cross-fade）、IK、morph。
 - **粒子**：billboard（CPU）、网格粒子（实例化）、GPU 粒子（compute 固定池）。
 - **GPGPU**：compute 分发、ping-pong 双缓冲、间接 dispatch、回读与计时。
-- **后处理 / 帧图**：Frame Graph 编译（裁剪 / 排序 / 别名 / 生命周期），Bloom、SSAO、
-  FXAA、颜色分级等可组合效果链。
-- **资产系统**：`AssetStore`（引用计数 / 空闲回收 / 重试 / 取消）、`AssetScope`、
-  各类 Loader（glTF / HDR / 图片 / 视频 / 音频 / JSON / 文本 / 二进制）。
-- **其他**：雾、裁剪平面 / 封口、空间索引（八叉树）、射线检测（`core/raycast`）、统计（`Stats`）、音频播放。
-- **扩展点**：生命周期钩子（`Viewport.addHook` / `Engine.addHook`）；`UPDATE` 相位与系统同轴合并派发，
-  另提供帧首 / 帧尾与绘制录制前后等相位。
+- **后处理 / 帧图**：Frame Graph 编译（裁剪 / 排序 / 别名 / 生命周期），Bloom、SSAO、FXAA、颜色分级等可组合效果链。
+- **资产系统**：`AssetStore`（引用计数 / 空闲回收 / 重试 / 取消）、`AssetScope`、各类 Loader（glTF / HDR / 图片 / 视频 / 音频 / JSON / 文本 / 二进制）；glTF 支持可选的 Meshopt 解码器注入（`EXT_meshopt_compression`），核心不内置 WASM 依赖。
+- **音频**：`AudioSystem` 统一管理 `AudioContext` 生命周期 / 解锁策略与 `Engine` 启停 / 页面隐藏联动；支持主总线 + 命名 `AudioBus` 混音、解码 / 流式播放状态机、程序化音频合成（波形 / 扫频 / 白噪声 / ADSR）、ECS `AudioSourceComponent` / `AudioListenerComponent` 3D 空间音频、voice 并发预算 / 抢占与统计、`when` 定时 / 循环区间 / 交叉淡变、可选 `AudioAnalyser` 频谱查询。
+- **其他**：雾、裁剪平面 / 封口、空间索引（八叉树）、射线检测（`core/raycast`）、统计（`Stats`）。
+- **扩展点**：生命周期钩子（`Viewport.addHook` / `Engine.addHook`）；`UPDATE` 相位与系统同轴合并派发，另提供帧首 / 帧尾与绘制录制前后等相位。
 
 ## 安装
 
 ```bash
-npm i @fubojiao/render
+npm install luli.js
 ```
 
-### 导入方式
-
-```ts
-// 根入口（支持 tree-shaking）
-import { Engine, Scene } from '@fubojiao/render';
-
-// 按需子路径导入
-import { Vector3, Matrix44 } from '@fubojiao/render/modules/math';
-import { Component } from '@fubojiao/render/modules/core';
-
-// 单文件 bundle（ESM / CJS）
-import { Engine } from '@fubojiao/render/bundle';
-const { Engine } = require('@fubojiao/render/bundle');
-```
-
-### CDN
-
-`dist/bundle/render.global.js` 提供全局变量 `render`：
-
-```html
-<script src="https://unpkg.com/@fubojiao/render"></script>
-<script type="module">
-  const { Engine } = window.render;
-  // ...
-</script>
-```
-
+源码目录与开发说明见仓库 `docs/_media/CONTRIBUTING.md`。
 
 ## 架构概览
 
-```
+```text
 Engine ── 管理 GPU 设备 / 适配器与多视口
   └─ Viewport ── 「场景 + 相机 + 渲染区域」的渲染单元
        ├─ Scene ── 实体树 + 全局配置（雾 / 环境 / 天空盒）
-       │    └─ Entity ── TransformComponent + 若干 Component（最多一个 GraphicComponent）
-       ├─ Systems（Transform / Camera / Light / Animation / Attachment / Particle / Gpgpu / Render…）
-       └─ Passes（Clear → Gpgpu → ParticleCompute → Shadow → Skybox → Geometry → PostProcess → Output）
+       │    └─ Entity ── TransformComponent + 若干 Component
+       ├─ Systems（Transform / Camera / Light / Animation / Attachment / Particle / Gpgpu / AudioSource / Render…）
+       └─ Passes（Clear → Gpgpu → ParticleCompute → Shadow → Skybox → Reflection → Geometry → PostProcess → Output）
             └─ Frame Graph（声明 → 编译：裁剪 / 排序 / 别名 / 生命周期 → 执行）
 ```
 
@@ -96,7 +58,7 @@ import {
   PerspectiveCameraComponent,
   BoxGeometry, MeshBasicMaterial, MeshComponent,
   Color3,
-} from '@fubojiao/render';
+} from 'luli.js';
 
 const canvas = document.querySelector('canvas')!;
 
@@ -129,40 +91,24 @@ engine.addViewport({
 engine.start();
 ```
 
-> 渲染循环由引擎通过 `requestAnimationFrame` 驱动；`engine.stop()` 暂停，`engine.destroy()`
-> 释放全部 GPU 资源。设备丢失会自动重建并恢复视口。
-
-## 核心概念
-
-- **Engine**：单例入口，负责 `GPUAdapter/GPUDevice`、颜色管理解析、视口管理与每帧驱动。
-- **Scene / Entity / Component**：`Entity` 自带 `TransformComponent`，可挂载多种组件（每种类型一个）；
-  每个实体最多承载一个 `GraphicComponent`，多图形通过父子实体组合；组件按 `COMPONENT_TYPE` 检索，
-  系统按优先级更新。
-- **Viewport**：一个「场景 + 相机 + 渲染区域」，拥有独立系统集合与 Pass 列表，可离屏渲染、后处理、
-  射线拾取（门面转发到 `scene.raycaster`），并支持多视口共享 HDR 场景目标。
-- **相机层**：`GraphicComponent.layerMask` / `Entity.layerMask` 描述对象层，
-  `AbstractCameraComponent.layerMask` 描述相机可见层；主几何、阴影与拾取共用同一套位掩码语义。
-- **生命周期钩子**：`Viewport.addHook` / `Engine.addHook` 在帧首、更新、渲染前后等相位插入逻辑。
-- **材质 / 几何**：材质声明管线状态与贴图；几何提供顶点/索引与包围体，并可通过 `subMeshes` 划分材质区间；
-  `MeshComponent` 组合两者，第二参数支持单材质或材质数组。
-- **资产**：通过 `AssetStore` 加载与缓存（引用计数 / 空闲回收 / 重试 / 取消），glTF/HDR/图片/视频/
-  音频等由对应 Loader 处理。
-- **动画**：`AnimationComponent` 播放 / 混合 / 过渡，驱动 `TransformComponent` 与骨骼；`AnimationScheduler`
-  统一时间缩放、暂停与按场景去重。
-- **粒子与 GPGPU**：粒子模拟产出实例数据；GPGPU 以 compute 驱动通用并行计算并可回读结果。
-- **颜色管理与后处理**：材质按颜色空间解码，`OutputPass` 统一 tone map / 编
+> 渲染循环由引擎通过 `requestAnimationFrame` 驱动；`engine.stop()` 暂停，`engine.destroy()` 释放全部 GPU 资源。设备丢失会自动重建并恢复视口。
 
 ## 文档导航
 
-| 文档 | 内容 |
+| 文档（`docs/_media/`） | 内容 |
 |---|---|
-| [API 文档](https://github.com/mrjordia/render/blob/main/doc/modules.md) | TypeDoc 生成的类 / 接口 / 函数参考 |
-
+| `camera-layers.md` | `layerMask` 语义、Entity / 组件覆盖、阴影与拾取 |
+| `raycast.md` | 拾取门面、命中记录、空间索引、自定义相交器 |
+| `hooks.md` | 相位、去重、统计、失败策略、设备恢复 |
+| `audio.md` | 音频系统：上下文 / 解锁、总线混音、播放句柄、3D 空间音频、voice 预算、程序化音频、调度与可选分析器 |
+| `dynamic-reflection.md` | 动态立方体反射探针：组件、更新策略、预算与统计、颜色语义、设备恢复 |
+| `gltf-extensions.md` | NPOT mip、glTF TEXCOORD_1 / 材质 UV set、Meshopt 可选注入 |
+| `MIGRATION.md` | 破坏性 API 迁移 |
+| `CHANGELOG.md` | 版本历史与新功能 |
+| `CONTRIBUTING.md` | 目录结构、开发命令、TypeDoc 约定 |
 
 ## 说明
 
-- 本库为框架内部渲染实现，通过根 `index.ts` 聚合导出；请优先使用高层入口（`Engine` / `Scene` /
-  组件 / 材质 / 几何 / `AssetStore`），避免直接依赖底层私有模块。
+- 本库为框架内部渲染实现，通过根 `index.ts` 聚合导出；请优先使用高层入口（`Engine` / `Scene` / 组件 / 材质 / 几何 / `AssetStore`），避免直接依赖底层私有模块。
 - WGSL 着色器源码位于 `shader/**`，不参与 TypeDoc 文档生成。
-
-***
+- 测试脚本统一放在 `custom-lib/render/__tests__`，通过 `npm run test:render` 自动发现并运行 `*.spec.ts`。

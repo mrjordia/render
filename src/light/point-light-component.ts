@@ -1,4 +1,5 @@
 import { LIGHT_TYPE } from '../constant';
+import { Vector3 } from '../math/vector3';
 import { AbstractLightComponent, AbstractLightComponentConfig } from './abstract-light-component';
 
 /**
@@ -12,10 +13,14 @@ export interface PointLightComponentConfig extends AbstractLightComponentConfig 
 
 /**
  * 点光源组件（全向，按 `range` 做距离衰减）。
+ *
+ * @remarks
+ * 光源位置取挂载实体的世界坐标（要求本帧 `TransformSystem` 已更新世界矩阵）。
  * @group 灯光
  */
 export class PointLightComponent extends AbstractLightComponent {
     public lightType: LIGHT_TYPE = LIGHT_TYPE.POINT;
+    private readonly _worldPosition = new Vector3();
 
     constructor(config: Partial<PointLightComponentConfig> = {}) {
         super({
@@ -38,7 +43,7 @@ export class PointLightComponent extends AbstractLightComponent {
         this.writeColor(out, offset, linearizeColor);
         out[offset + 3] = this._intensityInternal;
 
-        const pos = this.entity!.transformComponent.position;
+        const pos = this.getWorldPosition(this._worldPosition);
         out[offset + 4] = pos.x;
         out[offset + 5] = pos.y;
         out[offset + 6] = pos.z;

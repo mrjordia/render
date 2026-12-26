@@ -1,7 +1,7 @@
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
 import { GPUTexturePool } from "../core/render/gpu-texture-pool";
 import { AbstractTexture } from "./abstract-texture";
-import { TextureCreateOptions, calcMaxMipLevel, isPowerOfTwo } from "./texture-options";
+import { TextureCreateOptions, configureMipmapGeneration } from "./texture-options";
 import { TEXTURE_FILTER_MODE, TEXTURE_FORMAT, TEXTURE_WRAP_MODE } from "../constant";
 import { COLOR_SPACE } from '../color/color-space';
 import { getGPUDevice } from '../core/gpu-device-provider';
@@ -38,18 +38,15 @@ export class VideoTexture extends AbstractTexture<VideoTextureOptions> {
     protected setDescriptor(options: VideoTextureOptions): GPUTextureDescriptor {
         const w = options.video.videoWidth || options.video.width;
         const h = options.video.videoHeight || options.video.height;
-        let mipCount = 1;
+        const mipCount = configureMipmapGeneration(this.name, w, h, options);
         let usage = GPUTextureUsage.TEXTURE_BINDING
             | GPUTextureUsage.COPY_DST
             | GPUTextureUsage.RENDER_ATTACHMENT;
 
-        const enableMip = options.generateMipmap && isPowerOfTwo(w) && isPowerOfTwo(h);
-        if (enableMip) {
-            mipCount = calcMaxMipLevel(w, h);
+        if (mipCount > 1) {
             usage |= GPUTextureUsage.STORAGE_BINDING;
-        } else {
-            options.generateMipmap = false;
         }
+        this._mipLevelCount = mipCount;
 
         return {
             size: [w, h],
@@ -95,7 +92,7 @@ export class VideoTexture extends AbstractTexture<VideoTextureOptions> {
         const opt = { ...defaultOpt, ...partialOpt };
         const tex = new VideoTexture(name, video, autoUpdate, opt);
         tex.incRef();
-        if (opt.generateMipmap) {
+        if (tex.mipLevelCount > 1) {
             tex.generateMipmap();
         }
         return tex;
@@ -110,7 +107,7 @@ export class VideoTexture extends AbstractTexture<VideoTextureOptions> {
     public recreate(): void {
         if (this.destroyed) return;
         this.texRes = this.generateTextureResource({ ...this.options });
-        if (this.options.generateMipmap) {
+        if (this.mipLevelCount > 1) {
             this.generateMipmap();
         }
         this.markRecreated();
@@ -130,7 +127,7 @@ export class VideoTexture extends AbstractTexture<VideoTextureOptions> {
         this.texRes = this.generateTextureResource({
             ...this.options
         });
-        if (this.options.generateMipmap) {
+        if (this.mipLevelCount > 1) {
             this.generateMipmap();
         }
     }

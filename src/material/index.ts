@@ -7,6 +7,7 @@ export * from './material-layout';
 export * from './material-extension';
 export * from './material-shadow';
 export * from './clip-plane';
+export * from './texture-transform';
 export * from './base-line-material';
 export * from './base-points-material';
 export * from './mesh-basic-material';

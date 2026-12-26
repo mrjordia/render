@@ -1,7 +1,7 @@
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
 import { GPUTexturePool } from "../core/render/gpu-texture-pool";
 import { AbstractTexture } from "./abstract-texture";
-import { TextureCreateOptions, calcMaxMipLevel, isPowerOfTwo } from "./texture-options";
+import { TextureCreateOptions, configureMipmapGeneration } from "./texture-options";
 import { TEXTURE_FILTER_MODE, TEXTURE_FORMAT, TEXTURE_WRAP_MODE } from "../constant";
 import { COLOR_SPACE } from '../color/color-space';
 import { getGPUDevice } from '../core/gpu-device-provider';
@@ -27,16 +27,14 @@ export class CanvasTexture extends AbstractTexture<CanvasTextureOptions> {
     }
 
     protected setDescriptor(options: CanvasTextureOptions): GPUTextureDescriptor {
-        const w = options.canvas.width;
-        const h = options.canvas.height;
-        let mipCount = 1;
+        const w = options.width || options.canvas.width;
+        const h = options.height || options.canvas.height;
+        const mipCount = configureMipmapGeneration(this.name, w, h, options);
         let usage = GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT;
-        if (options.generateMipmap && isPowerOfTwo(w) && isPowerOfTwo(h)) {
-            mipCount = calcMaxMipLevel(w, h);
+        if (mipCount > 1) {
             usage |= GPUTextureUsage.STORAGE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT;
-        } else {
-            options.generateMipmap = false;
         }
+        this._mipLevelCount = mipCount;
         return {
             size: [w, h],
             format: options.format,
@@ -54,8 +52,14 @@ export class CanvasTexture extends AbstractTexture<CanvasTextureOptions> {
 
     public resize(width: number, height: number): void {
         super.resize(width, height);
+        const nextDescriptor = this.setDescriptor(this.options);
+        Object.assign(this.descriptor, nextDescriptor);
+        GPUTexturePool.instance.release(this.texRes);
         this.texRes = GPUTexturePool.instance.get(this.descriptor);
         this._uploadCanvas(this.texRes, this.options.canvas);
+        if (this.mipLevelCount > 1) {
+            this.generateMipmap();
+        }
     }
 
     // 静态创建
@@ -80,7 +84,7 @@ export class CanvasTexture extends AbstractTexture<CanvasTextureOptions> {
         const opt = { ...defaultOpt, ...partialOpt };
         const tex = new CanvasTexture(name, canvas, opt);
         tex.incRef();
-        if (opt.generateMipmap) {
+        if (tex.mipLevelCount > 1) {
             tex.generateMipmap();
         }
         return tex;
@@ -103,6 +107,9 @@ export class CanvasTexture extends AbstractTexture<CanvasTextureOptions> {
     public recreate(): void {
         if (this.destroyed) return;
         this.texRes = this.generateTextureResource({ ...this.options });
+        if (this.mipLevelCount > 1) {
+            this.generateMipmap();
+        }
         this.markRecreated();
     }
 

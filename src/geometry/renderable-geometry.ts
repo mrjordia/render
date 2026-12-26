@@ -50,9 +50,8 @@ export interface RenderableGeometry {
     /** 是否携带每实例颜色（决定 USE_INSTANCE_COLOR 编译开关与实例布局 stride） */
     readonly hasInstanceColor: boolean;
     /**
-     *
-     * 可选：只有需要 lightmap 的几何体会提供；材质在 `hasUv2 === true` 时才生成
-     * `USE_UV2` 变体，否则 lightmap 复用第一套 UV。
+     * 是否携带第二套 UV（glTF `TEXCOORD_1` / 顶点属性 `uv2`）。
+     * 材质在 `hasUv2 === true` 时才可生成 `USE_UV2` 变体；否则相关贴图复用第一套 UV。
      */
     readonly hasUv2?: boolean;
     /** 每实例颜色的输入空间；省略按 SRGB 处理。 */

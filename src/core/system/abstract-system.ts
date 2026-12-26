@@ -23,8 +23,9 @@ export abstract class AbstractSystem implements DestroyableResource {
      * @param delta 帧间隔（秒）
      * @param entities 场景根实体
      * @param frameId 引擎帧号；用于跨 Viewport 去重，可省略
+     * @param viewport 当前驱动更新的视口（可选；供粒子排序等读取当前相机）
      */
-    public update?(delta: number, entities: Entity[], frameId?: number): void;
+    public update?(delta: number, entities: Entity[], frameId?: number, viewport?: Viewport): void;
 
     public render?(entities: Entity[], viewport?: Viewport): void;
 

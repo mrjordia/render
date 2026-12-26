@@ -6,6 +6,7 @@ export * from './uniform-arena';
 export * from './pass-controller';
 export * from './pipeline-manager';
 export * from './render-attachment-manager';
+export * from './reflection-probe-target';
 export * from './render-command';
 export * from './render-command-queue';
 export * from './render-stats';

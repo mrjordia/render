@@ -37,7 +37,9 @@ struct SkyboxOut {
 }
 
 @fragment fn fragmentMain(input: SkyboxOut) -> @location(0) vec4f {
-    let ndc = vec2f(input.uv.x * 2.0 - 1.0, 1.0 - input.uv.y * 2.0);
+    // 顶点 uv 为 (clip + 1) / 2（y 向上），与 NDC 同向：ndc.y = uv.y * 2 - 1。
+    // 若在此处再做 1 - uv.y * 2 会得到 -clipY，天空会上下翻转（探针面同样受影响）。
+    let ndc = input.uv * 2.0 - 1.0;
 
     // 逆 VP 反投影：远平面点 - 近平面点 = 视线方向（WebGPU 的 NDC z ∈ [0,1]）
     let far4 = sky.inverseViewProjection * vec4f(ndc, 1.0, 1.0);

@@ -131,6 +131,29 @@ export interface GltfBuffer extends GltfProperty {
     byteLength: number;
 }
 
+/** `EXT_meshopt_compression` 的 buffer 级 fallback 标记。 */
+export interface GltfMeshoptFallbackBufferExtension {
+    fallback?: boolean;
+}
+
+/** `EXT_meshopt_compression` 的 bufferView 扩展参数。 */
+export interface GltfMeshoptCompressionExtension {
+    /** 压缩数据所在 buffer 索引。 */
+    buffer: number;
+    /** 压缩数据在 buffer 内的字节偏移，缺省 0。 */
+    byteOffset?: number;
+    /** 压缩数据字节长度。 */
+    byteLength: number;
+    /** 单元素字节步长（解压后布局）。 */
+    byteStride: number;
+    /** 元素数量。 */
+    count: number;
+    /** 压缩模式。 */
+    mode: 'ATTRIBUTES' | 'TRIANGLES' | 'INDICES';
+    /** 解压后的重建 filter，缺省 `NONE`。 */
+    filter?: 'NONE' | 'OCTAHEDRAL' | 'QUATERNION' | 'EXPONENTIAL';
+}
+
 /** glTF 缓冲视图（buffer 中的一段连续数据）。 */
 export interface GltfBufferView extends GltfProperty {
     name?: string;
@@ -229,10 +252,27 @@ export interface GltfAnimation extends GltfProperty {
     samplers: GltfAnimationSampler[];
 }
 
+/**
+ * `KHR_texture_transform` 扩展参数。
+ * `offset` / `rotation` / `scale` 语义与扩展规范一致（先缩放、再旋转、最后平移）。
+ */
+export interface GltfTextureTransform {
+    offset?: number[];
+    rotation?: number;
+    scale?: number[];
+    texCoord?: number;
+}
+
+/** `textureInfo.extensions`（含 KHR_texture_transform）。 */
+export interface GltfTextureInfoExtensions extends GltfExtensions {
+    KHR_texture_transform?: GltfTextureTransform;
+}
+
 /** glTF 纹理引用（texture 索引 + texCoord）。 */
 export interface GltfTextureInfo extends GltfProperty {
     index: number;
     texCoord?: number;
+    extensions?: GltfTextureInfoExtensions;
 }
 
 /** glTF 法线纹理引用（带 scale）。 */

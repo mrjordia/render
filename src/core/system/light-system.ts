@@ -51,7 +51,7 @@ export interface EnvironmentBinding {
 }
 
 /**
- * 方向光级联阴影的投射实体绑定点。
+ * 阴影投射实体绑定条目（方向光级联 / 点光 cube 面 / 聚光灯单层透视）。
  * @group 系统
  */
 export interface DirShadowEntity {
@@ -61,6 +61,8 @@ export interface DirShadowEntity {
     lightRef: Nullable<AbstractLightComponent>;
     cascadeCount: number;
     cascadeSplits: number[];
+    /** 平行光正交投影的每纹素世界尺寸（点光 / 聚光为 0，shader 按深度计算）。 */
+    texelWorldSize: number;
 }
 
 /**
@@ -146,14 +148,15 @@ export class LightSystem extends AbstractSystem {
         this.rebuildShadowArrayTexture();
     }
 
-    public addShadowEntity(viewProj: Matrix44, shadowBias: number, lightRef: Nullable<AbstractLightComponent>, cascadeCount: number = 1, cascadeSplits: number[] = []): void {
+    public addShadowEntity(viewProj: Matrix44, shadowBias: number, lightRef: Nullable<AbstractLightComponent>, cascadeCount: number = 1, cascadeSplits: number[] = [], texelWorldSize: number = 0): void {
         this._dirShadowEntries.push({
             viewProj: viewProj,
             shadowBias: shadowBias,
             lightRef: lightRef,
             shadowMapSize: this.shadowMapSize,
             cascadeCount,
-            cascadeSplits: cascadeSplits.slice()
+            cascadeSplits: cascadeSplits.slice(),
+            texelWorldSize: Number.isFinite(texelWorldSize) && texelWorldSize > 0 ? texelWorldSize : 0,
         });
     }
 
@@ -485,6 +488,8 @@ export class LightSystem extends AbstractSystem {
             lightData[ofs + 19] = cascadeSplits[1];
             lightData[ofs + 20] = cascadeSplits[2];
             lightData[ofs + 21] = cascadeSplits[3];
+            // 偏移 23：阴影法线偏移（单位：阴影贴图纹素）
+            lightData[ofs + 23] = light.shadowNormalBias;
         }
 
         for (let si = 0; si < MAX_SHADOW_TEXTURE_LAYERS; si++) {
@@ -494,6 +499,7 @@ export class LightSystem extends AbstractSystem {
                 shadowData.set(entry.viewProj.elements, off);
                 shadowData[off + 16] = entry.shadowBias;
                 shadowData[off + 17] = entry.shadowMapSize;
+                shadowData[off + 18] = entry.texelWorldSize;
             } else {
                 shadowData.fill(0, off, off + this._SHADOW_STRIDE);
             }

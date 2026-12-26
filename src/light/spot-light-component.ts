@@ -2,8 +2,6 @@ import { LIGHT_TYPE } from '../constant';
 import { AbstractLightComponent, AbstractLightComponentConfig } from './abstract-light-component';
 import { Vector3 } from '../math/vector3';
 
-const WARN_PREFIX = '[SpotLightComponent]';
-
 /**
  * 聚光灯配置。
  * @group 灯光
@@ -28,14 +26,14 @@ export interface SpotLightComponentConfig extends AbstractLightComponentConfig {
  * 方向取实体世界矩阵的 **-Z 轴**（与相机 forward 约定一致），
  * 因此旋转实体即可改变照射方向，无需额外配置项。
  *
- * **v1 不支持聚光阴影**：`castShadow` 恒为 `false`，构造时传 `true` 会告警
- * （不能静默 —— 否则会变成"看起来支持但不生效"）。
+ * 支持 `castShadow`（继承基类配置）；聚光灯阴影使用单层透视深度图，由 `ShadowPass` 生成。
  * @group 灯光
  */
 export class SpotLightComponent extends AbstractLightComponent {
     public lightType: LIGHT_TYPE = LIGHT_TYPE.SPOT;
 
     private readonly _direction = new Vector3(0, -1, 0);
+    private readonly _worldPosition = new Vector3();
 
     constructor(config: Partial<SpotLightComponentConfig> = {}) {
         super({
@@ -46,14 +44,9 @@ export class SpotLightComponent extends AbstractLightComponent {
         } as SpotLightComponentConfig);
         this._intensityInternal = this._config.intensity * 3.14159;
 
-        if (config.castShadow) {
-            console.warn(`${WARN_PREFIX} v1 不支持聚光灯阴影，castShadow 已忽略`);
-        }
-    }
-
-    /** v1 不支持聚光阴影，恒为 false */
-    public get castShadow(): boolean {
-        return false;
+        const initial = this._config as SpotLightComponentConfig;
+        initial.innerAngle = clampAngle(initial.innerAngle, 1e-3);
+        initial.outerAngle = clampAngle(initial.outerAngle, 2e-3);
     }
 
     /** 光照范围（世界单位） */
@@ -83,43 +76,36 @@ export class SpotLightComponent extends AbstractLightComponent {
         (this._config as SpotLightComponentConfig).outerAngle = clampAngle(angle, 2e-3);
     }
 
-    public getLightData(out: Float32Array, offset: number, linearizeColor = false): void {
-        this.writeColor(out, offset, linearizeColor);
-        out[offset + 3] = this._intensityInternal;
+    /**
+     * 有效内锥半角（弧度）。
+     *
+     * @remarks
+     * 保证严格小于有效外锥角，避免 `smoothstep` 两个边界反向导致锥形衰减失真。
+     */
+    public get effectiveInnerAngle(): number {
+        const outer = this.effectiveOuterAngle;
+        const inner = clampAngle(this.innerAngle, 1e-3);
+        return Math.min(inner, outer - 1e-3);
+    }
 
-        const pos = this.entity!.transformComponent.position;
-        out[offset + 4] = pos.x;
-        out[offset + 5] = pos.y;
-        out[offset + 6] = pos.z;
-        out[offset + 7] = 1.0;
-
-        // 保证 inner < outer（否则 smoothstep 的两个边界会反向，锥形衰减失真）
-        const inner = Math.min(this.innerAngle, this.outerAngle - 1e-3);
-        const outer = Math.max(this.outerAngle, inner + 1e-3);
-
-        const dir = this._resolveDirection(this._direction);
-        out[offset + 8] = dir.x;
-        out[offset + 9] = dir.y;
-        out[offset + 10] = dir.z;
-        out[offset + 11] = Math.cos(inner);   // 内锥 cos（较大）
-
-        out[offset + 12] = this.lightType;
-        out[offset + 13] = this.range;
-        out[offset + 14] = 0;
-        out[offset + 15] = this.enabled ? 1 : 0;
-
-        out[offset + 22] = Math.cos(outer);   // 外锥 cos（较小）
+    /** 有效外锥半角（弧度），钳制到 `(0, π/2]`。 */
+    public get effectiveOuterAngle(): number {
+        return clampAngle(this.outerAngle, 2e-3);
     }
 
     /**
-     * 世界 -Z 方向（实体世界矩阵第三列的负方向）。
-     * 退化时回落到"向下"，避免出现零向量导致 shader 里 normalize(NaN)。
+     * 世界空间照射方向（实体世界矩阵 `-Z` 轴，已归一化）。
+     *
+     * @param out 可选输出向量；省略时创建新向量
+     * @returns 归一化后的世界方向
+     * @remarks 实体未挂载或世界矩阵退化时回落到 `(0, -1, 0)`。
      */
-    private _resolveDirection(out: Vector3): Vector3 {
+    public getWorldDirection(out?: Vector3): Vector3 {
+        const direction = out ?? new Vector3(0, -1, 0);
         const entity = this.entity;
         if (!entity) {
-            out.x = 0; out.y = -1; out.z = 0;
-            return out;
+            direction.x = 0; direction.y = -1; direction.z = 0;
+            return direction;
         }
         const m = entity.transformComponent.worldMatrix.elements;
         const x = -m[8];
@@ -127,13 +113,39 @@ export class SpotLightComponent extends AbstractLightComponent {
         const z = -m[10];
         const length = Math.hypot(x, y, z);
         if (length < 1e-6) {
-            out.x = 0; out.y = -1; out.z = 0;
-            return out;
+            direction.x = 0; direction.y = -1; direction.z = 0;
+            return direction;
         }
-        out.x = x / length;
-        out.y = y / length;
-        out.z = z / length;
-        return out;
+        direction.x = x / length;
+        direction.y = y / length;
+        direction.z = z / length;
+        return direction;
+    }
+
+    public getLightData(out: Float32Array, offset: number, linearizeColor = false): void {
+        this.writeColor(out, offset, linearizeColor);
+        out[offset + 3] = this._intensityInternal;
+
+        const pos = this.getWorldPosition(this._worldPosition);
+        out[offset + 4] = pos.x;
+        out[offset + 5] = pos.y;
+        out[offset + 6] = pos.z;
+        out[offset + 7] = 1.0;
+
+        const inner = this.effectiveInnerAngle;
+        const outer = this.effectiveOuterAngle;
+        const dir = this.getWorldDirection(this._direction);
+        out[offset + 8] = dir.x;
+        out[offset + 9] = dir.y;
+        out[offset + 10] = dir.z;
+        out[offset + 11] = Math.cos(inner);   // 内锥 cos（较大）
+
+        out[offset + 12] = this.lightType;
+        out[offset + 13] = this.range;
+        out[offset + 14] = this.castShadow ? 1 : 0;
+        out[offset + 15] = this.enabled ? 1 : 0;
+
+        out[offset + 22] = Math.cos(outer);   // 外锥 cos（较小）
     }
 }
 

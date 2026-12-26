@@ -4,6 +4,7 @@
 #include "common/binding/standard-ubo"
 // 裁剪平面判定函数依赖上面的材质 UBO（ubo.clipParams / ubo.*ClipPlanes），必须在之后 include
 #include "common/method/clip-planes"
+#include "common/method/uv-transform"
 #include "common/method/color"
 #include "common/method/tonemap"
 #include "common/binding/texture-albedo"
@@ -13,6 +14,7 @@
 #include "common/binding/texture-metallic-roughness"
 #include "common/binding/texture-ao"
 #include "common/binding/texture-lightmap"
+#include "common/binding/texture-emissive"
 #include "common/method/distribution-ggx"
 #include "common/method/geometry-smith"
 #include "common/method/fresnel-schlick"
@@ -40,7 +42,14 @@ fn fragmentMain(
         discard;
     }
 #endif
-    var albedoTexColor = textureSample(textureAlbedo, textureSampler, input.uv).rgb;
+#ifdef USE_UV2
+    let albedoBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 0u);
+#else
+    let albedoBaseUv = input.uv;
+#endif
+    let albedoUv = applyUvTransform(albedoBaseUv, ubo.uvTransformA[0], ubo.uvTransformB[0]);
+    let albedoTexSample = textureSample(textureAlbedo, samplerAlbedo, albedoUv);
+    var albedoTexColor = albedoTexSample.rgb;
 #ifdef DECODE_ALBEDO_SRGB
     albedoTexColor = srgbToLinear3(albedoTexColor);
 #endif
@@ -62,18 +71,57 @@ fn fragmentMain(
 #ifdef MATERIAL_HOOK_FRAGMENT_ALBEDO
     albedo = materialHookFragmentAlbedo(albedo);
 #endif
+    var finalAlpha = ubo.opacity;
+#ifdef USE_ALBEDO_ALPHA
+    finalAlpha *= albedoTexSample.a;
+#endif
+#ifdef USE_INSTANCE_COLOR_ALPHA
+    finalAlpha *= input.instanceColor.a;
+    if (finalAlpha < 0.001) {
+        discard;
+    }
+#endif
+#ifdef USE_VERTEX_COLOR
+#ifdef USE_VERTEX_COLOR_ALPHA
+    finalAlpha *= input.vertexColor.a;
+    if (finalAlpha < 0.001) {
+        discard;
+    }
+#endif
+#endif
+#ifdef USE_ALPHA_TEST
+    if (finalAlpha < ubo.alphaTest) {
+        discard;
+    }
+#ifdef ALPHA_TEST_OPAQUE_OUTPUT
+    finalAlpha = 1.0;
+#endif
+#endif
     var metallic = ubo.metallic;
     var roughness = ubo.roughness;
     var ao = 1.0;
 
 #ifdef HAS_METALROUGH_MAP
-    let mrTex = textureSample(textureMetallicRoughness, textureSampler, input.uv);
+#ifdef USE_UV2
+    let mrBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 2u);
+#else
+    let mrBaseUv = input.uv;
+#endif
+    let mrUv = applyUvTransform(mrBaseUv, ubo.uvTransformA[2], ubo.uvTransformB[2]);
+    let mrTex = textureSample(textureMetallicRoughness, samplerMetallicRoughness, mrUv);
     metallic = mrTex.b;
     roughness = mrTex.g;
 #endif
 
 #ifdef HAS_AO_MAP
-    ao = textureSample(textureAO, textureSampler, input.uv).r;
+#ifdef USE_UV2
+    let aoBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 3u);
+#else
+    let aoBaseUv = input.uv;
+#endif
+    let aoUv = applyUvTransform(aoBaseUv, ubo.uvTransformA[3], ubo.uvTransformB[3]);
+    let aoSample = textureSample(textureAO, samplerAO, aoUv).r;
+    ao = mix(1.0, aoSample, ubo.occlusionStrength);
 #endif
 #ifdef MATERIAL_HOOK_FRAGMENT_SURFACE
     let surface = materialHookFragmentSurface(vec3f(metallic, roughness, ao));
@@ -84,11 +132,13 @@ fn fragmentMain(
 
     var lightmapTerm = vec3f(0.0);
 #ifdef HAS_LIGHTMAP
-    var lightmapUv = input.uv;
 #ifdef USE_UV2
-    lightmapUv = input.uv2;
+    let lightmapBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 4u);
+#else
+    let lightmapBaseUv = input.uv;
 #endif
-    var lightmapSample = textureSample(textureLightmap, textureSampler, lightmapUv).rgb;
+    let lightmapUv = applyUvTransform(lightmapBaseUv, ubo.uvTransformA[4], ubo.uvTransformB[4]);
+    var lightmapSample = textureSample(textureLightmap, samplerLightmap, lightmapUv).rgb;
 #ifdef DECODE_LIGHTMAP_SRGB
     lightmapSample = srgbToLinear3(lightmapSample);
 #endif
@@ -98,8 +148,15 @@ fn fragmentMain(
     var N = normalize(input.normalWorld);
 #ifdef USE_TANGENT
 #ifdef HAS_NORMAL_MAP
-    var normalTexSample = textureSample(textureNormal, textureSampler, input.uv).rgb;
+#ifdef USE_UV2
+    let normalBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 1u);
+#else
+    let normalBaseUv = input.uv;
+#endif
+    let normalUv = applyUvTransform(normalBaseUv, ubo.uvTransformA[1], ubo.uvTransformB[1]);
+    var normalTexSample = textureSample(textureNormal, samplerNormal, normalUv).rgb;
     var tangentNormal = normalTexSample * 2.0 - 1.0;
+    tangentNormal = vec3f(tangentNormal.xy * ubo.normalScale, tangentNormal.z);
 
     let T = normalize(input.tangentWorld);
     let B = normalize(input.bitangentWorld);
@@ -135,7 +192,7 @@ fn fragmentMain(
 
             var shadowFactor = 1.0;
             if(u32(transform.receiveShadow) == 1){
-                shadowFactor = calculateShadow( input.positionWorld, light);
+                shadowFactor = calculateShadowWithNormal(input.positionWorld, N, light);
             }
 
             let H = normalize(V + L);
@@ -180,7 +237,7 @@ fn fragmentMain(
             let NdotL = max(dot(N, L),0.0);
             var shadowFactor = 1.0;
             if(u32(transform.receiveShadow)==1){
-                shadowFactor = calculateShadow(input.positionWorld, light);
+                shadowFactor = calculateShadowWithNormal(input.positionWorld, N, light);
             }
             Lo += (kD * albedo / 3.141592 + specular) * radiance * NdotL * shadowFactor;
         }
@@ -218,7 +275,7 @@ fn fragmentMain(
             let NdotL = max(dot(N, L),0.0);
             var shadowFactor = 1.0;
             if(u32(transform.receiveShadow)==1){
-                shadowFactor = calculateShadow(input.positionWorld, light);
+                shadowFactor = calculateShadowWithNormal(input.positionWorld, N, light);
             }
             Lo += (kD * albedo / 3.141592 + specular) * radiance * NdotL * shadowFactor;
         }
@@ -226,8 +283,9 @@ fn fragmentMain(
 
 #ifdef HAS_MATERIAL_REFLECTION
     let reflectDir = reflect(-V, N);
-    let mipLevel = clamp( sqrt(roughness) * ubo.reflectionMipLevelCount, 0.0, ubo.reflectionMipLevelCount);
-    let envSpecColor = textureSampleLevel(textureReflection, textureSampler, reflectDir, mipLevel).rgb;
+    let maxReflectionMip = max(ubo.reflectionMipLevelCount - 1.0, 0.0);
+    let mipLevel = clamp( sqrt(roughness) * maxReflectionMip, 0.0, maxReflectionMip);
+    let envSpecColor = textureSampleLevel(textureReflection, samplerReflection, reflectDir, mipLevel).rgb;
 
     let F_env = fresnelSchlick(max(dot(N, V), 0.0), F0);
     let envSpec = envSpecColor * F_env * ubo.reflectionIntensity;
@@ -248,6 +306,21 @@ fn fragmentMain(
 #else
     var color = (Lo + ambientTerm + lightmapTerm) * ao;
 #endif
+    var emissive = ubo.emissive.rgb * ubo.emissive.a;
+#ifdef HAS_EMISSIVE_MAP
+#ifdef USE_UV2
+    let emissiveBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 5u);
+#else
+    let emissiveBaseUv = input.uv;
+#endif
+    let emissiveUv = applyUvTransform(emissiveBaseUv, ubo.emissiveUvTransformA, ubo.emissiveUvTransformB);
+    var emissiveTex = textureSample(textureEmissive, samplerEmissive, emissiveUv).rgb;
+#ifdef DECODE_EMISSIVE_SRGB
+    emissiveTex = srgbToLinear3(emissiveTex);
+#endif
+    emissive *= emissiveTex;
+#endif
+    color += emissive;
 #ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT
     color = materialHookFragmentAfterLit(color);
 #endif
@@ -255,21 +328,6 @@ fn fragmentMain(
     color = applyFog(color, input.positionWorld);
 #endif
     color = finalizeColor(color);
-    var finalAlpha = ubo.opacity;
-#ifdef USE_INSTANCE_COLOR_ALPHA
-    finalAlpha *= input.instanceColor.a;
-    if (finalAlpha < 0.001) {
-        discard;
-    }
-#endif
-#ifdef USE_VERTEX_COLOR
-#ifdef USE_VERTEX_COLOR_ALPHA
-    finalAlpha *= input.vertexColor.a;
-    if (finalAlpha < 0.001) {
-        discard;
-    }
-#endif
-#endif
     var finalOutput = vec4f(color, finalAlpha);
 #ifdef MATERIAL_HOOK_FRAGMENT_BEFORE_OUTPUT
     finalOutput = materialHookFragmentBeforeOutput(finalOutput);

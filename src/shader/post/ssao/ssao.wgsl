@@ -14,13 +14,13 @@
 //   因此 `v = geomPos - position` 与法线几乎正交 → `vn ≈ 0` → 权重 ≈ 0。
 //   真正的遮挡（转角、物体接触）会让几何沿法线方向靠近 → `vn > 0` → 产生遮蔽。
 //
-// 本文件含非均匀控制流（`continue` / 提前返回），因此**只能**使用
-// `textureSampleLevel`（不依赖隐式导数），满足 WGSL 的 uniform control flow 限制。
+// 本文件含非均匀控制流（`continue` / 提前返回），深度统一用 `textureLoad`
+// 按整数 texel 读取（不依赖隐式导数），满足 WGSL 的 uniform control flow 限制。
 //
 // 参数（`post/frame-params`）：
 //   resolution : AO 目标分辨率
 //   extra.x    : 采样数（1..MAX_SAMPLES）
-//   extra.y    : resolutionScale（法线用整数 texel 采样）
+//   extra.y    : 保留（实际全分辨率由深度纹理尺寸推导，不能假设恰好是 AO 尺寸的整数倍）
 
 //   p0         : near, far, tanHalfFov, aspect
 //   p1         : radius, bias, intensity, power
@@ -63,8 +63,22 @@ fn projectToUv(pos: vec3f, tanHalf: f32, aspect: f32) -> vec2f {
     return vec2f(ndc.x * 0.5 + 0.5, 0.5 - ndc.y * 0.5);
 }
 
-fn linearDepthAt(uv: vec2f, near: f32, far: f32) -> f32 {
-    return linearizeDepth(textureSampleLevel(depthTexture, depthSampler, uv, 0).r, near, far);
+// UV → 全分辨率深度 texel 索引。
+//
+// 半分辨率 AO 像素中心恰好落在全分辨率 texel 边界时，NEAREST 采样的选边依赖
+// 实现/浮点舍入；这里统一用 floor 取右侧 texel，并让 SSAO / blur / apply 的
+// 深度读取都经过同一映射，避免中心深度与法线重建取到相邻的不同 texel。
+fn depthTexelCoord(uv: vec2f, size: vec2f) -> vec2i {
+    let last = vec2i(size) - vec2i(1);
+    return clamp(vec2i(floor(uv * size)), vec2i(0), last);
+}
+
+fn depthTexelCenter(coord: vec2i, size: vec2f) -> vec2f {
+    return (vec2f(coord) + vec2f(0.5)) / size;
+}
+
+fn linearDepthAtTexel(coord: vec2i, near: f32, far: f32) -> f32 {
+    return linearizeDepth(textureLoad(depthTexture, coord, 0).r, near, far);
 }
 
 // 由**整数 texel 坐标**还原视空间位置。
@@ -161,30 +175,25 @@ fn sampleRadiusScale(i: i32) -> f32 {
     let tanHalf = frame.p0.z;
     let aspect = frame.p0.w;
 
-    let rawDepth = textureSampleLevel(depthTexture, depthSampler, uv, 0).r;
+    let depthSize = vec2f(textureDimensions(depthTexture));
+    let texelCoord = depthTexelCoord(uv, depthSize);
+    let rawDepth = textureLoad(depthTexture, texelCoord, 0).r;
     // 远平面（无几何）：AO = 1，法线朝相机
     if (rawDepth >= 0.999999) {
         return vec4f(1.0, 0.5, 0.5, 1.0);
     }
 
     let linearDepth = linearizeDepth(rawDepth, near, far);
-    let position = viewPosition(uv, linearDepth, tanHalf, aspect);
-    // 法线用**全分辨率** texel 采样（`extra.y` = resolutionScale）。
-    // AO 目标半分辨率时，这等于 ±1 个全分辨率像素而不是 ±2 —— 法线细节翻倍，
-    // 少了一半的「2px 块」粗颗粒。
-    // 法线重建改用**整数 texel 坐标**：
-    //   invScale   = 全分辨率 / AO 分辨率（通常 2）
-    //   texelCoord = 当前 AO 像素对应的全分辨率 texel 索引
-    //   stepTexels = 1 个 AO 像素 = invScale 个全分辨率 texel（深度差够大，信噪比好）
-    //
-    // 之前用「uv ± texel」的浮点 UV：AO 像素中心恰好落在全分辨率 texel 的**边界**上
-    // （(2i+1)/W），NEAREST 按浮点舍入任选一侧；把 offset 缩到 ±1 texel 后，某些像素的
-    // tap 会取回与中心相同的 texel → cross 退化 → 兜底 (0,0,1) → 掠射面整列变暗成条纹。
-    let invScale = 1.0 / clamp(frame.extra.y, 0.05, 1.0);
-    let fullSize = frame.resolution.xy * invScale;
-    let texelCoord = vec2i(pos.xy * invScale);
-    let stepTexels = max(i32(round(invScale)), 1);
-    let normal = reconstructNormal(texelCoord, fullSize, tanHalf, aspect, stepTexels, near, far);
+    let centerUv = depthTexelCenter(texelCoord, depthSize);
+    let position = viewPosition(centerUv, linearDepth, tanHalf, aspect);
+
+    // 法线用全分辨率整数 texel 采样；中心深度与法线中心使用同一个 texel，避免
+    // 半分辨率 AO 像素中心落在全分辨率 texel 边界时 NEAREST 选到相邻另一侧。
+    // 尺寸比例从实际深度纹理推导：帧图按 floor(view * scale) 分配 AO 目标，
+    // 奇数尺寸下全分辨率并不是 AO 尺寸的整数倍。
+    let ratio = depthSize / max(frame.resolution.xy, vec2f(1.0));
+    let stepTexels = max(i32(round(max(ratio.x, ratio.y))), 1);
+    let normal = reconstructNormal(texelCoord, depthSize, tanHalf, aspect, stepTexels, near, far);
 
     // TBN
     let helper = select(vec3f(1.0, 0.0, 0.0), vec3f(0.0, 1.0, 0.0), abs(normal.y) > 0.99);
@@ -224,8 +233,9 @@ fn sampleRadiusScale(i: i32) -> f32 {
             continue;
         }
 
-        let geomLinear = linearDepthAt(sampleUv, near, far);
-        let geomPos = viewPosition(sampleUv, geomLinear, tanHalf, aspect);
+        let sampleCoord = depthTexelCoord(sampleUv, depthSize);
+        let geomLinear = linearDepthAtTexel(sampleCoord, near, far);
+        let geomPos = viewPosition(depthTexelCenter(sampleCoord, depthSize), geomLinear, tanHalf, aspect);
 
         // SAO 核心：实际几何相对像素的位移与法线的夹角余弦
         let v = geomPos - position;

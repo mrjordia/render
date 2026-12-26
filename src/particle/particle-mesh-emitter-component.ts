@@ -26,7 +26,9 @@ export interface ParticleMeshGraphicConfig extends InstancedMeshComponentConfig 
  * - 自动获得实例化的光照、阴影、包围体与设备恢复能力；
  * - `startSize/endSize` 表示缩放倍数（相对几何体本地尺寸）；
  * - 颜色 alpha 淡出需要材质开启 `instanceColorAlpha`（组件默认开启）；
- * - 仅 LOCAL 空间、仅 FIXED 包围体（避免每帧 O(n) 聚合）。
+ * - 仅 LOCAL 空间、仅 FIXED 包围体（避免每帧 O(n) 聚合）；不支持图集（构造时告警并忽略）；
+ * - 统计累计 `PARTICLE_MESH_EMITTERS / PARTICLE_MESH_ACTIVE` 以及 `PARTICLE_SPAWNED / PARTICLE_OVERFLOW`；
+ * - 支持 `timeScale` 与 `sampleLiveParticles()`（通过 `meshEmitter`）。
  */
 export class ParticleMeshEmitterComponent extends InstancedMeshComponent {
 
@@ -73,6 +75,18 @@ export class ParticleMeshEmitterComponent extends InstancedMeshComponent {
         }
     }
 
+    /**
+     * 模拟时间缩放（转发到内部网格发射器）。
+     * @remarks 默认 `1`；`0` 冻结模拟；非有限值保留当前值；负数钳制为 `0`。
+     */
+    public get timeScale(): number {
+        return this.meshEmitter.timeScale;
+    }
+
+    public set timeScale(value: number) {
+        this.meshEmitter.timeScale = value;
+    }
+
     /** 由 ParticleSystem 每帧调用 */
     public update(delta: number): void {
         if (!this.enabled) return;
@@ -81,6 +95,8 @@ export class ParticleMeshEmitterComponent extends InstancedMeshComponent {
         if (Stats.enabled) {
             Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_MESH_EMITTERS);
             Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_MESH_ACTIVE, this.meshEmitter.aliveCount);
+            Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_SPAWNED, this.meshEmitter.lastSpawned);
+            Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_OVERFLOW, this.meshEmitter.lastOverflow);
         }
     }
 

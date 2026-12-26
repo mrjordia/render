@@ -4,6 +4,7 @@ import type { AssetCreateContext } from '../asset-loader';
 import type { AbstractTexture } from '../../texture/abstract-texture';
 import type { GltfAssetResource } from '../formats/gltf/gltf-asset';
 import type { GltfFetch } from '../formats/gltf/gltf-container';
+import type { GltfMeshoptDecoder } from '../formats/gltf/gltf-meshopt';
 import type {
     GltfMaterialBuildOptions,
     GltfTextureResolver,
@@ -102,6 +103,7 @@ export class GltfModelLoader extends AbstractAssetLoader<ASSET_TYPE.MODEL, GltfA
         const format = options.formatOptions ?? {};
         const customFetch = format.fetch as GltfFetch | undefined;
         const customResolver = format.textureResolver as GltfTextureResolver | undefined;
+        const meshoptDecoder = format.meshoptDecoder as GltfMeshoptDecoder | undefined;
 
         const gltfFetch: GltfFetch = customFetch ?? (url =>
             context.fetch(url, { signal: context.signal })
@@ -118,6 +120,7 @@ export class GltfModelLoader extends AbstractAssetLoader<ASSET_TYPE.MODEL, GltfA
             material: format.material as GltfMaterialBuildOptions | undefined,
             textureResolver,
             deferWebGPUInit: format.deferWebGPUInit as boolean | undefined,
+            meshoptDecoder,
             textureAssets,
         };
     }

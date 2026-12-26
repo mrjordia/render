@@ -4,12 +4,14 @@ import { Aabb } from '../math/aabb';
 import * as Algebra from '../math/algebra';
 import { Matrix44 } from '../math/matrix44';
 import { Sphere } from '../math/sphere';
+import { Vector3 } from '../math/vector3';
 import { AbstractTexture } from '../texture/abstract-texture';
 import { Nullable } from '../util/nullable';
 import { Stats } from '../util/stats';
 import {
     PARTICLE_SIMULATION_SPACE,
     PARTICLE_SIZE_MODE,
+    PARTICLE_SORT_MODE,
     ParticleEmitterConfig,
     resolveParticleEmitterConfig,
 } from './particle-config';
@@ -43,7 +45,11 @@ export interface ParticleGraphicConfig extends GraphicComponentConfig {
  * 粒子发射器组件：一个实体 = 一个发射器 = 一次 draw。
  *
  * - 自建 `ParticleBuffer` / `ParticleGeometry` / `ParticleMaterial`，默认由组件负责销毁；
- * - 模拟由 `ParticleSystem` 每帧调用 `update(delta)` 驱动；
+ * - 模拟由 `ParticleSystem` 每帧调用 `update(delta, cameraWorldPosition)` 驱动；
+ * - 支持 `sortMode: CAMERA` 透明排序（`ParticleSystem` 注入当前视口相机位置，LOCAL 空间自动
+ *   换算到发射器本地空间后按距离从远到近打包）；
+ * - 发射器配置的 `billboardMode` / `billboardAxis` / `velocityStretch` 会同步到自建材质；
+ *   共享材质的外观由调用方负责（不一致时告警）；
  * - 剔除/阴影使用发射器本地空间的聚合包围体（粒子不参与阴影采集）；
  * - 材质默认共享语义与 Points 一致：同一贴图/参数建议共享 `ParticleMaterial`，
  *   否则每个发射器会各自生成一条管线。
@@ -58,6 +64,7 @@ export class ParticleEmitterComponent extends GraphicComponent {
     /** WORLD 空间剔除：把世界包围球换算回组件本地空间（RenderSystem 会再乘世界矩阵） */
     private readonly _inverseWorld = new Matrix44();
     private readonly _localSphere = new Sphere(0, 0, 0, 0);
+    private readonly _sortCameraLocal = new Vector3();
 
     constructor(
         emitterConfig: Partial<ParticleEmitterConfig> = {},
@@ -92,6 +99,9 @@ export class ParticleEmitterComponent extends GraphicComponent {
             transparent: true,
             rotationEnabled,
             worldSpace,
+            billboardMode: resolved.billboardMode,
+            billboardAxis: resolved.billboardAxis,
+            velocityStretch: resolved.velocityStretch,
             depthWriteEnabled,
             blendMode,
         });
@@ -99,10 +109,11 @@ export class ParticleEmitterComponent extends GraphicComponent {
         if (!providedMaterial) material.fogEnabled = graphicConfig.fogEnabled ?? true;
         if (providedMaterial && (
             providedMaterial.rotationEnabled !== rotationEnabled ||
-            providedMaterial.worldSpace !== worldSpace
+            providedMaterial.worldSpace !== worldSpace ||
+            providedMaterial.billboardMode !== resolved.billboardMode
         )) {
             console.warn(
-                '[ParticleEmitterComponent] 共享材质的 rotationEnabled/worldSpace 与发射器配置不一致，以材质为准'
+                '[ParticleEmitterComponent] 共享材质的 rotationEnabled/worldSpace/billboardMode 与发射器配置不一致，以材质为准'
             );
         }
 
@@ -125,11 +136,42 @@ export class ParticleEmitterComponent extends GraphicComponent {
         this._autoFlush = graphicConfig.autoFlush ?? true;
     }
 
-    /** 由 ParticleSystem 每帧调用 */
-    public update(delta: number): void {
+    /**
+     * 模拟时间缩放（转发到内部 emitter）。
+     * @remarks 默认 `1`；`0` 冻结模拟；非有限值保留当前值；负数钳制为 `0`。
+     */
+    public get timeScale(): number {
+        return this.emitter.timeScale;
+    }
+
+    public set timeScale(value: number) {
+        this.emitter.timeScale = value;
+    }
+
+    /**
+     * 由 ParticleSystem 每帧调用。
+     *
+     * @remarks
+     * 当 `sortMode === CAMERA` 且提供相机世界位置时，会把相机位置换算到粒子模拟空间后写入
+     * emitter 用于透明排序；LOCAL 空间下使用实体世界矩阵的逆矩阵转换，WORLD 空间直接使用。
+     * @param delta 帧间隔（秒）
+     * @param cameraWorldPosition 相机世界位置（多视口场景使用当前更新的首个视口相机）
+     */
+    public update(delta: number, cameraWorldPosition?: Vector3): void {
         if (!this.enabled) return;
 
         this._syncSpawnMatrix();
+        if (this.emitter.config.sortMode === PARTICLE_SORT_MODE.CAMERA && cameraWorldPosition) {
+            if (this.emitter.config.simulationSpace === PARTICLE_SIMULATION_SPACE.WORLD || !this.entity) {
+                this.emitter.setSortCameraPosition(cameraWorldPosition);
+            } else {
+                Algebra.InvertAffine(this.entity.worldMatrix, this._inverseWorld);
+                Algebra.TransformVecByMat44(cameraWorldPosition, this._inverseWorld, this._sortCameraLocal);
+                this.emitter.setSortCameraPosition(this._sortCameraLocal);
+            }
+        } else {
+            this.emitter.setSortCameraPosition(null);
+        }
         this.emitter.update(delta);
         if (this._autoFlush) this.emitter.buffer.flush();
         this.particleGeometry.syncInstanceCount();
@@ -139,6 +181,7 @@ export class ParticleEmitterComponent extends GraphicComponent {
             Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_ALIVE, this.emitter.aliveCount);
             Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_SPAWNED, this.emitter.lastSpawned);
             Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_OVERFLOW, this.emitter.lastOverflow);
+            Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_SORT_MS, this.emitter.lastSortMs);
         }
     }
 

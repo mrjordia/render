@@ -31,4 +31,12 @@ export enum RENDER_STATS_TYPE {
     RAYCAST_PRIMITIVE_TESTS = 'raycast_primitive_tests',
     /** 窄相位最终命中次数 */
     RAYCAST_HITS = 'raycast_hits',
+    /** 动态反射探针完成捕获的次数（每完成一个探针的 6 面 + mip 链计 1） */
+    REFLECTION_PROBES_CAPTURED = 'reflection_probes_captured',
+    /** 因探针预算 / 筛选被丢弃的动态反射探针数量 */
+    REFLECTION_PROBES_DROPPED = 'reflection_probes_dropped',
+    /** 动态反射探针提交的面渲染离线 pass 数量（每探针每次捕获最多 6） */
+    REFLECTION_FACE_DRAWS = 'reflection_face_draws',
+    /** 动态反射探针提交的 mip 降采样离线 pass 数量 */
+    REFLECTION_MIP_DRAWS = 'reflection_mip_draws',
 }

@@ -15,25 +15,10 @@ const mipComputePipelines: MipComputePipelines = {
     srgbLayout: null,
 };
 
-const mipShaderCode = `
-    @workgroup_size(8, 8)
-    @compute fn mipDownsample(@builtin(global_invocation_id) id: vec3<u32>) {
-        let base = 2 * id.xy;
-        let c0 = textureLoad(srcTex, base + vec2u(0,0), 0);
-        let c1 = textureLoad(srcTex, base + vec2u(0,1), 0);
-        let c2 = textureLoad(srcTex, base + vec2u(1,0), 0);
-        let c3 = textureLoad(srcTex, base + vec2u(1,1), 0);
-        let avg = (c0 + c1 + c2 + c3) * 0.25;
-        textureStore(dstTex, id.xy, avg);
-    }
-    @group(0) @binding(0) var srcTex: texture_2d<f32>;
-    @group(0) @binding(1) var dstTex: texture_storage_2d<rgba8unorm, write>;
-`;
-
 /**
  * sRGB-aware Mip：先在 sRGB 解码后的线性空间平均，再编码回 sRGB。
  */
-const mipShaderCodeSrgb = `
+const SRGB_HELPERS = `
     fn srgbToLinear(c: f32) -> f32 {
         let x = clamp(c, 0.0, 1.0);
         return select(x / 12.92, pow((x + 0.055) / 1.055, 2.4), x > 0.04045);
@@ -48,19 +33,74 @@ const mipShaderCodeSrgb = `
     fn encode4(c: vec4f) -> vec4f {
         return vec4f(linearToSrgb(c.r), linearToSrgb(c.g), linearToSrgb(c.b), c.a);
     }
-    @workgroup_size(8, 8)
-    @compute fn mipDownsample(@builtin(global_invocation_id) id: vec3<u32>) {
-        let base = 2 * id.xy;
-        let c0 = decode4(textureLoad(srcTex, base + vec2u(0,0), 0));
-        let c1 = decode4(textureLoad(srcTex, base + vec2u(0,1), 0));
-        let c2 = decode4(textureLoad(srcTex, base + vec2u(1,0), 0));
-        let c3 = decode4(textureLoad(srcTex, base + vec2u(1,1), 0));
-        let avg = (c0 + c1 + c2 + c3) * 0.25;
-        textureStore(dstTex, id.xy, encode4(avg));
-    }
+`;
+
+/**
+ * 构造支持任意尺寸（含 NPOT / 奇数尺寸）的 mip 降采样 compute shader。
+ * 按目标像素在源纹理中的实际覆盖范围做加权盒式采样，并在边界处 clamp，
+ * 避免奇数尺寸最后一行/列越界或丢失。
+ */
+function buildMipShaderCode(srgb: boolean): string {
+    const helpers = srgb ? SRGB_HELPERS : '';
+    const decodeExpr = srgb ? 'decode4(texel)' : 'texel';
+    const encodeExpr = srgb ? 'encode4(avg)' : 'avg';
+
+    return `
+${helpers}
     @group(0) @binding(0) var srcTex: texture_2d<f32>;
     @group(0) @binding(1) var dstTex: texture_storage_2d<rgba8unorm, write>;
+
+    @workgroup_size(8, 8)
+    @compute fn mipDownsample(@builtin(global_invocation_id) id: vec3<u32>) {
+        let srcSize = textureDimensions(srcTex);
+        let dstSize = vec2<u32>(
+            max(srcSize.x / 2u, 1u),
+            max(srcSize.y / 2u, 1u)
+        );
+        if (id.x >= dstSize.x || id.y >= dstSize.y) {
+            return;
+        }
+
+        let scale = vec2f(
+            f32(srcSize.x) / f32(dstSize.x),
+            f32(srcSize.y) / f32(dstSize.y)
+        );
+        let start = vec2f(f32(id.x) * scale.x, f32(id.y) * scale.y);
+        let end = vec2f(
+            min(f32(srcSize.x), start.x + scale.x),
+            min(f32(srcSize.y), start.y + scale.y)
+        );
+
+        let x0 = u32(floor(start.x));
+        let y0 = u32(floor(start.y));
+        let x1 = min(u32(ceil(end.x)), srcSize.x);
+        let y1 = min(u32(ceil(end.y)), srcSize.y);
+
+        var sum = vec4f(0.0);
+        var weightSum = 0.0;
+        for (var y: u32 = y0; y < y1; y = y + 1u) {
+            let rowStart = max(f32(y), start.y);
+            let rowEnd = min(f32(y + 1u), end.y);
+            let wy = max(rowEnd - rowStart, 0.0);
+            for (var x: u32 = x0; x < x1; x = x + 1u) {
+                let colStart = max(f32(x), start.x);
+                let colEnd = min(f32(x + 1u), end.x);
+                let wx = max(colEnd - colStart, 0.0);
+                let weight = wx * wy;
+                let texel = textureLoad(srcTex, vec2<u32>(x, y), 0);
+                sum = sum + ${decodeExpr} * weight;
+                weightSum = weightSum + weight;
+            }
+        }
+
+        let avg = sum / max(weightSum, 1e-6);
+        textureStore(dstTex, id.xy, ${encodeExpr});
+    }
 `;
+}
+
+const mipShaderCode = buildMipShaderCode(false);
+const mipShaderCodeSrgb = buildMipShaderCode(true);
 
 export function getMipComputePipelines(): Readonly<MipComputePipelines> {
     return mipComputePipelines;

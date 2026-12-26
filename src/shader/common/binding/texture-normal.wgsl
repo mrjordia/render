@@ -1,1 +1,2 @@
 @group(#{bindGroupMaterial}) @binding(#{bindingMaterialTextureNormal}) var textureNormal: texture_2d<f32>;
+@group(#{bindGroupMaterial}) @binding(#{bindingMaterialSamplerNormal}) var samplerNormal: sampler;

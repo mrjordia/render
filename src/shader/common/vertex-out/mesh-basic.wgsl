@@ -13,4 +13,7 @@ struct VertexOutMeshBasic {
 #ifdef USE_VERTEX_COLOR
     @location(4) vertexColor: vec4f,
 #endif
+#ifdef USE_UV2
+    @location(5) uv2: vec2f,
+#endif
 };

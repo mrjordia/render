@@ -21,7 +21,9 @@
 //   p1.z/p1.w  : near / far
 //
 // 绑定：0 depth / 1 sampler(non-filtering) / 2 frame / 3 scene / 4 ao
-// 深度是链首解析出的 `r32float`（`texture_2d<f32>`，S4），不再使用 `texture_depth_2d`
+// 深度是链首解析出的 `r32float`（`texture_2d<f32>`，S4），统一通过整数 texel
+// 映射 + `textureLoad` 读取，保证 AO tap 用到的深度与 SSAO 生成该 AO 时一致。
+// 不再使用 `texture_depth_2d`
 @group(#{bindGroupDefault}) @binding(#{srcTextureBinding}) var depthTexture: texture_2d<f32>;
 @group(#{bindGroupDefault}) @binding(#{samplerBinding}) var depthSampler: sampler;
 #include "post/frame-params"
@@ -34,8 +36,16 @@ fn linearizeDepth(d: f32, near: f32, far: f32) -> f32 {
     return (2.0 * near * far) / (far + near - z * (far - near));
 }
 
-fn linearDepthAt(uv: vec2f, near: f32, far: f32) -> f32 {
-    return linearizeDepth(textureSampleLevel(depthTexture, depthSampler, uv, 0).r, near, far);
+// 与 SSAO / blur 相同的整数 texel 映射：AO texel 中心落在全分辨率 texel 边界时
+// 明确取 floor 一侧，保证 4-tap 权重用的深度与 SSAO 生成该 AO 时的 texel 一致。
+fn depthTexelCoord(uv: vec2f, size: vec2f) -> vec2i {
+    let last = vec2i(size) - vec2i(1);
+    return clamp(vec2i(floor(uv * size)), vec2i(0), last);
+}
+
+fn linearDepthAt(uv: vec2f, depthSize: vec2f, near: f32, far: f32) -> f32 {
+    let coord = depthTexelCoord(uv, depthSize);
+    return linearizeDepth(textureLoad(depthTexture, coord, 0).r, near, far);
 }
 
 // 从 AO 的 gb 通道还原视空间法线（S1 约定：可见表面 n.z >= 0）
@@ -54,8 +64,9 @@ fn decodeNormal(tap: vec4f) -> vec3f {
     let far = frame.p1.w;
     let mode = clamp(frame.p0.z, 0.0, 2.0);
 
+    let depthSize = vec2f(textureDimensions(depthTexture));
     let scene = textureSampleLevel(sceneTexture, depthSampler, uv, 0);
-    let z0 = linearDepthAt(uv, near, far);
+    let z0 = linearDepthAt(uv, depthSize, near, far);
 
     // 最近 AO 像素：既是「权重全灭」时的兜底，也提供参考法线
     let nearest = textureSampleLevel(aoTexture, depthSampler, uv, 0);
@@ -77,7 +88,7 @@ fn decodeNormal(tap: vec4f) -> vec3f {
             let wy = select(1.0 - f.y, f.y, dy == 1);
             let tapUv = (i0 + vec2f(f32(dx), f32(dy)) + vec2f(0.5)) * aoTexel;
 
-            let tapZ = linearDepthAt(tapUv, near, far);
+            let tapZ = linearDepthAt(tapUv, depthSize, near, far);
             let tap = textureSampleLevel(aoTexture, depthSampler, tapUv, 0);
             let tapN = decodeNormal(tap);
 

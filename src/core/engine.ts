@@ -18,8 +18,10 @@ import { GPUTexturePool } from './render/gpu-texture-pool';
 import { Stats } from '../util/stats';
 import { DefaultValue } from '../default-value';
 import { TextureManager } from '../texture/texture-manager';
+import { TextureSamplerCache } from '../texture/sampler-cache';
 import { ShadowPass } from './pass/shadow-pass';
 import { SkyboxPass } from './pass/skybox-pass';
+import { ReflectionProbePass } from './pass/reflection-probe-pass';
 import { OutputPass } from './pass/output-pass';
 import { ShadowTaskCollector } from './render/shadow-task-collector';
 import { AbstractMaterial } from '../material/abstract-material';
@@ -40,6 +42,9 @@ import {
     mergeFrameGraphStats,
 } from './frame-graph/frame-graph-stats';
 import { PostChainPass } from './pass/post-chain-pass';
+import { AudioSystem } from '../audio/audio-system';
+import { AudioLifecycleBinding } from '../audio/audio-lifecycle-binding';
+import type { EngineAudioConfig } from '../audio/audio-types';
 import { HOOK_PHASE, isViewportHookPhase } from './hook/hook-phase';
 import { HookRegistry } from './hook/hook-registry';
 import type { HookHandle, HookOptions } from './hook/hook-registry';
@@ -132,6 +137,29 @@ export interface EngineConfig {
      * 省略或非法值表示不限制（默认，保持原始间隔）。
      */
     maxDeltaSeconds?: number;
+    /**
+     * 音频系统与生命周期联动配置。
+     *
+     * @remarks
+     * 创建时注入 `AudioSystem.configure()`（不会主动创建 AudioContext）；
+     * 支持随 `Engine.start()` / `stop()` / `destroy()` 暂停 / 恢复 / 关闭音频上下文，
+     * 以及可选的页面隐藏自动 suspend。音频实际解锁仍需在用户手势中调用
+     * `AudioSystem.instance.unlock()`（浏览器自动播放策略）。
+     */
+    audio?: EngineAudioConfig;
+}
+
+/**
+ * 引擎时钟快照（只读副本）。
+ * @group 引擎
+ */
+export interface EngineClock {
+    /** 当前帧间隔（秒）。 */
+    delta: number;
+    /** 累计运行时间（秒）。 */
+    elapsed: number;
+    /** 最近一次时间戳（毫秒）。 */
+    lastTime: number;
 }
 
 /**
@@ -230,7 +258,7 @@ export class Engine {
     public readonly renderer: Renderer;
     private _viewports: Viewport[] = [];
     private _isRunning = false;
-    private _clock = { delta: 0, elapsed: 0, lastTime: 0 };
+    private _clock: EngineClock = { delta: 0, elapsed: 0, lastTime: 0 };
     /** 默认帧驱动（构造时确定，未注入则使用 RAF） */
     private readonly _defaultFrameDriver: FrameDriver;
     /** 当前自动循环使用的驱动；未运行时为 null */
@@ -278,6 +306,8 @@ export class Engine {
     private readonly _colorManagement: ResolvedColorManagementConfig;
     /** 调用方请求的颜色管理配置（可能为 AUTO/HDR） */
     private readonly _requestedColorManagement: ResolvedColorManagementConfig;
+    /** 音频系统生命周期绑定（start / stop / destroy / visibility） */
+    private readonly _audioBinding: AudioLifecycleBinding;
 
     public static onDeviceLost: (() => void) | null = null;
     public static onDeviceRestored: (() => void) | null = null;
@@ -319,6 +349,7 @@ export class Engine {
         // 记录是否处于自动循环：手动 tick 模式下恢复后不应擅自启动 RAF 循环
         const wasRunning = inst.isRunning;
         inst.stop();
+        inst._audioBinding.dispose();
         Engine._emitLifecycle('onDeviceLost');
         Engine.onDeviceLost?.();
 
@@ -378,6 +409,9 @@ export class Engine {
 
     public static async Create(config: EngineConfig): Promise<Engine> {
         Engine._restoreConfig = config;
+        if (config.audio) {
+            AudioSystem.instance.configure(config.audio);
+        }
         const adapter = await navigator.gpu?.requestAdapter({
             powerPreference: config.renderer.powerPreference
         });
@@ -432,7 +466,8 @@ export class Engine {
             requestedColorManagement,
             resolveMultiviewConfig(config.multiview),
             config.frameDriver,
-            config.maxDeltaSeconds
+            config.maxDeltaSeconds,
+            config.audio
         );
     }
 
@@ -510,7 +545,8 @@ export class Engine {
         requestedColorManagement: ResolvedColorManagementConfig = colorManagement,
         multiviewConfig: ResolvedMultiviewConfig = resolveMultiviewConfig(),
         frameDriver?: FrameDriver,
-        maxDeltaSeconds?: number
+        maxDeltaSeconds?: number,
+        audioConfig?: EngineAudioConfig
     ) {
         this.renderer = renderer;
         this._shadowMapSize = Engine._resolveShadowMapSize(limits?.shadowMapSize);
@@ -520,6 +556,7 @@ export class Engine {
         this._defaultFrameDriver = frameDriver ?? new RafFrameDriver();
         this._maxDeltaSeconds = Engine._resolveMaxDeltaSeconds(maxDeltaSeconds);
         if (Engine._instance) throw new Error('Engine实例已存在');
+        this._audioBinding = new AudioLifecycleBinding(audioConfig);
         Engine._instance = this;
     }
 
@@ -654,6 +691,7 @@ export class Engine {
         viewport.addPass(new ParticleComputePass());
         viewport.addPass(new ShadowPass());
         viewport.addPass(new SkyboxPass());
+        viewport.addPass(new ReflectionProbePass());
         viewport.addPass(new GeometryPass(viewport.renderSystem));
         // 统一最终输出（LDR 直出时自动 no-op）
         viewport.addPass(new OutputPass());
@@ -926,6 +964,7 @@ export class Engine {
             this._activeDriver = null;
             throw error;
         }
+        this._audioBinding.onEngineStart();
     }
 
     public stop(): void {
@@ -933,6 +972,7 @@ export class Engine {
         this._isRunning = false;
         const driver = this._activeDriver;
         this._activeDriver = null;
+        this._audioBinding.onEngineStop();
         if (!driver) return;
         try {
             driver.stop();
@@ -955,10 +995,12 @@ export class Engine {
         this._viewports.forEach(v => v.destroy());
         this._viewports.length = 0;
         scenes.forEach(scene => scene.destroy());
+        this._audioBinding.onEngineDestroy();
         this.releaseGPUResources();
 
         DefaultValue.destroy();
         TextureManager.instance.destroy();
+        TextureSamplerCache.instance.clear();
         this.renderer.pipelineManager.destroy();
         this.renderer.destroy();
         AbstractMaterial.clearSharedLayoutCache();
@@ -983,7 +1025,7 @@ export class Engine {
     }
 
     public get isRunning(): boolean { return this._isRunning; }
-    public get clock(): Readonly<typeof this._clock> { return { ...this._clock }; }
+    public get clock(): Readonly<EngineClock> { return { ...this._clock }; }
     /** 当前生效的运行时限额（只读快照） */
     public get limits(): Readonly<EngineLimits> {
         return this._shadowMapSize === null ? {} : { shadowMapSize: this._shadowMapSize };

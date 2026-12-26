@@ -4,6 +4,7 @@
  * 根入口只导出 ./public；Builder/Container 不应从公共入口暴露。
  */
 export * from './gltf-types';
+export * from './gltf-meshopt';
 export * from './gltf-container';
 export * from './gltf-accessor';
 export * from './gltf-geometry-util';

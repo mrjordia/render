@@ -28,6 +28,7 @@ import BindingTextureNormal from './common/binding/texture-normal.wgsl';
 import BindingTextureMetallicRoughness from './common/binding/texture-metallic-roughness.wgsl';
 import BindingTextureAO from './common/binding/texture-ao.wgsl';
 import BindingTextureReflection from './common/binding/texture_reflection.wgsl';
+import BindingTextureEmissive from './common/binding/texture-emissive.wgsl';
 
 import MethodDistributionGGX from './common/method/distribution-ggx.wgsl';
 import MethodFresnelSchlick from './common/method/fresnel-schlick.wgsl';
@@ -38,6 +39,7 @@ import MethodSkinning from './common/method/skinning.wgsl';
 import MethodInstancing from './common/method/instancing.wgsl';
 import MethodFog from './common/method/fog.wgsl';
 import MethodClipPlanes from './common/method/clip-planes.wgsl';
+import MethodUvTransform from './common/method/uv-transform.wgsl';
 import MethodColor from './common/method/color.wgsl';
 import MethodTonemap from './common/method/tonemap.wgsl';
 import MethodTonemapCore from './common/method/tonemap-core.wgsl';
@@ -77,6 +79,7 @@ import StandardVert from './standard/vertex.wgsl';
 import StandardFrag from './standard/fragment.wgsl';
 import ShadowVert from './shadow/vertex.wgsl';
 import ShadowFrag from './shadow/fragment.wgsl';
+import ReflectionMip from './reflection/mip.wgsl';
 
 /**
  * 着色器库：注册 / 查询命名的 WGSL 着色器源。
@@ -87,8 +90,10 @@ import ShadowFrag from './shadow/fragment.wgsl';
  * - 绑定：`common/binding/camera`、`common/binding/transform`、`common/binding/light-in`、
  *   `common/binding/environment`、`common/binding/output`、`common/binding/fog`、`common/binding/skeleton`、
  *   `common/binding/shadow-matrix`（自定义阴影 shader 用）、`common/binding/basic-ubo`、
- *   `common/binding/standard-ubo`、`common/binding/texture-*`；
- * - 方法：`common/method/color`、`common/method/tonemap`、`common/method/fog`、`common/method/clip-planes`、
+ *   `common/binding/standard-ubo`、`common/binding/texture-*`（内置纹理与对应采样器成对声明，
+ *   采样器占用 binding 17..22、24；`common/binding/texture-emissive` 声明 binding 23 贴图 / 24 采样器）、
+ *   `common/binding/texture-sampler`（binding 1 默认采样器）；
+ * - 方法：`common/method/color`、`common/method/tonemap`、`common/method/fog`、`common/method/clip-planes`、`common/method/uv-transform`、
  *   `common/method/calculate-shadow`、`common/method/instancing`、`common/method/skinning`、
  *   `common/method/distribution-ggx`、`common/method/geometry-smith`、`common/method/fresnel-schlick`；
  * - 顶点输出：`common/vertex-out/mesh-basic`、`common/vertex-out/mesh-lambert`、`common/vertex-out/mesh-standard`。
@@ -98,7 +103,8 @@ import ShadowFrag from './shadow/fragment.wgsl';
  *   `common/binding/texture-*` 或 `common/binding/standard-ubo`；资源请通过材质 schema 声明；
  * - `ShaderMaterial` 已自动 `#include` `common/binding/basic-ubo`、`common/binding/texture-sampler`，
  *   `colorOutput: 'engine'` 时自动 `#include` `common/method/tonemap`，重复 include 会按路径去重；
- * - 灯光 / 接收阴影 / IBL 可直接 `#include` `common/binding/light-in`、`common/method/calculate-shadow`、
+ * - 灯光 / 接收阴影 / IBL 可直接 `#include` `common/binding/light-in`、`common/method/calculate-shadow`
+ *   （`calculateShadowWithNormal(worldPos, normal, light)` 支持法线偏移，旧 `calculateShadow` 保留兼容）、
  *   `common/binding/environment`（后两者依赖 camera / light 组绑定，按需同时 include `common/binding/camera`）；
  *
  * 其余路径（base-line / base-point / particle / skybox / shadow / post 等）属于引擎内部实现，
@@ -132,6 +138,7 @@ export class ShaderLibrary {
     this.registerShaderSource('common/binding/texture-metallic-roughness', BindingTextureMetallicRoughness);
     this.registerShaderSource('common/binding/texture-ao', BindingTextureAO);
     this.registerShaderSource('common/binding/texture-reflection', BindingTextureReflection);
+    this.registerShaderSource('common/binding/texture-emissive', BindingTextureEmissive);
 
     this.registerShaderSource('common/vertex-out/mesh-basic', VertexOutMeshBasic);
     this.registerShaderSource('common/vertex-out/mesh-lambert', VertexOutMeshLambert);
@@ -150,6 +157,7 @@ export class ShaderLibrary {
     this.registerShaderSource('common/method/instancing', MethodInstancing);
     this.registerShaderSource('common/method/fog', MethodFog);
     this.registerShaderSource('common/method/clip-planes', MethodClipPlanes);
+    this.registerShaderSource('common/method/uv-transform', MethodUvTransform);
     this.registerShaderSource('common/method/color', MethodColor);
     this.registerShaderSource('common/method/tonemap', MethodTonemap);
     this.registerShaderSource('common/method/tonemap-core', MethodTonemapCore);
@@ -189,6 +197,7 @@ export class ShaderLibrary {
     this.registerShaderSource('standard/fragment', StandardFrag);
     this.registerShaderSource('shadow/vertex', ShadowVert);
     this.registerShaderSource('shadow/fragment', ShadowFrag);
+    this.registerShaderSource('reflection/mip', ReflectionMip);
   }
 
   static registerShaderSource(key: string, code: string) {

@@ -34,6 +34,9 @@ fn vertexMain(
   , @location(#{instanceColor}) instanceColor: vec4f
 #endif
 #endif
+#ifdef USE_UV2
+  , @location(#{uv2Location}) uv2: vec2f
+#endif
 ) -> VertexOutMeshLambert {
   var out: VertexOutMeshLambert;
 
@@ -69,6 +72,9 @@ fn vertexMain(
   out.positionWorld = worldPos.xyz;
   out.normalWorld = normalize((normalMat * vec4f(skinnedNormal, 0.0)).xyz);
   out.uv = uv;
+#ifdef USE_UV2
+  out.uv2 = uv2;
+#endif
 #ifdef USE_VERTEX_COLOR
   out.vertexColor = vertexColor;
 #endif

@@ -173,7 +173,7 @@ export const MATERIAL_HOOKS: Readonly<Record<MaterialHookName, MaterialHookContr
         space: '线性 sRGB 颜色空间；内置光照结果（雾与 finalizeColor 前）',
         materials: ['basic', 'lambert', 'standard'],
         description:
-            '在内置直接光 / 环境光 / IBL / lightmap（basic、lambert 为 albedo / 漫反射合成结果）之后、'
+            '在内置直接光 / 环境光 / IBL / lightmap / emissive（basic、lambert 为 albedo / 漫反射合成结果）之后、'
             + '雾与色调映射前修改线性颜色，适合自发光、边缘光、风格化叠加。'
             + '在 standard 中 IBL 与 AO 已包含在该结果内；不修改 alpha。',
     },

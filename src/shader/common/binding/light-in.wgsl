@@ -16,7 +16,7 @@
 //   17      cascadeCount
 //   18..21  cascadeSplit1..4
 //   22      spotOuterCos        (聚光外锥 cos)
-//   23      (对齐留白，未使用)
+//   23      shadowNormalBias    (法线偏移，单位：阴影贴图纹素；0 = 关闭)
 struct LightIn{
     colorAndIntensity:vec4f,
     dirOrPosAndW:vec4f,
@@ -32,6 +32,7 @@ struct LightIn{
     cascadeSplit3: f32,
     cascadeSplit4: f32,
     spotOuterCos: f32,
+    shadowNormalBias: f32,
 }
 
 /** 本帧实际灯数；片元循环据此提前 break */
@@ -42,10 +43,13 @@ struct LightParams{
     pad2: f32,
 }
 
+// 阴影参数（每层 stride = 20 floats / 80 B，与 light-system.ts 的 `_SHADOW_STRIDE` 一致）。
+//   texelWorldSize: 平行光正交投影的每纹素世界尺寸；点光 / 聚光在 shader 中按深度计算，写 0。
 struct ShadowParameter{
     viewProj: mat4x4<f32>,
     bias: f32,
     mapSize: f32,
+    texelWorldSize: f32,
 }
 
 @group(#{bindGroupLight}) @binding(#{bindingLightLightsIn}) var<uniform> lights:array<LightIn, MAX_LIGHTS>;

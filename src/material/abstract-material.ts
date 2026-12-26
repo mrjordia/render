@@ -53,7 +53,9 @@ export interface AbstractMaterialConfig {
  *
  * 适用于 `MaterialExtension`、`ShaderMaterial` 与低层 `AbstractMaterial` 子类：
  * - **绑定布局**：材质资源只能放入 group 3，槽位分配遵循 `MATERIAL_BIND_GROUP_INDEX` 的说明。
- *   扩展 / 自定义材质参数使用 binding 8 的独立 UBO，贴图槽 9..12、采样器槽 13..16；不得新增 bind group。
+ *   扩展 / 自定义材质参数使用 binding 8 的独立 UBO，贴图槽 9..12、采样器槽 13..16；
+ *   17..24 为引擎内置贴图 / 采样器槽（17..22 采样器、23 emissive 贴图、24 emissive 采样器），
+ *   材质作者不得占用；不得新增 bind group。
  * - **管线失效**：会改变 WGSL 源码、define、顶点布局需求、绑定布局或管线状态的变化都必须反映到
  *   `featureKey`（或通过修订号进入管线缓存键），并保证 `needsUpdate()` 能触发管线重建；
  *   opacity / 颜色等只写 uniform 的数值不得进入 `featureKey`。
@@ -80,9 +82,9 @@ export interface AbstractMaterialConfig {
  * 仅当需要非网格拓扑、特殊绑定或高度定制的管线路径时，才直接继承 `AbstractMaterial`：
  * - **绑定布局**：只能使用材质 group 3 与 `MATERIAL_BINDING_SLOT` 冻结槽位（0 基础 UBO、1 默认采样器、
  *   2..7 内置贴图、8 扩展 / 自定义 UBO、9..12 自定义贴图、13..16 自定义采样器）；不得新增 bind group
- *   或占用 17+ 保留槽位。布局辅助使用 `MaterialBindGroupLayoutBuilder` / `buildMaterialResourceBindGroupLayout`；
+ *   或占用 17..24 内置槽位 / 25+ 保留槽位。布局辅助使用 `MaterialBindGroupLayoutBuilder` / `buildMaterialResourceBindGroupLayout`；
  * - **uniform 与回退**：优先复用 `MaterialUniformWriter` 打包字段；缺失贴图 / 采样器分别使用
- *   `resolveMaterialTextureView` / `resolveMaterialDefaultSampler` 回退，贴图归调用方所有；
+ *   `resolveMaterialTextureView` / `resolveMaterialTextureSampler` / `resolveMaterialDefaultSampler` 回退，贴图归调用方所有；
  * - **必须实现的方法**：`getShaderCode`、`getShaderDefines`、`setBindGroupEntries`、`initUniformBuffer`、
  *   `updateMaterialParamsInternal`、`clone`；影响管线对象的属性变化才进入 `computeFeatureKey()`，
  *   仅 uniform 数值变化调用 `queueUpdateParams()` / `updateMaterialParamsInternal()`；
@@ -563,8 +565,12 @@ export abstract class AbstractMaterial {
 
     public set opacity(opacity: number) {
         this._opacity = Math.max(0, Math.min(1, opacity));
+        const wasTransparent = this._transparent;
         this._transparent = this._opacity < 1.0;
         this.blend = this._transparent;
+        if (wasTransparent !== this._transparent) {
+            this.invalidateFeatureKey();
+        }
         this.queueUpdateParams();
     }
 

@@ -2,6 +2,7 @@ import * as Algebra from '../math/algebra';
 import { COMPONENT_TYPE, LIGHT_TYPE } from '../constant';
 import { Component, ComponentConfig } from '../core/component';
 import { Color3 } from '../math/color3';
+import { Vector3 } from '../math/vector3';
 import { COLOR_SPACE, srgbToLinear3 } from '../color/color-space';
 
 /**
@@ -23,6 +24,14 @@ export interface AbstractLightComponentConfig extends ComponentConfig {
     shadowDepthOffset: number;
     /** 是否仅在存在投射者时启用阴影（优化），默认 false */
     minimizeByOnlyCaster: boolean;
+    /**
+     * 阴影法线偏移（单位：阴影贴图纹素，默认 `0` 关闭）。
+     *
+     * @remarks
+     * 沿接收面法线偏移阴影查找位置，用于减少深度偏差导致的接触处阴影脱离
+     *（peter-panning）与自阴影；非有限值或负数按 `0` 处理。
+     */
+    shadowNormalBias?: number;
 }
 
 /**
@@ -54,11 +63,21 @@ export abstract class AbstractLightComponent extends Component {
             ...config
         };
         this._intensityInternal = this._config.intensity;
+        this._config.shadowNormalBias = normalizeShadowNormalBias(this._config.shadowNormalBias);
     }
 
     /** 阴影深度偏移（bias） */
     public get shadowBias(): number {
         return this._config.shadowBias;
+    }
+
+    /** 阴影法线偏移（单位：阴影贴图纹素，默认 0 关闭；非负有限值）。 */
+    public get shadowNormalBias(): number {
+        return this._config.shadowNormalBias ?? 0;
+    }
+
+    public set shadowNormalBias(value: number) {
+        this._config.shadowNormalBias = normalizeShadowNormalBias(value);
     }
 
     /** 是否投射阴影 */
@@ -104,6 +123,19 @@ export abstract class AbstractLightComponent extends Component {
     }
 
     /**
+     * 读取挂载实体的世界空间位置。
+     *
+     * @remarks
+     * 需要本帧 `TransformSystem` 已更新世界矩阵；点光 / 聚光的 UBO 数据和阴影投影统一使用
+     * 世界位置，避免灯光挂在父节点下时错误使用本地 `position`。
+     * @param out 可选输出向量；省略时创建新向量
+     * @returns 世界空间位置
+     */
+    public getWorldPosition(out?: Vector3): Vector3 {
+        return this.entity!.transformComponent.getWorldPosition(out);
+    }
+
+    /**
      * 将灯光数据写入 UBO。
      * @param out 目标浮点数组（灯光 UBO 缓冲视图）
      * @param offset 本灯数据起始偏移（float 下标）
@@ -132,4 +164,9 @@ export abstract class AbstractLightComponent extends Component {
         out[offset + 2] = color.b;
     }
 
+}
+
+function normalizeShadowNormalBias(value: number | undefined): number {
+    if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return 0;
+    return value;
 }

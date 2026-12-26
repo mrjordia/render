@@ -12,7 +12,8 @@ fn vertexMain(
     @location(#{instanceColorLocation}) instanceColor:vec4f,
     @location(#{instanceSizeLocation}) instanceSize:f32,
     @location(#{instanceUvLocation}) instanceUv:vec4f,
-    @location(#{instanceMiscLocation}) instanceMisc:vec4f
+    @location(#{instanceMiscLocation}) instanceMisc:vec4f,
+    @location(#{instanceVelocityLocation}) instanceVelocity:vec4f
 ) -> VertexOutParticle {
     var out:VertexOutParticle;
 
@@ -28,8 +29,44 @@ fn vertexMain(
     let viewDir = normalize(worldParticlePos - camWorldPos);
 
     let upBase = vec3f(0,1,0);
-    let right = normalize(cross(upBase, viewDir));
-    let up = normalize(cross(viewDir, right));
+    var right = cross(upBase, viewDir);
+    if (dot(right, right) < 0.000001) {
+        right = cross(vec3f(1.0, 0.0, 0.0), viewDir);
+    }
+    right = normalize(right);
+    var up = normalize(cross(viewDir, right));
+    var stretch = 1.0;
+
+#ifdef USE_BILLBOARD_VELOCITY_STRETCH
+#ifdef USE_WORLD_SPACE
+    let worldVelocity = instanceVelocity.xyz;
+#else
+    let worldVelocity = (transform.world * vec4f(instanceVelocity.xyz, 0.0)).xyz;
+#endif
+    let projectedVelocity = worldVelocity - viewDir * dot(worldVelocity, viewDir);
+    let projectedLength = length(projectedVelocity);
+    if (projectedLength > 0.0001) {
+        up = projectedVelocity / projectedLength;
+        right = normalize(cross(up, viewDir));
+        stretch = 1.0 + length(worldVelocity) * ubo.particleParams.x;
+    }
+#endif
+
+#ifdef USE_BILLBOARD_AXIS
+    var axis = ubo.particleAxis.xyz;
+#ifndef USE_WORLD_SPACE
+    axis = (transform.world * vec4f(axis, 0.0)).xyz;
+#endif
+    let axisLength = length(axis);
+    if (axisLength > 0.0001) {
+        let axisUp = axis / axisLength;
+        let axisRight = cross(axisUp, viewDir);
+        if (dot(axisRight, axisRight) > 0.000001) {
+            up = axisUp;
+            right = normalize(axisRight);
+        }
+    }
+#endif
 
     var quad = quadPos.xy;
 #ifdef USE_ROTATION
@@ -46,7 +83,7 @@ fn vertexMain(
         particleSize /= dist;
     }
 
-    let worldOffset = right * quad.x * particleSize + up * quad.y * particleSize;
+    let worldOffset = right * quad.x * particleSize + up * quad.y * particleSize * stretch;
     let finalWorldPos = worldParticlePos + worldOffset;
 
     out.mvpPosition = camera.viewProjection * vec4f(finalWorldPos, 1.0);

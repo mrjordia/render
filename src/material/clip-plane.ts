@@ -7,13 +7,17 @@ import type { Plane } from '../math/plane';
  * 语义（与 three.js / Babylon 一致，正反面通过 `side` 控制）：
  *   `dot(normal, p) + d >= 0` 保留，`< 0` 丢弃（fragment `discard`）。
  *
- * 材质 UBO 布局（512B，与 `constant.ts` 的 `UNIFORM_BUFFER_SIZE` 注释一致）：
+ * 材质 UBO 布局（544B，与 `constant.ts` 的 `UNIFORM_BUFFER_SIZE` 注释一致）：
  *   byte 0..15     albedo + opacity
  *   byte 16..31    PBR 参数（basic / lambert 用占位 pad，保证 clip 偏移一致）
  *   byte 32..47    clipParams: x=世界平面数 y=本地平面数 z=clipIntersection w=epsilon
  *   byte 48..175   worldClipPlanes[MAX_WORLD_CLIP_PLANES]
  *   byte 176..303  localClipPlanes[MAX_LOCAL_CLIP_PLANES]
- *   byte 304..511  预留（`MATERIAL_UBO_RESERVED_FLOAT_OFFSET` 起）
+ *   byte 304..319  lightmapIntensity / envMapIntensity / alphaTest / normalScale（float 76..79）
+ *   byte 320..479  内置贴图 UV 变换：uvTransformA[5] + uvTransformB[5]（见 `texture-transform.ts`）
+ *   byte 480..495  occlusionStrength（float 120）+ uvSetMask（float 121，bit0..5 贴图槽 UV 集）+ 2 个保留 float
+ *   byte 496..511  emissive vec4f（rgb=线性 emissiveColor，a=emissiveIntensity；float 124..127）
+ *   byte 512..543  emissive 贴图 UV 变换：emissiveUvTransformA / emissiveUvTransformB（float 128..135）
  */
 
 /** clip 数据块在材质 UBO 中的起始字节偏移 */
@@ -36,10 +40,18 @@ export const CLIP_PLANE_UBO_FLOATS =
 
 /** 材质 UBO 已用 float 数量（含 albedo/PBR 参数与 clip 块），单位 float */
 export const MATERIAL_UBO_USED_FLOATS = CLIP_PLANE_UBO_FLOAT_OFFSET + CLIP_PLANE_UBO_FLOATS; // 76
-/** 材质 UBO 预留区起始 float 下标（新增字段必须从这里开始追加） */
+/** 材质 UBO 预留区起始 float 下标（新字段登记见 `constant.ts` 的 544B 布局说明） */
 export const MATERIAL_UBO_RESERVED_FLOAT_OFFSET = MATERIAL_UBO_USED_FLOATS; // 76
-/** 材质 UBO 总 float 数量（512B / 4） */
-export const MATERIAL_UBO_FLOATS = UNIFORM_BUFFER_SIZE / 4; // 128
+/** alphaTest 阈值在材质 UBO 中的 float 下标（Basic / Lambert / Standard 共用）。 */
+export const MATERIAL_UBO_ALPHA_TEST_FLOAT_OFFSET = 78;
+/** normalScale 法线 XY 缩放在材质 UBO 中的 float 下标（Standard 使用）。 */
+export const MATERIAL_UBO_NORMAL_SCALE_FLOAT_OFFSET = 79;
+/** occlusionStrength AO 强度在材质 UBO 中的 float 下标（Standard 使用）。 */
+export const MATERIAL_UBO_OCCLUSION_STRENGTH_FLOAT_OFFSET = 120;
+/** emissive vec4f（rgb=线性 emissiveColor，a=emissiveIntensity）在材质 UBO 中的 float 下标（Standard 使用）。 */
+export const MATERIAL_UBO_EMISSIVE_FLOAT_OFFSET = 124;
+/** 材质 UBO 总 float 数量（544B / 4） */
+export const MATERIAL_UBO_FLOATS = UNIFORM_BUFFER_SIZE / 4; // 136
 
 /** 视为"无效法线"的长度阈值（避免除零产生 NaN 污染整个 UBO） */
 export const CLIP_PLANE_NORMAL_EPSILON = 1e-8;

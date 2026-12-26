@@ -4,6 +4,8 @@ import { COMPONENT_TYPE, PASS_NAME, PASS_PRIORITY } from "../../constant";
 import { RenderPass } from "./render-pass";
 import { Entity } from "../entity";
 import { ParticleGpuEmitterComponent } from "../../particle/particle-gpu-emitter-component";
+import { PARTICLE_STATS_TYPE } from "../../particle/particle-stats";
+import { Stats } from "../../util/stats";
 
 /**
  * GPU 粒子计算 Pass。
@@ -26,7 +28,9 @@ export class ParticleComputePass extends RenderPass {
             if (!entity.enabled) return;
             const component = entity.getComponent<ParticleGpuEmitterComponent>(COMPONENT_TYPE.PARTICLE_GPU);
             if (component?.enabled && component.simulator.pendingDispatch) {
-                component.enqueueCompute(queue);
+                if (component.enqueueCompute(queue) && Stats.enabled) {
+                    Stats.frameAccumulate(PARTICLE_STATS_TYPE.PARTICLE_GPU_DISPATCH);
+                }
             }
             entity.children.forEach(traverse);
         };

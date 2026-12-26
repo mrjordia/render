@@ -12,7 +12,7 @@ import {
 import { AbstractMeshGeometry } from "../geometry/abstract-mesh-geometry";
 import { SkinnedMeshGeometry } from "../geometry/skinned-mesh-geometry";
 import { INSTANCE_SHADER_KEYS } from "../geometry/instance-buffer";
-import { MATERIAL_UBO_FLOATS, packClipPlanes } from "./clip-plane";
+import { MATERIAL_UBO_ALPHA_TEST_FLOAT_OFFSET, MATERIAL_UBO_FLOATS, packClipPlanes } from "./clip-plane";
 import type { Plane } from '../math/plane';
 import type { RenderableGeometry } from '../geometry/renderable-geometry';
 import { Nullable } from '../util/nullable';
@@ -161,15 +161,16 @@ interface MaterialExtensionRecord {
  * | `fragmentAlbedo(albedo: vec3f) -> vec3f` | 全部 | 线性空间；贴图 / 材质色 / 实例色 / 顶点色合成后、光照前 |
  * | `fragmentNormal(normalWorld: vec3f) -> vec3f` | Lambert / Standard | 世界空间；法线贴图与背面翻转后、光照前 |
  * | `fragmentSurface(surface: vec3f) -> vec3f` | Standard | `x=metallic, y=roughness, z=ao`；贴图采样后、光照前 |
- * | `fragmentAfterLit(color: vec3f) -> vec3f` | 全部 | 线性空间；内置光照 / IBL / lightmap / ambient 后，雾与 `finalizeColor` 前 |
+ * | `fragmentAfterLit(color: vec3f) -> vec3f` | 全部 | 线性空间；内置光照 / IBL / lightmap / ambient / emissive 后，雾与 `finalizeColor` 前 |
  * | `fragmentBeforeOutput(output: vec4f) -> vec4f` | 全部 | 雾与 `finalizeColor` 后、最终返回前（最终输出空间，用于 alpha / discard / 最终调整） |
  *
  * 扩展资源契约：
- * - `defines` 为存在性开关（仅支持 `#ifdef` 集合语义）；
+ * - `defines` 为存在性开关（支持 `#ifdef` / `#ifndef` 集合语义，不支持带值宏）；
  * - `uniforms` 支持 `f32 / i32 / u32 / vec2 / vec3 / vec4 / mat3 / mat4`（v1 不支持数组），
  *   合并进 group 3 binding 8 的独立参数 UBO；每材质独立运行时值，CPU 数据保留用于设备丢失恢复；
  * - `textures` 最多 4 个槽位（binding 9..12，2D / cube），可选独立采样器（binding 13..16）；
- *   未声明采样器时使用 binding 1 默认采样器；缺失贴图回退默认资源；`colorSpace` 作为元数据进入 `featureKey`，
+ *   未声明采样器时使用 binding 1 默认采样器（不自动采用 `texture.getSampler()`）；缺失贴图回退默认资源；
+ *   `colorSpace` 作为元数据进入 `featureKey`，
  *   引擎不自动解码，扩展 shader 使用公共颜色转换函数处理；
  * - 扩展不拥有贴图；`clone()` 复制运行时 uniform 状态并共享贴图引用，`createPassVariant()` 保留扩展。
  *
@@ -182,7 +183,8 @@ interface MaterialExtensionRecord {
  * - 配置项：`vertexShader`、`fragmentShader`（WGSL 源码，使用预处理器子集）、`defines`、`uniforms`、
  *   `textures`、`features` 与继承自 {@link AbstractMaterial} 的渲染状态；
  * - 绑定与 uniform 布局沿用同一 group 3 槽位契约（0 基础 UBO / 1 默认采样器 / 8 自定义参数 UBO /
- *   9..12 自定义贴图 / 13..16 自定义采样器）；由 schema 自动生成 WGSL 声明与 BindGroupLayout，
+ *   9..12 自定义贴图 / 13..16 自定义采样器；17..24 为引擎内置贴图 / 采样器槽，自定义材质不得占用）；
+ *   由 schema 自动生成 WGSL 声明与 BindGroupLayout，
  *   用户不手写 binding 编号；内置材质专用槽位 2..7 不可用；
  * - 引擎自动 `#include` `common/binding/basic-ubo`、`common/binding/texture-sampler`，
  *   `colorOutput: 'engine'` 时自动 `#include` `common/method/tonemap`；保留 WGSL 标识符
@@ -191,8 +193,9 @@ interface MaterialExtensionRecord {
  *   `features.fragment` 支持 `fog`、`clipping`、`colorOutput`（`'engine'` / `'raw'`）。引擎按声明追加
  *   对应 define、填充标准属性 location 占位符，并在几何体不具备对应属性时给出明确校验错误；
  * - 公共能力通过公共 chunk 接入（裁剪 `common/method/clip-planes`、雾 `common/method/fog`、
- *   灯光 / 接收阴影 / IBL `common/binding/light-in` / `common/method/calculate-shadow` /
- *   `common/binding/environment` 等），允许用户自写光照循环或完全替换光照模型；
+ *   灯光 / 接收阴影 / IBL `common/binding/light-in` / `common/method/calculate-shadow`
+ *   （`calculateShadowWithNormal` 支持法线偏移）/ `common/binding/environment` 等），
+ *   允许用户自写光照循环或完全替换光照模型；
  * - `colorOutput: 'engine'` 时引擎按 `MaterialShaderContext` 注入 `OUTPUT_HDR` / `OUTPUT_TONEMAP` /
  *   `OUTPUT_SRGB` 并提供 `finalizeColor`，用户 shader 调用该 helper 完成色调映射 / 编码；
  *   `'raw'` 表示不注入输出 define / helper，用户自行负责输出空间，在 HDR / 后处理视口下需自行保证一致性；
@@ -208,11 +211,12 @@ interface MaterialExtensionRecord {
  * **低层网格材质子类契约（逃生舱）**
  *
  * 需要完全自定义网格材质且无法用 `MaterialExtension` / `ShaderMaterial` 表达时，可直接继承本类：
- * - 材质 UBO 使用 `_materialUboData`（512B 暂存）+ `writeClipPlaneUniformData()` + `writeMaterialUbo()`；
+ * - 材质 UBO 使用 `_materialUboData`（544B 暂存）+ `writeClipPlaneUniformData()` + `writeMaterialUbo()`；
  *   `initUniformBuffer()` 调用 `initUniformBufferResource()`，`updateMaterialParamsInternal()` 仅在
  *   `_uniformBufferRes` 存在时整块上传；
  * - 绑定继续遵守 group 3 冻结槽位：binding 0 基础 UBO、1 默认采样器、2..7 内置贴图、8 扩展 / 自定义 UBO、
- *   9..12 自定义贴图、13..16 自定义采样器；缺失资源用 `resolveMaterialTextureView` /
+ *   9..12 自定义贴图、13..16 自定义采样器、17..24 引擎内置贴图 / 采样器槽（材质作者不得占用）；
+ *   缺失资源用 `resolveMaterialTextureView` / `resolveMaterialTextureSampler` /
  *   `resolveMaterialDefaultSampler` 回退；需要独立参数 UBO 时复用 `MaterialUniformWriter` 与
  *   `MaterialBindGroupLayoutBuilder`；
  * - define 收集使用 `collectClipDefines` / `collectVertexColorDefines` / `collectOutputDefines`；
@@ -281,6 +285,7 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
 
     public static readonly BINDING_TEXTURE_ALBEDO = 2;
     public static readonly BINDING_TEXTURE_ALBEDO_KEY = 'bindingMaterialTextureAlbedo';
+    public static readonly BINDING_SAMPLER_ALBEDO = MATERIAL_BINDING_SLOT.BUILTIN_SAMPLER_START;
 
     /** 实例矩阵 4 列与实例颜色的 shader location 占位符键 */
     public static readonly INSTANCE_MATRIX_0_LOCATION_KEY = INSTANCE_SHADER_KEYS.MATRIX_0;
@@ -296,6 +301,11 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
     protected _vertexColors = true;
     /** 是否把顶点色 alpha 乘进最终 alpha（默认关闭，避免不透明物体被意外变透明） */
     protected _vertexColorAlpha = false;
+    /**
+     * 内置网格材质的 alpha 测试阈值；`0` 表示关闭。
+     * 仅 Basic / Lambert / Standard 的片元自动执行 discard；ShaderMaterial 需自行处理。
+     */
+    protected _alphaTest = 0;
 
     /** 世界空间裁剪平面（引用语义：移动平面后请调用 {@link updateClipPlanes}） */
     protected _clipPlanes: Plane[] = [];
@@ -306,7 +316,7 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
     /** 裁剪边缘 epsilon（仅写 uniform） */
     protected _clipEpsilon = 0;
     /**
-     * 材质 UBO 全量暂存（512B / 128 floats）。
+     * 材质 UBO 全量暂存（544B / 136 floats）。
      * 子类先填 albedo/PBR 参数，再调用 {@link writeClipPlaneUniformData} 与 {@link writeMaterialUbo}，
      * 以"整块写入"的方式保证设备丢失恢复时可以回放当前内容。
      */
@@ -552,7 +562,55 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
     }
 
     /**
-     * 一次性写入完整材质 UBO（512B，offset 0）。
+     * 规范化 alphaTest 阈值：仅保留有限数值并钳制到 `[0, 1]`。
+     * @param value 原始阈值；非有限 / 非数值回退为 0
+     */
+    protected normalizeAlphaTest(value: number | undefined): number {
+        if (typeof value !== 'number' || !Number.isFinite(value)) return 0;
+        return Math.max(0, Math.min(1, value));
+    }
+
+    /**
+     * 更新内置网格材质的 alphaTest 阈值。
+     * 阈值在 0 与 `> 0` 之间切换会改变 alpha 相关编译开关，需失效管线特征签名；
+     * 仅阈值数值变化时只更新材质 UBO。
+     */
+    protected setAlphaTestValue(value: number): void {
+        const next = this.normalizeAlphaTest(value);
+        if (this._alphaTest === next) return;
+        const wasEnabled = this._alphaTest > 0;
+        this._alphaTest = next;
+        if (wasEnabled !== (next > 0)) {
+            this.invalidateFeatureKey();
+        }
+        this.queueUpdateParams();
+    }
+
+    /**
+     * 收集 alpha 测试 / albedo 贴图 alpha 相关编译开关（内置 Basic / Lambert / Standard 调用）。
+     * - `USE_ALBEDO_ALPHA`：transparent 或 alphaTest 开启时把 albedo 贴图 alpha 乘入最终 alpha；
+     * - `USE_ALPHA_TEST`：启用阈值 discard；
+     * - `ALPHA_TEST_OPAQUE_OUTPUT`：非 transparent 的 cutout 通过测试后强制输出 alpha 1。
+     */
+    protected collectAlphaTestDefines(defines: string[]): void {
+        if (this._transparent || this._alphaTest > 0) {
+            defines.push('USE_ALBEDO_ALPHA');
+        }
+        if (this._alphaTest > 0) {
+            defines.push('USE_ALPHA_TEST');
+            if (!this._transparent) {
+                defines.push('ALPHA_TEST_OPAQUE_OUTPUT');
+            }
+        }
+    }
+
+    /** 将 alphaTest 阈值写入材质 UBO 暂存区（Basic / Lambert / Standard 共用 float 78）。 */
+    protected writeAlphaTestUniformData(): void {
+        this._materialUboData[MATERIAL_UBO_ALPHA_TEST_FLOAT_OFFSET] = this._alphaTest;
+    }
+
+    /**
+     * 一次性写入完整材质 UBO（544B，offset 0）。
      * 整块写入会让 `GPUBufferResource` 记录数据源，设备丢失恢复时可自动回放。
      */
     protected writeMaterialUbo(): void {
@@ -1262,7 +1320,7 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
     }
 
     /**
-     * 追加网格专属管线特征（实例色 alpha、裁剪开关、顶点色开关、扩展签名）。
+     * 追加网格专属管线特征（实例色 alpha、裁剪开关、顶点色开关、alphaTest / transparent、扩展签名）。
      * 子类覆盖时应先调用 `super.computeFeatureKey()`，再追加自己的管线相关因素。
      */
     protected computeFeatureKey(): string {
@@ -1270,7 +1328,9 @@ export abstract class AbstractMeshMaterial extends AbstractMaterial {
         const base = `${super.computeFeatureKey()}:ica:${this._instanceColorAlpha ? 1 : 0}` +
             `:clip:${clip}` +
             `:vc:${this._vertexColors ? 1 : 0}` +
-            `:vca:${this._vertexColorAlpha ? 1 : 0}`;
+            `:vca:${this._vertexColorAlpha ? 1 : 0}` +
+            `:at:${this._alphaTest > 0 ? 1 : 0}` +
+            `:ta:${this._transparent ? 1 : 0}`;
         if (this._extensionRecords.length === 0 || !this._extensionFeatureSignature) return base;
         return `${base}:ext:${this._extensionFeatureSignature}`;
     }

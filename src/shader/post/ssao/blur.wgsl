@@ -25,10 +25,10 @@
 //   p1.z / p1.w : near / far（深度线性化用）
 //
 // 绑定：0 depth / 1 sampler(non-filtering) / 2 frame / 3 ao
-// 深度与 AO **共用同一个采样器**（binding 1）：blur 的 tap 都落在整数 texel 偏移上，
-// 不需要插值；真正的双线性由 apply 的 4-tap 手工完成，所以只有一个 sampler。
-// 本文件含 `continue`（半径外跳过），因此**只能**使用 `textureSampleLevel`
-// （显式 LOD，不依赖隐式导数。
+// AO 纹理通过 non-filtering sampler（binding 1）按 AO texel 读取；深度通过
+// `textureLoad` + 统一的整数 texel 映射读取，避免半分辨率中心落在全分辨率
+// texel 边界时 NEAREST 选边不一致。真正的双线性由 apply 的 4-tap 手工完成。
+// 本文件含 `continue`（半径外跳过），AO 采样因此使用显式 LOD 的 `textureSampleLevel`。
 // 深度是链首解析出的 `r32float`（`texture_2d<f32>`，S4），不再使用 `texture_depth_2d`
 @group(#{bindGroupDefault}) @binding(#{srcTextureBinding}) var depthTexture: texture_2d<f32>;
 @group(#{bindGroupDefault}) @binding(#{samplerBinding}) var depthSampler: sampler;
@@ -44,6 +44,18 @@ const MAX_RADIUS: i32 = 8;
 fn linearizeDepth(d: f32, near: f32, far: f32) -> f32 {
     let z = d * 2.0 - 1.0;
     return (2.0 * near * far) / (far + near - z * (far - near));
+}
+
+// 与 SSAO 相同的整数 texel 映射：避免半分辨率中心落在全分辨率 texel 边界时
+// NEAREST 选边不一致，导致模糊权重用到错位的深度。
+fn depthTexelCoord(uv: vec2f, size: vec2f) -> vec2i {
+    let last = vec2i(size) - vec2i(1);
+    return clamp(vec2i(floor(uv * size)), vec2i(0), last);
+}
+
+fn linearDepthAt(uv: vec2f, depthSize: vec2f, near: f32, far: f32) -> f32 {
+    let coord = depthTexelCoord(uv, depthSize);
+    return linearizeDepth(textureLoad(depthTexture, coord, 0).r, near, far);
 }
 
 // 从 AO 的 gb 通道还原视空间法线（S1 约定：可见表面 n.z >= 0）
@@ -62,8 +74,9 @@ fn decodeNormal(tap: vec4f) -> vec3f {
     let near = frame.p1.z;
     let far = frame.p1.w;
 
+    let depthSize = vec2f(textureDimensions(depthTexture));
     let center = textureSampleLevel(aoTexture, depthSampler, uv, 0);
-    let centerZ = linearizeDepth(textureSampleLevel(depthTexture, depthSampler, uv, 0).r, near, far);
+    let centerZ = linearDepthAt(uv, depthSize, near, far);
     let centerN = decodeNormal(center);
     // 「垂直于表面」的距离度量：|Δz| · nz（nz 越小 = 越掠射）
     let nzScale = clamp(centerN.z, 0.0, 1.0);
@@ -78,7 +91,7 @@ fn decodeNormal(tap: vec4f) -> vec3f {
         let tapUv = uv + stepUv * f32(i);
         let tap = textureSampleLevel(aoTexture, depthSampler, tapUv, 0);
         let tapN = decodeNormal(tap);
-        let tapZ = linearizeDepth(textureSampleLevel(depthTexture, depthSampler, tapUv, 0).r, near, far);
+        let tapZ = linearDepthAt(tapUv, depthSize, near, far);
 
         // 垂直距离用「两侧法线中更掠射的那个」缩放。
         // 只用中心像素的 nz 会让平滑强度沿列/块突变（法线来自半分辨率深度，是 2px 阶梯），

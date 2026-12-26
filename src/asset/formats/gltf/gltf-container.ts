@@ -1,4 +1,5 @@
-import { GltfRoot } from './gltf-types';
+import { GltfBufferView, GltfMeshoptCompressionExtension, GltfRoot } from './gltf-types';
+import type { GltfMeshoptDecoder, GltfMeshoptFilter, GltfMeshoptMode } from './gltf-meshopt';
 
 /** GLB 文件头 magic: "glTF" */
 const GLB_MAGIC = 0x46546C67;
@@ -28,6 +29,11 @@ export interface GltfContainerOptions {
     fetch?: GltfFetch;
     /** 是否提取图片源，默认 true */
     extractImages?: boolean;
+    /**
+     * 可选的 `EXT_meshopt_compression` 解码器；不提供时核心不会自动加载 WASM。
+     * 自定义 decoder 不参与资产缓存自动 key，使用共享缓存时建议同时提供稳定 `key`。
+     */
+    meshoptDecoder?: GltfMeshoptDecoder;
 }
 
 /** glTF 解析选项。 */
@@ -52,7 +58,10 @@ export interface GltfImageSource {
 /** glTF 容器（解析后的 buffer / 访问器 / 图片等数据）。 */
 export interface GltfContainer {
     json: GltfRoot;
-    /** 按 glTF buffers 索引对齐的二进制数据 */
+    /**
+     * 二进制数据：前若干项按 glTF `buffers` 索引对齐；
+     * Meshopt 等容器阶段解码结果会追加在末尾，并由对应 `bufferView.buffer` 引用。
+     */
     buffers: ArrayBuffer[];
     /** 按 glTF images 索引对齐的图片源 */
     images: GltfImageSource[];
@@ -254,6 +263,34 @@ function parseGlb(buffer: ArrayBuffer): { json: GltfRoot; binChunk: ArrayBuffer 
     };
 }
 
+const MESHOPT_COMPRESSION_EXTENSION = 'EXT_meshopt_compression';
+
+function isMeshoptFallbackBuffer(json: GltfRoot, bufferIndex: number): boolean {
+    const buffer = json.buffers?.[bufferIndex];
+    const bufferExt = buffer?.extensions?.[MESHOPT_COMPRESSION_EXTENSION];
+    if (
+        bufferExt
+        && typeof bufferExt === 'object'
+        && !Array.isArray(bufferExt)
+        && (bufferExt as { fallback?: unknown }).fallback === true
+    ) {
+        return true;
+    }
+    return (json.bufferViews ?? []).some(view =>
+        view.buffer === bufferIndex
+        && view.extensions?.[MESHOPT_COMPRESSION_EXTENSION] !== undefined
+    );
+}
+
+function hasFallbackBufferData(view: GltfBufferView, buffers: ArrayBuffer[]): boolean {
+    const buffer = buffers[view.buffer];
+    if (!buffer || buffer.byteLength === 0) return false;
+    const offset = view.byteOffset ?? 0;
+    return view.byteLength > 0
+        && offset >= 0
+        && offset + view.byteLength <= buffer.byteLength;
+}
+
 async function loadBuffers(
     json: GltfRoot,
     binChunk: ArrayBuffer | null,
@@ -264,10 +301,15 @@ async function loadBuffers(
 
     return Promise.all(buffers.map(async (bufferInfo, index) => {
         let data: ArrayBuffer;
+        let isPlaceholder = false;
 
         if (!bufferInfo.uri) {
-            if (binChunk) {
+            if (index === 0 && binChunk) {
                 data = binChunk;
+            } else if (isMeshoptFallbackBuffer(json, index)) {
+                // Meshopt fallback 占位 buffer 无需实际数据；bufferView 将在解码阶段替换为解压结果
+                data = new ArrayBuffer(0);
+                isPlaceholder = true;
             } else {
                 fail(`buffers[${index}] 缺少 uri，且没有 GLB BIN chunk`);
             }
@@ -282,7 +324,7 @@ async function loadBuffers(
             data = await response.arrayBuffer();
         }
 
-        if (bufferInfo.byteLength > data.byteLength) {
+        if (!isPlaceholder && bufferInfo.byteLength > data.byteLength) {
             console.warn(
                 `[GltfContainer] buffers[${index}] 声明长度 ${bufferInfo.byteLength} ` +
                 `大于实际数据长度 ${data.byteLength}`
@@ -290,6 +332,164 @@ async function loadBuffers(
         }
         return data;
     }));
+}
+
+/**
+ * 解压所有带 `EXT_meshopt_compression` 的 bufferView。
+ *
+ * @remarks
+ * 解码发生在图片提取与 accessor 读取之前，因此几何、蒙皮、动画、图片等共享同一结果。
+ * 无可用 decoder 时：optional 扩展且 fallback bufferView 有真实数据则沿用 fallback；
+ * required 扩展或无 fallback 时抛出明确错误。
+ */
+async function decodeMeshoptBufferViews(
+    json: GltfRoot,
+    buffers: ArrayBuffer[],
+    decoder?: GltfMeshoptDecoder
+): Promise<void> {
+    const bufferViews = json.bufferViews ?? [];
+    const meshoptViews: Array<{
+        index: number;
+        view: GltfBufferView;
+        extension: GltfMeshoptCompressionExtension;
+    }> = [];
+
+    for (let index = 0; index < bufferViews.length; index++) {
+        const view = bufferViews[index];
+        const raw = view.extensions?.[MESHOPT_COMPRESSION_EXTENSION];
+        if (raw === undefined) continue;
+        if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression 结构非法`);
+        }
+        meshoptViews.push({
+            index,
+            view,
+            extension: raw as GltfMeshoptCompressionExtension,
+        });
+    }
+    if (meshoptViews.length === 0) return;
+
+    const required = (json.extensionsRequired ?? []).includes(MESHOPT_COMPRESSION_EXTENSION);
+    const usableDecoder = decoder
+        && decoder.supported !== false
+        && decoder.ready !== false
+        ? decoder
+        : null;
+    if (usableDecoder?.ready && typeof (usableDecoder.ready as Promise<void>).then === 'function') {
+        await usableDecoder.ready;
+    }
+
+    let warnedFallback = false;
+    for (const { index, view, extension } of meshoptViews) {
+        if (!usableDecoder) {
+            if (required) {
+                fail('EXT_meshopt_compression 为 required 扩展，但未提供可用的 meshoptDecoder');
+            }
+            if (hasFallbackBufferData(view, buffers)) {
+                if (!warnedFallback) {
+                    console.warn(
+                        '[GltfContainer] 未提供 meshoptDecoder，使用 EXT_meshopt_compression bufferView 的 fallback 数据'
+                    );
+                    warnedFallback = true;
+                }
+                continue;
+            }
+            fail(
+                `bufferView[${index}] 使用了 EXT_meshopt_compression，` +
+                '但未提供 meshoptDecoder 且无可用 fallback 数据'
+            );
+        }
+
+        const activeDecoder = usableDecoder!;
+        const compressedBufferIndex = extension.buffer;
+        if (!Number.isInteger(compressedBufferIndex) || compressedBufferIndex < 0) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression.buffer 非法: ${compressedBufferIndex}`);
+        }
+        const compressedBuffer = buffers[compressedBufferIndex];
+        if (!compressedBuffer) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression 引用了不存在的 buffer ${compressedBufferIndex}`);
+        }
+        const sourceOffset = extension.byteOffset ?? 0;
+        const sourceLength = extension.byteLength;
+        if (
+            !Number.isInteger(sourceOffset)
+            || sourceOffset < 0
+            || !Number.isInteger(sourceLength)
+            || sourceLength < 0
+            || sourceOffset + sourceLength > compressedBuffer.byteLength
+        ) {
+            fail(
+                `bufferView[${index}] 的 Meshopt 压缩数据越界: ` +
+                `offset=${sourceOffset}, length=${sourceLength}, bufferLength=${compressedBuffer.byteLength}`
+            );
+        }
+        if (!Number.isInteger(extension.byteStride) || extension.byteStride <= 0) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression.byteStride 非法: ${extension.byteStride}`);
+        }
+        if (!Number.isInteger(extension.count) || extension.count <= 0) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression.count 非法: ${extension.count}`);
+        }
+        const mode = extension.mode;
+        if (mode !== 'ATTRIBUTES' && mode !== 'TRIANGLES' && mode !== 'INDICES') {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression.mode 非法: ${String(mode)}`);
+        }
+        const filter = extension.filter ?? 'NONE';
+        if (
+            filter !== 'NONE'
+            && filter !== 'OCTAHEDRAL'
+            && filter !== 'QUATERNION'
+            && filter !== 'EXPONENTIAL'
+        ) {
+            fail(`bufferView[${index}] 的 EXT_meshopt_compression.filter 非法: ${String(filter)}`);
+        }
+
+        const decodedLength = extension.byteStride * extension.count;
+        const target = new Uint8Array(decodedLength);
+        let returned: void | Uint8Array;
+        try {
+            returned = activeDecoder.decodeGltfBuffer(
+                target,
+                extension.count,
+                extension.byteStride,
+                new Uint8Array(compressedBuffer, sourceOffset, sourceLength),
+                mode as GltfMeshoptMode,
+                filter as GltfMeshoptFilter
+            );
+        } catch (error) {
+            fail(`bufferView[${index}] Meshopt 解码失败: ${(error as Error).message}`);
+        }
+        const decoded = returned instanceof Uint8Array ? returned : target;
+        if (decoded.byteLength < decodedLength) {
+            fail(
+                `bufferView[${index}] Meshopt 解压结果长度不足: ` +
+                `${decoded.byteLength} < ${decodedLength}`
+            );
+        }
+        const decodedBytes = decoded.byteLength === decodedLength
+            ? decoded
+            : decoded.subarray(0, decodedLength);
+        // 解码器可能返回 WASM 内存视图，复制到独立 ArrayBuffer 避免后续增长/复用导致数据失效
+        const decodedBuffer = toArrayBuffer(decodedBytes.slice());
+
+        if (view.byteLength !== decodedLength) {
+            console.warn(
+                `[GltfContainer] bufferView[${index}] byteLength=${view.byteLength} ` +
+                `与 Meshopt 解压长度 ${decodedLength} 不一致，已按解压长度处理`
+            );
+        }
+        const decodedBufferIndex = buffers.length;
+        buffers.push(decodedBuffer);
+        view.buffer = decodedBufferIndex;
+        view.byteOffset = 0;
+        view.byteLength = decodedLength;
+        view.byteStride = extension.byteStride;
+        if (view.extensions) {
+            delete (view.extensions as Record<string, unknown>)[MESHOPT_COMPRESSION_EXTENSION];
+            if (Object.keys(view.extensions).length === 0) {
+                delete view.extensions;
+            }
+        }
+    }
 }
 
 function extractImages(
@@ -389,6 +589,7 @@ export async function parseGltfContainer(
     validateRoot(json);
 
     const buffers = await loadBuffers(json, binChunk, baseUrl, fetcher);
+    await decodeMeshoptBufferViews(json, buffers, options.meshoptDecoder);
     const images = options.extractImages === false
         ? []
         : extractImages(json, buffers, baseUrl);

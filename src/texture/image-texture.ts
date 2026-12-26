@@ -1,5 +1,5 @@
 import { GPUTexturePool } from "../core/render/gpu-texture-pool";
-import { TextureCreateOptions, calcMaxMipLevel, isPowerOfTwo } from "./texture-options";
+import { TextureCreateOptions, configureMipmapGeneration } from "./texture-options";
 import { TextureManager } from "./texture-manager";
 import { AbstractTexture } from "./abstract-texture";
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
@@ -47,15 +47,12 @@ export class ImageTexture extends AbstractTexture<ImageTextureOptions> implement
     protected setDescriptor(options: ImageTextureOptions): GPUTextureDescriptor {
         const w = options.bitmap.width;
         const h = options.bitmap.height;
-        let mipCount = 1;
+        const mipCount = configureMipmapGeneration(this.name, w, h, options);
         let usage = GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT;
-        // 校验2次幂，开启Mip则追加存储用途、计算层级
-        if (options.generateMipmap && isPowerOfTwo(w) && isPowerOfTwo(h)) {
-            mipCount = calcMaxMipLevel(w, h);
+        if (mipCount > 1) {
             usage |= GPUTextureUsage.STORAGE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT;
-        } else {
-            options.generateMipmap = false;
         }
+        this._mipLevelCount = mipCount;
         return {
             size: [w, h],
             format: options.format,
@@ -116,7 +113,7 @@ export class ImageTexture extends AbstractTexture<ImageTextureOptions> implement
         const opt = this.getDefaultOptions(partialOpt);
         const tex = new ImageTexture(name, sourcePath, bitmap, opt, source);
         tex.retain();
-        if (opt.generateMipmap) tex.generateMipmap();
+        if (tex.mipLevelCount > 1) tex.generateMipmap();
         return tex;
     }
 
@@ -147,7 +144,7 @@ export class ImageTexture extends AbstractTexture<ImageTextureOptions> implement
         try {
             this.options.bitmap = bitmap;
             this.texRes = this.generateTextureResource(this.options);
-            if (this.options.generateMipmap) {
+            if (this.mipLevelCount > 1) {
                 this.generateMipmap();
             }
             this.markRecreated();

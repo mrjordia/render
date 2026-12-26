@@ -1,4 +1,6 @@
 export * from './texture-options';
+export * from './texture-sampler';
+export * from './sampler-cache';
 export * from './abstract-cube-texture';
 export * from './abstract-texture';
 export * from './base-texture';
@@ -7,6 +9,7 @@ export * from './equirectangular-cube-texture';
 export * from './image-texture';
 export * from './hdr-texture';
 export * from './hdr-cube-texture';
+export * from './reflection-cube-texture';
 export * from './float16';
 export * from './solid-texture';
 export * from './video-texture';

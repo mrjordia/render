@@ -17,6 +17,7 @@ export * from './particle';
 export * from './shader';
 export * from './gpgpu';
 export * from './environment';
+export * from './reflection';
 
 export * from './asset';
 export * from './audio';

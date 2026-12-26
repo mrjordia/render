@@ -6,6 +6,9 @@ import { ParticleEmitterComponent } from '../../particle/particle-emitter-compon
 import { ParticleGpuEmitterComponent } from '../../particle/particle-gpu-emitter-component';
 import { ParticleMeshEmitterComponent } from '../../particle/particle-mesh-emitter-component';
 import { Stats } from '../../util/stats';
+import { AbstractCameraComponent } from '../../camera/abstract-camera-component';
+import { Vector3 } from '../../math/vector3';
+import type { Viewport } from '../viewport';
 
 /**
  * 场景根实体数组 → 已执行粒子模拟的帧号。
@@ -24,7 +27,9 @@ export class ParticleSystem extends AbstractSystem {
     public readonly type = SYSTEM_TYPE.PARTICLE;
     public readonly priority = SYSTEM_PRIORITY.PARTICLE;
 
-    public update(delta: number, entities: Entity[], frameId?: number): void {
+    private readonly _cameraPosition = new Vector3();
+
+    public update(delta: number, entities: Entity[], frameId?: number, viewport?: Viewport): void {
         if (frameId !== undefined) {
             if (sceneParticleFrame.get(entities) === frameId) return;
             sceneParticleFrame.set(entities, frameId);
@@ -33,11 +38,24 @@ export class ParticleSystem extends AbstractSystem {
         const statsEnabled = Stats.enabled;
         const startedAt = statsEnabled ? performance.now() : 0;
 
+        let cameraPosition: Vector3 | undefined;
+        if (viewport?.camera) {
+            const camera = viewport.camera.getComponent<AbstractCameraComponent>(COMPONENT_TYPE.CAMERA);
+            if (camera) {
+                camera.updateMatrices();
+                const e = camera.inverseViewMatrix.elements;
+                this._cameraPosition.x = e[12];
+                this._cameraPosition.y = e[13];
+                this._cameraPosition.z = e[14];
+                cameraPosition = this._cameraPosition;
+            }
+        }
+
         const traverse = (entity: Entity): void => {
             if (!entity.enabled) return;
             const cpuComponent = entity.getComponent<ParticleEmitterComponent>(COMPONENT_TYPE.PARTICLE);
             if (cpuComponent?.enabled) {
-                cpuComponent.update(delta);
+                cpuComponent.update(delta, cameraPosition);
             }
             const gpuComponent = entity.getComponent<ParticleGpuEmitterComponent>(COMPONENT_TYPE.PARTICLE_GPU);
             if (gpuComponent?.enabled) {

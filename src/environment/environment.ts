@@ -30,7 +30,11 @@ export interface EnvironmentBuildOptions {
     format?: string;
 }
 
-interface ResolvedOptions {
+/**
+ * 已解析的环境构建选项（内部使用）。
+ * @group 环境
+ */
+export interface EnvironmentResolvedOptions {
     faceSize: number;
     mipCount: number;
     samples?: number[];
@@ -58,7 +62,7 @@ export class Environment {
     public readonly faceSize: number;
     /** CPU 侧源数据；`keepSource: false` 时为 null（无法 rebuild） */
     public readonly source: EquirectSource | null;
-    private readonly _options: ResolvedOptions;
+    private readonly _options: EnvironmentResolvedOptions;
 
     /** @internal 由 `buildEnvironmentFromEquirect` / Registry 创建 */
     constructor(
@@ -67,7 +71,7 @@ export class Environment {
         sh9: Float32Array,
         averageColor: [number, number, number],
         source: EquirectSource | null,
-        options: ResolvedOptions
+        options: EnvironmentResolvedOptions
     ) {
         this.key = key;
         this.specularCube = specularCube;
@@ -122,7 +126,7 @@ export class Environment {
     }
 }
 
-function resolveOptions(options: EnvironmentBuildOptions = {}): ResolvedOptions {
+function resolveOptions(options: EnvironmentBuildOptions = {}): EnvironmentResolvedOptions {
     const faceSize = Math.max(8, Math.floor(options.faceSize ?? DEFAULT_FACE_SIZE));
     return {
         faceSize,

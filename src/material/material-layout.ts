@@ -12,6 +12,7 @@ import { GPUBindGroupLayoutResource } from '../core/resource/gpu-bind-group-layo
 import { GPUSamplerResource } from '../core/resource/gpu-sampler-resource';
 import { ResourceManager } from '../core/resource/resource-manager';
 import { DefaultValue } from '../default-value';
+import type { AbstractTexture } from '../texture/abstract-texture';
 import type {
     CompiledMaterialResourceSchema,
     MaterialTextureDecl,
@@ -52,6 +53,15 @@ function expectedKindForSlot(binding: number): MATERIAL_BIND_RESOURCE_KIND | rea
     }
     const customSamplerEnd = MATERIAL_BINDING_SLOT.CUSTOM_SAMPLER_START + MAX_CUSTOM_MATERIAL_SAMPLERS - 1;
     if (binding >= MATERIAL_BINDING_SLOT.CUSTOM_SAMPLER_START && binding <= customSamplerEnd) {
+        return MATERIAL_BIND_RESOURCE_KIND.SAMPLER;
+    }
+    if (binding >= MATERIAL_BINDING_SLOT.BUILTIN_SAMPLER_START && binding <= MATERIAL_BINDING_SLOT.BUILTIN_SAMPLER_END) {
+        return MATERIAL_BIND_RESOURCE_KIND.SAMPLER;
+    }
+    if (binding === MATERIAL_BINDING_SLOT.BUILTIN_TEXTURE_EMISSIVE) {
+        return MATERIAL_BIND_RESOURCE_KIND.TEXTURE_2D;
+    }
+    if (binding === MATERIAL_BINDING_SLOT.BUILTIN_SAMPLER_EMISSIVE) {
         return MATERIAL_BIND_RESOURCE_KIND.SAMPLER;
     }
     throw new Error(`[MaterialLayout] binding ${binding} 不在冻结槽位契约范围内（允许 0..${MATERIAL_BINDING_SLOT.RESERVED_START - 1}）`);
@@ -288,7 +298,7 @@ export class SharedMaterialLayoutCache {
  *
  * @remarks
  * 每个 binding 槽位只能声明一次；槽位类型必须匹配冻结契约：
- * `0`/`8` 为 UBO，`1`/`13..16` 为采样器，`2..7`/`9..12` 为贴图。
+ * `0`/`8` 为 UBO，`1`/`13..16`/`17..22`/`24` 为采样器，`2..7`/`9..12`/`23` 为贴图。
  * 构建结果按 binding 升序排列并生成确定性签名。
  *
  * 该构造器与 {@link buildMaterialResourceBindGroupLayout}、{@link addMaterialResourceLayoutItems}、
@@ -467,6 +477,18 @@ export function resolveMaterialTextureView(decl: Pick<MaterialTextureDecl, 'kind
  */
 export function resolveMaterialDefaultSampler(): GPUSampler {
     return DefaultValue.sampler;
+}
+
+/**
+ * 解析贴图槽对应的采样器：有贴图时使用贴图自身采样参数对应的共享 `GPUSampler`，
+ * 贴图缺失时回退到 {@link resolveMaterialDefaultSampler}。
+ *
+ * @param texture 贴图引用（可为空）
+ * @returns 可用于材质 bind group 的 `GPUSampler`
+ * @group 材质
+ */
+export function resolveMaterialTextureSampler(texture: AbstractTexture | null | undefined): GPUSampler {
+    return texture ? texture.getSampler() : resolveMaterialDefaultSampler();
 }
 
 /**

@@ -1,7 +1,7 @@
 import { getGPUDevice } from '../gpu-device-provider';
 import { Renderer } from "../renderer";
 import { RenderCommand, RenderFrameStats, RenderPassDesc, DrawCommand, BlitCommand, FullscreenDrawCommand, RenderPassControlCommand, ShadowDrawCommand, ComputeDispatchCommand, BufferCopyCommand } from "./render-command";
-import { ATTACHMENT_LOAD_OP, ATTACHMENT_STORE_OP, DEPTH_COMPARE_MODE, MATERIAL_BIND_GROUP_INDEX, PASS_PRIORITY, RENDER_COMMAND_TYPE, SHADOW_BIND_GROUP_INDEX } from "../../constant";
+import { ATTACHMENT_LOAD_OP, ATTACHMENT_STORE_OP, DEPTH_COMPARE_MODE, MATERIAL_BIND_GROUP_INDEX, PASS_PRIORITY, RENDER_COMMAND_TYPE, SHADOW_BIND_GROUP_INDEX, TEXTURE_FORMAT } from "../../constant";
 import { Viewport } from "../viewport";
 import { DefaultValue } from "../../default-value";
 
@@ -102,6 +102,8 @@ export class RenderCommandQueue {
     private _boundTransform: GPUBindGroup | null = null;
     /** 上一次设置的模板参考值（RenderPass 级动态状态） */
     private _boundStencilRef: number | null = null;
+    /** 当前激活 RenderPass 的描述（供 executeDraw 解析目标格式 / shader 上下文 / 深度状态覆盖） */
+    private _activePassDesc: RenderPassDesc | null = null;
 
     constructor(viewport: Viewport) {
         this._viewport = viewport;
@@ -453,6 +455,8 @@ export class RenderCommandQueue {
         let lastGroupId: number | null = null;
         let offlineActive = false;
         let lastRenderTarget: RenderPassControlCommand['desc']['renderTarget'] = undefined;
+        let lastColorView: GPUTextureView | null | undefined = undefined;
+        this._activePassDesc = null;
         this._resetBoundState();
 
         // ===== 第一段：Compute + 缓冲拷贝（必须先于所有渲染命令执行）=====
@@ -525,15 +529,18 @@ export class RenderCommandQueue {
                             currentPass.end();
                             currentPass = null;
                         }
-                        if (c.desc.renderTarget !== lastRenderTarget) {
+                        if (c.desc.renderTarget !== lastRenderTarget
+                            || c.desc.colorView !== lastColorView) {
                             this.stats.rtSwitch++;
                             lastRenderTarget = c.desc.renderTarget;
+                            lastColorView = c.desc.colorView;
                         }
                         const desc = this.buildPassDescriptor(renderer, c.desc);
                         currentPass = encoder.beginRenderPass(desc);
                         currentPass.setViewport(c.desc.viewportX, c.desc.viewportY, c.desc.viewportW, c.desc.viewportH, 0, 1);
                         const attachmentSize = this.resolveAttachmentSize(renderer, c.desc);
                         this.safeSetScissorRect(currentPass, c.desc.viewportX, c.desc.viewportY, c.desc.viewportW, c.desc.viewportH, attachmentSize.width, attachmentSize.height);
+                        this._activePassDesc = c.desc;
                         this._resetBoundState();
                         lastGroupId = null;
                         offlineActive = c.isOfflinePass === true || c.desc.depthOnly === true;
@@ -546,6 +553,7 @@ export class RenderCommandQueue {
                         lastGroupId = null;
                         offlineActive = false;
                     }
+                    this._activePassDesc = null;
                     break;
                 case RENDER_COMMAND_TYPE.CLEAR_DEPTH:
                     {
@@ -558,6 +566,7 @@ export class RenderCommandQueue {
                         const pass = encoder.beginRenderPass(desc);
                         pass.end();
                         currentPass = null;
+                        this._activePassDesc = null;
                         this._resetBoundState();
                         break;
                     }
@@ -609,6 +618,7 @@ export class RenderCommandQueue {
                                 attachmentSize.width, attachmentSize.height
                             );
                             lastGroupId = c.renderingGroupId;
+                            this._activePassDesc = clearDepthDesc;
                             // 换组会开启新的 RenderPass，绑定状态需要重置
                             this._resetBoundState();
                         }
@@ -674,6 +684,7 @@ export class RenderCommandQueue {
                         pass.draw(3);
                         pass.end();
                         currentPass = null;
+                        this._activePassDesc = null;
                         this._resetBoundState();
                         break;
                     }
@@ -799,6 +810,37 @@ export class RenderCommandQueue {
             };
         }
 
+        if (desc.colorView) {
+            const colorAtt: GPURenderPassColorAttachment = {
+                view: desc.colorView,
+                clearValue: desc.clearColor,
+                loadOp: desc.colorLoadOp,
+                storeOp: desc.colorStoreOp,
+            };
+            let depthStencil: GPURenderPassDepthStencilAttachment | undefined;
+            if (desc.depthView) {
+                const depthFormat = desc.depthFormat ?? TEXTURE_FORMAT.DEPTH_24_PLUS_STENCIL_18;
+                const hasStencil = depthFormat.includes('stencil');
+                depthStencil = {
+                    view: desc.depthView,
+                    depthClearValue: desc.depthClearValue,
+                    depthLoadOp: desc.depthLoadOp,
+                    depthStoreOp: desc.depthStoreOp,
+                    ...(hasStencil
+                        ? {
+                            stencilClearValue: desc.stencilClearValue,
+                            stencilLoadOp: desc.stencilLoadOp,
+                            stencilStoreOp: desc.stencilStoreOp,
+                        }
+                        : {}),
+                };
+            }
+            return {
+                colorAttachments: [colorAtt],
+                depthStencilAttachment: depthStencil,
+            };
+        }
+
         const rt = desc.renderTarget;
         const raMgr = renderer.renderAttachmentManager;
         const sampleCount = raMgr.sampleCount;
@@ -877,20 +919,33 @@ export class RenderCommandQueue {
             pass.setBindGroup(MATERIAL_BIND_GROUP_INDEX.LIGHT, lightBindGroup);
             this._boundLight = lightBindGroup;
         }
-        const colorTarget = this._viewport.colorTarget;
-        const pipelineFormat = colorTarget?.format ?? renderer.format!;
-        const pipelineSampleCount = colorTarget?.sampleCount
+        const activePass = this._activePassDesc;
+        const pipelineFormat = activePass?.colorFormat
+            ?? activePass?.renderTarget?.format
+            ?? this._viewport.colorTarget?.format
+            ?? renderer.format!;
+        const pipelineSampleCount = activePass?.sampleCount
+            ?? activePass?.renderTarget?.sampleCount
+            ?? (activePass?.colorView ? 1 : this._viewport.colorTarget?.sampleCount)
             ?? renderer.renderAttachmentManager.sampleCount;
+        const depthOptions = activePass?.depthOptions ?? this._viewport.depthOptions;
+        const shaderContext = activePass?.shaderContext ?? this._viewport.materialShaderContext;
+        const depthFormat = activePass?.depthFormat
+            ?? activePass?.renderTarget?.depthStencilFormat
+            ?? TEXTURE_FORMAT.DEPTH_24_PLUS_STENCIL_18;
+        const flipWinding = activePass?.flipWinding === true;
         const pipeline = renderer.pipelineManager.getOrCreate(
             geometry,
             material,
             pipelineFormat,
             pipelineSampleCount,
-            this._viewport.depthOptions,
+            depthOptions,
             cameraSystem.bindGroupLayout,
             lightSystem.bindGroupLayout,
             this._viewport.transformSystem.bindGroupLayout,
-            this._viewport.materialShaderContext
+            shaderContext,
+            depthFormat,
+            flipWinding
         );
         if (!pipeline) return;
         if (pipeline !== this._lastPipeline) {

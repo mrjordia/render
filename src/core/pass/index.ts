@@ -8,4 +8,5 @@ export * from './present-pass';
 export * from './output-pass';
 export * from './skybox-pass';
 export * from './render-pass';
+export * from './reflection-probe-pass';
 export * from './shadow-pass';

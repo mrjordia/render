@@ -49,8 +49,10 @@ export interface MaterialExtensionLifecycleContext {
  * - 生成的 WGSL 绑定：
  *   - uniform UBO 位于 group 3 binding 8，结构体 `MaterialExtensionParams`，变量 `materialExtensionParams`，
  *     字段按声明的 `uniforms` schema 命名；
- *   - 自定义贴图位于 binding 9..12，变量名 = 贴图名；声明自定义采样器时采样器变量 = `<贴图名>Sampler`，
- *     否则使用默认采样器变量 `textureSampler`（binding 1）；
+ *   - 自定义贴图位于 binding 9..12，变量名 = 贴图名；声明自定义采样器时采样器变量 = `<贴图名>Sampler`
+ *     （binding 13..16），否则使用默认采样器变量 `textureSampler`（binding 1）；
+ *     未声明采样器时不会自动使用 `texture.getSampler()`，该行为保留为后续可选增强；
+ *     内置材质自身的贴图采样器使用 binding 17..22、24（emissive），与扩展槽位互不冲突；
  * - `globals` 代码中定义的函数 / 常量名由扩展作者负责避免与引擎符号及其他扩展冲突；
  * - 扩展钩子函数按 `priority` 升序执行（数值越小越先执行），相同优先级按注册顺序；
  * - 顶点位移与片元 discard 不会改变 `ShadowPass` 投影几何与 CPU 射线拾取；

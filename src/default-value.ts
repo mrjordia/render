@@ -22,7 +22,10 @@ export class DefaultValue {
     }
 
     private static _samplerRes?: GPUSamplerResource;
-    /** 默认线性采样器（LINEAR + CLAMP_TO_EDGE），用于缺省纹理绑定。 */
+    /**
+     * 默认线性采样器（LINEAR + CLAMP_TO_EDGE），用于缺失纹理或未声明自定义采样器的旧材质回退。
+     * 纹理自身的采样参数应通过 `AbstractTexture.getSampler()` 获取。
+     */
     public static get sampler(): GPUSampler {
         if (this._samplerRes) return this._samplerRes.sampler;
         this._samplerRes = new GPUSamplerResource({

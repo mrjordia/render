@@ -3,6 +3,7 @@
 #include "common/binding/basic-ubo"
 // 裁剪平面判定函数依赖上面的材质 UBO（ubo.clipParams / ubo.*ClipPlanes），必须在之后 include
 #include "common/method/clip-planes"
+#include "common/method/uv-transform"
 #include "common/method/color"
 #include "common/method/tonemap"
 #include "common/binding/texture-albedo"
@@ -30,7 +31,13 @@ fn fragmentMain(
     discard;
   }
 #endif
-  let texSample = textureSample(textureAlbedo, textureSampler, input.uv);
+#ifdef USE_UV2
+  let albedoBaseUv = selectUvSet(input.uv, input.uv2, ubo.uvSetMask, 0u);
+#else
+  let albedoBaseUv = input.uv;
+#endif
+  let albedoUv = applyUvTransform(albedoBaseUv, ubo.uvTransformA[0], ubo.uvTransformB[0]);
+  let texSample = textureSample(textureAlbedo, samplerAlbedo, albedoUv);
   var texColor = texSample.rgb;
 #ifdef DECODE_ALBEDO_SRGB
   texColor = srgbToLinear3(texColor);
@@ -52,6 +59,32 @@ fn fragmentMain(
 #endif
 #ifdef MATERIAL_HOOK_FRAGMENT_ALBEDO
   albedo = materialHookFragmentAlbedo(albedo);
+#endif
+  var finalAlpha = ubo.opacity;
+#ifdef USE_ALBEDO_ALPHA
+  finalAlpha *= texSample.a;
+#endif
+#ifdef USE_INSTANCE_COLOR_ALPHA
+  finalAlpha *= input.instanceColor.a;
+  if (finalAlpha < 0.001) {
+    discard;
+  }
+#endif
+#ifdef USE_VERTEX_COLOR
+#ifdef USE_VERTEX_COLOR_ALPHA
+  finalAlpha *= input.vertexColor.a;
+  if (finalAlpha < 0.001) {
+    discard;
+  }
+#endif
+#endif
+#ifdef USE_ALPHA_TEST
+  if (finalAlpha < ubo.alphaTest) {
+    discard;
+  }
+#ifdef ALPHA_TEST_OPAQUE_OUTPUT
+  finalAlpha = 1.0;
+#endif
 #endif
 
   // 双面材质：背面片元翻转法线（cullMode=none 只关闭剔除，不改变法线方向）
@@ -79,7 +112,7 @@ fn fragmentMain(
       var contribution = light.colorAndIntensity.rgb * light.colorAndIntensity.a * ndl/3.14159;
 
       if(u32(transform.receiveShadow)==1){
-        let shadow = calculateShadow(positionWorld, light);
+        let shadow = calculateShadowWithNormal(positionWorld, normalWorld, light);
         contribution *= shadow;
       }
       diffuse += contribution;
@@ -96,7 +129,7 @@ fn fragmentMain(
 
       var contribution = light.colorAndIntensity.rgb * light.colorAndIntensity.a * ndl * decay / 3.14159;
       if(u32(transform.receiveShadow)==1){
-        contribution *= calculateShadow(positionWorld, light);
+        contribution *= calculateShadowWithNormal(positionWorld, normalWorld, light);
       }
       diffuse += contribution;
     }
@@ -120,7 +153,7 @@ fn fragmentMain(
 
       var contribution = light.colorAndIntensity.rgb * light.colorAndIntensity.a * ndl * decay * cone / 3.14159;
       if(u32(transform.receiveShadow)==1){
-        contribution *= calculateShadow(positionWorld, light);
+        contribution *= calculateShadowWithNormal(positionWorld, normalWorld, light);
       }
       diffuse += contribution;
     }
@@ -129,21 +162,6 @@ fn fragmentMain(
   var finalColor = albedo * diffuse;
 #ifdef MATERIAL_HOOK_FRAGMENT_AFTER_LIT
   finalColor = materialHookFragmentAfterLit(finalColor);
-#endif
-  var finalAlpha = ubo.opacity;
-#ifdef USE_INSTANCE_COLOR_ALPHA
-  finalAlpha *= input.instanceColor.a;
-  if (finalAlpha < 0.001) {
-    discard;
-  }
-#endif
-#ifdef USE_VERTEX_COLOR
-#ifdef USE_VERTEX_COLOR_ALPHA
-  finalAlpha *= input.vertexColor.a;
-  if (finalAlpha < 0.001) {
-    discard;
-  }
-#endif
 #endif
 #ifdef USE_FOG
   finalColor = applyFog(finalColor, input.positionWorld);

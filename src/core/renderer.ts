@@ -78,6 +78,8 @@ export class Renderer {
     private _config: Required<RendererConfig>;
     private _colorManagement: ResolvedColorManagementConfig;
     private _hdrSampleCount: number;
+    /** 渲染帧号：每次 beginFrame() 递增，供跨视口去重的 Pass 使用 */
+    private _frameId = 0;
     /** 当前帧 Canvas 颜色是否已经被清屏（多视口直出 / 组级 Present） */
     private _canvasCleared = false;
     /**
@@ -190,6 +192,7 @@ export class Renderer {
 
     /** 每帧开始时重置颜色清屏令牌（Canvas 与共享场景目标相互独立）。 */
     public beginFrame(): void {
+        this._frameId++;
         this._canvasCleared = false;
         this._sharedSceneCleared = false;
         // 后处理参数 arena：推进帧环形
@@ -314,6 +317,14 @@ export class Renderer {
     }
 
     public get format(): GPUTextureFormat | null { return this._format; }
+    /**
+     * 当前渲染帧号（每次 {@link beginFrame} 自增）。
+     *
+     * @remarks
+     * 同一帧内所有视口的 Pass 读取到相同帧号，可用于跨视口去重
+     * （如动态反射探针每帧只捕获一次）。
+     */
+    public get frameId(): number { return this._frameId; }
     /** 已解析的颜色管理配置 */
     public get colorManagement(): ResolvedColorManagementConfig { return this._colorManagement; }
     /** 是否支持 rgba16float 场景目标（0 = 不支持） */

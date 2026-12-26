@@ -304,7 +304,8 @@ export class SsaoEffect implements RGPostEffect {
         slot.data[1] = dst.height;
         // extra.x = 采样数（S1：SAO 内核按它迭代）
         slot.data[2] = clampSamples(this.samples);
-        // extra.y = resolutionScale（P2：法线用全分辨率 texel 采样）
+        // extra.y = resolutionScale（保留；shader 直接按深度纹理实际尺寸推导 texel 映射，
+        // 不再假设全分辨率恰好是 AO 尺寸的整数倍）
         slot.data[3] = this.resolutionScale;
         slot.data[4] = camera.near;
         slot.data[5] = camera.far;

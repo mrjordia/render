@@ -1,1 +1,2 @@
 @group(#{bindGroupMaterial}) @binding(#{bindingMaterialTextureMetallicRoughness}) var textureMetallicRoughness: texture_2d<f32>;
+@group(#{bindGroupMaterial}) @binding(#{bindingMaterialSamplerMetallicRoughness}) var samplerMetallicRoughness: sampler;

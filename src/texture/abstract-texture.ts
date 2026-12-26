@@ -1,10 +1,13 @@
 import { Nullable } from "../util/nullable";
 import { getGPUDevice } from '../core/gpu-device-provider';
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
+import { GPUSamplerResource } from "../core/resource/gpu-sampler-resource";
 import { AbstractResource } from "../core/resource/abstract-resource";
 import { ResourceManager } from "../core/resource/resource-manager";
 import { RESOURCE_TYPE } from "../constant";
-import { TextureCreateOptions, isPowerOfTwo } from "./texture-options";
+import { TextureCreateOptions, supportsMipComputeFormat } from "./texture-options";
+import { normalizeTextureSamplerOptions } from "./texture-sampler";
+import { TextureSamplerCache } from "./sampler-cache";
 import { COLOR_SPACE, resolveColorSpace } from '../color/color-space';
 import { getMipComputePipelines, initMipComputePipelines } from "./mip-compute";
 
@@ -24,13 +27,15 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
     protected readonly options: T;
     protected readonly descriptor: GPUTextureDescriptor;
     protected _mipLevelCount: Nullable<number>;
+    private _samplerKey: string | null = null;
+    private _samplerRes: GPUSamplerResource | null = null;
 
     constructor(name: string, sourcePath = "", opt: T) {
         super();
         this.name = name;
         this.sourcePath = sourcePath;
         this.uvOffset = opt.uvOffset ?? [0, 0];
-        this.uvScale = opt.uvScale ?? [0, 0];
+        this.uvScale = opt.uvScale ?? [1, 1];
         this.uvRotation = opt.uvRotation ?? 0;
         this.options = opt;
         this.descriptor = this.setDescriptor(opt);
@@ -65,6 +70,37 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
     /** 纹理颜色空间；省略时按线性处理。 */
     public get colorSpace(): COLOR_SPACE {
         return resolveColorSpace(this.options.colorSpace);
+    }
+
+    /**
+     * 规范化后的采样器缓存键（由纹理 filter / wrap / mip / anisotropy 决定）。
+     * 读取该属性不会创建 GPU 采样器。
+     */
+    public get samplerKey(): string {
+        if (this._samplerKey === null) {
+            this._samplerKey = normalizeTextureSamplerOptions(this.options).cacheKey;
+        }
+        return this._samplerKey;
+    }
+
+    /**
+     * 获取与当前纹理采样选项对应的共享 `GPUSampler`。
+     *
+     * @remarks
+     * 首次调用时通过 {@link TextureSamplerCache} 惰性创建并按引用计数复用；
+     * 资源登记在 `ResourceManager` 中，设备丢失恢复时自动重建。
+     * 纹理销毁时会释放其持有的缓存引用。
+     */
+    public getSampler(): GPUSampler {
+        if (this.destroyed) {
+            throw new Error(`[AbstractTexture] 纹理 "${this.name}" 已销毁，无法获取采样器`);
+        }
+        if (!this._samplerRes || this._samplerRes.destroyed) {
+            const acquired = TextureSamplerCache.instance.acquire(this.options);
+            this._samplerRes = acquired.resource;
+            this._samplerKey = acquired.key;
+        }
+        return this._samplerRes.sampler;
     }
 
     protected abstract generateTextureResource(options: T): GPUTextureResource | null;
@@ -126,13 +162,18 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
         const [w, h] = texDesc.size as [number, number];
         const totalMip = texDesc.mipLevelCount ?? 1;
 
-        if (!isPowerOfTwo(w) || !isPowerOfTwo(h)) {
-            console.warn(`[${this.name}] 纹理尺寸非2次幂，无法生成完整Mip链`);
+        if (totalMip <= 1) {
+            console.warn(`[${this.name}] mipLevelCount仅1，无需生成Mip`);
             return;
         }
 
-        if (totalMip <= 1) {
-            console.warn(`[${this.name}] mipLevelCount仅1，无需生成Mip`);
+        if ((texDesc.sampleCount ?? 1) !== 1) {
+            console.warn(`[${this.name}] sampleCount=${texDesc.sampleCount} 不支持使用Compute生成Mip`);
+            return;
+        }
+
+        if (!supportsMipComputeFormat(texDesc.format)) {
+            console.warn(`[${this.name}] 纹理格式 ${texDesc.format} 不支持内置 Mip compute 生成`);
             return;
         }
 
@@ -167,8 +208,8 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
             });
             mipViews.push(view);
             mipSizeList.push([curW, curH]);
-            curW = Math.floor(curW / 2);
-            curH = Math.floor(curH / 2);
+            curW = Math.max(1, Math.floor(curW / 2));
+            curH = Math.max(1, Math.floor(curH / 2));
         }
 
         const encoder = device.createCommandEncoder();
@@ -196,10 +237,18 @@ export abstract class AbstractTexture<T extends TextureCreateOptions = TextureCr
         device.queue.submit([encoder.finish()]);
     }
 
+    private _releaseSampler(): void {
+        if (!this._samplerRes) return;
+        const key = this._samplerKey ?? this.samplerKey;
+        this._samplerRes = null;
+        TextureSamplerCache.instance.release(key);
+    }
+
     /** 由子类在释放 GPU 资源后调用，统一标记销毁并退出 ResourceManager。 */
     protected finalizeDestroy(): void {
         if (this.destroyed) return;
         this.destroyed = true;
+        this._releaseSampler();
         ResourceManager.instance.unregister(this);
     }
 

@@ -124,7 +124,7 @@ export interface ShaderMaterialConfig extends AbstractMeshMaterialConfig {
     vertexShader: string;
     /** 片元 WGSL 源码（使用引擎预处理器子集；必须包含 `@fragment fn fragmentMain`） */
     fragmentShader: string;
-    /** 额外 shader define（存在性开关，仅支持 `#ifdef` 集合语义） */
+    /** 额外 shader define（存在性开关，仅支持 `#ifdef` / `#ifndef` 集合语义，不支持带值宏） */
     defines?: readonly string[];
     /** 自定义 uniform schema（写入 group 3 binding 8 的独立参数 UBO） */
     uniforms?: MaterialUniformSchema;
@@ -266,15 +266,16 @@ function featuresSignature(features: NormalizedShaderMaterialFeatures): string {
  *   `materialParams.<field>` 访问；
  * - binding 9..12：`textures` schema 声明的自定义贴图（最多 4 个），变量名 = 贴图名；
  *   声明自定义采样器的贴图额外占用 binding 13..16（变量名 `<贴图名>Sampler`），
- *   未声明自定义采样器时直接使用 `textureSampler`；贴图缺失回退引擎默认空纹理；
- * - binding 17+ 引擎预留。内置贴图槽位 2..7 不用于 `ShaderMaterial`，请用 `textures` schema 声明。
+ *   未声明自定义采样器时直接使用 `textureSampler`（不会自动读取 `texture.getSampler()`，
+ *   自动使用纹理自身采样器保留为后续可选增强）；贴图缺失回退引擎默认空纹理；
+ * - binding 17..22、24 为引擎内置贴图采样器、23 为内置 emissive 贴图、25+ 引擎预留。内置贴图槽位 2..7 不用于 `ShaderMaterial`，请用 `textures` schema 声明。
  *
  * 自动生成 / 保留的 WGSL 变量名：`ubo`、`textureSampler`、`materialParams`
  * （以及贴图名 / `<贴图名>Sampler`）由引擎声明，用户 shader 不得重复声明；
  * 贴图名不得与上述保留名冲突。
  *
  * **WGSL 组装**：顶点 / 片元源码与自动生成声明拼接后交给 {@link ShaderPreprocessor} 处理，
- * 支持 `#include "..."`、`#ifdef / #else / #endif`、`#{key}` 占位符（不是完整 WGSL 宏系统）。
+ * 支持 `#include "..."`、`#ifdef / #ifndef / #else / #endif`、`#{key}` 占位符（不是完整 WGSL 宏系统）。
  * 引擎已通过 `ShaderPublic` 自动填充标准顶点属性 location、bind group / binding 索引与常量上限，
  * 可复用的占位符包括：
  * `#{positionLocation}`、`#{uvLocation}`、`#{normalLocation}`、`#{tangentLocation}`、
@@ -313,7 +314,8 @@ function featuresSignature(features: NormalizedShaderMaterialFeatures): string {
  * - 灯光 / 接收阴影 / IBL：可 `#include "common/binding/light-in"`（含 `common/constants`）、
  *   `common/method/calculate-shadow`、`common/binding/environment` 等公共 chunk，自行编写光照循环或
  *   完全替换光照模型；接收阴影时结合 `GraphicComponent.receiveShadow`（`transform.receiveShadow`）与
- *   `calculateShadow(worldPos, light)`；IBL 可调用 `shIrradiance` / `environmentSpecular`
+ *   `calculateShadowWithNormal(worldPos, normal, light)`（或兼容旧版 `calculateShadow(worldPos, light)`）；
+ *   IBL 可调用 `shIrradiance` / `environmentSpecular`
  *   （`environment.params.z` 表示场景是否有环境）。
  * - 颜色输出：`colorOutput: 'engine'` 时调用 `finalizeColor` 即完成曝光 / 色调映射 / sRGB 编码；
  *   `'raw'` 不注入任何输出 define 与 helper，用户需自行处理色调映射与 sRGB 编码（HDR、LDR 与后处理视口

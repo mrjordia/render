@@ -301,7 +301,8 @@ export class VertexInputBundle {
         }
     }
 
-    public get entries(): ReadonlyArray<VertexInputEntry> {
+    /** 顶点输入槽位视图（对外只暴露公开布局，不泄漏内部资源类型）。 */
+    public get entries(): ReadonlyArray<{ readonly layout: GPUVertexBufferLayout }> {
         return this._entries;
     }
 }

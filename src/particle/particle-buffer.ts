@@ -7,11 +7,11 @@ import { Stats } from '../util/stats';
 import { PARTICLE_STATS_TYPE } from './particle-stats';
 
 /**
- * 每颗粒子的交错浮点数：位置(3) + 颜色(4) + 尺寸(1) + 图集 UV rect(4) + 杂项(4)。
- * 杂项 = (旋转弧度, 生命进度 0..1, 保留, 保留)，供专用粒子着色器使用。
+ * 每颗粒子的交错浮点数：位置(3) + 颜色(4) + 尺寸(1) + 图集 UV rect(4) + 杂项(4) + 速度(4)。
+ * 杂项 = (旋转弧度, 生命进度 0..1, 保留, 保留)，速度 = (vx, vy, vz, 保留)，供专用粒子着色器使用。
  * 交错存储让整批实例数据只需一次上传，且顶点布局只占 1 个槽位。
  */
-export const PARTICLE_INSTANCE_FLOATS = 16;
+export const PARTICLE_INSTANCE_FLOATS = 20;
 /** 单个粒子实例的字节数。 */
 export const PARTICLE_INSTANCE_BYTES = PARTICLE_INSTANCE_FLOATS * 4;
 
@@ -22,6 +22,7 @@ export const PARTICLE_FLOAT_OFFSET = {
     SIZE: 7,
     UV: 8,
     MISC: 12,
+    VELOCITY: 16,
 } as const;
 
 /**
@@ -38,6 +39,7 @@ export const PARTICLE_ATTRIBUTE_LOCATION = {
     INSTANCE_SIZE: 4,
     INSTANCE_UV: 5,
     INSTANCE_MISC: 6,
+    INSTANCE_VELOCITY: 7,
 } as const;
 
 /** 着色器占位符键（必须与 particle/vertex.wgsl 中的 `#{...}` 完全一致） */
@@ -48,6 +50,7 @@ export const PARTICLE_SHADER_KEYS = {
     INSTANCE_SIZE: 'instanceSizeLocation',
     INSTANCE_UV: 'instanceUvLocation',
     INSTANCE_MISC: 'instanceMiscLocation',
+    INSTANCE_VELOCITY: 'instanceVelocityLocation',
 } as const;
 
 /** 生成实例槽的顶点布局（stride 固定，扩容不改变布局 => 不重建管线） */
@@ -79,6 +82,11 @@ export function createParticleInstanceLayout(): VertexInputEntryDesc {
             {
                 shaderLocation: PARTICLE_ATTRIBUTE_LOCATION.INSTANCE_MISC,
                 offset: PARTICLE_FLOAT_OFFSET.MISC * 4,
+                format: VERTEX_FORMAT.FLOAT32X4,
+            },
+            {
+                shaderLocation: PARTICLE_ATTRIBUTE_LOCATION.INSTANCE_VELOCITY,
+                offset: PARTICLE_FLOAT_OFFSET.VELOCITY * 4,
                 format: VERTEX_FORMAT.FLOAT32X4,
             },
         ],

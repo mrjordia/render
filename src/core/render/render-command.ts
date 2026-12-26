@@ -1,13 +1,15 @@
 import { ATTACHMENT_LOAD_OP, ATTACHMENT_STORE_OP, DEPTH_COMPARE_MODE, PASS_PRIORITY, RENDER_COMMAND_TYPE } from "../../constant";
 import { RenderableGeometry } from "../../geometry/renderable-geometry";
 import { AbstractMaterial } from "../../material/abstract-material";
-import { CameraSystem } from "../system/camera-system";
+import type { CameraBinding } from "../system/camera-system";
 import { LightSystem } from "../system/light-system";
 import { ObjectData } from "../system/object-data";
 import { Viewport } from "../viewport";
+import type { ViewportDepthOptions } from "../viewport";
 import { RenderTarget } from "../render-target";
 import { Matrix44 } from "../../math/matrix44";
 import { Nullable } from "../../util/nullable";
+import type { MaterialShaderContext } from "../../material/material-shader-context";
 
 /**
  * RenderPass 描述：颜色 / 深度模板附件、加载存储操作、视口矩形与深度状态。
@@ -34,6 +36,29 @@ export interface RenderPassDesc {
     attachmentHeight?: number;
     depthOnly: boolean;
     depthStencilView: Nullable<GPUTextureView>
+
+    /**
+     * 离线捕获颜色附件视图（优先于 `renderTarget`）。
+     * 与 `renderTarget` 互斥；用于反射探针 cube 面等自定义目标。
+     */
+    colorView?: Nullable<GPUTextureView>;
+    /** 离线捕获颜色附件格式；用于推导材质管线目标格式。 */
+    colorFormat?: GPUTextureFormat;
+    /** 离线捕获颜色附件采样数；使用 `colorView` 时默认 1。 */
+    sampleCount?: number;
+    /** 离线捕获深度附件视图（非 depthOnly 路径，配合 `colorView` 使用）。 */
+    depthView?: Nullable<GPUTextureView>;
+    /** 离线捕获深度附件格式；用于管线深度状态，默认 `depth24plus-stencil8`。 */
+    depthFormat?: GPUTextureFormat;
+    /** 当前 pass 的材质 shader 上下文覆盖（离线捕获可指定线性输出上下文）。 */
+    shaderContext?: MaterialShaderContext;
+    /** 当前离线 pass 的深度状态覆盖；省略时沿用主视口 `depthOptions`。 */
+    depthOptions?: ViewportDepthOptions;
+    /**
+     * 是否翻转正反面剔除方向；用于镜像视图（如反射探针 cube 面）离线捕获。
+     * 省略或 false 时沿用材质默认 `side` 语义。
+     */
+    flipWinding?: boolean;
 }
 
 /**
@@ -62,7 +87,8 @@ export interface DrawCommand {
     geometry: RenderableGeometry;
     material: AbstractMaterial;
     objectData: ObjectData;
-    cameraSystem: CameraSystem;
+    /** 相机绑定提供者：主相机或捕获槽位（共享布局、独立 UBO）。 */
+    cameraSystem: CameraBinding;
     lightSystem: LightSystem;
     viewport: Viewport;
     worldMatrix: Matrix44;

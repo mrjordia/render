@@ -1,7 +1,7 @@
 import { GPUTextureResource } from "../core/resource/gpu-texture-resource";
 import { GPUTexturePool } from "../core/render/gpu-texture-pool";
 import { AbstractTexture } from "./abstract-texture";
-import { TextureCreateOptions, calcMaxMipLevel, isPowerOfTwo } from "./texture-options";
+import { TextureCreateOptions, configureMipmapGeneration } from "./texture-options";
 import { TEXTURE_FILTER_MODE, TEXTURE_FORMAT, TEXTURE_WRAP_MODE } from "../constant";
 import { COLOR_SPACE } from '../color/color-space';
 
@@ -30,14 +30,12 @@ export class BaseTexture extends AbstractTexture<BaseTextureOptions> {
     protected setDescriptor(options: BaseTextureOptions): GPUTextureDescriptor {
         const w = options.width;
         const h = options.height;
-        let mipCount = 1;
+        const mipCount = configureMipmapGeneration(this.name, w, h, options);
         let usage = options.usage ?? (GPUTextureUsage.TEXTURE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT);
-        if (options.generateMipmap && isPowerOfTwo(w) && isPowerOfTwo(h)) {
-            mipCount = calcMaxMipLevel(w, h);
+        if (mipCount > 1) {
             (usage as number) |= GPUTextureUsage.STORAGE_BINDING | GPUTextureUsage.COPY_DST | GPUTextureUsage.RENDER_ATTACHMENT;
-        } else {
-            options.generateMipmap = false;
         }
+        this._mipLevelCount = mipCount;
         options.usage = usage;
         return {
             size: [w, h],
@@ -55,6 +53,8 @@ export class BaseTexture extends AbstractTexture<BaseTextureOptions> {
 
     public resize(width: number, height: number): void {
         super.resize(width, height);
+        const nextDescriptor = this.setDescriptor(this.options);
+        Object.assign(this.descriptor, nextDescriptor);
         this.releaseTextureResource();
         this.texRes = GPUTexturePool.instance.get(this.descriptor);
     }
@@ -81,7 +81,7 @@ export class BaseTexture extends AbstractTexture<BaseTextureOptions> {
         const opt = { ...defaultOpt, ...options };
         const tex = new BaseTexture(name, opt);
         tex.incRef();
-        if (opt.generateMipmap) {
+        if (tex.mipLevelCount > 1) {
             tex.generateMipmap();
         }
         return tex;
@@ -95,6 +95,9 @@ export class BaseTexture extends AbstractTexture<BaseTextureOptions> {
     public recreate(): void {
         if (this.destroyed) return;
         this.texRes = this.generateTextureResource({ ...this.options });
+        if (this.mipLevelCount > 1) {
+            this.generateMipmap();
+        }
         this.markRecreated();
     }
 

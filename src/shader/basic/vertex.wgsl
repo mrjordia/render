@@ -30,6 +30,9 @@ fn vertexMain(
   , @location(#{instanceColor}) instanceColor: vec4f
 #endif
 #endif
+#ifdef USE_UV2
+  , @location(#{uv2Location}) uv2: vec2f
+#endif
 ) -> VertexOutMeshBasic {
   var out: VertexOutMeshBasic;
 
@@ -55,6 +58,9 @@ fn vertexMain(
 #endif
   out.mvpPosition = camera.viewProjection * worldPos;
   out.uv = uv;
+#ifdef USE_UV2
+  out.uv2 = uv2;
+#endif
 #ifdef USE_VERTEX_COLOR
   out.vertexColor = vertexColor;
 #endif

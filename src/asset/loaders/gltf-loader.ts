@@ -12,6 +12,7 @@ import { GltfModelLoader } from './gltf-model-loader';
 import type { ANIMATION_WRAP } from '../../constant';
 import type { GltfAssetResource } from '../formats/gltf/gltf-asset';
 import type { GltfFetch } from '../formats/gltf/gltf-container';
+import type { GltfMeshoptDecoder } from '../formats/gltf/gltf-meshopt';
 import type {
     GltfMaterialBuildOptions,
     GltfTextureResolver,
@@ -37,6 +38,11 @@ export interface GltfLoadOptions {
     textureResolver?: GltfTextureResolver;
     /** 延迟 GPU 初始化，仅供测试或自行控制上传时机 */
     deferWebGPUInit?: boolean;
+    /**
+     * 可选的 `EXT_meshopt_compression` 外部解码器；不提供时核心不会自动加载 WASM。
+     * 自定义 decoder 不参与自动缓存 key，使用共享缓存时建议同时提供稳定 `key`。
+     */
+    meshoptDecoder?: GltfMeshoptDecoder;
     /** 显式缓存 key；自定义 resolver/fetch 时建议提供 */
     key?: string;
     signal?: AbortSignal;
@@ -137,6 +143,7 @@ export class GltfLoader {
                     material: options.material,
                     textureResolver: options.textureResolver,
                     deferWebGPUInit: options.deferWebGPUInit,
+                    meshoptDecoder: options.meshoptDecoder,
                 },
             },
         };
@@ -162,6 +169,7 @@ export class GltfLoader {
             material: options.material,
             textureResolver: options.textureResolver,
             deferWebGPUInit: options.deferWebGPUInit,
+            meshoptDecoder: options.meshoptDecoder,
         };
     }
 }

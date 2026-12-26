@@ -111,6 +111,8 @@ export interface MaterialTextureDecl {
      * @remarks
      * 提供该字段时会占用绑定 {@link MATERIAL_BINDING_SLOT}.CUSTOM_SAMPLER_START + 槽位下标；
      * 含 `compare` 的采样器按 comparison 采样器布局创建。
+     * 当前未声明采样器时不会自动读取 `texture.getSampler()`，始终回退 binding 1 默认采样器
+     *（自动使用纹理自身采样器为后续可选增强，保持现有冻结契约）。
      */
     sampler?: Nullable<GPUSamplerDescriptor>;
     /**

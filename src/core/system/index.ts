@@ -1,6 +1,7 @@
 export * from './abstract-system';
 export * from './animation-system';
 export * from './attachment-system';
+export * from './audio-source-system';
 export * from './camera-system';
 export * from './clip-cap-system';
 export * from './fog-uniform';

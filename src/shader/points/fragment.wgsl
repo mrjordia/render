@@ -1,6 +1,8 @@
 #include "common/vertex-out/point"
+#include "common/binding/point-ubo"
 #include "common/binding/texture-albedo"
 #include "common/binding/texture-sampler"
+#include "common/method/uv-transform"
 #include "common/method/color"
 #include "common/method/tonemap"
 #ifdef USE_FOG
@@ -9,7 +11,8 @@
 
 @fragment
 fn fragmentMain(in:VertexOutPoint) -> @location(0) vec4f {
-    var texCol = textureSample(textureAlbedo, textureSampler, in.uv);
+    let albedoUv = applyUvTransform(in.uv, ubo.uvTransformA[0], ubo.uvTransformB[0]);
+    var texCol = textureSample(textureAlbedo, samplerAlbedo, albedoUv);
 #ifdef DECODE_ALBEDO_SRGB
     texCol.rgb = srgbToLinear3(texCol.rgb);
 #endif

@@ -30,7 +30,7 @@ export interface MorphTargetData {
 }
 
 /**
- * 网格几何体抽象基类（索引几何 + 网格顶点属性：位置 / 法线 / UV / 可选切线 / 顶点色）。
+ * 网格几何体抽象基类（索引几何 + 网格顶点属性：位置 / 法线 / UV / 可选第二套 UV / 可选切线 / 顶点色）。
  * @group 几何
  */
 export abstract class AbstractMeshGeometry extends AbstractIndexedGeometry {
@@ -48,10 +48,10 @@ export abstract class AbstractMeshGeometry extends AbstractIndexedGeometry {
 
     // 注意：这些字段由 generateData() 在基类构造函数中赋值，
     // 不能带字段初始值（例如 `= null`），否则会在 super() 之后的字段初始化阶段
-    // 覆盖已生成的数据。初始值统一在 computeTangents() 内显式设置。
+    // 覆盖已生成的数据。初始值统一在 generateData() / computeTangents() 内显式设置。
     protected _normals!: Float32Array;
     protected _uvs!: Float32Array;
-    protected _uv2s: Nullable<Float32Array> = null;
+    protected _uv2s!: Nullable<Float32Array>;
     /** uv2 的顶点槽位索引（-1 = 未启用） */
     protected _uv2SlotIndex = -1;
     protected _tangents!: Nullable<Float32Array>;
@@ -95,6 +95,8 @@ export abstract class AbstractMeshGeometry extends AbstractIndexedGeometry {
     }
 
     protected generateData(): void {
+        // _uv2s 在基类构造阶段生成，不能依赖字段初始值（会在 super() 之后覆盖生成结果）
+        this._uv2s = null;
         this.generateMeshData();
         this.applyConfigColors();
         this.computeTangents();
@@ -259,6 +261,11 @@ export abstract class AbstractMeshGeometry extends AbstractIndexedGeometry {
 
     public get hasUv2(): boolean {
         return this._uv2s !== null;
+    }
+
+    /** 每顶点第二套 UV（glTF `TEXCOORD_1`，长度 = 顶点数 × 2）；未提供时为 null。 */
+    public get uv2s(): Nullable<Float32Array> {
+        return this._uv2s ?? null;
     }
 
     /**

@@ -58,6 +58,8 @@ interface PreparedPrimitive {
     positions: Float32Array;
     normals: Float32Array;
     uvs: Float32Array;
+    /** 每顶点第二套 UV（TEXCOORD_1）；无属性时为 null */
+    uv2s: Float32Array | null;
     indices: Uint16Array | Uint32Array;
     tangents: Float32Array | null;
     /** 每顶点颜色（RGBA，线性）；无 COLOR_0 时为 null */
@@ -223,6 +225,7 @@ export class GltfGeometryBuilder {
 
         const normals = this._readNormals(primitive, positions, indices, vertexCount, label);
         const { uvs, hasUV } = this._readUvs(primitive, vertexCount, label);
+        const uv2s = this._readUvs2(primitive, vertexCount, label);
         const tangents = this._readTangents(primitive, vertexCount, label);
         const colors = this._readColors(primitive, vertexCount, label);
         const skin = this._readSkinData(primitive, vertexCount, options, label);
@@ -240,6 +243,7 @@ export class GltfGeometryBuilder {
             positions,
             normals,
             uvs,
+            uv2s,
             indices,
             tangents,
             colors,
@@ -353,6 +357,33 @@ export class GltfGeometryBuilder {
             );
         }
         return { uvs: zeroUvs, hasUV: false };
+    }
+
+    private _readUvs2(
+        primitive: GltfPrimitive,
+        vertexCount: number,
+        label: string
+    ): Float32Array | null {
+        const uv2Index = primitive.attributes['TEXCOORD_1'];
+        if (uv2Index === undefined) return null;
+
+        try {
+            const accessor = this._reader.getAccessor(uv2Index);
+            if (accessor.type !== GLTF_ACCESSOR_TYPE.VEC2) {
+                this._warn(`${label} TEXCOORD_1 类型为 ${accessor.type}，应为 VEC2，已忽略`);
+                return null;
+            }
+            const uv2s = this._reader.readAsFloat32(uv2Index);
+            if (uv2s.length === vertexCount * 2) {
+                return uv2s;
+            }
+            this._warn(`${label} TEXCOORD_1 数量与顶点数不匹配，已忽略`);
+        } catch (error) {
+            this._warn(
+                `${label} 读取 TEXCOORD_1 失败，已忽略: ${(error as Error).message}`
+            );
+        }
+        return null;
     }
 
     private _readTangents(
@@ -610,6 +641,7 @@ export class GltfGeometryBuilder {
             positions: prepared.positions,
             normals: prepared.normals,
             uvs: prepared.uvs,
+            uv2s: prepared.uv2s,
             indices: prepared.indices,
             tangents: prepared.tangents,
             colors: prepared.colors,

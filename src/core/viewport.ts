@@ -22,6 +22,7 @@ import { AttachmentSystem } from './system/attachment-system';
 import { ParticleSystem } from './system/particle-system';
 import { GpgpuSystem } from './system/gpgpu-system';
 import { ClipCapSystem } from './system/clip-cap-system';
+import { AudioSourceSystem } from './system/audio-source-system';
 import { resolveFog } from './system/fog-uniform';
 import { HookRegistry } from './hook/hook-registry';
 import { HOOK_PHASE, isEngineHookPhase } from './hook/hook-phase';
@@ -199,6 +200,7 @@ export class Viewport {
     private _animationSystem: AnimationSystem;
     private _attachmentSystem: AttachmentSystem;
     private _particleSystem: ParticleSystem;
+    private _audioSourceSystem: AudioSourceSystem;
 
     public clearOptions: ViewportClearOptions;
     public depthOptions: ViewportDepthOptions;
@@ -260,6 +262,7 @@ export class Viewport {
         this._particleSystem = this.registerSystem(new ParticleSystem());
         this.registerSystem(new GpgpuSystem());
         this.registerSystem(new ClipCapSystem());
+        this._audioSourceSystem = this.registerSystem(new AudioSourceSystem());
 
         this.clearOptions = {
             colorLoadOp: ATTACHMENT_LOAD_OP.CLEAR,
@@ -613,6 +616,8 @@ export class Viewport {
 
     public get particleSystem(): ParticleSystem { return this._particleSystem; }
 
+    public get audioSourceSystem(): AudioSourceSystem { return this._audioSourceSystem; }
+
     public get systems(): AbstractSystem[] {
         return this._systems;
     }
@@ -791,7 +796,7 @@ export class Viewport {
         if (updateHooks.length === 0) {
             this._systems.forEach(system => {
                 if (system.update) {
-                    system.update(delta, this.scene.rootEntities, frameId);
+                    system.update(delta, this.scene.rootEntities, frameId, this);
                 }
             });
             return;
@@ -810,7 +815,7 @@ export class Viewport {
         for (let i = 0; i < this._updateDispatch.length; i++) {
             const unit = this._updateDispatch[i];
             if (unit.system) {
-                unit.system.update!(delta, entities, frameId);
+                unit.system.update!(delta, entities, frameId, this);
                 continue;
             }
             if (!unit.hook || !this._renderer) continue;
