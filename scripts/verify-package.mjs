@@ -135,8 +135,6 @@ function checkPackDryRun() {
   const [packInfo] = JSON.parse(result.stdout.slice(start));
   const paths = new Set(packInfo.files.map(file => file.path.replace(/^package\//, '')));
 
-  assert(![...paths].some(file => file.startsWith('src/')), '发布包不应包含 src 目录');
-  assert(![...paths].some(file => file.endsWith('.wgsl')), '发布包不应包含 .wgsl 文件');
   for (const required of [
     'package.json',
     'README.md',
@@ -146,6 +144,8 @@ function checkPackDryRun() {
     'dist/types/esm/index.d.mts',
     'dist/types/cjs/index.d.cts',
     'dist/bundle/render.global.js',
+    'src/index.ts',
+    'src/shader/common/constants.wgsl',
   ]) {
     assert(paths.has(required), `发布包缺少文件: ${required}`);
   }

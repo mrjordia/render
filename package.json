@@ -1,6 +1,6 @@
 {
   "name": "@fubojiao/render",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "a lightweight WebGPU rendering engine.",
   "type": "commonjs",
   "sideEffects": false,
@@ -53,7 +53,8 @@
     "doc": "typedoc"
   },
   "files": [
-    "dist"
+    "dist",
+    "src"
   ],
   "keywords": [
     "WebGPU",
