@@ -24,6 +24,8 @@ module.exports = defineConfig({
       ...options.loader,
       '.wgsl': 'text'
     };
+    // 避免 esbuild 将循环依赖产生的惰性初始化块判定为纯表达式而删除初始化调用。
+    options.ignoreAnnotations = true;
     return options;
   }
 });

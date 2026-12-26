@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
 import { spawnSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { rollup } from 'rollup';
 import nodeResolve from '@rollup/plugin-node-resolve';
 
@@ -171,7 +171,7 @@ function prepareConsumer(tempRoot) {
   return consumerDir;
 }
 
-function checkRuntimeImports(consumerDir) {
+async function checkRuntimeImports(consumerDir) {
   fs.writeFileSync(path.join(consumerDir, 'runtime-esm.mjs'), `
 const root = await import('@fubojiao/render');
 const core = await import('@fubojiao/render/modules/core');
@@ -182,6 +182,15 @@ const gltf = await import('@fubojiao/render/modules/asset/formats/gltf');
 const bundle = await import('@fubojiao/render/bundle');
 if (!root.Engine || !core.Engine || !math.Vector3 || !loaders.GltfLoader || !component.Component || !gltf.GltfParser || !bundle.Engine) {
   throw new Error('ESM 导出缺失');
+}
+const undefinedKeys = Object.keys(bundle).filter(key => bundle[key] === undefined);
+if (undefinedKeys.length > 0) {
+  throw new Error('ESM bundle 存在 undefined 导出: ' + undefinedKeys.join(', '));
+}
+const rootKeys = Object.keys(root).sort();
+const bundleKeys = Object.keys(bundle).sort();
+if (rootKeys.length !== bundleKeys.length || rootKeys.some((key, index) => key !== bundleKeys[index])) {
+  throw new Error('ESM bundle 导出列表与根入口不一致');
 }
 console.log('ESM runtime OK');
 `);
@@ -196,6 +205,15 @@ const bundle = require('@fubojiao/render/bundle');
 if (!root.Engine || !core.Engine || !math.Vector3 || !loaders.GltfLoader || !component.Component || !gltf.GltfParser || !bundle.Engine) {
   throw new Error('CJS 导出缺失');
 }
+const undefinedKeys = Object.keys(bundle).filter(key => bundle[key] === undefined);
+if (undefinedKeys.length > 0) {
+  throw new Error('CJS bundle 存在 undefined 导出: ' + undefinedKeys.join(', '));
+}
+const rootKeys = Object.keys(root).sort();
+const bundleKeys = Object.keys(bundle).sort();
+if (rootKeys.length !== bundleKeys.length || rootKeys.some((key, index) => key !== bundleKeys[index])) {
+  throw new Error('CJS bundle 导出列表与根入口不一致');
+}
 console.log('CJS runtime OK');
 `);
 
@@ -203,10 +221,22 @@ console.log('CJS runtime OK');
   runNode([path.join(consumerDir, 'runtime-cjs.cjs')], consumerDir);
 
   const globalCode = fs.readFileSync(path.join(distDir, 'bundle/render.global.js'), 'utf8');
-  const context = { console };
+  const context = { console, TextDecoder, TextEncoder, URL, URLSearchParams };
   vm.createContext(context);
   vm.runInContext(globalCode, context);
   assert(context.render && typeof context.render.Engine === 'function', 'IIFE 全局 bundle 导出异常');
+  const globalUndefinedKeys = Object.keys(context.render).filter(key => context.render[key] === undefined);
+  assert(
+    globalUndefinedKeys.length === 0,
+    `IIFE 全局 bundle 存在 undefined 导出: ${globalUndefinedKeys.join(', ')}`
+  );
+  const esmRoot = await import(pathToFileURL(path.join(distDir, 'esm/index.mjs')).href);
+  const expectedKeys = Object.keys(esmRoot).sort();
+  const globalKeys = Object.keys(context.render).sort();
+  assert(
+    globalKeys.length === expectedKeys.length && globalKeys.every((key, index) => key === expectedKeys[index]),
+    'IIFE 全局 bundle 导出列表与根入口不一致'
+  );
   assert(!/(^|\n)\s*import\s*\(/.test(globalCode), 'IIFE bundle 不应包含动态 import()');
   assert(!/(^|[^\w.])require\s*\(/.test(globalCode), 'IIFE bundle 不应包含 require()');
   console.log('✅ ESM/CJS 子路径导入与 IIFE 全局 bundle 检查通过');
@@ -311,7 +341,7 @@ try {
   checkDistArtifacts();
   checkPackDryRun();
   const consumerDir = prepareConsumer(tempRoot);
-  checkRuntimeImports(consumerDir);
+  await checkRuntimeImports(consumerDir);
   checkTypeScript(consumerDir);
   await checkTreeShaking(consumerDir);
   console.log('🎉 发布包校验全部通过');
